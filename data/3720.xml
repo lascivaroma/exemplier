@@ -1,0 +1,88 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">107, 109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">XIII [28], 1</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:XIII [28], 1">
+    <w ref="XIII [28], 1" lemma="nemo" pos="PROind" msd="Case=Nom|Numb=Sing">Nemo</w>
+    <w ref="XIII [28], 1" lemma="igitur" pos="CONcoo" msd="MORPH=empty">igitur</w>
+    <w ref="XIII [28], 1" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="XIII [28], 1" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">faciat</w>
+    <w ref="XIII [28], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 1" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="XIII [28], 1" lemma="Apostolus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Apostolus</w>
+    <w ref="XIII [28], 1" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicit</w>
+    <w ref="XIII [28], 1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="XIII [28], 1" lemma="fornicarius" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#voisenet">Fornicarii</w>
+    <w ref="XIII [28], 1" lemma="regnum" pos="NOMcom" msd="Case=Acc|Numb=Sing">regnum</w>
+    <w ref="XIII [28], 1" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="XIII [28], 1" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="XIII [28], 1" lemma="possideo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">possidebunt</w>
+    <w ref="XIII [28], 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="XIII [28], 1" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">Scriptumque</w>
+    <w ref="XIII [28], 1" lemma="que" pos="CON" msd="MORPH=empty">{Scriptumque}</w>
+    <w ref="XIII [28], 1" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="XIII [28], 1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="XIII [28], 1" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="XIII [28], 1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="XIII [28], 1" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">Omnis</w>
+    <w ref="XIII [28], 1" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="XIII [28], 1" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="XIII [28], 1" lemma="propior" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">proximam</w>
+    <w ref="XIII [28], 1" lemma="sanguis" pos="NOMcom" msd="Case=Gen|Numb=Sing">sanguinis</w>
+    <w ref="XIII [28], 1" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="XIII [28], 1" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="XIII [28], 1" lemma="accedo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">accedet</w>
+    <w ref="XIII [28], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 1" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="XIII [28], 1" lemma="reuelo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">revelet</w>
+    <w ref="XIII [28], 1" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">turpitudinem</w>
+    <w ref="XIII [28], 1" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com" ana="#voisenet">ejus</w>
+    <w ref="XIII [28], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 1" lemma="anima" pos="NOMcom" msd="Case=Nom|Numb=Sing">anima</w>
+    <w ref="XIII [28], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 1" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="XIII [28], 1" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fecerit</w>
+    <w ref="XIII [28], 1" lemma="quispiam" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Neut">quippiam</w>
+    <w ref="XIII [28], 1" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="XIII [28], 1" lemma="iste" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">istis</w>
+    <w ref="XIII [28], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 1" lemma="pereo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">peribit</w>
+    <w ref="XIII [28], 1" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="XIII [28], 1" lemma="medium" pos="NOMcom" msd="Case=Abl|Numb=Sing">medio</w>
+    <w ref="XIII [28], 1" lemma="populus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">populi</w>
+    <w ref="XIII [28], 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="XIII [28], 1" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="XIII [28], 1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="XIII [28], 1" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="XIII [28], 1" lemma="dominus" pos="NOMcom" msd="Case=Nom|Numb=Sing">Dominus</w>
+    <w ref="XIII [28], 1" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicit</w>
+    <w ref="XIII [28], 1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="XIII [28], 1" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="XIII [28], 1" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">dormierit</w>
+    <w ref="XIII [28], 1" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="XIII [28], 1" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">masculo</w>
+    <w ref="XIII [28], 1" lemma="coitus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">coitu</w>
+    <w ref="XIII [28], 1" lemma="faemineus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">faemineo</w>
+    <w ref="XIII [28], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 1" lemma="uterque" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">uterque</w>
+    <w ref="XIII [28], 1" lemma="operor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">operatus</w>
+    <w ref="XIII [28], 1" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="XIII [28], 1" lemma="nefas" pos="NOMcom" msd="Case=Ind">nefas</w>
+    <w ref="XIII [28], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 1" lemma="mors" pos="NOMcom" msd="Case=Abl|Numb=Sing">morte</w>
+    <w ref="XIII [28], 1" lemma="morior" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">moriantur</w>
+    <w ref="XIII [28], 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

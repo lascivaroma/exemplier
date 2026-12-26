@@ -1,0 +1,73 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">75</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Gildas</persName> [<persName xml:lang="eng">Gildas</persName>]
+        </author>,
+        <title xml:lang="lat">Praefatio Gildae de poenitentia</title>,
+        <biblScope unit="ref">§1, W p.105</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:praefatio-gildae-de-poenitentia.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:praefatio-gildae-de-poenitentia.lat1:§1, W p.105">
+    <w ref="§1, W p.105" lemma="presbo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep">Presbiter</w>
+    <w ref="§1, W p.105" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="§1, W p.105" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="§1, W p.105" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">faciens</w>
+    <w ref="§1, W p.105" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="§1, W p.105" lemma="naturalis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos" ana="#voisenet">naturalem</w>
+    <w ref="§1, W p.105" lemma="siue2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">sive</w>
+    <w ref="§1, W p.105" lemma="sodomitus" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">sodomitam</w>
+    <w ref="§1, W p.105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§1, W p.105" lemma="praefero" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">praelato</w>
+    <w ref="§1, W p.105" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="§1, W p.105" lemma="monachus" pos="NOMcom" msd="Case=Gen|Numb=Sing">monachi</w>
+    <w ref="§1, W p.105" lemma="uotum" pos="NOMcom" msd="Case=Abl|Numb=Sing">voto</w>
+    <w ref="§1, W p.105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§1, W p.105" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="§1, W p.105" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="§1, W p.105" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="§1, W p.105" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="§1, W p.105" lemma="uenia" pos="NOMcom" msd="Case=Acc|Numb=Sing">veniam</w>
+    <w ref="§1, W p.105" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Com">omni</w>
+    <w ref="§1, W p.105" lemma="hora" pos="NOMcom" msd="Case=Abl|Numb=Sing">hora</w>
+    <w ref="§1, W p.105" lemma="rogo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">roget</w>
+    <w ref="§1, W p.105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§1, W p.105" lemma="superpositio" pos="NOMcom" msd="Case=Acc|Numb=Sing">superpositionem</w>
+    <w ref="§1, W p.105" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">faciat</w>
+    <w ref="§1, W p.105" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="§1, W p.105" lemma="unusquisque" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">unaquaque</w>
+    <w ref="§1, W p.105" lemma="ebdomo" pos="VER" msd="Numb=Sing">ebdomada</w>
+    <w ref="§1, W p.105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§1, W p.105" lemma="excipio" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">exceptis</w>
+    <w ref="§1, W p.105" lemma="50" pos="ADJcar" msd="MORPH=empty">L</w>
+    <w ref="§1, W p.105" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="§1, W p.105" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="§1, W p.105" lemma="passio" pos="NOMcom" msd="Case=Acc|Numb=Sing">passionem</w>
+    <w ref="§1, W p.105" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="§1, W p.105" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="§1, W p.105" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="§1, W p.105" lemma="mensura" pos="NOMcom" msd="Case=Abl|Numb=Sing">mensura</w>
+    <w ref="§1, W p.105" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="§1, W p.105" lemma="ferculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">ferculo</w>
+    <w ref="§1, W p.105" lemma="aliquatenus" pos="ADV" msd="Deg=Pos">aliquatenus</w>
+    <w ref="§1, W p.105" lemma="butirus" pos="NOMcom" msd="Case=Abl|Numb=Sing">butiro</w>
+    <w ref="§1, W p.105" lemma="impingo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">inpingato</w>
+    <w ref="§1, W p.105" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="§1, W p.105" lemma="dominicus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">dominico</w>
+    <w ref="§1, W p.105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§1, W p.105" lemma="ceterus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">ceteris</w>
+    <w ref="§1, W p.105" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="§1, W p.105" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="§1, W p.105" lemma="paxmo" pos="VER" msd="Case=Gen|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">paxmati</w>
+    <w ref="§1, W p.105" lemma="panis" pos="NOMcom" msd="Case=Gen|Numb=Sing">panis</w>
+    <w ref="§1, W p.105" lemma="mensura" pos="NOMcom" msd="Case=Abl|Numb=Sing">mensura</w>
+    <w ref="§1, W p.105" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="§1, W p.105" lemma="mitto" pos="VER" msd="Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">miso</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

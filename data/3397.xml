@@ -1,0 +1,59 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">31</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Concilium Eliberitanum</title>,
+        <biblScope unit="ref">c. 9</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:concilium-eliberitanum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:concilium-eliberitanum.lat1:c. 9">
+    <w ref="c. 9" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="c. 9" lemma="fidelis2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">fidelis</w>
+    <w ref="c. 9" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="c. 9" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="c. 9" lemma="adulter2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">adulterum</w>
+    <w ref="c. 9" lemma="maritus1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">maritum</w>
+    <w ref="c. 9" lemma="relinquo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">reliquerit</w>
+    <w ref="c. 9" lemma="fidelis2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">fidelem</w>
+    <w ref="c. 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c. 9" lemma="alter" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascNeut" ana="#voisenet">alterum</w>
+    <w ref="c. 9" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">duxerit</w>
+    <w ref="c. 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 9" lemma="prohibeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">prohibeatur</w>
+    <w ref="c. 9" lemma="ne3" pos="ADVneg" msd="MORPH=empty">ne</w>
+    <w ref="c. 9" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">ducat</w>
+    <w ref="c. 9" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="c. 9" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="c. 9" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="c. 9" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">duxerit</w>
+    <w ref="c. 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 9" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="c. 9" lemma="prius" pos="ADJadv.ord" msd="Deg=Comp">prius</w>
+    <w ref="c. 9" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">accipiat</w>
+    <w ref="c. 9" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="c. 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 9" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="c. 9" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="c. 9" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="c. 9" lemma="relinquo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">reliquerit</w>
+    <w ref="c. 9" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="c. 9" lemma="saeculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">saeculo</w>
+    <w ref="c. 9" lemma="exeo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">exierit</w>
+    <w ref="c. 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 9" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="c. 9" lemma="necessitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">necessitas</w>
+    <w ref="c. 9" lemma="infirmo" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">infirmatis</w>
+    <w ref="c. 9" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+    <w ref="c. 9" lemma="compello2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">compulerit</w>
+    <w ref="c. 9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

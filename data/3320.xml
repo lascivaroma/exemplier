@@ -1,0 +1,66 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">21, 112</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">II [17], 2</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:II [17], 2">
+    <w ref="II [17], 2" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="II [17], 2" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="II [17], 2" lemma="mensis" pos="NOMcom" msd="Case=Acc|Numb=Plur">menses</w>
+    <w ref="II [17], 2" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">abstineat</w>
+    <w ref="II [17], 2" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="II [17], 2" lemma="ab" pos="PRE" msd="MORPH=empty" ana="#voisenet">a</w>
+    <w ref="II [17], 2" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">viro</w>
+    <w ref="II [17], 2" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="II [17], 2" lemma="partus1" pos="NOMcom" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">partum</w>
+    <w ref="II [17], 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 2" lemma="quando3" pos="CONsub" msd="MORPH=empty">quando</w>
+    <w ref="II [17], 2" lemma="concipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">concipit</w>
+    <w ref="II [17], 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II [17], 2" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="II [17], 2" lemma="partus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">partum</w>
+    <w ref="II [17], 2" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="II [17], 2" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="II [17], 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II [17], 2" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Plur">noctibus</w>
+    <w ref="II [17], 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 2" lemma="siue2" pos="CONsub" msd="MORPH=empty">sive</w>
+    <w ref="II [17], 2" lemma="masculus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">masculum</w>
+    <w ref="II [17], 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 2" lemma="siue2" pos="CONsub" msd="MORPH=empty">sive</w>
+    <w ref="II [17], 2" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Sing">feminam</w>
+    <w ref="II [17], 2" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">genuerit</w>
+    <w ref="II [17], 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II [17], 2" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="II [17], 2" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="II [17], 2" lemma="lumen" pos="NOMcom" msd="Case=Abl|Numb=Sing">lumine</w>
+    <w ref="II [17], 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II [17], 2" lemma="oblatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">oblatione</w>
+    <w ref="II [17], 2" lemma="intro1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">intret</w>
+    <w ref="II [17], 2" lemma="aecclesia" pos="NOMcom" msd="Case=Acc|Numb=Sing">aecclesiam</w>
+    <w ref="II [17], 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="II [17], 2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="II [17], 2" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="II [17], 2" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">nupserit</w>
+    <w ref="II [17], 2" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="II [17], 2" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="II [17], 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 2" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="II [17], 2" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="II [17], 2" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="II [17], 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

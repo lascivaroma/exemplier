@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">24</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Hubertense</title>,
+        <biblScope unit="ref">XVII</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-hubertense.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-hubertense.lat1:XVII">
+    <w ref="XVII" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="XVII" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="XVII" lemma="concupisco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">concupiscit</w>
+    <w ref="XVII" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">mulierem</w>
+    <w ref="XVII" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="XVII" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="XVII" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="XVII" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="XVII" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">ea</w>
+    <w ref="XVII" lemma="pecco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">peccare</w>
+    <w ref="XVII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XVII" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="XVII" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="XVII" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="XVII" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vult</w>
+    <w ref="XVII" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="XVII" lemma="suscipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">suscipere</w>
+    <w ref="XVII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XVII" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="XVII" lemma="integer" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">integro</w>
+    <w ref="XVII" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="XVII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XVII" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="XVII" lemma="tertius" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Masc">III.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

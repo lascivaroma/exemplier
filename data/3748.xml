@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">115</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Lévitique</title>,
+        <biblScope unit="ref">Lev 15</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg003.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg003.obi-lat1:Lev 15">
+    <w ref="Lev 15" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">Vir</w>
+    <w ref="Lev 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Lev 15" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="Lev 15" lemma="patior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3" ana="#voisenet">patitur</w>
+    <w ref="Lev 15" lemma="fluxus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">fluxum</w>
+    <w ref="Lev 15" lemma="semen1" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">seminis</w>
+    <w ref="Lev 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Lev 15" lemma="immundus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">immundus</w>
+    <w ref="Lev 15" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erit</w>
+    <w ref="Lev 15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="Lev 15" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="Lev 15" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="Lev 15" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">judicabitur</w>
+    <w ref="Lev 15" lemma="hic1" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">huic</w>
+    <w ref="Lev 15" lemma="uitium" pos="NOMcom" msd="Case=Dat|Numb=Sing">vitio</w>
+    <w ref="Lev 15" lemma="subiaceo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">subjacere</w>
+    <w ref="Lev 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Lev 15" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="Lev 15" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="Lev 15" lemma="momentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">momenta</w>
+    <w ref="Lev 15" lemma="singulus" pos="ADJdis" msd="Case=Acc|Numb=Plur|Gend=Neut">singula</w>
+    <w ref="Lev 15" lemma="adhaeresco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">adhaeserit</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

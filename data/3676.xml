@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">90</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">21</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:21">
+    <w ref="21" lemma="ita" pos="ADV" msd="Deg=Pos">Ita</w>
+    <w ref="21" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Masc" ana="#voisenet">clericus</w>
+    <w ref="21" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc" ana="#voisenet">qui</w>
+    <w ref="21" lemma="cado" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">ceciderit</w>
+    <w ref="21" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eodem</w>
+    <w ref="21" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="21" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="21" lemma="septimus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">septimo</w>
+    <w ref="21" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="21" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="21" lemma="labor1" pos="NOMcom" msd="Case=Acc|Numb=Sing">laborem</w>
+    <w ref="21" lemma="penitentia" pos="NOMcom" msd="Case=Gen|Numb=Sing">penitentiae</w>
+    <w ref="21" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debet</w>
+    <w ref="21" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">accipere</w>
+    <w ref="21" lemma="clerico" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">clericatus</w>
+    <w ref="21" lemma="officium" pos="NOMcom" msd="Case=Acc|Numb=Sing">officium</w>
+    <w ref="21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="21" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="21" lemma="scribo" pos="VER" msd="Numb=Sing|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="21" lemma="aio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ait</w>
+    <w ref="21" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="21" lemma="septiens" pos="ADJadv.mul" msd="Case=Ind">Septies</w>
+    <w ref="21" lemma="cado" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">cadet</w>
+    <w ref="21" lemma="iustus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">justus</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -61,6 +61,10 @@
     "review_disputed": "Contestées lors de cette vérification.",
     "indexes_title": "Index disponibles",
     "indexes_auto_note": "Produites par un modèle de langue, sans relecture humaine.",
+    "voisenet_title": "Voisenet, page par page",
+    "voisenet_intro": "Les passages dans l'ordre du mémoire de J. Voisenet sur les délits sexuels dans les pénitentiels.",
+    "voisenet_browse": "Les parcourir avec les filtres.",
+    "voisenet_note": "La pagination est celle du tapuscrit ; les titres suivent son plan. Les sources ont été identifiées automatiquement : un passage peut ne pas être celui visé.",
     "adams_title": "Adams, page par page",
     "adams_intro": "Les extraits dans l'ordre de J. N. Adams, The Latin Sexual Vocabulary, à lire avec le livre en main.",
     "page_word": "Page",
@@ -418,6 +422,8 @@
       "manual": "Manuel",
       "excitement only": "Excitation seule",
       "unspecified intercourse": "Coït non précisé",
+      "castration": "Castration, automutilation",
+      "cross-dressing": "Travestissement",
       "other": "Autre",
       "no act": "Aucun acte (anatomie, description)"
     },
@@ -470,12 +476,14 @@
       "adams": "Adams, The Latin Sexual Vocabulary",
       "TLL": "Thesaurus linguae Latinae",
       "ErnoutVenus": "Ernout, « Venus »",
-      "montero": "Montero Cartelle, El latín erótico"
+      "montero": "Montero Cartelle, El latín erótico",
+      "voisenet": "Voisenet, Les délits sexuels… dans les pénitentiels"
     },
     "author": {},
     "source": {
       "adams": "Adams",
-      "montero": "Montero Cartelle"
+      "montero": "Montero Cartelle",
+      "voisenet": "Voisenet"
     }
   },
   "grammar": {

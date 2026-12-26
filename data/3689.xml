@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">93</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">III, 29</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:III, 29">
+    <w ref="III, 29" lemma="claricus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Clericus</w>
+    <w ref="III, 29" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty" ana="#voisenet">semel</w>
+    <w ref="III, 29" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">fornicans</w>
+    <w ref="III, 29" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="III, 29" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="III, 29" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="III, 29" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 29" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="III, 29" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 29" lemma="aqua" pos="NOMcom" msd="Case=Nom|Numb=Sing">aqua</w>
+    <w ref="III, 29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 29" lemma="si2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">si</w>
+    <w ref="III, 29" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">genuerit</w>
+    <w ref="III, 29" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">filium</w>
+    <w ref="III, 29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 29" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="III, 29" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="III, 29" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="III, 29" lemma="exsul" pos="NOMcom" msd="Case=Nom|Numb=Sing">exul</w>
+    <w ref="III, 29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 29" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="III, 29" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="III, 29" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Sing">virgo</w>
+    <w ref="III, 29" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

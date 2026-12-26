@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">53</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">III, 10</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:III, 10">
+    <w ref="III, 10" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="III, 10" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="III, 10" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="III, 10" lemma="pecus1" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">pecoribus</w>
+    <w ref="III, 10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 10" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="III, 10" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="III, 10" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="III, 10" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

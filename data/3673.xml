@@ -1,0 +1,85 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">89</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">III, 21</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:III, 21">
+    <w ref="III, 21" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="III, 21" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="III, 21" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">more</w>
+    <w ref="III, 21" lemma="pecus1" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#voisenet">pecorum</w>
+    <w ref="III, 21" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="III, 21" lemma="propinquus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">propinquo</w>
+    <w ref="III, 21" lemma="sanguis" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">sanguine</w>
+    <w ref="III, 21" lemma="incestum" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#voisenet">incesti</w>
+    <w ref="III, 21" lemma="commisceo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">commixti</w>
+    <w ref="III, 21" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sunt</w>
+    <w ref="III, 21" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="III, 21" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="III, 21" lemma="aetas" pos="NOMcom" msd="Case=Gen|Numb=Sing">aetatis</w>
+    <w ref="III, 21" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="III, 21" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="III, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 21" lemma="10" pos="ADJcar" msd="MORPH=empty">X</w>
+    <w ref="III, 21" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="III, 21" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="III, 21" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="III, 21" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="III, 21" lemma="exigo" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc">exacti</w>
+    <w ref="III, 21" lemma="oratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">oratione</w>
+    <w ref="III, 21" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="III, 21" lemma="incipio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">incipiant</w>
+    <w ref="III, 21" lemma="communico" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">communicare</w>
+    <w ref="III, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 21" lemma="post1" pos="ADV" msd="Deg=Pos">post</w>
+    <w ref="III, 21" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="III, 21" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="III, 21" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="III, 21" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="III, 21" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="III, 21" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="III, 21" lemma="oblatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">oblatione</w>
+    <w ref="III, 21" lemma="suscipio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">suscipiantur</w>
+    <w ref="III, 21" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="III, 21" lemma="discutio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">Discutiatur</w>
+    <w ref="III, 21" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="III, 21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 21" lemma="uita" pos="NOMcom" msd="Case=Nom|Numb=Sing">vita</w>
+    <w ref="III, 21" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Masc">eorum</w>
+    <w ref="III, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 21" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="III, 21" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="III, 21" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="III, 21" lemma="penitentia" pos="NOMcom" msd="Case=Gen|Numb=Sing">penitentiae</w>
+    <w ref="III, 21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 21" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="III, 21" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="III, 21" lemma="humanitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">humanitatem</w>
+    <w ref="III, 21" lemma="consequor" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">consequantur</w>
+    <w ref="III, 21" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="III, 21" lemma="quodsi" pos="ADVrel" msd="MORPH=empty">Quodsi</w>
+    <w ref="III, 21" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc" ana="#voisenet">qui</w>
+    <w ref="III, 21" lemma="abutor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">abusi</w>
+    <w ref="III, 21" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sunt</w>
+    <w ref="III, 21" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut" ana="#voisenet">hoc</w>
+    <w ref="III, 21" lemma="crimen" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">crimine</w>
+    <w ref="III, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 21" lemma="prolix" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Comp">prolixiore</w>
+    <w ref="III, 21" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="III, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 21" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="III, 21" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

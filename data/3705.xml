@@ -1,0 +1,88 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">96</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale XXXV capitulorum</title>,
+        <biblScope unit="ref">VII, 13</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-xxxu-capitulorum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-xxxu-capitulorum.lat1:VII, 13">
+    <w ref="VII, 13" lemma="si2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">Si</w>
+    <w ref="VII, 13" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem" ana="#voisenet">quis</w>
+    <w ref="VII, 13" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">laicus</w>
+    <w ref="VII, 13" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">fornicans</w>
+    <w ref="VII, 13" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="VII, 13" lemma="sanguis" pos="NOMcom" msd="Case=Acc|Numb=Sing">sanguinem</w>
+    <w ref="VII, 13" lemma="fundo2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">fundens</w>
+    <w ref="VII, 13" lemma="conuerto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">conversus</w>
+    <w ref="VII, 13" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="VII, 13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 13" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="VII, 13" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="penio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">penit</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 13" lemma="imprimis" pos="ADV" msd="Deg=Pos">inprimis</w>
+    <w ref="VII, 13" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="VII, 13" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Neut">tribus</w>
+    <w ref="VII, 13" lemma="quadragesimus" pos="ADJord" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">quadragesimis</w>
+    <w ref="VII, 13" lemma="cons" pos="NOMcom" msd="Case=Acc|Numb=Plur">c</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="pes" pos="NOMcom" msd="Case=Gen|Numb=Plur|Deg=Sup|Person=3">p</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="ex" pos="PRE" msd="Deg=Sup|Mood=Par|Tense=Pres|Voice=Dep">e</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="reliquus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">Reliquis</w>
+    <w ref="VII, 13" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="VII, 13" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="VII, 13" lemma="totus" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">totis</w>
+    <w ref="VII, 13" lemma="tribus" pos="NOMcom" msd="Case=Abl|Numb=Plur">tribus</w>
+    <w ref="VII, 13" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="VII, 13" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="VII, 13" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="VII, 13" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Sing">carne</w>
+    <w ref="VII, 13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 13" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="VII, 13" lemma="arma" pos="NOMcom" msd="Case=Abl|Numb=Plur">armis</w>
+    <w ref="VII, 13" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="VII, 13" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="VII, 13" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="VII, 13" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="VII, 13" lemma="maculo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">maculaberit</w>
+    <w ref="VII, 13" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">uxorem</w>
+    <w ref="VII, 13" lemma="propior" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">proximi</w>
+    <w ref="VII, 13" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut" ana="#voisenet">sui</w>
+    <w ref="VII, 13" lemma="uel2" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">vel</w>
+    <w ref="VII, 13" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginem</w>
+    <w ref="VII, 13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 13" lemma="1" pos="ADJord" msd="MORPH=empty">I</w>
+    <w ref="VII, 13" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="ceo" pos="ADJadv.ord" msd="Case=Acc|Numb=Plur|Gend=&lt;PAD&gt;|Deg=Sup|Mood=Par|Tense=Pres|Voice=Act|Person=1">c</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="pes" pos="NOMcom" msd="Case=Gen|Numb=Plur|Deg=Sup|Person=3">p</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="ex" pos="PRE" msd="Deg=Sup|Mood=Par|Tense=Pres|Voice=Dep">e</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 13" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="VII, 13" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="VII, 13" lemma="proprius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">propria</w>
+    <w ref="VII, 13" lemma="paeniteo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">paenit</w>
+    <w ref="VII, 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

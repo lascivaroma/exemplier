@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">39, 42, 86, 88, 109, 110, 116</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Raban Maur</persName> [<persName xml:lang="eng">Rabanus Maurus</persName>]
+        </author>,
+        <title xml:lang="lat">Liber poenitentium</title>,
+        <biblScope unit="ref">cap. 2, PL 112, 1405B-C</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:rabanus-maurus-liber-poenitentium.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:rabanus-maurus-liber-poenitentium.lat1:cap. 2, PL 112, 1405B-C">
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="dico2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">dictum</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">Qui</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="incestum" pos="ADJqua" msd="Case=Gen|Numb=Sing|Deg=Pos" ana="#voisenet">incesti</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="pollutio" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">pollutione</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="commaculo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">commaculant</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="placeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">placuit</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="quousque2" pos="ADVint" msd="MORPH=empty">quousque</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">ipso</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="detestor" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Adj|Voice=Pass">detestando</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="illicitus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut" ana="#voisenet">illicito</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">carnis</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="contubernium" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">contubernio</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="perseuero" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">perseverant</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="mitto" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">missam</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="tantum2" pos="ADV" msd="Gend=MascNeut|Deg=Pos">tantum</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="catechimeni" pos="NOMcom" msd="Case=Gen|Numb=Plur">catechumenorum</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="ecclesia" pos="NOMcom" msd="Case=Abl|Numb=Sing">ecclesia</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="permitto" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">permittantur</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="cum2" pos="PRE" msd="MORPH=empty">Cum</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="cibus" pos="NOMcom" msd="Case=Acc|Numb=Sing">cibum</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="sumo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">sumere</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="ullus" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">ulli</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="Christianus" pos="NOMpro" msd="Case=Gen|Numb=Plur">Christianorum</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="Apostolus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Apostolus</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="iubeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">jussit</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="oportet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">oportet</w>
+    <w ref="cap. 2, PL 112, 1405B-C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

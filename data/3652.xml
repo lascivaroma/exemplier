@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">85</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Raban Maur</persName> [<persName xml:lang="eng">Rabanus Maurus</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale</title>,
+        <biblScope unit="ref">c.20, PL 110, 487</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:rabanus-poenitentiale.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:rabanus-poenitentiale.lat1:c.20, PL 110, 487">
+    <w ref="c.20, PL 110, 487" lemma="copulatio" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">copulationes</w>
+    <w ref="c.20, PL 110, 487" lemma="anathematizo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">anathematizari</w>
+    <w ref="c.20, PL 110, 487" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.20, PL 110, 487" lemma="diiungo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">disjungi</w>
+    <w ref="c.20, PL 110, 487" lemma="praecipio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">praecipimus</w>
+    <w ref="c.20, PL 110, 487" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.20, PL 110, 487" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="c.20, PL 110, 487" lemma="umquam" pos="ADV" msd="Deg=Pos">unquam</w>
+    <w ref="c.20, PL 110, 487" lemma="ample" pos="ADV" msd="Deg=Comp">amplius</w>
+    <w ref="c.20, PL 110, 487" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing">conjugio</w>
+    <w ref="c.20, PL 110, 487" lemma="copulo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">copulari</w>
+    <w ref="c.20, PL 110, 487" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.20, PL 110, 487" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="c.20, PL 110, 487" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="c.20, PL 110, 487" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">magna</w>
+    <w ref="c.20, PL 110, 487" lemma="districtio" pos="NOMcom" msd="Case=Abl|Numb=Sing">districtione</w>
+    <w ref="c.20, PL 110, 487" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fieri</w>
+    <w ref="c.20, PL 110, 487" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.20, PL 110, 487" lemma="quam2" pos="ADVint" msd="MORPH=empty">Quam</w>
+    <w ref="c.20, PL 110, 487" lemma="detestabilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">detestabile</w>
+    <w ref="c.20, PL 110, 487" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.20, PL 110, 487" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.20, PL 110, 487" lemma="quam2" pos="ADVint" msd="MORPH=empty">quam</w>
+    <w ref="c.20, PL 110, 487" lemma="exsecrabilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">exsecrabile</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,61 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">98, 105, 111</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">I, 2, 7</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:I, 2, 7">
+    <w ref="I, 2, 7" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="I, 2, 7" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="I, 2, 7" lemma="uirilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos" ana="#voisenet">virile</w>
+    <w ref="I, 2, 7" lemma="scelus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">scelus</w>
+    <w ref="I, 2, 7" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="I, 2, 7" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">faciens</w>
+    <w ref="I, 2, 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 7" lemma="4" pos="ADJcar" msd="MORPH=empty">IV</w>
+    <w ref="I, 2, 7" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="I, 2, 7" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="I, 2, 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 7" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="I, 2, 7" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="I, 2, 7" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing">consuetudine</w>
+    <w ref="I, 2, 7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="I, 2, 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 7" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="I, 2, 7" lemma="Basilius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Basilius</w>
+    <w ref="I, 2, 7" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicit</w>
+    <w ref="I, 2, 7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="I, 2, 7" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I, 2, 7" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="I, 2, 7" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="I, 2, 7" lemma="sustineo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">sustinens</w>
+    <w ref="I, 2, 7" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="I, 2, 7" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=Neut">unum</w>
+    <w ref="I, 2, 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 7" lemma="ut1" pos="ADVrel" msd="MORPH=empty" ana="#voisenet">ut</w>
+    <w ref="I, 2, 7" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">mulier</w>
+    <w ref="I, 2, 7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="I, 2, 7" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I, 2, 7" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Sing">puer</w>
+    <w ref="I, 2, 7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="I, 2, 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 7" lemma="primo" pos="ADJadv.ord" msd="Deg=Sup">primo</w>
+    <w ref="I, 2, 7" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="I, 2, 7" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="I, 2, 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 7" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="I, 2, 7" lemma="itero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">iterat</w>
+    <w ref="I, 2, 7" lemma="4" pos="ADJcar" msd="MORPH=empty">IV</w>
+    <w ref="I, 2, 7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

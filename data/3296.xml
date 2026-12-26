@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">17, 29, 43, 87, 109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">I [16], 35</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:I [16], 35">
+    <w ref="I [16], 35" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I [16], 35" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="I [16], 35" lemma="Christianus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">Christiana</w>
+    <w ref="I [16], 35" lemma="feemina" pos="NOMcom" msd="Case=Nom|Numb=Sing">faemina</w>
+    <w ref="I [16], 35" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="I [16], 35" lemma="perfidus2" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">perfidis</w>
+    <w ref="I [16], 35" lemma="Iudaei" pos="NOMpro" msd="Case=Abl|Numb=Plur">Judaeis</w>
+    <w ref="I [16], 35" lemma="munus" pos="NOMcom" msd="Case=Acc|Numb=Plur">munera</w>
+    <w ref="I [16], 35" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">suscipit</w>
+    <w ref="I [16], 35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 35" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="I [16], 35" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="I [16], 35" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">eis</w>
+    <w ref="I [16], 35" lemma="Uoluntarius" pos="ADV" msd="MORPH=empty" ana="#voisenet">voluntarie</w>
+    <w ref="I [16], 35" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="I [16], 35" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">fecerit</w>
+    <w ref="I [16], 35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 35" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="I [16], 35" lemma="integer" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascNeut|Deg=Pos">integrum</w>
+    <w ref="I [16], 35" lemma="separo2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">separetur</w>
+    <w ref="I [16], 35" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="I [16], 35" lemma="aecclesia" pos="NOMcom" msd="Case=Abl|Numb=Sing">aecclesia</w>
+    <w ref="I [16], 35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="I [16], 35" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="I [16], 35" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">magna</w>
+    <w ref="I [16], 35" lemma="tribulatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">tribulatione</w>
+    <w ref="I [16], 35" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">vivat</w>
+    <w ref="I [16], 35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 35" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="I [16], 35" lemma="9" pos="ADJcar" msd="MORPH=empty">IX</w>
+    <w ref="I [16], 35" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="I [16], 35" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

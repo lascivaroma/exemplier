@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">29</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">I, xiv, 11</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:I, xiv, 11">
+    <w ref="I, xiv, 11" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I, xiv, 11" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">puellam</w>
+    <w ref="I, xiv, 11" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">Dei</w>
+    <w ref="I, xiv, 11" lemma="maculo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">maculaverit</w>
+    <w ref="I, xiv, 11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, xiv, 11" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="I, xiv, 11" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="I, xiv, 11" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="I, xiv, 11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, xiv, 11" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="I, xiv, 11" lemma="supra1" pos="ADV" msd="Deg=Pos">supra</w>
+    <w ref="I, xiv, 11" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">diximus</w>
+    <w ref="I, xiv, 11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, xiv, 11" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="I, xiv, 11" lemma="pario2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">pariat</w>
+    <w ref="I, xiv, 11" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="I, xiv, 11" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="I, xiv, 11" lemma="pario2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">pariat</w>
+    <w ref="I, xiv, 11" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing">filium</w>
+    <w ref="I, xiv, 11" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="I, xiv, 11" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="I, xiv, 11" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

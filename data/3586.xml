@@ -1,0 +1,54 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">54, 68</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Columbani</title>,
+        <biblScope unit="ref">B, 17 [29]</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-columbani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-columbani.lat1:B, 17 [29]">
+    <w ref="B, 17 [29]" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="B, 17 [29]" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="B, 17 [29]" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="B, 17 [29]" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="B, 17 [29]" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="B, 17 [29]" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">jumento</w>
+    <w ref="B, 17 [29]" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="B, 17 [29]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 17 [29]" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="B, 17 [29]" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="B, 17 [29]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 17 [29]" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="B, 17 [29]" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="B, 17 [29]" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">habuit</w>
+    <w ref="B, 17 [29]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 17 [29]" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="B, 17 [29]" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="B, 17 [29]" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="B, 17 [29]" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">habuit</w>
+    <w ref="B, 17 [29]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 17 [29]" lemma="dimidius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Masc|Deg=Pos">dimidio</w>
+    <w ref="B, 17 [29]" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="B, 17 [29]" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="B, 17 [29]" lemma="sic" pos="ADV" msd="Deg=Pos">Sic</w>
+    <w ref="B, 17 [29]" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="B, 17 [29]" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="B, 17 [29]" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="B, 17 [29]" lemma="proprius" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos" ana="#voisenet">propriis</w>
+    <w ref="B, 17 [29]" lemma="membrum" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">membris</w>
+    <w ref="B, 17 [29]" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="B, 17 [29]" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut" ana="#voisenet">ipsum</w>
+    <w ref="B, 17 [29]" lemma="uiolo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">violaverit</w>
+    <w ref="B, 17 [29]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 17 [29]" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="B, 17 [29]" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">114</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">XIII [28], 10</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:XIII [28], 10">
+    <w ref="XIII [28], 10" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="XIII [28], 10" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="XIII [28], 10" lemma="turpiloquium" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">turpiloquio</w>
+    <w ref="XIII [28], 10" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3" ana="#voisenet">polluitur</w>
+    <w ref="XIII [28], 10" lemma="negligens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos" ana="#voisenet">neglegens</w>
+    <w ref="XIII [28], 10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 10" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="XIII [28], 10" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="XIII [28], 10" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="XIII [28], 10" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

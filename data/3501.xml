@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">44</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Canones Gregorii</title>,
+        <biblScope unit="ref">176</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:canones-gregorii.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:canones-gregorii.lat1:176">
+    <w ref="176" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Sing">Muliere</w>
+    <w ref="176" lemma="morior" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos|Mood=Par|Tense=Perf|Voice=Dep">mortua</w>
+    <w ref="176" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="176" lemma="uir" pos="NOMcom" msd="Case=Dat|Numb=Sing">viro</w>
+    <w ref="176" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="176" lemma="mensis" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">mensem</w>
+    <w ref="176" lemma="alter" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">alteram</w>
+    <w ref="176" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">accipere</w>
+    <w ref="176" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="176" lemma="mortuus2" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=MascNeut|Deg=Pos">Mortuo</w>
+    <w ref="176" lemma="uir" pos="NOMcom" msd="Case=Dat|Numb=Sing">viro</w>
+    <w ref="176" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="176" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="176" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="176" lemma="mulier" pos="NOMcom" msd="Case=Dat|Numb=Sing">mulieri</w>
+    <w ref="176" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virum</w>
+    <w ref="176" lemma="tollo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">tollere</w>
+    <w ref="176" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

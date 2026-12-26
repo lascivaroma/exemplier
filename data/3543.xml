@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">49, 50</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Lévitique</title>,
+        <biblScope unit="ref">1,27</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg003.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg003.obi-lat1:1,27">
+    <w ref="1,27" lemma="similiter" pos="ADV" msd="Deg=Pos">similiter</w>
+    <w ref="1,27" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="1,27" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="1,27" lemma="masculus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">masculi</w>
+    <w ref="1,27" lemma="relinquo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">relicto</w>
+    <w ref="1,27" lemma="naturalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Masc|Deg=Pos" ana="#voisenet">naturali</w>
+    <w ref="1,27" lemma="usus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">usu</w>
+    <w ref="1,27" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">feminae</w>
+    <w ref="1,27" lemma="exardesco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">exarserunt</w>
+    <w ref="1,27" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="1,27" lemma="desiderium" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">desideriis</w>
+    <w ref="1,27" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com" ana="#voisenet">suis</w>
+    <w ref="1,27" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="1,27" lemma="inuicem" pos="ADV" msd="Deg=Pos" ana="#voisenet">invicem</w>
+    <w ref="1,27" lemma="masculus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos" ana="#voisenet">masculi</w>
+    <w ref="1,27" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="1,27" lemma="masculus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos" ana="#voisenet">masculos</w>
+    <w ref="1,27" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">turpitudinem</w>
+    <w ref="1,27" lemma="operor" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep" ana="#voisenet">operantes</w>
+    <w ref="1,27" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1,27" lemma="merces" pos="NOMcom" msd="Case=Acc|Numb=Sing">mercedem</w>
+    <w ref="1,27" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="1,27" lemma="oportet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">oportuit</w>
+    <w ref="1,27" lemma="error" pos="NOMcom" msd="Case=Gen|Numb=Sing">erroris</w>
+    <w ref="1,27" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Masc">sui</w>
+    <w ref="1,27" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1,27" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Plur">semet</w>
+    <w ref="1,27" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Masc">ipsis</w>
+    <w ref="1,27" lemma="recipio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">recipientes</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

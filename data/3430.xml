@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">36, 51, 90, 91</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">II, 1</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:II, 1">
+    <w ref="II, 1" lemma="Episcopus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Episcopi</w>
+    <w ref="II, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 1" lemma="presbyter" pos="NOMcom" msd="Case=Gen|Numb=Sing">presbyteri</w>
+    <w ref="II, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 1" lemma="diaconus" pos="NOMcom" msd="Case=Gen|Numb=Sing">diaconi</w>
+    <w ref="II, 1" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="II, 1" lemma="facio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">facientes</w>
+    <w ref="II, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 1" lemma="degrado" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">degradari</w>
+    <w ref="II, 1" lemma="debeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debent</w>
+    <w ref="II, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II, 1" lemma="penio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">penitere</w>
+    <w ref="II, 1" lemma="iudicium" pos="NOMcom" msd="Case=Abl|Numb=Sing">judicio</w>
+    <w ref="II, 1" lemma="episcopus" pos="NOMcom" msd="Case=Gen|Numb=Sing">episcopi</w>
+    <w ref="II, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 1" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="II, 1" lemma="communico" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">communicent</w>
+    <w ref="II, 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

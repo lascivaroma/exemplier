@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">32, 95, 112</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">II, 12, 6</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:II, 12, 6">
+    <w ref="II, 12, 6" lemma="mulier" pos="NOMcom" msd="Case=Dat|Numb=Sing">Mulieri</w>
+    <w ref="II, 12, 6" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="II, 12, 6" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="II, 12, 6" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virum</w>
+    <w ref="II, 12, 6" lemma="dimitto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">dimittere</w>
+    <w ref="II, 12, 6" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">licet</w>
+    <w ref="II, 12, 6" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sit</w>
+    <w ref="II, 12, 6" lemma="fornicator" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">fornicator</w>
+    <w ref="II, 12, 6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 12, 6" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="II, 12, 6" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="II, 12, 6" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="II, 12, 6" lemma="monasterium" pos="NOMcom" msd="Case=Abl|Numb=Sing">monasterio</w>
+    <w ref="II, 12, 6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="II, 12, 6" lemma="Basilius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Basilius</w>
+    <w ref="II, 12, 6" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="II, 12, 6" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">judicavit</w>
+    <w ref="II, 12, 6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

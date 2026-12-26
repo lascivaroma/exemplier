@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">37</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Capitula Dacheriana</title>,
+        <biblScope unit="ref">139</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:capitula-dacheriana.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:capitula-dacheriana.lat1:139">
+    <w ref="139" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="139" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="139" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="139" lemma="gradus" pos="NOMcom" msd="Case=Acc|Numb=Sing">gradum</w>
+    <w ref="139" lemma="amputo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">amputaverit</w>
+    <w ref="139" lemma="uirilia" pos="ADJqua" msd="Case=Nom|Numb=Plur|Deg=Pos" ana="#voisenet">virilia</w>
+    <w ref="139" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="139" lemma="omnino" pos="ADV" msd="Deg=Pos">omnino</w>
+    <w ref="139" lemma="damno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">damnetur</w>
+    <w ref="139" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

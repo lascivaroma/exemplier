@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">31</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">51</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:51">
+    <w ref="51" lemma="sic" pos="ADV" msd="Deg=Pos">Sic</w>
+    <w ref="51" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="51" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="51" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="51" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debet</w>
+    <w ref="51" lemma="intro1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">intrare</w>
+    <w ref="51" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="51" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="51" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="51" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="51" lemma="si2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">si</w>
+    <w ref="51" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">fornicatus</w>
+    <w ref="51" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">est</w>
+    <w ref="51" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="51" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">alia</w>
+    <w ref="51" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">muliere</w>
+    <w ref="51" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="51" lemma="donec" pos="CONsub" msd="MORPH=empty">donec</w>
+    <w ref="51" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="51" lemma="equalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">equali</w>
+    <w ref="51" lemma="penitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">penitentia</w>
+    <w ref="51" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

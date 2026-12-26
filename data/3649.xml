@@ -1,0 +1,94 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">82</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Merseburgense a</title>,
+        <biblScope unit="ref">c.148, W p.405-406</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-merseburgense-a.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-merseburgense-a.lat1:c.148, W p.405-406">
+    <w ref="c.148, W p.405-406" lemma="si2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">Si</w>
+    <w ref="c.148, W p.405-406" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc" ana="#voisenet">quis</w>
+    <w ref="c.148, W p.405-406" lemma="fornico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaberit</w>
+    <w ref="c.148, W p.405-406" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">habens</w>
+    <w ref="c.148, W p.405-406" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">uxorem</w>
+    <w ref="c.148, W p.405-406" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.148, W p.405-406" lemma="praesens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">praesens</w>
+    <w ref="c.148, W p.405-406" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="c.148, W p.405-406" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="c.148, W p.405-406" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">ejus</w>
+    <w ref="c.148, W p.405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.148, W p.405-406" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="c.148, W p.405-406" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="c.148, W p.405-406" lemma="ebdom" pos="NOMcom" msd="Case=Acc|Numb=Sing">ebdom</w>
+    <w ref="c.148, W p.405-406" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.148, W p.405-406" lemma="41" pos="ADJcar" msd="MORPH=empty">XLI</w>
+    <w ref="c.148, W p.405-406" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.148, W p.405-406" lemma="quodsi" pos="ADVrel" msd="MORPH=empty">Quodsi</w>
+    <w ref="c.148, W p.405-406" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="c.148, W p.405-406" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">potuerit</w>
+    <w ref="c.148, W p.405-406" lemma="omnino" pos="ADV" msd="Deg=Pos">omnino</w>
+    <w ref="c.148, W p.405-406" lemma="41" pos="ADJcar" msd="MORPH=empty">XLI</w>
+    <w ref="c.148, W p.405-406" lemma="ebdem" pos="NOMcom" msd="Case=Acc|Numb=Sing">ebdom</w>
+    <w ref="c.148, W p.405-406" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.148, W p.405-406" lemma="ieiuno" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">jejunare</w>
+    <w ref="c.148, W p.405-406" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.148, W p.405-406" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">habuerit</w>
+    <w ref="c.148, W p.405-406" lemma="pecunia" pos="NOMcom" msd="Case=Acc|Numb=Sing">pecuniam</w>
+    <w ref="c.148, W p.405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.148, W p.405-406" lemma="tribuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">tribuat</w>
+    <w ref="c.148, W p.405-406" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="c.148, W p.405-406" lemma="labor1" pos="NOMcom" msd="Case=Abl|Numb=Plur">laboribus</w>
+    <w ref="c.148, W p.405-406" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="c.148, W p.405-406" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="c.148, W p.405-406" lemma="redimo" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Ger|Voice=Act">redimendum</w>
+    <w ref="c.148, W p.405-406" lemma="anima" pos="NOMcom" msd="Case=Acc|Numb=Sing">animam</w>
+    <w ref="c.148, W p.405-406" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="c.148, W p.405-406" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.148, W p.405-406" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="c.148, W p.405-406" lemma="diues" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">dives</w>
+    <w ref="c.148, W p.405-406" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="c.148, W p.405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.148, W p.405-406" lemma="do" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">det</w>
+    <w ref="c.148, W p.405-406" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="c.148, W p.405-406" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Sing">se</w>
+    <w ref="c.148, W p.405-406" lemma="solidus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Deg=Pos">solidos</w>
+    <w ref="c.148, W p.405-406" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="c.148, W p.405-406" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="c.148, W p.405-406" lemma="quodsi" pos="ADVrel" msd="MORPH=empty">quodsi</w>
+    <w ref="c.148, W p.405-406" lemma="nolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">noluerit</w>
+    <w ref="c.148, W p.405-406" lemma="tantum1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut">tantum</w>
+    <w ref="c.148, W p.405-406" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+    <w ref="c.148, W p.405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.148, W p.405-406" lemma="do" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">det</w>
+    <w ref="c.148, W p.405-406" lemma="solus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Neut">solid</w>
+    <w ref="c.148, W p.405-406" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.148, W p.405-406" lemma="10" pos="ADJcar" msd="MORPH=empty">X</w>
+    <w ref="c.148, W p.405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.148, W p.405-406" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.148, W p.405-406" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="c.148, W p.405-406" lemma="permultum" pos="ADV" msd="Deg=Pos">permultum</w>
+    <w ref="c.148, W p.405-406" lemma="pauper" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">pauper</w>
+    <w ref="c.148, W p.405-406" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="c.148, W p.405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.148, W p.405-406" lemma="do" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">det</w>
+    <w ref="c.148, W p.405-406" lemma="solus" pos="PROind" msd="Case=Nom|Numb=Sing">solid</w>
+    <w ref="c.148, W p.405-406" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.148, W p.405-406" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="c.148, W p.405-406" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.148, W p.405-406" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="c.148, W p.405-406" lemma="ebdom" pos="NOMcom" msd="Case=Acc|Numb=Sing">ebdom</w>
+    <w ref="c.148, W p.405-406" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.148, W p.405-406" lemma="22" pos="ADJcar" msd="MORPH=empty">XXII</w>
+    <w ref="c.148, W p.405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

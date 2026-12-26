@@ -1,0 +1,59 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">20, 21</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">III, 18</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:III, 18">
+    <w ref="III, 18" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="III, 18" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 18" lemma="matrimonium" pos="NOMcom" msd="Case=Abl|Numb=Sing">matrimonio</w>
+    <w ref="III, 18" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="III, 18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 18" lemma="quadragesimus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">quadragesimis</w>
+    <w ref="III, 18" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Sing">anni</w>
+    <w ref="III, 18" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 18" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 18" lemma="sabbatum" pos="NOMcom" msd="Case=Abl|Numb=Plur">sabbatis</w>
+    <w ref="III, 18" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 18" lemma="dominicus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">dominicis</w>
+    <w ref="III, 18" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="III, 18" lemma="dies" pos="NOMcom" msd="Case=Gen|Numb=Sing">diei</w>
+    <w ref="III, 18" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 18" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 18" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="III, 18" lemma="multus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Sup">plurimis</w>
+    <w ref="III, 18" lemma="magis2" pos="ADV" msd="Deg=Sup">maxime</w>
+    <w ref="III, 18" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="III, 18" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="III, 18" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="III, 18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 18" lemma="antequam1" pos="CONsub" msd="MORPH=empty">antequam</w>
+    <w ref="III, 18" lemma="communico" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">communicent</w>
+    <w ref="III, 18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 18" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 18" lemma="concipio" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">concepto</w>
+    <w ref="III, 18" lemma="semen1" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">semine</w>
+    <w ref="III, 18" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="III, 18" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="III, 18" lemma="modus" pos="NOMcom" msd="Case=Acc|Numb=Sing">modum</w>
+    <w ref="III, 18" lemma="sanguis" pos="NOMcom" msd="Case=Acc|Numb=Sing">sanguinem</w>
+    <w ref="III, 18" lemma="consumo" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Act">consumendi</w>
+    <w ref="III, 18" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 18" lemma="menstruus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">menstruo</w>
+    <w ref="III, 18" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="III, 18" lemma="contineo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">continens</w>
+    <w ref="III, 18" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">fieri</w>
+    <w ref="III, 18" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">debet</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}{{ t('voisenet_title') }} – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-9">
+    <h2 class="src-heading src-voisenet">{{ t('voisenet_title') }}</h2>
+    <p>{{ t('voisenet_intro') }} <a href="{{ root }}{{ search_url(source='voisenet') }}">{{ t('voisenet_browse') }}</a></p>
+    <p class="small text-muted">{{ t('voisenet_note') }}</p>
+    {% for chapter in chapters %}
+    <h3 class="h4 mt-4" lang="fr">{{ chapter.title }}</h3>
+    {% for section in chapter.sections %}
+    {% if section.title %}<h4 class="h6 mt-3"><span lang="fr">{{ section.title }}</span> <span class="text-muted">p. {{ section.from }}</span></h4>{% endif %}
+    <ul class="list-unstyled keywords">
+      {% for page in section.pages %}
+      <li><a href="{{ page.number }}.html">p. {{ page.number }}</a> <span class="text-muted small">{{ page.count }} · {% for act in page.acts %}{{ label("act", act) }}{{ ", " if not loop.last }}{% endfor %}</span></li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

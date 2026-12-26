@@ -1,0 +1,51 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">39</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Deuteronomium</title>,
+        <biblScope unit="ref">Dt 25, 5</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg005.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg005.obi-lat1:Dt 25, 5">
+    <w ref="Dt 25, 5" lemma="quando2" pos="ADVint" msd="MORPH=empty">Quando</w>
+    <w ref="Dt 25, 5" lemma="habito" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">habitaverint</w>
+    <w ref="Dt 25, 5" lemma="frater" pos="NOMcom" msd="Case=Nom|Numb=Plur">fratres</w>
+    <w ref="Dt 25, 5" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="Dt 25, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 25, 5" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="Dt 25, 5" lemma="unus" pos="ADJcar" msd="Case=Nom|Numb=Sing|Gend=Masc">unus</w>
+    <w ref="Dt 25, 5" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="Dt 25, 5" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Masc">eis</w>
+    <w ref="Dt 25, 5" lemma="absque2" pos="PRE" msd="MORPH=empty">absque</w>
+    <w ref="Dt 25, 5" lemma="liberi" pos="NOMcom" msd="Case=Abl|Numb=Plur">liberis</w>
+    <w ref="Dt 25, 5" lemma="morior" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">mortuus</w>
+    <w ref="Dt 25, 5" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="Dt 25, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 25, 5" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="Dt 25, 5" lemma="defungor" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Masc">defuncti</w>
+    <w ref="Dt 25, 5" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="Dt 25, 5" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">nubet</w>
+    <w ref="Dt 25, 5" lemma="alter" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">alteri</w>
+    <w ref="Dt 25, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 25, 5" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="Dt 25, 5" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">accipiet</w>
+    <w ref="Dt 25, 5" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="Dt 25, 5" lemma="frater" pos="NOMcom" msd="Case=Nom|Numb=Sing">frater</w>
+    <w ref="Dt 25, 5" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">ejus</w>
+    <w ref="Dt 25, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 25, 5" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="Dt 25, 5" lemma="suscito1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3" ana="#voisenet">suscitabit</w>
+    <w ref="Dt 25, 5" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">semen</w>
+    <w ref="Dt 25, 5" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">fratris</w>
+    <w ref="Dt 25, 5" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut" ana="#voisenet">sui</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

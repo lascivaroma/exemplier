@@ -91,6 +91,7 @@ a.column-slot:hover, a.column-slot:focus-visible { background: #f1f3f5; color: #
 .src-adams { --c: var(--adams); --ink: var(--adams-ink); --bg: var(--adams-bg); }
 .src-montero { --c: var(--montero); --ink: var(--montero-ink); --bg: var(--montero-bg); }
 .src-auto { --c: var(--auto); --ink: var(--auto-ink); --bg: var(--auto-bg); }
+.src-voisenet { --c: #be123c; --ink: #9f1239; --bg: #fdeaef; }
 .src-other { --c: #94a3b8; --ink: #1f2937; --bg: #fff; }
 .tag { display: inline-flex; align-items: center; gap: .4em; padding: .2em .7em; margin: 0 .15rem .3rem 0;
   border: 1px solid color-mix(in srgb, var(--c) 28%, transparent); border-radius: 999px; background: var(--bg);

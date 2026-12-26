@@ -1,0 +1,66 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">39</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">II, 12, 25</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:II, 12, 25">
+    <w ref="II, 12, 25" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="II, 12, 25" lemma="tertius" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">tertia</w>
+    <w ref="II, 12, 25" lemma="propinquitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">propinquitate</w>
+    <w ref="II, 12, 25" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing">carnis</w>
+    <w ref="II, 12, 25" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">licet</w>
+    <w ref="II, 12, 25" lemma="nubo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">nubere</w>
+    <w ref="II, 12, 25" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="II, 12, 25" lemma="Graeci" pos="NOMpro" msd="Case=Acc|Numb=Plur">Graecos</w>
+    <w ref="II, 12, 25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 12, 25" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="II, 12, 25" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II, 12, 25" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="II, 12, 25" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="II, 12, 25" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="II, 12, 25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 12, 25" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II, 12, 25" lemma="quintus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">quinta</w>
+    <w ref="II, 12, 25" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="II, 12, 25" lemma="Romani" pos="NOMpro" msd="Case=Acc|Numb=Plur">Romanos</w>
+    <w ref="II, 12, 25" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="II, 12, 25" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="II, 12, 25" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II, 12, 25" lemma="quartus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">quarta</w>
+    <w ref="II, 12, 25" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="II, 12, 25" lemma="soluo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">solvunt</w>
+    <w ref="II, 12, 25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 12, 25" lemma="postquam" pos="CONsub" msd="MORPH=empty">postquam</w>
+    <w ref="II, 12, 25" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">factum</w>
+    <w ref="II, 12, 25" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="II, 12, 25" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="II, 12, 25" lemma="ergo2" pos="CONcoo" msd="MORPH=empty">Ergo</w>
+    <w ref="II, 12, 25" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II, 12, 25" lemma="quintus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">quinta</w>
+    <w ref="II, 12, 25" lemma="generatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">generatione</w>
+    <w ref="II, 12, 25" lemma="coniungo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">conjungantur</w>
+    <w ref="II, 12, 25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 12, 25" lemma="quartus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">quarta</w>
+    <w ref="II, 12, 25" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="II, 12, 25" lemma="inuenio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc">inventi</w>
+    <w ref="II, 12, 25" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerint</w>
+    <w ref="II, 12, 25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 12, 25" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="II, 12, 25" lemma="separo2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">separentur</w>
+    <w ref="II, 12, 25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 12, 25" lemma="tertius" pos="ADJord" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">tertia</w>
+    <w ref="II, 12, 25" lemma="separo2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">separentur</w>
+    <w ref="II, 12, 25" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

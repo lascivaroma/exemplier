@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">57, 98</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">I, 2, 15</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:I, 2, 15">
+    <w ref="I, 2, 15" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="I, 2, 15" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">semen</w>
+    <w ref="I, 2, 15" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="I, 2, 15" lemma="os1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">os</w>
+    <w ref="I, 2, 15" lemma="mitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">miserit</w>
+    <w ref="I, 2, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 15" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="I, 2, 15" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="I, 2, 15" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="I, 2, 15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="I, 2, 15" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">Hoc</w>
+    <w ref="I, 2, 15" lemma="malus3" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Sup">pessimum</w>
+    <w ref="I, 2, 15" lemma="malum1" pos="NOMcom" msd="Case=Nom|Numb=Sing">malum</w>
+    <w ref="I, 2, 15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="I, 2, 15" lemma="alias" pos="PROind" msd="Deg=Pos">Alias</w>
+    <w ref="I, 2, 15" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="I, 2, 15" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="I, 2, 15" lemma="aliter" pos="ADV" msd="Deg=Pos">aliterque</w>
+    <w ref="I, 2, 15" lemma="que" pos="CON" msd="MORPH=empty">{aliterque}</w>
+    <w ref="I, 2, 15" lemma="iudico" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">judicatum</w>
+    <w ref="I, 2, 15" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="I, 2, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 15" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="I, 2, 15" lemma="ambo2" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=MascNeut">ambo</w>
+    <w ref="I, 2, 15" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="I, 2, 15" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="I, 2, 15" lemma="finis" pos="NOMcom" msd="Case=Acc|Numb=Sing">finem</w>
+    <w ref="I, 2, 15" lemma="uita" pos="NOMcom" msd="Case=Gen|Numb=Sing">vitae</w>
+    <w ref="I, 2, 15" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="I, 2, 15" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="I, 2, 15" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="I, 2, 15" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="I, 2, 15" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="I, 2, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 15" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="I, 2, 15" lemma="superus" pos="ADJqua" msd="Numb=Sing|Gend=Neut|Deg=Comp">superius</w>
+    <w ref="I, 2, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 15" lemma="septimudo" pos="NOMcom" msd="Case=Abl|Numb=Sing">VII.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

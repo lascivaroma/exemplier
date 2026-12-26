@@ -1,0 +1,84 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">40, 88</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">V [20], 12</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:V [20], 12">
+    <w ref="V [20], 12" lemma="statuo" pos="VER" msd="Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">statuta</w>
+    <w ref="V [20], 12" lemma="cano" pos="NOMcom" msd="Case=Gen|Numb=Plur">canonum</w>
+    <w ref="V [20], 12" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="V [20], 12" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="V [20], 12" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="V [20], 12" lemma="duo" pos="ADJcar" msd="Case=Dat|Numb=Plur|Gend=MascNeut" ana="#voisenet">duobus</w>
+    <w ref="V [20], 12" lemma="frater" pos="NOMcom" msd="Case=Dat|Numb=Plur" ana="#voisenet">fratribus</w>
+    <w ref="V [20], 12" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">nupserit</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="abicio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">abjici</w>
+    <w ref="V [20], 12" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="V [20], 12" lemma="debeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">debere</w>
+    <w ref="V [20], 12" lemma="oportet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">oportet</w>
+    <w ref="V [20], 12" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="V [20], 12" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="V [20], 12" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Sing">diem</w>
+    <w ref="V [20], 12" lemma="mors" pos="NOMcom" msd="Case=Gen|Numb=Sing">mortis</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="V [20], 12" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="V [20], 12" lemma="humanitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">humanitatem</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="V [20], 12" lemma="extremum" pos="NOMcom" msd="Case=Abl|Numb=Plur">extremis</w>
+    <w ref="V [20], 12" lemma="sui2" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="V [20], 12" lemma="sacramentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">sacramento</w>
+    <w ref="V [20], 12" lemma="reconcilio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">reconciliari</w>
+    <w ref="V [20], 12" lemma="oportet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">oportet</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="V [20], 12" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="V [20], 12" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="V [20], 12" lemma="sanitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">sanitatem</w>
+    <w ref="V [20], 12" lemma="recupero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">recuperaverit</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="matrimonium" pos="NOMcom" msd="Case=Abl|Numb=Sing">matrimonio</w>
+    <w ref="V [20], 12" lemma="solutus" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut">soluto</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="V [20], 12" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="V [20], 12" lemma="admitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">admittatur</w>
+    <w ref="V [20], 12" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="V [20], 12" lemma="quod1" pos="CONcoo" msd="MORPH=empty">Quod</w>
+    <w ref="V [20], 12" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="V [20], 12" lemma="defungor" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">defuncta</w>
+    <w ref="V [20], 12" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="V [20], 12" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="V [20], 12" lemma="huiusmodi" pos="ADV" msd="Deg=Pos">hujusmodi</w>
+    <w ref="V [20], 12" lemma="consortio" pos="NOMcom" msd="Case=Nom|Numb=Sing">consortio</w>
+    <w ref="V [20], 12" lemma="constituo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">constituta</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="difficilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">difficilis</w>
+    <w ref="V [20], 12" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erit</w>
+    <w ref="V [20], 12" lemma="poenitentia" pos="NOMcom" msd="Case=Nom|Numb=Sing">poenitentia</w>
+    <w ref="V [20], 12" lemma="inuitus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">invita</w>
+    <w ref="V [20], 12" lemma="remaneo" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">remanenti</w>
+    <w ref="V [20], 12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 12" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="V [20], 12" lemma="sententia" pos="NOMcom" msd="Case=Acc|Numb=Sing">sententiam</w>
+    <w ref="V [20], 12" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="V [20], 12" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

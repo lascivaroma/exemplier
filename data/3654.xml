@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">85</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Synodus Romana 721 (Gregorius II)</title>,
+        <biblScope unit="ref">c.3, as copied in a canon collection (PL)</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:synodus-romana-gregorius-ii.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:synodus-romana-gregorius-ii.lat1:c.3, as copied in a canon collection (PL)">
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="monacha" pos="NOMcom" msd="Case=Acc|Numb=Sing">monacham</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="ancilla" pos="NOMcom" msd="Case=Acc|Numb=Sing">ancillam</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="appello1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">appellant</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">conjugio</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">duxerit</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="anathema" pos="NOMcom" msd="Case=Nom|Numb=Sing">anathema</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="respondeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">responderunt</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="tertio" pos="ADJord" msd="Deg=Pos">tertio</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="anathema" pos="NOMcom" msd="Case=Nom|Numb=Sing">anathema</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="c.3, as copied in a canon collection (PL)" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

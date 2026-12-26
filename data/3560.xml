@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">51, 75</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Egberti</title>,
+        <biblScope unit="ref">IV, 5</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-egberti.lat1:IV, 5">
+    <w ref="IV, 5" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="IV, 5" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="IV, 5" lemma="frater" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">fratre</w>
+    <w ref="IV, 5" lemma="naturalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos" ana="#voisenet">naturali</w>
+    <w ref="IV, 5" lemma="per" pos="PRE" msd="MORPH=empty" ana="#voisenet">per</w>
+    <w ref="IV, 5" lemma="commixtio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">commixtionem</w>
+    <w ref="IV, 5" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">carnis</w>
+    <w ref="IV, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 5" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="IV, 5" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Com">omni</w>
+    <w ref="IV, 5" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Sing">carne</w>
+    <w ref="IV, 5" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="IV, 5" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineat</w>
+    <w ref="IV, 5" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="IV, 5" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="IV, 5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

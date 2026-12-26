@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">35, 75</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Egberti</title>,
+        <biblScope unit="ref">V, 3</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-egberti.lat1:V, 3">
+    <w ref="V, 3" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">Presbyter</w>
+    <w ref="V, 3" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="V, 3" lemma="puella" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">puella</w>
+    <w ref="V, 3" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="V, 3" lemma="prelo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">prelato</w>
+    <w ref="V, 3" lemma="monachus" pos="NOMcom" msd="Case=Gen|Numb=Sing">monachi</w>
+    <w ref="V, 3" lemma="uotum" pos="NOMcom" msd="Case=Abl|Numb=Sing">voto</w>
+    <w ref="V, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 3" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="V, 3" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="V, 3" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="V, 3" lemma="4" pos="ADJcar" msd="MORPH=empty">IV</w>
+    <w ref="V, 3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V, 3" lemma="quadragis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Sup">quadragissimas</w>
+    <w ref="V, 3" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="V, 3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V, 3" lemma="quartus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">quarta</w>
+    <w ref="V, 3" lemma="feriae" pos="NOMcom" msd="Case=Nom|Numb=Sing">feria</w>
+    <w ref="V, 3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V, 3" lemma="sextus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">sexta</w>
+    <w ref="V, 3" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="V, 3" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="V, 3" lemma="siccus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">sicco</w>
+    <w ref="V, 3" lemma="cybus" pos="NOMcom" msd="Case=Abl|Numb=Sing">cybo</w>
+    <w ref="V, 3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="V, 3" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="V, 3" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="V, 3" lemma="ancilla" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">ancilla</w>
+    <w ref="V, 3" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">Dei</w>
+    <w ref="V, 3" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="V, 3" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="V, 3" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Deg=Pos" ana="#voisenet">masculo</w>
+    <w ref="V, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 3" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">plus</w>
+    <w ref="V, 3" lemma="addo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">addetur</w>
+    <w ref="V, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 3" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">id</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

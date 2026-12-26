@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Merseburgense b</title>,
+        <biblScope unit="ref">8</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-merseburgense-b.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-merseburgense-b.lat1:8">
+    <w ref="8" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="8" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="8" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="8" lemma="proprius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">propriam</w>
+    <w ref="8" lemma="coniux" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">conjugem</w>
+    <w ref="8" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">suam</w>
+    <w ref="8" lemma="quadragesimus" pos="ADJord" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">quadragesimorum</w>
+    <w ref="8" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="8" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="8" lemma="festiuitas" pos="NOMcom" msd="Case=Abl|Numb=Plur">festivitatibus</w>
+    <w ref="8" lemma="martyr" pos="NOMcom" msd="Case=Gen|Numb=Plur">martyrum</w>
+    <w ref="8" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="8" lemma="dominicus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">dominicis</w>
+    <w ref="8" lemma="concubo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">concuberit</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="offero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">offerre</w>
+    <w ref="8" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="8" lemma="praesumo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">praesumat</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="8" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="8" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">agat</w>
+    <w ref="8" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8" lemma="quadragesimus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">quadragesimas</w>
+    <w ref="8" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8" lemma="cotidianus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">cotidianas</w>
+    <w ref="8" lemma="eleemosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">elemosy</w>
+    <w ref="8" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

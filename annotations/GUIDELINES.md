@@ -31,6 +31,8 @@ analysis of those words and may be in French.
   act. `unspecified` is intercourse whose type the excerpt does not state: do not assume
   `vaginal` because a woman is present. `other` is a sexual act outside these types. `no_act` is
   for anatomy or description, and stands alone.
+- `castration` (including self-mutilation) and `cross_dressing` are not sexual acts; they are kept
+  as neighbouring questions of the vocabulary.
 - **Negated, refused, wished or hypothetical acts** are still recorded, so that they can be
   found. Their consent is `not_applicable`.
 - **Implied partners**: when the analysed word implies a partner (a verb of intercourse, for
@@ -54,7 +56,7 @@ One JSON object per line, one line per excerpt, in the order given. No other tex
 | `age` (persons; otherwise `unknown`) | `puer`, `iuvenis`, `adultus`, `senex`, `unknown` |
 | `role` | `agent`, `recipient`, `both`, `unclear`, `none` |
 | `status` | `free`, `slave`, `sex_worker`, `spouse`, `unknown` |
-| `acts` (list) | `oral`, `vaginal`, `anal`, `manual`, `excitement`, `unspecified`, `other`, `no_act` |
+| `acts` (list) | `oral`, `vaginal`, `anal`, `manual`, `excitement`, `unspecified`, `other`, `no_act`, `castration`, `cross_dressing` |
 | `setting` | `marriage`, `adultery`, `prostitution`, `medicine`, `religion`, `other`, `unknown` |
 | `tone` (the dominant one) | `invective`, `humour`, `erotic`, `medical`, `technical` (agricultural, legal, scientific prose), `moralising`, `narrative` |
 | `consent` | `mutual`, `coerced`, `violent`, `undeterminable`, `not_applicable` |

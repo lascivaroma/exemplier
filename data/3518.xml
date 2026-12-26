@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">45</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Canones Gregorii</title>,
+        <biblScope unit="ref">c. 171</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:canones-gregorii.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:canones-gregorii.lat1:c. 171">
+    <w ref="c. 171" lemma="Basilius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Basilius</w>
+    <w ref="c. 171" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">judicavit</w>
+    <w ref="c. 171" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 171" lemma="licentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">licentiam</w>
+    <w ref="c. 171" lemma="puer" pos="NOMcom" msd="Case=Dat|Numb=Sing">puero</w>
+    <w ref="c. 171" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="c. 171" lemma="16" pos="ADJcar" msd="MORPH=empty">XVI</w>
+    <w ref="c. 171" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="c. 171" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 171" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="c. 171" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="c. 171" lemma="abstineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">abstinere</w>
+    <w ref="c. 171" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="c. 171" lemma="possum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">potuisse</w>
+    <w ref="c. 171" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 171" lemma="quamuis2" pos="CONsub" msd="MORPH=empty">quamvis</w>
+    <w ref="c. 171" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="c. 171" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="c. 171" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">fuisset</w>
+    <w ref="c. 171" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 171" lemma="ut4" pos="CONsub" msd="MORPH=empty" ana="#voisenet">ut</w>
+    <w ref="c. 171" lemma="inter" pos="PRE" msd="MORPH=empty" ana="#voisenet">inter</w>
+    <w ref="c. 171" lemma="bigamus" pos="NOMcom" msd="Case=Acc|Numb=Plur|Deg=Pos" ana="#voisenet">bigamos</w>
+    <w ref="c. 171" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3" ana="#voisenet">esset</w>
+    <w ref="c. 171" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 171" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="c. 171" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="c. 171" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="c. 171" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

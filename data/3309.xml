@@ -1,0 +1,84 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">20</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Bedae</title>,
+        <biblScope unit="ref">V, 2</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-bedae.lat1:V, 2">
+    <w ref="V, 2" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="V, 2" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">abstineat</w>
+    <w ref="V, 2" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="V, 2" lemma="ab" pos="PRE" msd="MORPH=empty" ana="#voisenet">a</w>
+    <w ref="V, 2" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">viro</w>
+    <w ref="V, 2" lemma="3" pos="ADJord" msd="MORPH=empty">III</w>
+    <w ref="V, 2" lemma="mensis" pos="NOMcom" msd="Case=Acc|Numb=Plur">menses</w>
+    <w ref="V, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 2" lemma="quando3" pos="CONsub" msd="MORPH=empty">quando</w>
+    <w ref="V, 2" lemma="concipio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">concepta</w>
+    <w ref="V, 2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="V, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 2" lemma="antequam1" pos="CONsub" msd="MORPH=empty">antequam</w>
+    <w ref="V, 2" lemma="pario2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">pariat</w>
+    <w ref="V, 2" lemma="et2" pos="CONcoo" msd="Deg=Pos">et</w>
+    <w ref="V, 2" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="V, 2" lemma="partus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">partum</w>
+    <w ref="V, 2" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="V, 2" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="V, 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="V, 2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="V, 2" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="V, 2" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">nupserit</w>
+    <w ref="V, 2" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="V, 2" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="V, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 2" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="V, 2" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="V, 2" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="V, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 2" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="V, 2" lemma="30" pos="ADJcar" msd="MORPH=empty">XXX</w>
+    <w ref="V, 2" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="V, 2" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="V, 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="V, 2" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="V, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="V, 2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="V, 2" lemma="matrimonium" pos="NOMcom" msd="Case=Abl|Numb=Sing">matrimonio</w>
+    <w ref="V, 2" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="V, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 2" lemma="abstineo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">abstineant</w>
+    <w ref="V, 2" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="V, 2" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#voisenet">viri</w>
+    <w ref="V, 2" lemma="ab" pos="PRE" msd="MORPH=empty" ana="#voisenet">ab</w>
+    <w ref="V, 2" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">uxoribus</w>
+    <w ref="V, 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V, 2" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Plur">uxores</w>
+    <w ref="V, 2" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="V, 2" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Plur">viris</w>
+    <w ref="V, 2" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Fem">earum</w>
+    <w ref="V, 2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="V, 2" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="V, 2" lemma="quadragesimus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">quadragesimis</w>
+    <w ref="V, 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V, 2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="V, 2" lemma="dominicus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">dominica</w>
+    <w ref="V, 2" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="V, 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V, 2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="V, 2" lemma="sabbatum" pos="NOMcom" msd="Case=Abl|Numb=Sing">sabbato</w>
+    <w ref="V, 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V, 2" lemma="4" pos="ADJcar" msd="MORPH=empty">IV</w>
+    <w ref="V, 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

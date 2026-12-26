@@ -1,0 +1,75 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">85, 87, 91</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Merseburgense b</title>,
+        <biblScope unit="ref">15</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-merseburgense-b.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-merseburgense-b.lat1:15">
+    <w ref="15" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="15" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="15" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaberit</w>
+    <w ref="15" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="15" lemma="mundus2" pos="ADJqua" msd="Case=Abl|Numb=Plur|Deg=Pos" ana="#voisenet">mundis</w>
+    <w ref="15" lemma="animal" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">animalibus</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="12" pos="ADJcar" msd="MORPH=empty">XII</w>
+    <w ref="15" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="15" lemma="poen" pos="NOMcom" msd="Case=Nom|Numb=Sing">poen</w>
+    <w ref="15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="15" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="15" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Masc">his</w>
+    <w ref="15" lemma="eo1" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">i</w>
+    <w ref="15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="15" lemma="pes" pos="NOMcom" msd="Case=Gen|Numb=Plur|Deg=Sup|Person=3">p</w>
+    <w ref="15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="15" lemma="ex" pos="PRE" msd="Deg=Sup|Mood=Par|Tense=Pres|Voice=Dep">e</w>
+    <w ref="15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="15" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="15" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="15" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clericus</w>
+    <w ref="15" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="15" lemma="sacer" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">sacrum</w>
+    <w ref="15" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Sing">ordinem</w>
+    <w ref="15" lemma="numquam" pos="ADVneg" msd="MORPH=empty">nunquam</w>
+    <w ref="15" lemma="accedo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">accedat</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="15" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Sing">sacerdos</w>
+    <w ref="15" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="anathematizo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">anathematizetur</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="15" lemma="fructus" pos="NOMcom" msd="Case=Nom|Numb=Sing">fructus</w>
+    <w ref="15" lemma="animal" pos="NOMcom" msd="Case=Nom|Numb=Sing">animalis</w>
+    <w ref="15" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="15" lemma="anima" pos="NOMcom" msd="Case=Nom|Numb=Sing">anima</w>
+    <w ref="15" lemma="nemo" pos="PROind" msd="Case=Nom|Numb=Sing">nemo</w>
+    <w ref="15" lemma="comedo2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">comedat</w>
+    <w ref="15" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="15" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="15" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eodem</w>
+    <w ref="15" lemma="animal" pos="NOMcom" msd="Case=Nom|Numb=Sing">animal</w>
+    <w ref="15" lemma="masculus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos">masculum</w>
+    <w ref="15" lemma="concumbo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">concumbat</w>
+    <w ref="15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

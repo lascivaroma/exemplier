@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">44</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Corinthiens (1)</title>,
+        <biblScope unit="ref">1 Cor 7, 39-40</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0031.tlg007.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0031.tlg007.obi-lat1:1 Cor 7, 39-40">
+    <w ref="1 Cor 7, 39-40" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="1 Cor 7, 39-40" lemma="alligo2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">alligata</w>
+    <w ref="1 Cor 7, 39-40" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1 Cor 7, 39-40" lemma="lex" pos="NOMcom" msd="Case=Dat|Numb=Sing">legi</w>
+    <w ref="1 Cor 7, 39-40" lemma="quantus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">quanto</w>
+    <w ref="1 Cor 7, 39-40" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="1 Cor 7, 39-40" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="1 Cor 7, 39-40" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="1 Cor 7, 39-40" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vivit</w>
+    <w ref="1 Cor 7, 39-40" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1 Cor 7, 39-40" lemma="qui1" pos="PROrel" msd="MORPH=empty">quod</w>
+    <w ref="1 Cor 7, 39-40" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1 Cor 7, 39-40" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">dormierit</w>
+    <w ref="1 Cor 7, 39-40" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">vir</w>
+    <w ref="1 Cor 7, 39-40" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com" ana="#voisenet">ejus</w>
+    <w ref="1 Cor 7, 39-40" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 7, 39-40" lemma="libero" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">liberata</w>
+    <w ref="1 Cor 7, 39-40" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1 Cor 7, 39-40" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1 Cor 7, 39-40" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com" ana="#voisenet">cui</w>
+    <w ref="1 Cor 7, 39-40" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">vult</w>
+    <w ref="1 Cor 7, 39-40" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">nubat</w>
+    <w ref="1 Cor 7, 39-40" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1 Cor 7, 39-40" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="1 Cor 7, 39-40" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1 Cor 7, 39-40" lemma="dominus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Domino</w>
+    <w ref="1 Cor 7, 39-40" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1 Cor 7, 39-40" lemma="beatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">Beatior</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

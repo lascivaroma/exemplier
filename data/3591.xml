@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">55, 56, 98</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Egberti</title>,
+        <biblScope unit="ref">VII, 10</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-egberti.lat1:VII, 10">
+    <w ref="VII, 10" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="VII, 10" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="VII, 10" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="VII, 10" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">muliere</w>
+    <w ref="VII, 10" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">sua</w>
+    <w ref="VII, 10" lemma="retro1" pos="ADV" msd="Deg=Pos" ana="#voisenet">retro</w>
+    <w ref="VII, 10" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">nupserit</w>
+    <w ref="VII, 10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 10" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="VII, 10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 10" lemma="quomodo1" pos="ADVrel" msd="MORPH=empty">quomodo</w>
+    <w ref="VII, 10" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="VII, 10" lemma="animal" pos="NOMcom" msd="Case=Abl|Numb=Plur">animalibus</w>
+    <w ref="VII, 10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 10" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="VII, 10" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="VII, 10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 10" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="VII, 10" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing">consuetudine</w>
+    <w ref="VII, 10" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="VII, 10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 10" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="VII, 10" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="VII, 10" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VII, 10" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="VII, 10" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="VII, 10" lemma="tergum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">terga</w>
+    <w ref="VII, 10" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">nupserit</w>
+    <w ref="VII, 10" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="VII, 10" lemma="consuetudo" pos="NOMcom" msd="Case=Nom|Numb=Sing">consuetudo</w>
+    <w ref="VII, 10" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erit</w>
+    <w ref="VII, 10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VII, 10" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="VII, 10" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="VII, 10" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="VII, 10" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

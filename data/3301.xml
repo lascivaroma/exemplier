@@ -1,0 +1,100 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">18, 29, 30, 37, 68</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">III, 1</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:III, 1">
+    <w ref="III, 1" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="III, 1" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="III, 1" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">adulterium</w>
+    <w ref="III, 1" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fecerit</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="III, 1" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="III, 1" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="III, 1" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="III, 1" lemma="alienus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">aliena</w>
+    <w ref="III, 1" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="III, 1" lemma="sponsa" pos="NOMcom" msd="Case=Acc|Numb=Sing">sponsam</w>
+    <w ref="III, 1" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="III, 1" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginem</w>
+    <w ref="III, 1" lemma="corrumpo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">corruperit</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="III, 1" lemma="sanctimonialis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos" ana="#voisenet">sanctimonialem</w>
+    <w ref="III, 1" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="III, 1" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#voisenet">Deo</w>
+    <w ref="III, 1" lemma="dico1" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">dicatam</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="III, 1" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="III, 1" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="III, 1" lemma="peniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteant</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="III, 1" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="III, 1" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="III, 1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 1" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="III, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 1" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="III, 1" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Masc">clericus</w>
+    <w ref="III, 1" lemma="5" pos="ADJcar" msd="MORPH=empty">V</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="III, 1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 1" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="III, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 1" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="subdiaconus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">subdiaconus</w>
+    <w ref="III, 1" lemma="6" pos="ADJcar" msd="MORPH=empty">VI</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="III, 1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 1" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="III, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 1" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="diaconus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">diaconus</w>
+    <w ref="III, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 1" lemma="monachus" pos="NOMcom" msd="Case=Gen|Numb=Sing">monachi</w>
+    <w ref="III, 1" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="III, 1" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="III, 1" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="III, 1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 1" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="III, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 1" lemma="aqua" pos="NOMcom" msd="Case=Nom|Numb=Sing">aqua</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="III, 1" lemma="10" pos="ADJcar" msd="MORPH=empty">X</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopus</w>
+    <w ref="III, 1" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="III, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 1" lemma="5" pos="ADJcar" msd="MORPH=empty">V</w>
+    <w ref="III, 1" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="III, 1" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="III, 1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 1" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="III, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 1" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="III, 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">115</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Deuteronomium</title>,
+        <biblScope unit="ref">Deut 22,5</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg005.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg005.obi-lat1:Deut 22,5">
+    <w ref="Deut 22,5" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="Deut 22,5" lemma="induo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">induetur</w>
+    <w ref="Deut 22,5" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="Deut 22,5" lemma="uestis" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">veste</w>
+    <w ref="Deut 22,5" lemma="uirilis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos" ana="#voisenet">virili</w>
+    <w ref="Deut 22,5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Deut 22,5" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="Deut 22,5" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="Deut 22,5" lemma="utor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=3">utetur</w>
+    <w ref="Deut 22,5" lemma="uestis" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">veste</w>
+    <w ref="Deut 22,5" lemma="femineus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">feminea</w>
+    <w ref="Deut 22,5" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="Deut 22,5" lemma="abominabilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">abominabilis</w>
+    <w ref="Deut 22,5" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="Deut 22,5" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="Deut 22,5" lemma="deus" pos="NOMcom" msd="Case=Acc|Numb=Sing">Deum</w>
+    <w ref="Deut 22,5" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="Deut 22,5" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="Deut 22,5" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">facit</w>
+    <w ref="Deut 22,5" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="Deut 22,5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

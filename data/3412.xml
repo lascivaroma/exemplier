@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">35, 45</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Raban Maur</persName> [<persName xml:lang="eng">Rabanus Maurus</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale ad Otgarium</title>,
+        <biblScope unit="ref">PL 112, 1407</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:rabanus-maurus-poenitentiale-ad-otgarium.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:rabanus-maurus-poenitentiale-ad-otgarium.lat1:PL 112, 1407">
+    <w ref="PL 112, 1407" lemma="quotquot1" pos="PROrel" msd="Case=Ind">Quotquot</w>
+    <w ref="PL 112, 1407" lemma="uirginitas" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginitatem</w>
+    <w ref="PL 112, 1407" lemma="promitto" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">promittentes</w>
+    <w ref="PL 112, 1407" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1407" lemma="irritus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">irritam</w>
+    <w ref="PL 112, 1407" lemma="facio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">faciunt</w>
+    <w ref="PL 112, 1407" lemma="sponsio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">sponsionem</w>
+    <w ref="PL 112, 1407" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1407" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="PL 112, 1407" lemma="bigamus" pos="NOMcom" msd="Case=Acc|Numb=Plur">bigamos</w>
+    <w ref="PL 112, 1407" lemma="censeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">censeantur</w>
+    <w ref="PL 112, 1407" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

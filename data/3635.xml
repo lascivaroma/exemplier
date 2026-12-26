@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">78</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Bedae</title>,
+        <biblScope unit="ref">III §22, W p.223</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-bedae.lat1:III §22, W p.223">
+    <w ref="III §22, W p.223" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="III §22, W p.223" lemma="paruulus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos" ana="#voisenet">parvolus</w>
+    <w ref="III §22, W p.223" lemma="opprimo" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">oppressus</w>
+    <w ref="III §22, W p.223" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut" ana="#voisenet">talia</w>
+    <w ref="III §22, W p.223" lemma="patior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3" ana="#voisenet">patitur</w>
+    <w ref="III §22, W p.223" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III §22, W p.223" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="III §22, W p.223" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Sing">dies</w>
+    <w ref="III §22, W p.223" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="III §22, W p.223" lemma="psalmus" pos="NOMcom" msd="Case=Abl|Numb=Plur">psalmis</w>
+    <w ref="III §22, W p.223" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="III §22, W p.223" lemma="continentia" pos="NOMcom" msd="Case=Nom|Numb=Sing">continentia</w>
+    <w ref="III §22, W p.223" lemma="castigo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">castigetur</w>
+    <w ref="III §22, W p.223" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

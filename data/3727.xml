@@ -1,0 +1,83 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">110</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">46</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:46">
+    <w ref="46" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erunt</w>
+    <w ref="46" lemma="duo" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=Masc" ana="#voisenet">duo</w>
+    <w ref="46" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="46" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">carne</w>
+    <w ref="46" lemma="unus" pos="ADJcar" msd="Case=Nom|Numb=Sing|Gend=Fem" ana="#voisenet">una</w>
+    <w ref="46" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="46" lemma="eo1" pos="VER" msd="Numb=Sing|Mood=Par|Tense=Perf|Voice=Pass|Person=2">i</w>
+    <w ref="46" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="46" lemma="ex" pos="PRE" msd="Deg=Sup|Mood=Par|Tense=Pres|Voice=Dep">e</w>
+    <w ref="46" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="46" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="46" lemma="unitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">unitate</w>
+    <w ref="46" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing">carnis</w>
+    <w ref="46" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="46" lemma="generatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">generationem</w>
+    <w ref="46" lemma="filius" pos="NOMcom" msd="Case=Gen|Numb=Plur">filiorum</w>
+    <w ref="46" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="46" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="46" lemma="libido" pos="NOMcom" msd="Case=Dat|Numb=Sing">libidini</w>
+    <w ref="46" lemma="concupiscentia" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#voisenet">concupiscentiae</w>
+    <w ref="46" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">carnis</w>
+    <w ref="46" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="46" lemma="oportet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Oportet</w>
+    <w ref="46" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="46" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="46" lemma="aLma" pos="NOMpro" msd="Case=Acc|Numb=Plur">XLmas</w>
+    <w ref="46" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="46" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="46" lemma="singulus" pos="ADJdis" msd="Case=Abl|Numb=Sing|Gend=MascNeut">singulo</w>
+    <w ref="46" lemma="abstineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">abstinere</w>
+    <w ref="46" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Plur" ana="#voisenet">se</w>
+    <w ref="46" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="46" lemma="inuicem" pos="ADV" msd="Deg=Pos" ana="#voisenet">invicem</w>
+    <w ref="46" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="46" lemma="consensus" pos="NOMcom" msd="Case=Abl|Numb=Sing">consensu</w>
+    <w ref="46" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="46" lemma="tempus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">tempus</w>
+    <w ref="46" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="46" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="46" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possint</w>
+    <w ref="46" lemma="oratio" pos="NOMcom" msd="Case=Dat|Numb=Sing">orationi</w>
+    <w ref="46" lemma="uaco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">vacare</w>
+    <w ref="46" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="46" lemma="salus" pos="NOMcom" msd="Case=Abl|Numb=Sing">salute</w>
+    <w ref="46" lemma="anima" pos="NOMcom" msd="Case=Gen|Numb=Plur">animarum</w>
+    <w ref="46" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Plur|Gend=Fem">suarum</w>
+    <w ref="46" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="46" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="46" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="46" lemma="dominicus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">dominica</w>
+    <w ref="46" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="46" lemma="sabbatum" pos="NOMcom" msd="Case=Gen|Numb=Sing">sabbati</w>
+    <w ref="46" lemma="abstineo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineant</w>
+    <w ref="46" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="46" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="46" lemma="inuicem" pos="ADV" msd="Deg=Pos">invicem</w>
+    <w ref="46" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="46" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="46" lemma="postquam" pos="CONsub" msd="MORPH=empty">postquam</w>
+    <w ref="46" lemma="concipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">conceperit</w>
+    <w ref="46" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="46" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="46" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="46" lemma="intro1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3" ana="#voisenet">intrabit</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

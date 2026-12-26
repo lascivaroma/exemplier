@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">33, 114</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Hubertense</title>,
+        <biblScope unit="ref">44</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-hubertense.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-hubertense.lat1:44">
+    <w ref="44" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="44" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="44" lemma="obtrecto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">obtrectaverit</w>
+    <w ref="44" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">puellam</w>
+    <w ref="44" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="44" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">mulierem</w>
+    <w ref="44" lemma="pectus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">pectus</w>
+    <w ref="44" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="44" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">turpitudinem</w>
+    <w ref="44" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Fem" ana="#voisenet">earum</w>
+    <w ref="44" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="44" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing">clericus</w>
+    <w ref="44" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="44" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="44" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="44" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="44" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="44" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="44" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="44" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="44" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Sing">sacerdos</w>
+    <w ref="44" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="44" lemma="ministerium" pos="NOMcom" msd="Case=Abl|Numb=Sing">ministerio</w>
+    <w ref="44" lemma="remotus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">remotus</w>
+    <w ref="44" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="44" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="44" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="44" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="44" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

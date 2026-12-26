@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">29, 79</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">§38, W p.116</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:§38, W p.116">
+    <w ref="§38, W p.116" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="§38, W p.116" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="§38, W p.116" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="§38, W p.116" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">genuerit</w>
+    <w ref="§38, W p.116" lemma="ex" pos="PRE" msd="MORPH=empty" ana="#voisenet">ex</w>
+    <w ref="§38, W p.116" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">ea</w>
+    <w ref="§38, W p.116" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">filium</w>
+    <w ref="§38, W p.116" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§38, W p.116" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="§38, W p.116" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="§38, W p.116" lemma="maculo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">maculaverit</w>
+    <w ref="§38, W p.116" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§38, W p.116" lemma="nego" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=1">negabimus</w>
+    <w ref="§38, W p.116" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

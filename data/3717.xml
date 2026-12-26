@@ -1,0 +1,81 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">104</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">XV</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:XV">
+    <w ref="XV" lemma="luxuria" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">Luxuria</w>
+    <w ref="XV" lemma="quippe2" pos="CONcoo" msd="MORPH=empty">quippe</w>
+    <w ref="XV" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="XV" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">omnis</w>
+    <w ref="XV" lemma="immunditia" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">immunditia</w>
+    <w ref="XV" lemma="corporalis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos" ana="#voisenet">corporalis</w>
+    <w ref="XV" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XV" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="XV" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fieri</w>
+    <w ref="XV" lemma="soleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">solet</w>
+    <w ref="XV" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="XV" lemma="incontinentia" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">incontinentia</w>
+    <w ref="XV" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">libidinis</w>
+    <w ref="XV" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="XV" lemma="mollities" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">mollitie</w>
+    <w ref="XV" lemma="anima" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">animae</w>
+    <w ref="XV" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XV" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="XV" lemma="consentio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">consentit</w>
+    <w ref="XV" lemma="suus" pos="PROpos.ref" msd="Case=Dat|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="XV" lemma="caro1" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#voisenet">carni</w>
+    <w ref="XV" lemma="pecco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">peccare</w>
+    <w ref="XV" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="XV" lemma="luxuria" pos="NOMcom" msd="Case=Nom|Numb=Sing">Luxuria</w>
+    <w ref="XV" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Sup">maximum</w>
+    <w ref="XV" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="XV" lemma="peccatum" pos="NOMcom" msd="Case=Nom|Numb=Sing">peccatum</w>
+    <w ref="XV" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XV" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="XV" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="XV" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing">carnis</w>
+    <w ref="XV" lemma="immunditia" pos="NOMcom" msd="Case=Acc|Numb=Sing">immunditiam</w>
+    <w ref="XV" lemma="templum" pos="NOMcom" msd="Case=Acc|Numb=Sing">templum</w>
+    <w ref="XV" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="XV" lemma="uiolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">violat</w>
+    <w ref="XV" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XV" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="XV" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XV" lemma="tollo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">tollens</w>
+    <w ref="XV" lemma="membrum" pos="NOMcom" msd="Case=Acc|Numb=Sing">membrum</w>
+    <w ref="XV" lemma="Christus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Christi</w>
+    <w ref="XV" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XV" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">facit</w>
+    <w ref="XV" lemma="membrum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">membra</w>
+    <w ref="XV" lemma="meretrix" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">meretricis</w>
+    <w ref="XV" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="XV" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="XV" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="XV" lemma="uero3" pos="ADV" msd="Deg=Pos">vero</w>
+    <w ref="XV" lemma="uitium" pos="NOMcom" msd="Case=Abl|Numb=Sing">vitio</w>
+    <w ref="XV" lemma="luxuria" pos="NOMcom" msd="Case=Dat|Numb=Sing">luxuriae</w>
+    <w ref="XV" lemma="implico" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">implicatus</w>
+    <w ref="XV" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="XV" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XV" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="XV" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XV" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="XV" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="XV" lemma="sequor" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos|Mood=Par|Tense=Pres|Voice=Dep">sequentibus</w>
+    <w ref="XV" lemma="capitulum" pos="NOMcom" msd="Case=Abl|Numb=Plur">capitulis</w>
+    <w ref="XV" lemma="demonstro" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">demonstravimus</w>
+    <w ref="XV" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

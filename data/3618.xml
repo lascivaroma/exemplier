@@ -1,0 +1,61 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">72</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">[18] §7, W p.579</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:[18] §7, W p.579">
+    <w ref="[18] §7, W p.579" lemma="similiter" pos="ADV" msd="Deg=Pos">Similiter</w>
+    <w ref="[18] §7, W p.579" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="[18] §7, W p.579" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Fem">illae</w>
+    <w ref="[18] §7, W p.579" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Plur">feminae</w>
+    <w ref="[18] §7, W p.579" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="[18] §7, W p.579" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §7, W p.579" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="[18] §7, W p.579" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="[18] §7, W p.579" lemma="talis" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">talibus</w>
+    <w ref="[18] §7, W p.579" lemma="persona" pos="NOMcom" msd="Case=Abl|Numb=Plur">personis</w>
+    <w ref="[18] §7, W p.579" lemma="iungo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">junctae</w>
+    <w ref="[18] §7, W p.579" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerint</w>
+    <w ref="[18] §7, W p.579" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §7, W p.579" lemma="iuxta2" pos="PRE" msd="MORPH=empty">juxta</w>
+    <w ref="[18] §7, W p.579" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Sing">ordinem</w>
+    <w ref="[18] §7, W p.579" lemma="unusquisque" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">uniuscujusque</w>
+    <w ref="[18] §7, W p.579" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §7, W p.579" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="[18] §7, W p.579" lemma="christianus1" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">Christiana</w>
+    <w ref="[18] §7, W p.579" lemma="religio" pos="NOMcom" msd="Case=Nom|Numb=Sing">religio</w>
+    <w ref="[18] §7, W p.579" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="[18] §7, W p.579" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="[18] §7, W p.579" lemma="uterque" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut" ana="#voisenet">utroque</w>
+    <w ref="[18] §7, W p.579" lemma="sexus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">sexu</w>
+    <w ref="[18] §7, W p.579" lemma="par2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">pari</w>
+    <w ref="[18] §7, W p.579" lemma="ratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">ratione</w>
+    <w ref="[18] §7, W p.579" lemma="condempno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">condempnat</w>
+    <w ref="[18] §7, W p.579" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="[18] §7, W p.579" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="[18] §7, W p.579" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="[18] §7, W p.579" lemma="causa" pos="NOMcom" msd="Case=Nom|Numb=Sing">causa</w>
+    <w ref="[18] §7, W p.579" lemma="celo" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Act">celandi</w>
+    <w ref="[18] §7, W p.579" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Plur">filios</w>
+    <w ref="[18] §7, W p.579" lemma="taliter" pos="ADV" msd="Deg=Pos">taliter</w>
+    <w ref="[18] §7, W p.579" lemma="genero" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">generatos</w>
+    <w ref="[18] §7, W p.579" lemma="occido2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">occiderint</w>
+    <w ref="[18] §7, W p.579" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §7, W p.579" lemma="antiquus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">antiqua</w>
+    <w ref="[18] §7, W p.579" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="[18] §7, W p.579" lemma="diffinitio" pos="NOMcom" msd="Case=Nom|Numb=Sing">diffinitio</w>
+    <w ref="[18] §7, W p.579" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="[18] §7, W p.579" lemma="ad1" pos="ADV" msd="Deg=Pos">ad</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

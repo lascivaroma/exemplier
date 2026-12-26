@@ -1,0 +1,84 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">114</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Bedae</title>,
+        <biblScope unit="ref">IV, 1</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-bedae.lat1:IV, 1">
+    <w ref="IV, 1" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="IV, 1" lemma="per" pos="PRE" msd="MORPH=empty" ana="#voisenet">per</w>
+    <w ref="IV, 1" lemma="illecebrosus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos" ana="#voisenet">inlecebrosos</w>
+    <w ref="IV, 1" lemma="amplexus" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">amplexus</w>
+    <w ref="IV, 1" lemma="femur" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">femine</w>
+    <w ref="IV, 1" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="IV, 1" lemma="per" pos="PRE" msd="MORPH=empty" ana="#voisenet">per</w>
+    <w ref="IV, 1" lemma="osculum" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">osculum</w>
+    <w ref="IV, 1" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3" ana="#voisenet">polluitur</w>
+    <w ref="IV, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 1" lemma="30" pos="ADJcar" msd="MORPH=empty">XXX</w>
+    <w ref="IV, 1" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="IV, 1" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="IV, 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV, 1" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="IV, 1" lemma="tango" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">tetigerit</w>
+    <w ref="IV, 1" lemma="inuerecunde" pos="ADV" msd="Deg=Pos" ana="#voisenet">inverecunde</w>
+    <w ref="IV, 1" lemma="caro1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">carnem</w>
+    <w ref="IV, 1" lemma="idem" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejusdem</w>
+    <w ref="IV, 1" lemma="femur" pos="NOMcom" msd="Case=Abl|Numb=Sing">femine</w>
+    <w ref="IV, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 1" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="IV, 1" lemma="mensis" pos="NOMcom" msd="Case=Acc|Numb=Plur">menses</w>
+    <w ref="IV, 1" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="IV, 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV, 1" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="IV, 1" lemma="per" pos="PRE" msd="MORPH=empty" ana="#voisenet">per</w>
+    <w ref="IV, 1" lemma="turpiloquium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">turpiloquium</w>
+    <w ref="IV, 1" lemma="negligens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos" ana="#voisenet">negligens</w>
+    <w ref="IV, 1" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3" ana="#voisenet">polluitur</w>
+    <w ref="IV, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 1" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="IV, 1" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="IV, 1" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="IV, 1" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="IV, 1" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="IV, 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV, 1" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="IV, 1" lemma="impugnatio" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">inpugnatione</w>
+    <w ref="IV, 1" lemma="cogitatio" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">cogitationis</w>
+    <w ref="IV, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV, 1" lemma="natura" pos="NOMcom" msd="Case=Abl|Numb=Sing">nature</w>
+    <w ref="IV, 1" lemma="uolens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">volens</w>
+    <w ref="IV, 1" lemma="inquino" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">inquinatur</w>
+    <w ref="IV, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 1" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="IV, 1" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="IV, 1" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="IV, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 1" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="IV, 1" lemma="50" pos="ADJcar" msd="MORPH=empty">L</w>
+    <w ref="IV, 1" lemma="psalmus" pos="NOMcom" msd="Case=Acc|Numb=Plur">psalmos</w>
+    <w ref="IV, 1" lemma="canto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cantet</w>
+    <w ref="IV, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV, 1" lemma="4" pos="ADJcar" msd="MORPH=empty">IV</w>
+    <w ref="IV, 1" lemma="feriae" pos="NOMcom" msd="Case=Acc|Numb=Sing">feriam</w>
+    <w ref="IV, 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV, 1" lemma="6" pos="ADJcar" msd="MORPH=empty">VI</w>
+    <w ref="IV, 1" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="IV, 1" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="IV, 1" lemma="nonus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">nonam</w>
+    <w ref="IV, 1" lemma="uel2" pos="CONcoo" msd="Deg=Pos">vel</w>
+    <w ref="IV, 1" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="IV, 1" lemma="uespera" pos="NOMcom" msd="Case=Acc|Numb=Sing">vesperam</w>
+    <w ref="IV, 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

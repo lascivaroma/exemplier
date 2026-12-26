@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% from "macros.html" import card, adams_nav %}
+{% block title %}Voisenet, p. {{ number }} – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-9">
+    <p class="small"><a href="index.html">{{ t("voisenet_title") }}</a> › <span lang="fr">{{ chapter }}{% if section %} › {{ section }}{% endif %}</span></p>
+    <h2 class="src-heading src-voisenet">{{ t("page_word") }} {{ number }} <small class="text-muted">{{ excerpts|length }} {{ t("excerpt_many") if excerpts|length > 1 else t("excerpt_one") }}</small></h2>
+    {{ adams_nav(previous, following) }}
+    {% include "lemma_switch.html" %}
+    {% for e, words in excerpts %}{{ card(root, e, words, t, label) }}{% endfor %}
+    {{ adams_nav(previous, following) }}
+  </div>
+</div>
+{% endblock %}

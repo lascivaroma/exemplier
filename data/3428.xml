@@ -1,0 +1,58 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">36, 46, 78, 81</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Egberti</title>,
+        <biblScope unit="ref">V, 2</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-egberti.lat1:V, 2">
+    <w ref="V, 2" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="V, 2" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="V, 2" lemma="pontifex" pos="NOMcom" msd="Case=Nom|Numb=Sing">pontifex</w>
+    <w ref="V, 2" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="V, 2" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">faciens</w>
+    <w ref="V, 2" lemma="naturalis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos" ana="#voisenet">naturalem</w>
+    <w ref="V, 2" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">judicavit</w>
+    <w ref="V, 2" lemma="12" pos="ADJcar" msd="MORPH=empty">XII</w>
+    <w ref="V, 2" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+    <w ref="V, 2" lemma="penitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">penitentiam</w>
+    <w ref="V, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 2" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="V, 2" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">multas</w>
+    <w ref="V, 2" lemma="lacrima" pos="NOMcom" msd="Case=Acc|Numb=Plur">lacrimas</w>
+    <w ref="V, 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V, 2" lemma="elimosynae" pos="NOMcom" msd="Case=Acc|Numb=Plur">elimosinas</w>
+    <w ref="V, 2" lemma="uenia" pos="NOMcom" msd="Case=Acc|Numb=Sing">veniam</w>
+    <w ref="V, 2" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="V, 2" lemma="dominus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Domino</w>
+    <w ref="V, 2" lemma="peto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">petat</w>
+    <w ref="V, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 2" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="V, 2" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="V, 2" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="V, 2" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="V, 2" lemma="4" pos="ADJcar" msd="MORPH=empty">IV</w>
+    <w ref="V, 2" lemma="leuiter" pos="ADV" msd="Deg=Comp">levius</w>
+    <w ref="V, 2" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="V, 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="V, 2" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">Presbyter</w>
+    <w ref="V, 2" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="V, 2" lemma="puella" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">puella</w>
+    <w ref="V, 2" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="V, 2" lemma="prelo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">prelato</w>
+    <w ref="V, 2" lemma="monachus" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">monachi</w>
+    <w ref="V, 2" lemma="uotum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">voto</w>
+    <w ref="V, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 2" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="V, 2" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

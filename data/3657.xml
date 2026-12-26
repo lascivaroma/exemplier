@@ -1,0 +1,67 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">86</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Halitgaire de Cambrai</persName> [<persName xml:lang="eng">Halitgar of Cambrai</persName>]
+        </author>,
+        <title xml:lang="lat">De vitiis et virtutibus</title>,
+        <biblScope unit="ref">IV, 21 (PL 105)</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:halitgarius-de-uitiis-et-uirtutibus.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:halitgarius-de-uitiis-et-uirtutibus.lat1:IV, 21 (PL 105)">
+    <w ref="IV, 21 (PL 105)" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
+    <w ref="IV, 21 (PL 105)" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="IV, 21 (PL 105)" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="IV, 21 (PL 105)" lemma="propior" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos" ana="#voisenet">proximis</w>
+    <w ref="IV, 21 (PL 105)" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="IV, 21 (PL 105)" lemma="copulo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">copulant</w>
+    <w ref="IV, 21 (PL 105)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 21 (PL 105)" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="IV, 21 (PL 105)" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="IV, 21 (PL 105)" lemma="communio1" pos="NOMcom" msd="Case=Abl|Numb=Sing">communione</w>
+    <w ref="IV, 21 (PL 105)" lemma="Christus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Christi</w>
+    <w ref="IV, 21 (PL 105)" lemma="separo2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">separentur</w>
+    <w ref="IV, 21 (PL 105)" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV, 21 (PL 105)" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="IV, 21 (PL 105)" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="IV, 21 (PL 105)" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="IV, 21 (PL 105)" lemma="salubriter" pos="ADV" msd="Deg=Pos">salubriter</w>
+    <w ref="IV, 21 (PL 105)" lemma="praecaueo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Adj|Voice=Pass">praecavenda</w>
+    <w ref="IV, 21 (PL 105)" lemma="sancio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">sancimus</w>
+    <w ref="IV, 21 (PL 105)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 21 (PL 105)" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="IV, 21 (PL 105)" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="IV, 21 (PL 105)" lemma="fidelis2" pos="NOMcom" msd="Case=Gen|Numb=Plur|Gend=Com">fidelium</w>
+    <w ref="IV, 21 (PL 105)" lemma="propinquus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">propinquam</w>
+    <w ref="IV, 21 (PL 105)" lemma="sanguis" pos="NOMcom" msd="Case=Gen|Numb=Sing">sanguinis</w>
+    <w ref="IV, 21 (PL 105)" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="IV, 21 (PL 105)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 21 (PL 105)" lemma="usque" pos="ADV" msd="Deg=Pos">usquequo</w>
+    <w ref="IV, 21 (PL 105)" lemma="affinitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">affinitatis</w>
+    <w ref="IV, 21 (PL 105)" lemma="lineamentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">lineamenta</w>
+    <w ref="IV, 21 (PL 105)" lemma="genus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">generis</w>
+    <w ref="IV, 21 (PL 105)" lemma="successio" pos="NOMcom" msd="Case=Abl|Numb=Sing">successione</w>
+    <w ref="IV, 21 (PL 105)" lemma="cognosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">cognoscit</w>
+    <w ref="IV, 21 (PL 105)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 21 (PL 105)" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="IV, 21 (PL 105)" lemma="matrimonium" pos="NOMcom" msd="Case=Abl|Numb=Sing">matrimonio</w>
+    <w ref="IV, 21 (PL 105)" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing" ana="#voisenet">sibi</w>
+    <w ref="IV, 21 (PL 105)" lemma="desidero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">desideret</w>
+    <w ref="IV, 21 (PL 105)" lemma="copulo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep" ana="#voisenet">copulari</w>
+    <w ref="IV, 21 (PL 105)" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV, 21 (PL 105)" lemma="quoniam" pos="CONsub" msd="MORPH=empty">Quoniam</w>
+    <w ref="IV, 21 (PL 105)" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="IV, 21 (PL 105)" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="IV, 21 (PL 105)" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="IV, 21 (PL 105)" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">Omnis</w>
+    <w ref="IV, 21 (PL 105)" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="IV, 21 (PL 105)" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="IV, 21 (PL 105)" lemma="propior" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">proximam</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

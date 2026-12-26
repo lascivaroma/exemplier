@@ -1,0 +1,84 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">26</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Galates</title>,
+        <biblScope unit="ref">5, 19-21</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0031.tlg009.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0031.tlg009.obi-lat1:5, 19-21">
+    <w ref="5, 19-21" lemma="manifestus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">Manifesta</w>
+    <w ref="5, 19-21" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="5, 19-21" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="5, 19-21" lemma="opus1" pos="NOMcom" msd="Case=Nom|Numb=Plur">opera</w>
+    <w ref="5, 19-21" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing">carnis</w>
+    <w ref="5, 19-21" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="5, 19-21" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="5, 19-21" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="5, 19-21" lemma="fornicatio" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">fornicatio</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="immunditia" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">immunditia</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="impudicitia" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">impudicitia</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="luxuria" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">luxuria</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="idolum" pos="NOMcom" msd="Case=Gen|Numb=Plur">idolorum</w>
+    <w ref="5, 19-21" lemma="seruitus" pos="NOMcom" msd="Case=Nom|Numb=Sing">servitus</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="ueneficium" pos="NOMcom" msd="Case=Nom|Numb=Plur">veneficia</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="inimicitia" pos="NOMcom" msd="Case=Nom|Numb=Plur">inimicitiae</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="contentio2" pos="NOMcom" msd="Case=Nom|Numb=Plur">contentiones</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="aemulatio" pos="NOMcom" msd="Case=Nom|Numb=Plur">aemulationes</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="ira" pos="NOMcom" msd="Case=Nom|Numb=Plur">irae</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="rixa" pos="NOMcom" msd="Case=Nom|Numb=Plur">rixae</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="dissensio" pos="NOMcom" msd="Case=Nom|Numb=Plur">dissensiones</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="secta" pos="NOMcom" msd="Case=Nom|Numb=Plur">sectae</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="inuidia" pos="NOMcom" msd="Case=Nom|Numb=Plur">invidiae</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="homicidium" pos="NOMcom" msd="Case=Nom|Numb=Plur">homicidia</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="ebrietas" pos="NOMcom" msd="Case=Nom|Numb=Plur">ebrietates</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="comissatio" pos="NOMcom" msd="Case=Nom|Numb=Plur">comessationes</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="5, 19-21" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Neut">his</w>
+    <w ref="5, 19-21" lemma="similis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">similia</w>
+    <w ref="5, 19-21" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="5, 19-21" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="5, 19-21" lemma="praedico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">praedico</w>
+    <w ref="5, 19-21" lemma="uos" pos="PROper" msd="Case=Dat|Numb=Plur">vobis</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="5, 19-21" lemma="praedico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">praedixi</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="quoniam" pos="CONsub" msd="MORPH=empty">quoniam</w>
+    <w ref="5, 19-21" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="5, 19-21" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">talia</w>
+    <w ref="5, 19-21" lemma="ago" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">agunt</w>
+    <w ref="5, 19-21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 19-21" lemma="regnum" pos="NOMcom" msd="Case=Acc|Numb=Sing">regnum</w>
+    <w ref="5, 19-21" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="5, 19-21" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="5, 19-21" lemma="consequor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Dep|Person=3">consequentur</w>
+    <w ref="5, 19-21" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

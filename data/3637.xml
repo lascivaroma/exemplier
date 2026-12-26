@@ -1,0 +1,91 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">78</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">[28] §25, W p.600</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:[28] §25, W p.600">
+    <w ref="[28] §25, W p.600" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="[28] §25, W p.600" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="[28] §25, W p.600" lemma="somnus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">somno</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="[28] §25, W p.600" lemma="uoluntas" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">voluntate</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="polluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">pollutus</w>
+    <w ref="[28] §25, W p.600" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sit</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="surgo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">surgat</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="canto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cantetque</w>
+    <w ref="[28] §25, W p.600" lemma="que" pos="CON" msd="MORPH=empty">{cantetque}</w>
+    <w ref="[28] §25, W p.600" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="[28] §25, W p.600" lemma="psalmus" pos="NOMcom" msd="Case=Acc|Numb=Plur">psalmos</w>
+    <w ref="[28] §25, W p.600" lemma="poenitentialis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">poenitentiales</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="[28] §25, W p.600" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="dominus" pos="NOMcom" msd="Case=Voc|Numb=Sing">Domine</w>
+    <w ref="[28] §25, W p.600" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="[28] §25, W p.600" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="[28] §25, W p.600" lemma="furor1" pos="NOMcom" msd="Case=Abl|Numb=Sing">furore</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="beatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">Beati</w>
+    <w ref="[28] §25, W p.600" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Plur|Gend=MascNeut">quorum</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="dominus" pos="NOMcom" msd="Case=Voc|Numb=Sing">Domine</w>
+    <w ref="[28] §25, W p.600" lemma="ne3" pos="ADVneg" msd="MORPH=empty">ne</w>
+    <w ref="[28] §25, W p.600" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="[28] §25, W p.600" lemma="furor1" pos="NOMcom" msd="Case=Abl|Numb=Sing">furore</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="misereor" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Dep|Person=2">Miserere</w>
+    <w ref="[28] §25, W p.600" lemma="meus" pos="PROpos" msd="Case=Gen|Numb=Sing">mei</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="dominus" pos="NOMcom" msd="Case=Voc|Numb=Sing">Domine</w>
+    <w ref="[28] §25, W p.600" lemma="exaudio" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act">exaudi</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
+    <w ref="[28] §25, W p.600" lemma="profundus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com">profundis</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="dominus" pos="NOMcom" msd="Case=Voc|Numb=Sing">Domine</w>
+    <w ref="[28] §25, W p.600" lemma="exaudio" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">exaudi</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="[28] §25, W p.600" lemma="unusquisque" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">unusquisque</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="[28] §25, W p.600" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="[28] §25, W p.600" lemma="uirtus" pos="NOMcom" msd="Case=Acc|Numb=Sing">virtutem</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="[28] §25, W p.600" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="[28] §25, W p.600" lemma="mane1" pos="NOMcom" msd="Case=Acc|Deg=Pos">mane</w>
+    <w ref="[28] §25, W p.600" lemma="canto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cantet</w>
+    <w ref="[28] §25, W p.600" lemma="30" pos="ADJcar" msd="MORPH=empty">XXX</w>
+    <w ref="[28] §25, W p.600" lemma="psalmus" pos="NOMcom" msd="Case=Acc|Numb=Plur">psalmos</w>
+    <w ref="[28] §25, W p.600" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[28] §25, W p.600" lemma="flecto" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">flectendo</w>
+    <w ref="[28] §25, W p.600" lemma="genu" pos="NOMcom" msd="Case=Acc|Numb=Plur">genua</w>
+    <w ref="[28] §25, W p.600" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="[28] §25, W p.600" lemma="finis" pos="NOMcom" msd="Case=Acc|Numb=Sing">finem</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

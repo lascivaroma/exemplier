@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">72, 96</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">I [16], 3</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:I [16], 3">
+    <w ref="I [16], 3" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="I [16], 3" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="I [16], 3" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="I [16], 3" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="I [16], 3" lemma="plenus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">plenum</w>
+    <w ref="I [16], 3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="I [16], 3" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I [16], 3" lemma="intra2" pos="PRE" msd="MORPH=empty">intra</w>
+    <w ref="I [16], 3" lemma="uiginti" pos="ADJcar" msd="Case=Ind">viginti</w>
+    <w ref="I [16], 3" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="I [16], 3" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">puella</w>
+    <w ref="I [16], 3" lemma="et2" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">et</w>
+    <w ref="I [16], 3" lemma="adolescens1" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">adolescens</w>
+    <w ref="I [16], 3" lemma="pecco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">peccaverint</w>
+    <w ref="I [16], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 3" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="I [16], 3" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="I [16], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="I [16], 3" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="I [16], 3" lemma="secundus2" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">secundo</w>
+    <w ref="I [16], 3" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="I [16], 3" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="I [16], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 3" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="I [16], 3" lemma="legitimus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">legitimas</w>
+    <w ref="I [16], 3" lemma="feriae" pos="NOMcom" msd="Case=Acc|Numb=Plur">ferias</w>
+    <w ref="I [16], 3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="I [16], 3" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I [16], 3" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="I [16], 3" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="I [16], 3" lemma="peccatum" pos="NOMcom" msd="Case=Acc|Numb=Sing">peccatum</w>
+    <w ref="I [16], 3" lemma="seruitium" pos="NOMcom" msd="Case=Abl|Numb=Sing">servitio</w>
+    <w ref="I [16], 3" lemma="humanus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">humano</w>
+    <w ref="I [16], 3" lemma="addico2" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">addicti</w>
+    <w ref="I [16], 3" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="I [16], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 3" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="I [16], 3" lemma="XL" pos="NOMpro" msd="Numb=Sing">XL.</w>
+    <w ref="I [16], 3" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I [16], 3" lemma="nitens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos" ana="#voisenet">nitens</w>
+    <w ref="I [16], 3" lemma="tantum2" pos="ADV" msd="Deg=Pos" ana="#voisenet">tantum</w>
+    <w ref="I [16], 3" lemma="et2" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">et</w>
+    <w ref="I [16], 3" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="I [16], 3" lemma="inquino" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc" ana="#voisenet">inquinatus</w>
+    <w ref="I [16], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 3" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="I [16], 3" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="I [16], 3" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

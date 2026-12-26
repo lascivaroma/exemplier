@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">44</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">I, 14, 2</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:I, 14, 2">
+    <w ref="I, 14, 2" lemma="digo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=1" ana="#voisenet">Digamus</w>
+    <w ref="I, 14, 2" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="I, 14, 2" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="I, 14, 2" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="I, 14, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 14, 2" lemma="4" pos="ADJcar" msd="MORPH=empty">IV</w>
+    <w ref="I, 14, 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="I, 14, 2" lemma="6" pos="ADJcar" msd="MORPH=empty">VI</w>
+    <w ref="I, 14, 2" lemma="feriae" pos="NOMcom" msd="Case=Acc|Numb=Plur">feria</w>
+    <w ref="I, 14, 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="I, 14, 2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="I, 14, 2" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="I, 14, 2" lemma="XLmis" pos="NOMpro" msd="Case=Abl|Numb=Plur">XLmis</w>
+    <w ref="I, 14, 2" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineat</w>
+    <w ref="I, 14, 2" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="I, 14, 2" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="I, 14, 2" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Plur">carnibus</w>
+    <w ref="I, 14, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 14, 2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="I, 14, 2" lemma="dimitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">dimittat</w>
+    <w ref="I, 14, 2" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="I, 14, 2" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="I, 14, 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

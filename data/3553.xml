@@ -1,0 +1,76 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">50, 75</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Columbani</title>,
+        <biblScope unit="ref">B, 15 [27]</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-columbani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-columbani.lat1:B, 15 [27]">
+    <w ref="B, 15 [27]" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="B, 15 [27]" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="B, 15 [27]" lemma="uero3" pos="ADV" msd="MORPH=empty">vero</w>
+    <w ref="B, 15 [27]" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="B, 15 [27]" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="B, 15 [27]" lemma="sodomiticus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">sodomitico</w>
+    <w ref="B, 15 [27]" lemma="ritus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">ritu</w>
+    <w ref="B, 15 [27]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 15 [27]" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="B, 15 [27]" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="B, 15 [27]" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="B, 15 [27]" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">masculo</w>
+    <w ref="B, 15 [27]" lemma="coitus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">coitu</w>
+    <w ref="B, 15 [27]" lemma="femineus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">femineo</w>
+    <w ref="B, 15 [27]" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">peccaverit</w>
+    <w ref="B, 15 [27]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 15 [27]" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="B, 15 [27]" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="B, 15 [27]" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="B, 15 [27]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 15 [27]" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="B, 15 [27]" lemma="primus" pos="ADJord" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Sup">primis</w>
+    <w ref="B, 15 [27]" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="B, 15 [27]" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="B, 15 [27]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 15 [27]" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="B, 15 [27]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 15 [27]" lemma="sal" pos="NOMcom" msd="Case=Abl|Numb=Sing">sale</w>
+    <w ref="B, 15 [27]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 15 [27]" lemma="fructus" pos="NOMcom" msd="Case=Abl|Numb=Plur">fructibus</w>
+    <w ref="B, 15 [27]" lemma="hortus" pos="NOMcom" msd="Case=Gen|Numb=Sing">horti</w>
+    <w ref="B, 15 [27]" lemma="siccus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">siccis</w>
+    <w ref="B, 15 [27]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 15 [27]" lemma="quatuor" pos="ADJcar" msd="Case=Ind">quatuor</w>
+    <w ref="B, 15 [27]" lemma="reliquus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Deg=Pos">reliquis</w>
+    <w ref="B, 15 [27]" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineat</w>
+    <w ref="B, 15 [27]" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="B, 15 [27]" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="B, 15 [27]" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="B, 15 [27]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 15 [27]" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Plur">carnibus</w>
+    <w ref="B, 15 [27]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 15 [27]" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="B, 15 [27]" lemma="dimitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">dimittatur</w>
+    <w ref="B, 15 [27]" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Masc">illi</w>
+    <w ref="B, 15 [27]" lemma="suus" pos="PROpos.ref" msd="Case=Nom|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="B, 15 [27]" lemma="culpa" pos="NOMcom" msd="Case=Nom|Numb=Sing">culpa</w>
+    <w ref="B, 15 [27]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 15 [27]" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Sing">sacerdos</w>
+    <w ref="B, 15 [27]" lemma="oro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">oret</w>
+    <w ref="B, 15 [27]" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="B, 15 [27]" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">illo</w>
+    <w ref="B, 15 [27]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 15 [27]" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="B, 15 [27]" lemma="iungo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">jungatur</w>
+    <w ref="B, 15 [27]" lemma="altarium" pos="NOMcom" msd="Case=Abl|Numb=Sing">altario</w>
+    <w ref="B, 15 [27]" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

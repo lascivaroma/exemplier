@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">16</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Bedae</title>,
+        <biblScope unit="ref">III, 30</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-bedae.lat1:III, 30">
+    <w ref="III, 30" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">Pueri</w>
+    <w ref="III, 30" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="III, 30" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">manibus</w>
+    <w ref="III, 30" lemma="inuicem" pos="ADV" msd="Deg=Pos" ana="#voisenet">invicem</w>
+    <w ref="III, 30" lemma="inquino" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">inquinantes</w>
+    <w ref="III, 30" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 30" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="III, 30" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="III, 30" lemma="peniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteant</w>
+    <w ref="III, 30" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">73</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Grégoire de Tours</persName> [<persName xml:lang="eng">Gregory of Tours</persName>]
+        </author>,
+        <title xml:lang="lat">Historia Francorum</title>,
+        <biblScope unit="ref">VIII, 9</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:gregorius-turonensis-historia-francorum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:gregorius-turonensis-historia-francorum.lat1:VIII, 9">
+    <w ref="VIII, 9" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">Haec</w>
+    <w ref="VIII, 9" lemma="audio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">audiens</w>
+    <w ref="VIII, 9" lemma="fredigo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Adj|Voice=Pass">Fredegundis</w>
+    <w ref="VIII, 9" lemma="regina" pos="NOMcom" msd="Case=Nom|Numb=Sing">regina</w>
+    <w ref="VIII, 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VIII, 9" lemma="coniungo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">conjunctis</w>
+    <w ref="VIII, 9" lemma="prior" pos="ADJord" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Comp">prioribus</w>
+    <w ref="VIII, 9" lemma="regnum" pos="NOMcom" msd="Case=Gen|Numb=Sing">regni</w>
+    <w ref="VIII, 9" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="VIII, 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VIII, 9" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="VIII, 9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="VIII, 9" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="VIII, 9" lemma="episcopus" pos="NOMcom" msd="Case=Abl|Numb=Plur">episcopis</w>
+    <w ref="VIII, 9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="VIII, 9" lemma="trecenti" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">trecentis</w>
+    <w ref="VIII, 9" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Plur">viris</w>
+    <w ref="VIII, 9" lemma="bonus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Sup">optimis</w>
+    <w ref="VIII, 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VIII, 9" lemma="sacramentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">sacramenta</w>
+    <w ref="VIII, 9" lemma="do" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dederunt</w>
+    <w ref="VIII, 9" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">hunc</w>
+    <w ref="VIII, 9" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="VIII, 9" lemma="Chilpericus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">Chilperico</w>
+    <w ref="VIII, 9" lemma="rex" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">rege</w>
+    <w ref="VIII, 9" lemma="genero" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">generatum</w>
+    <w ref="VIII, 9" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act" ana="#voisenet">fuisse</w>
+    <w ref="VIII, 9" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="VIII, 9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="VIII, 9" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="VIII, 9" lemma="suspicio1" pos="NOMcom" msd="Case=Nom|Numb=Sing">suspicio</w>
+    <w ref="VIII, 9" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="VIII, 9" lemma="animus" pos="NOMcom" msd="Case=Abl|Numb=Sing">animo</w>
+    <w ref="VIII, 9" lemma="rex" pos="NOMcom" msd="Case=Gen|Numb=Sing">regis</w>
+    <w ref="VIII, 9" lemma="aufero" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">ablata</w>
+    <w ref="VIII, 9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="VIII, 9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

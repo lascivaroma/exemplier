@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">36, 90, 91</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">I, 9, 5</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:I, 9, 5">
+    <w ref="I, 9, 5" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I, 9, 5" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">adulterium</w>
+    <w ref="I, 9, 5" lemma="perpetro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">perpetraverit</w>
+    <w ref="I, 9, 5" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="I, 9, 5" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">illa</w>
+    <w ref="I, 9, 5" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="I, 9, 5" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="I, 9, 5" lemma="conscientia" pos="NOMcom" msd="Case=Acc|Numb=Sing">conscientiam</w>
+    <w ref="I, 9, 5" lemma="deuenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">devenit</w>
+    <w ref="I, 9, 5" lemma="populus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">populi</w>
+    <w ref="I, 9, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 9, 5" lemma="proiicio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">projiciatur</w>
+    <w ref="I, 9, 5" lemma="extra2" pos="PRE" msd="MORPH=empty">extra</w>
+    <w ref="I, 9, 5" lemma="ecclesia" pos="NOMcom" msd="Case=Acc|Numb=Sing">ecclesiam</w>
+    <w ref="I, 9, 5" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="I, 9, 5" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="I, 9, 5" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="I, 9, 5" lemma="laicus" pos="NOMcom" msd="Case=Acc|Numb=Plur">laicos</w>
+    <w ref="I, 9, 5" lemma="quamdiu1" pos="ADVrel" msd="MORPH=empty">quamdiu</w>
+    <w ref="I, 9, 5" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">vixerit</w>
+    <w ref="I, 9, 5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

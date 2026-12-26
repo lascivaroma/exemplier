@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">39</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Génèse</title>,
+        <biblScope unit="ref">Gn 38, 8</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg001.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg001.obi-lat1:Gn 38, 8">
+    <w ref="Gn 38, 8" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing">fratris</w>
+    <w ref="Gn 38, 8" lemma="tuus" pos="PROpos" msd="Case=Gen|Numb=Sing|Gend=MascNeut">tui</w>
+    <w ref="Gn 38, 8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Gn 38, 8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="Gn 38, 8" lemma="socio" pos="VER" msd="Numb=Sing|Mood=Inf|Tense=Pres|Voice=Act">sociare</w>
+    <w ref="Gn 38, 8" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Masc">illi</w>
+    <w ref="Gn 38, 8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Gn 38, 8" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="Gn 38, 8" lemma="suscito1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2" ana="#voisenet">suscites</w>
+    <w ref="Gn 38, 8" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">semen</w>
+    <w ref="Gn 38, 8" lemma="frater" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#voisenet">fratri</w>
+    <w ref="Gn 38, 8" lemma="tuus" pos="PROpos" msd="Case=Dat|Numb=Sing|Gend=MascNeut" ana="#voisenet">tuo</w>
+    <w ref="Gn 38, 8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="Gn 38, 8" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">Ille</w>
+    <w ref="Gn 38, 8" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="Gn 38, 8" lemma="scio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">sciens</w>
+    <w ref="Gn 38, 8" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="Gn 38, 8" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="Gn 38, 8" lemma="nascor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">nasci</w>
+    <w ref="Gn 38, 8" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Plur">filios</w>
+    <w ref="Gn 38, 8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Gn 38, 8" lemma="introeo1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">introiens</w>
+    <w ref="Gn 38, 8" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="Gn 38, 8" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">uxorem</w>
+    <w ref="Gn 38, 8" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">fratris</w>
+    <w ref="Gn 38, 8" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut" ana="#voisenet">sui</w>
+    <w ref="Gn 38, 8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Gn 38, 8" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">semen</w>
+    <w ref="Gn 38, 8" lemma="fundo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3" ana="#voisenet">fundebat</w>
+    <w ref="Gn 38, 8" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="Gn 38, 8" lemma="terra" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">terram</w>
+    <w ref="Gn 38, 8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Gn 38, 8" lemma="ne3" pos="ADVneg" msd="MORPH=empty">ne</w>
+    <w ref="Gn 38, 8" lemma="liber2" pos="ADJqua" msd="Case=Gen|Numb=Sing|Deg=Pos">liberi</w>
+    <w ref="Gn 38, 8" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing">fratris</w>
+    <w ref="Gn 38, 8" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

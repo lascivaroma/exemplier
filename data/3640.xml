@@ -1,0 +1,64 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">79</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Columbani B</title>,
+        <biblScope unit="ref">B c.XVIII [XXX], W p.358</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-columbani-b.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-columbani-b.lat1:B c.XVIII [XXX], W p.358">
+    <w ref="B c.XVIII [XXX], W p.358" lemma="scio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">Sciendum</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="laix" pos="NOMcom" msd="Case=Dat|Numb=Sing">laicis</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="poenitentia" pos="NOMcom" msd="Case=Gen|Numb=Sing">poenitentiae</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">illis</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="trado" pos="VER" msd="Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">traditae</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="sacerdos" pos="NOMcom" msd="Case=Abl|Numb=Plur">sacerdotibus</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Plur|Gend=Com">illis</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">liceat</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Fem">suas</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="cognosco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">cognoscere</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">uxores</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="transigo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">transactam</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="medius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">media</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="namque" pos="CONcoo" msd="MORPH=empty">namque</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="furtum" pos="NOMcom" msd="Case=Acc|Numb=Sing">furtum</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fecerit</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="bos" pos="NOMcom" msd="Case=Acc|Numb=Sing">bovem</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="equus" pos="NOMcom" msd="Case=Acc|Numb=Sing">equum</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="ouis" pos="NOMcom" msd="Case=Acc|Numb=Sing">ovem</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="B c.XVIII [XXX], W p.358" lemma="aliquis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">aliquod</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

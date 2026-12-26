@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">47, 89</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Hubertense</title>,
+        <biblScope unit="ref">c. 15</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-hubertense.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-hubertense.lat1:c. 15">
+    <w ref="c. 15" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="c. 15" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="c. 15" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="c. 15" lemma="concupiscentia" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">concupiscentiam</w>
+    <w ref="c. 15" lemma="uel2" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">vel</w>
+    <w ref="c. 15" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">libidinem</w>
+    <w ref="c. 15" lemma="per" pos="PRE" msd="MORPH=empty" ana="#voisenet">per</w>
+    <w ref="c. 15" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="c. 15" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut" ana="#voisenet">ipsum</w>
+    <w ref="c. 15" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="c. 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 15" lemma="1" pos="ADJord" msd="MORPH=empty">I</w>
+    <w ref="c. 15" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="c. 15" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="c. 15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

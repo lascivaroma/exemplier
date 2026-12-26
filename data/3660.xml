@@ -1,0 +1,90 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">86, 98</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Merseburgense a</title>,
+        <biblScope unit="ref">c.147, W p.405</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-merseburgense-a.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-merseburgense-a.lat1:c.147, W p.405">
+    <w ref="c.147, W p.405" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="c.147, W p.405" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="c.147, W p.405" lemma="dimitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dimiserit</w>
+    <w ref="c.147, W p.405" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="c.147, W p.405" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="c.147, W p.405" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.147, W p.405" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">aliam</w>
+    <w ref="c.147, W p.405" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">duxerit</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="c.147, W p.405" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ducit</w>
+    <w ref="c.147, W p.405" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="c.147, W p.405" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="c.147, W p.405" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="c.147, W p.405" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="c.147, W p.405" lemma="meretrix" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">meretrix</w>
+    <w ref="c.147, W p.405" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.147, W p.405" lemma="iste" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=MascNeut">Istorum</w>
+    <w ref="c.147, W p.405" lemma="oblatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">oblationem</w>
+    <w ref="c.147, W p.405" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Sing">sacerdos</w>
+    <w ref="c.147, W p.405" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="c.147, W p.405" lemma="excipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">excipiat</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="c.147, W p.405" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="c.147, W p.405" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="c.147, W p.405" lemma="communico" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">communicet</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="c.147, W p.405" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="c.147, W p.405" lemma="domus" pos="NOMcom" msd="Case=Abl|Numb=Sing">domo</w>
+    <w ref="c.147, W p.405" lemma="nemo" pos="PROind" msd="Case=Dat|Numb=Sing">nemini</w>
+    <w ref="c.147, W p.405" lemma="intro1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">intret</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="c.147, W p.405" lemma="colloquium" pos="NOMcom" msd="Case=Acc|Numb=Sing">colloquium</w>
+    <w ref="c.147, W p.405" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="c.147, W p.405" lemma="nemo" pos="PROind" msd="Case=Abl|Numb=Sing">nemine</w>
+    <w ref="c.147, W p.405" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">habeat</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="c.147, W p.405" lemma="manduco2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">manducet</w>
+    <w ref="c.147, W p.405" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="c.147, W p.405" lemma="bibo2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">bibat</w>
+    <w ref="c.147, W p.405" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="c.147, W p.405" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">aliquo</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="c.147, W p.405" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="c.147, W p.405" lemma="separo2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">separentur</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.147, W p.405" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="c.147, W p.405" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="c.147, W p.405" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="c.147, W p.405" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.147, W p.405" lemma="4" pos="ADJcar" msd="MORPH=empty">IV</w>
+    <w ref="c.147, W p.405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.147, W p.405" lemma="1" pos="ADJord" msd="MORPH=empty">I</w>
+    <w ref="c.147, W p.405" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="c.147, W p.405" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Masc">his</w>
+    <w ref="c.147, W p.405" lemma="eo1" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">i</w>
+    <w ref="c.147, W p.405" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.147, W p.405" lemma="pes" pos="NOMcom" msd="Case=Gen|Numb=Plur|Deg=Sup|Person=3">p</w>
+    <w ref="c.147, W p.405" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

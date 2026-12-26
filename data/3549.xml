@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">49, 51, 96</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">II, 2</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:II, 2">
+    <w ref="II, 2" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="II, 2" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">alia</w>
+    <w ref="II, 2" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="II, 2" lemma="sodomitum" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">sodomitis</w>
+    <w ref="II, 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="II, 2" lemma="Episcopus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Episcopi</w>
+    <w ref="II, 2" lemma="14" pos="ADJcar" msd="MORPH=empty">XIV</w>
+    <w ref="II, 2" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="II, 2" lemma="peniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteant</w>
+    <w ref="II, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 2" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Plur">presbyteri</w>
+    <w ref="II, 2" lemma="12" pos="ADJcar" msd="MORPH=empty">XII</w>
+    <w ref="II, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 2" lemma="diaconus" pos="NOMcom" msd="Case=Dat|Numb=Sing">diaconi</w>
+    <w ref="II, 2" lemma="9" pos="ADJcar" msd="MORPH=empty">IX</w>
+    <w ref="II, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 2" lemma="subdiaco" pos="NOMcom" msd="Case=Dat|Numb=Sing">subdiaconi</w>
+    <w ref="II, 2" lemma="8" pos="ADJcar" msd="MORPH=empty">VIII</w>
+    <w ref="II, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 2" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing">clerici</w>
+    <w ref="II, 2" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="II, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 2" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Plur">laici</w>
+    <w ref="II, 2" lemma="5" pos="ADJcar" msd="MORPH=empty">V</w>
+    <w ref="II, 2" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="II, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 2" lemma="peniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteant</w>
+    <w ref="II, 2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II, 2" lemma="numquam" pos="ADVneg" msd="MORPH=empty">nunquam</w>
+    <w ref="II, 2" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="II, 2" lemma="alio" pos="ADV" msd="Case=Abl" ana="#voisenet">alio</w>
+    <w ref="II, 2" lemma="dormio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">dormiant</w>
+    <w ref="II, 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

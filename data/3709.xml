@@ -1,0 +1,53 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">97</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">IV [19], 19</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:IV [19], 19">
+    <w ref="IV [19], 19" lemma="quicumque2" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">Cujuscumque</w>
+    <w ref="IV [19], 19" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">mulier</w>
+    <w ref="IV [19], 19" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">adulterium</w>
+    <w ref="IV [19], 19" lemma="perpetro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">perpetraverit</w>
+    <w ref="IV [19], 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 19" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="IV [19], 19" lemma="potestas" pos="NOMcom" msd="Case=Abl|Numb=Sing">potestate</w>
+    <w ref="IV [19], 19" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erit</w>
+    <w ref="IV [19], 19" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="IV [19], 19" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="IV [19], 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 19" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="IV [19], 19" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vult</w>
+    <w ref="IV [19], 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 19" lemma="reconcilio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">reconciliari</w>
+    <w ref="IV [19], 19" lemma="mulier" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#voisenet">mulieri</w>
+    <w ref="IV [19], 19" lemma="adultera" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#voisenet">adulterae</w>
+    <w ref="IV [19], 19" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="IV [19], 19" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="IV [19], 19" lemma="reconcilio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">reconciliaverit</w>
+    <w ref="IV [19], 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 19" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="IV [19], 19" lemma="proficiscor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">proficiscitur</w>
+    <w ref="IV [19], 19" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="IV [19], 19" lemma="clerus" pos="NOMcom" msd="Case=Abl|Numb=Sing">clero</w>
+    <w ref="IV [19], 19" lemma="uindicta" pos="NOMcom" msd="Case=Nom|Numb=Sing">vindicta</w>
+    <w ref="IV [19], 19" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">illius</w>
+    <w ref="IV [19], 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 19" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="IV [19], 19" lemma="proprius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">proprium</w>
+    <w ref="IV [19], 19" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="IV [19], 19" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="IV [19], 19" lemma="pertineo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">pertinet</w>
+    <w ref="IV [19], 19" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

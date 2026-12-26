@@ -1,0 +1,65 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">47, 95</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">XIII [28], 17</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:XIII [28], 17">
+    <w ref="XIII [28], 17" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">Pueri</w>
+    <w ref="XIII [28], 17" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="XIII [28], 17" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="XIII [28], 17" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="XIII [28], 17" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="XIII [28], 17" lemma="inuicem" pos="ADV" msd="Deg=Pos" ana="#voisenet">invicem</w>
+    <w ref="XIII [28], 17" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">manibus</w>
+    <w ref="XIII [28], 17" lemma="coinquino" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">coinquinantes</w>
+    <w ref="XIII [28], 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 17" lemma="et2" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">et</w>
+    <w ref="XIII [28], 17" lemma="confiteor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">confessi</w>
+    <w ref="XIII [28], 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 17" lemma="antequam1" pos="CONsub" msd="MORPH=empty">antequam</w>
+    <w ref="XIII [28], 17" lemma="communico" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">communicent</w>
+    <w ref="XIII [28], 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 17" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="XIII [28], 17" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="XIII [28], 17" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="XIII [28], 17" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="XIII [28], 17" lemma="itero" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">iteraverint</w>
+    <w ref="XIII [28], 17" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="XIII [28], 17" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="XIII [28], 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 17" lemma="100" pos="ADJcar" msd="MORPH=empty">C</w>
+    <w ref="XIII [28], 17" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="XIII [28], 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 17" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="XIII [28], 17" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="XIII [28], 17" lemma="frequenter" pos="ADV" msd="Deg=Comp">frequentius</w>
+    <w ref="XIII [28], 17" lemma="facio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fecerint</w>
+    <w ref="XIII [28], 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 17" lemma="separo2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">separentur</w>
+    <w ref="XIII [28], 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XIII [28], 17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="XIII [28], 17" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="XIII [28], 17" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="XIII [28], 17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="XIII [28], 17" lemma="minimum2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Sup">Minimi</w>
+    <w ref="XIII [28], 17" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="XIII [28], 17" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="XIII [28], 17" lemma="imitor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep" ana="#voisenet">imitantes</w>
+    <w ref="XIII [28], 17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="XIII [28], 17" lemma="irrito" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">irritantes</w>
+    <w ref="XIII [28], 17" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="XIII [28], 17" lemma="ma" pos="NOMcom" msd="Case=Nom|Numb=Sing">ma</w>
+    <w ref="XIII [28], 17" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -35,7 +35,8 @@ SINGLE = {
     "consent": {"mutual", "coerced", "violent", "undeterminable", "not_applicable"},
     "confidence": {"high", "low"},
 }
-ACTS = {"oral", "vaginal", "anal", "manual", "excitement", "unspecified", "other", "no_act"}
+ACTS = {"oral", "vaginal", "anal", "manual", "excitement", "unspecified", "other", "no_act",
+        "castration", "cross_dressing"}
 
 
 def marked_text(excerpt):

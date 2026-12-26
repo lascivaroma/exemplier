@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">23</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Matthieu</title>,
+        <biblScope unit="ref">5, 28</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0031.tlg001.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0031.tlg001.obi-lat1:5, 28">
+    <w ref="5, 28" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">Ego</w>
+    <w ref="5, 28" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="5, 28" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">dico</w>
+    <w ref="5, 28" lemma="uos" pos="PROper" msd="Case=Dat|Numb=Plur">vobis</w>
+    <w ref="5, 28" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="5, 28" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="5, 28" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">omnis</w>
+    <w ref="5, 28" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 28" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="5, 28" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">viderit</w>
+    <w ref="5, 28" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing">mulierem</w>
+    <w ref="5, 28" lemma="ad1" pos="ADV" msd="Deg=Pos" ana="#voisenet">ad</w>
+    <w ref="5, 28" lemma="concupisco" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Ger|Voice=Act" ana="#voisenet">concupiscendum</w>
+    <w ref="5, 28" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">eam</w>
+    <w ref="5, 28" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5, 28" lemma="iam" pos="ADV" msd="Deg=Pos">jam</w>
+    <w ref="5, 28" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">moechatus</w>
+    <w ref="5, 28" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">est</w>
+    <w ref="5, 28" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">eam</w>
+    <w ref="5, 28" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="5, 28" lemma="cor" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">corde</w>
+    <w ref="5, 28" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Neut" ana="#voisenet">suo</w>
+    <w ref="5, 28" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

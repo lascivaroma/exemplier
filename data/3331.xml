@@ -1,0 +1,69 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">23</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Columbani</title>,
+        <biblScope unit="ref">B, 23 [XXXV]</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-columbani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-columbani.lat1:B, 23 [XXXV]">
+    <w ref="B, 23 [XXXV]" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="B, 23 [XXXV]" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="B, 23 [XXXV]" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="B, 23 [XXXV]" lemma="adultero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">adulterare</w>
+    <w ref="B, 23 [XXXV]" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">voluerit</w>
+    <w ref="B, 23 [XXXV]" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="B, 23 [XXXV]" lemma="fornicor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">fornicare</w>
+    <w ref="B, 23 [XXXV]" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="B, 23 [XXXV]" lemma="sponsa" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">sponsa</w>
+    <w ref="B, 23 [XXXV]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 23 [XXXV]" lemma="concupisco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">concupierit</w>
+    <w ref="B, 23 [XXXV]" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">mulierem</w>
+    <w ref="B, 23 [XXXV]" lemma="propior" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">proximi</w>
+    <w ref="B, 23 [XXXV]" lemma="sui1" pos="PROref" msd="Case=Gen|Numb=Sing" ana="#voisenet">sui</w>
+    <w ref="B, 23 [XXXV]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 23 [XXXV]" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="B, 23 [XXXV]" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fecerit</w>
+    <w ref="B, 23 [XXXV]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 23 [XXXV]" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="B, 23 [XXXV]" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="B, 23 [XXXV]" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="B, 23 [XXXV]" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">potuerit</w>
+    <w ref="B, 23 [XXXV]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 23 [XXXV]" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="B, 23 [XXXV]" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="B, 23 [XXXV]" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="B, 23 [XXXV]" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="B, 23 [XXXV]" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">suscepit</w>
+    <w ref="B, 23 [XXXV]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 23 [XXXV]" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="B, 23 [XXXV]" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="B, 23 [XXXV]" lemma="paratus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">paratus</w>
+    <w ref="B, 23 [XXXV]" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="B, 23 [XXXV]" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="B, 23 [XXXV]" lemma="fornicor" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Ger|Voice=Act">fornicandum</w>
+    <w ref="B, 23 [XXXV]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 23 [XXXV]" lemma="confiteor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">confiteatur</w>
+    <w ref="B, 23 [XXXV]" lemma="culpa" pos="NOMcom" msd="Case=Acc|Numb=Sing">culpam</w>
+    <w ref="B, 23 [XXXV]" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="B, 23 [XXXV]" lemma="sacerdos" pos="NOMcom" msd="Case=Dat|Numb=Sing">sacerdoti</w>
+    <w ref="B, 23 [XXXV]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 23 [XXXV]" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="B, 23 [XXXV]" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="B, 23 [XXXV]" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="B, 23 [XXXV]" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="B, 23 [XXXV]" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="B, 23 [XXXV]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 23 [XXXV]" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="B, 23 [XXXV]" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="B, 23 [XXXV]" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

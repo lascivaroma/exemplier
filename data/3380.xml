@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">29</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Gregorii III</title>,
+        <biblScope unit="ref">c. XXVII</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-gregorii-iii.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-gregorii-iii.lat1:c. XXVII">
+    <w ref="c. XXVII" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="c. XXVII" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="c. XXVII" lemma="fidelis2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">fidelis</w>
+    <w ref="c. XXVII" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="c. XXVII" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="c. XXVII" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="c. XXVII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XXVII" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="c. XXVII" lemma="Iudaea" pos="NOMpro" msd="Case=Abl|Numb=Sing">Judaea</w>
+    <w ref="c. XXVII" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="c. XXVII" lemma="gentilis2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">gentili</w>
+    <w ref="c. XXVII" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">fuerit</w>
+    <w ref="c. XXVII" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">moechatus</w>
+    <w ref="c. XXVII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XXVII" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="c. XXVII" lemma="communio1" pos="NOMcom" msd="Case=Abl|Numb=Sing">communione</w>
+    <w ref="c. XXVII" lemma="arceo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">arceatur</w>
+    <w ref="c. XXVII" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c. XXVII" lemma="quod1" pos="CONcoo" msd="MORPH=empty">Quod</w>
+    <w ref="c. XXVII" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="c. XXVII" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="c. XXVII" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">alius</w>
+    <w ref="c. XXVII" lemma="detego" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">detexerit</w>
+    <w ref="c. XXVII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XXVII" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="c. XXVII" lemma="quinquennium" pos="NOMcom" msd="Case=Acc|Numb=Sing">quinquennium</w>
+    <w ref="c. XXVII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XXVII" lemma="ago" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">acta</w>
+    <w ref="c. XXVII" lemma="legitimus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">legitima</w>
+    <w ref="c. XXVII" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="c. XXVII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XXVII" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">poterit</w>
+    <w ref="c. XXVII" lemma="dominicus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Fem|Deg=Pos">dominicae</w>
+    <w ref="c. XXVII" lemma="socio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">sociari</w>
+    <w ref="c. XXVII" lemma="communio1" pos="NOMcom" msd="Case=Dat|Numb=Sing">communioni</w>
+    <w ref="c. XXVII" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

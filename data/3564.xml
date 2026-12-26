@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">51, 98</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vallicellianum II</title>,
+        <biblScope unit="ref">c. 31</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uallicellianum-ii.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uallicellianum-ii.lat1:c. 31">
+    <w ref="c. 31" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="c. 31" lemma="nitor2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">nitens</w>
+    <w ref="c. 31" lemma="fornicor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep" ana="#voisenet">fornicari</w>
+    <w ref="c. 31" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="c. 31" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">alia</w>
+    <w ref="c. 31" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">muliere</w>
+    <w ref="c. 31" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="c. 31" lemma="praesum1" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">praesente</w>
+    <w ref="c. 31" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="c. 31" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 31" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="c. 31" lemma="nefas" pos="NOMcom" msd="Case=Ind">nefas</w>
+    <w ref="c. 31" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="c. 31" lemma="facio" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Act">faciendi</w>
+    <w ref="c. 31" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 31" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="c. 31" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="c. 31" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c. 31" lemma="penio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">penit</w>
+    <w ref="c. 31" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

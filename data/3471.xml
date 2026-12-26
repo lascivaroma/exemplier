@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">40</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Concilium Eliberitanum</title>,
+        <biblScope unit="ref">c. 61</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:concilium-eliberitanum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:concilium-eliberitanum.lat1:c. 61">
+    <w ref="c. 61" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="c. 61" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="c. 61" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="c. 61" lemma="obitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">obitum</w>
+    <w ref="c. 61" lemma="uxor" pos="NOMcom" msd="Case=Gen|Numb=Sing">uxoris</w>
+    <w ref="c. 61" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="c. 61" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">sororem</w>
+    <w ref="c. 61" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com" ana="#voisenet">ejus</w>
+    <w ref="c. 61" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">duxerit</w>
+    <w ref="c. 61" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 61" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c. 61" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="c. 61" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="c. 61" lemma="fidelis2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">fidelis</w>
+    <w ref="c. 61" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 61" lemma="quinquennium" pos="NOMcom" msd="Case=Nom|Numb=Sing">quinquennio</w>
+    <w ref="c. 61" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="c. 61" lemma="communio1" pos="NOMcom" msd="Case=Abl|Numb=Sing">communione</w>
+    <w ref="c. 61" lemma="placeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">placuit</w>
+    <w ref="c. 61" lemma="abstineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">abstinere</w>
+    <w ref="c. 61" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 61" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="c. 61" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="c. 61" lemma="uelociter" pos="ADV" msd="Deg=Comp">velocius</w>
+    <w ref="c. 61" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">dari</w>
+    <w ref="c. 61" lemma="pax" pos="NOMcom" msd="Case=Acc|Numb=Sing">pacem</w>
+    <w ref="c. 61" lemma="necessitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">necessitas</w>
+    <w ref="c. 61" lemma="cogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">coegerit</w>
+    <w ref="c. 61" lemma="infirmitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">infirmitatis</w>
+    <w ref="c. 61" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

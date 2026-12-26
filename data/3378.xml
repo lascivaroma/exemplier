@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">29</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Egberti</title>,
+        <biblScope unit="ref">V, 15</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-egberti.lat1:V, 15">
+    <w ref="V, 15" lemma="laicus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Laicus</w>
+    <w ref="V, 15" lemma="maculo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">maculans</w>
+    <w ref="V, 15" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="V, 15" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="V, 15" lemma="ancilla" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">ancilla</w>
+    <w ref="V, 15" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">dei</w>
+    <w ref="V, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 15" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="V, 15" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="V, 15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="V, 15" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="V, 15" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">genuerit</w>
+    <w ref="V, 15" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="V, 15" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="V, 15" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing">filium</w>
+    <w ref="V, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 15" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="V, 15" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="V, 15" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="V, 15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

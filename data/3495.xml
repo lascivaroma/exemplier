@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">44</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Corinthiens (1)</title>,
+        <biblScope unit="ref">1 Cor 7, 9</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0031.tlg007.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0031.tlg007.obi-lat1:1 Cor 7, 9">
+    <w ref="1 Cor 7, 9" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="1 Cor 7, 9" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="1 Cor 7, 9" lemma="contineo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">continent</w>
+    <w ref="1 Cor 7, 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 7, 9" lemma="nubo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">nubant</w>
+    <w ref="1 Cor 7, 9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1 Cor 7, 9" lemma="bonus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">Melius</w>
+    <w ref="1 Cor 7, 9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1 Cor 7, 9" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1 Cor 7, 9" lemma="nubo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">nubere</w>
+    <w ref="1 Cor 7, 9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 7, 9" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="1 Cor 7, 9" lemma="uro" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass" ana="#voisenet">uri</w>
+    <w ref="1 Cor 7, 9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>
