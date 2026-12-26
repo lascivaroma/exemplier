@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{{ t('montero_title') }} – Lasciva Roma{% endblock %}
+{% block body %}
+<h2 class="src-heading src-montero">{{ t('montero_title') }}</h2>
+<p class="small text-muted">{{ t('montero_note') }}</p>
+<div class="row">
+  <div class="col-lg-7">
+    <h3 class="h5">{{ t('montero_taxonomy') }}</h3>
+    <ul class="list-unstyled taxonomy">
+      {% for s in sections %}
+      <li class="level-{{ s.level }}">{% if s.label %}{{ s.label }}. {% endif %}<a href="{{ s.slug }}.html">{{ s.title }}</a>
+        <span class="text-muted small">{{ s.count }} · p. {{ s.page }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="col-lg-5">
+    <h3 class="h5">{{ t('montero_words') }}</h3>
+    <ul class="keywords" lang="la">
+      {% for word, slug, count in words %}
+      <li><a href="word-{{ slug }}.html">{{ word }}</a> <span class="text-muted small">{{ count }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+{% endblock %}

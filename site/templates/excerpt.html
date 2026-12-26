@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% from "macros.html" import tag_buttons %}
+{% block title %}{{ label("author", e.author) }}, {{ e.title }} {{ e.ref }} – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="fragment">
+  <h2 class="h3">{{ label("author", e.author) }}{% if e.author_en and e.author_en != label("author", e.author) %} <small class="text-muted">[{{ e.author_en }}]</small>{% endif %}, <i>{{ e.title }}</i>, {{ e.ref }}</h2>
+  <p class="small">
+    {% for type, url in e.authority %}<a href="{{ url }}">{{ type }}</a> · {% endfor %}
+    <code>{{ e.urn }}</code>
+  </p>
+  {% include "lemma_switch.html" %}
+  <blockquote class="blockquote" lang="la">
+    {% for w in words %}{{ w.space }}{% if w.pos == "PUNC" or not w.lemma %}{{ w.form }}{% else %}<a class="w word{% if w.analysed %} analysed{% endif %}" href="{{ root }}{{ search_url(q='lemma:' + w.lemma) }}" data-l="{{ w.lemma }}" data-p="{{ w.pos }}" data-m="{{ w.msd }}">{{ w.form }}</a>{% endif %}{% endfor %}
+
+  </blockquote>
+  {% for note in e.notes %}
+  <p class="alert alert-secondary"><strong>{{ t("note") }}:</strong> {{ note }}</p>
+  {% endfor %}
+  <dl>
+    <dt>{{ t("bibliography") }}</dt>
+    {% for b in e.bibls %}
+    <dd><span class="tag src-{{ b.ref if b.ref in ("adams", "montero") else "other" }}">{{ "Adams" if b.ref == "adams" else "Montero Cartelle" if b.ref == "montero" else b.ref }}</span> {% if b.author %}{{ b.author }}, {% endif %}<i>{{ b.title }}</i>{% if b.scope %}, {{ b.scope }}{% endif %}
+      – <a href="{{ root }}{{ search_url(bibliography=b.ref) }}">{{ t("more_book") }}</a>
+      {% if b.ref == "TLL" and parse_tll(b.scope) %} · <a href="{{ root }}tll/{{ parse_tll(b.scope).slug }}.html">{{ t("more_tll") }}</a>{% endif %}
+      {% if b.ref == "adams" %} · <a href="{{ root }}adams/{{ e.adamsPage }}.html">{{ t("more_page") }}</a>{% endif %}
+    </dd>
+    {% endfor %}
+    {% if e.tags %}
+    <dt>{{ t("tags") }}</dt>
+    <dd>{{ tag_buttons(root, e.tags, label) }}</dd>
+    {% endif %}
+  </dl>
+  {% if e.montero %}
+  <section class="card">
+    <div class="card-header"><span class="tag src-montero mb-0">{{ t("montero_cited") }}</span></div>
+    <ul class="list-group list-group-flush">
+      {% for m in e.montero %}
+      <li class="list-group-item">p. {{ m.page }} · <a class="tag src-montero mb-0" href="{{ root }}montero/{{ m.section }}.html">{{ label("section", m.section) }}</a>{% if m.words %} · {% for w in m.words %}<a class="tag src-montero mb-0" href="{{ root }}montero/word-{{ w|slugify }}.html" lang="la">{{ w }}</a> {% endfor %}{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% if e.annotation %}
+  <section class="card">
+    <div class="card-header"><span class="tag src-auto mb-0">{{ t("auto_title") }}</span> <span class="badge rounded-pill border text-dark fw-normal">{{ t("confidence_" + e.annotation.confidence) }}</span></div>
+    <div class="card-body">
+      <p class="small text-muted">{{ t("auto_made") }} ({{ e.annotation.model }}, {{ e.annotation.date }}), {{ t("auto_checked") }} <i lang="la">{{ e.annotation.evidence }}</i>{% if e.annotation.review is defined %}. {{ t("review_" + e.annotation.review) }}{% endif %}</p>
+      <dl class="row mb-0">
+        {% for key in auto_facets if key in e.auto %}
+        <dt class="col-sm-3">{{ facet_label(key) }}</dt>
+        <dd class="col-sm-9">{% for v in e.auto[key] %}<a class="tag src-auto" href="{{ root }}{{ search_url(**{key: v}) }}">{{ label(key, v) }}</a> {% endfor %}</dd>
+        {% endfor %}
+      </dl>
+    </div>
+  </section>
+  {% endif %}
+  <nav class="d-flex justify-content-between">
+    <span>{% if previous %}<a href="{{ previous.id }}.html" rel="prev">← {{ t("prev_excerpt") }}</a>{% endif %}</span>
+    <span>{% if following %}<a href="{{ following.id }}.html" rel="next">{{ t("next_excerpt") }} →</a>{% endif %}</span>
+  </nav>
+</div>
+{% endblock %}

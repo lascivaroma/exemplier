@@ -5,3 +5,34 @@ The Database of Latin Sexual Discourses contains 2500 excerpts of Latin Literatu
 It is originally based on the work of James Noel Adams, The Latin Sexual Vocabulary (it can actually be used as a companion app when reading the latest).
 
 It was developed and used in the context of my PhD, "Détection d'isotopies par apprentissage profond : l'exemple de la sexualité en latin classique et tardif", Thibault Clerice [[Link](https://www.theses.fr/2022LYSE3007)]. Description of the corpus is provided in chapter 1 (end of chapter 1).
+
+## Website
+
+A static website to browse and search the excerpts is generated from `data/` by `site/build.py`
+and published on GitHub Pages by `.github/workflows/pages.yml`: <https://lascivaroma.github.io/exemplier/>.
+
+```sh
+pip install -r site/requirements.txt
+python site/build.py --out _site
+python -m http.server -d _site   # http://localhost:8000
+```
+
+The site is built in English (at the root) and French (under `fr/`). Translated strings and the
+readable names of tags and other values are in `site/i18n/`; to add a language, add a file there
+and an entry to `LANGUAGES` in `site/build.py` (and titles to `site/adams.json` and `site/montero.json`).
+
+## Montero Cartelle
+
+Excerpts 2517 and above are not part of the thesis: they are passages quoted or cited by
+E. Montero Cartelle, *El latín erótico*, found in their source texts by URN and lemmatised with
+Pie-Extended (`lasla`). Excerpts of either origin that the book cites carry a
+`<bibl ref="#montero">` with the page. `montero/index.json` records under which heading and for
+which word; `montero/unresolved.csv` lists the citations that could not be verified and were left
+out. The extraction was made by a language model and has not been proofread by a person.
+
+`site/centuries.json` gives the century of each author, used for the statistics.
+
+Tests: `python -m pytest site/tests` and `node --test site/tests/*.test.mjs`.
+
+Excerpt pages are named after their XML file (`data/12.xml` is `excerpts/12.html`):
+do not renumber the files, or shared links will break.
