@@ -1,0 +1,60 @@
+"""Checks on the data of the repository itself, not on fixtures."""
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "site"))
+sys.path.insert(0, str(ROOT / "annotations"))
+import build  # noqa: E402
+import tools  # noqa: E402
+
+FIRST_MONTERO_ONLY = 2517  # excerpts from here on are not part of the thesis
+
+
+@pytest.fixture(scope="module")
+def excerpts():
+    return {e["id"]: e for e in build.load_corpus(ROOT / "data")}
+
+
+@pytest.fixture(scope="module")
+def montero():
+    return json.loads((ROOT / "montero" / "index.json").read_text(encoding="utf-8"))
+
+
+def test_every_excerpt_has_a_passage_and_a_source(excerpts):
+    assert len(excerpts) == len(list((ROOT / "data").glob("*.xml")))
+    assert not [i for i, e in excerpts.items() if not e["tokens"] or not e["urn"].startswith("urn:cts:")]
+
+
+def test_every_author_has_a_century(excerpts):
+    assert {e["author"] for e in excerpts.values() if e["century"] is None} <= {"Anonyme"}
+
+
+def test_annotations_are_complete_and_valid(excerpts):
+    lines = (ROOT / "annotations" / "machine.jsonl").read_text(encoding="utf-8").splitlines()
+    records = [json.loads(line) for line in lines]
+    assert sorted(r["id"] for r in records) == sorted(excerpts)
+    bad = {}
+    for record in records:
+        found = tools.problems({k: v for k, v in record.items() if k not in ("model", "date", "review")},
+                               excerpts[record["id"]])
+        if found:
+            bad[record["id"]] = found
+    assert not bad
+
+
+def test_montero_index_matches_the_bibliographies(excerpts, montero):
+    indexed = {int(i) for i in montero["excerpts"]}
+    cited = {i for i, e in excerpts.items() if "montero" in e["bibliography"]}
+    assert indexed == cited
+    assert {i for i in excerpts if i >= FIRST_MONTERO_ONLY} <= cited
+    for entries in montero["excerpts"].values():
+        for entry in entries:
+            assert isinstance(entry["words"], list) and 0 <= entry["section"] < len(montero["headings"])
+
+
+def test_adams_pages_belong_to_the_thesis(excerpts):
+    assert not [i for i, e in excerpts.items() if i >= FIRST_MONTERO_ONLY and "adams" in e["bibliography"]]
