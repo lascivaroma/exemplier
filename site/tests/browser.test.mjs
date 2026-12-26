@@ -40,7 +40,13 @@ async function until(expression, what) {
   assert.fail(`timed out: ${what}; page says ${await evaluate("document.querySelector('#status')?.textContent")}`);
 }
 
-const open = (path) => send("Page.navigate", { url: base + path });
+/* Navigates and waits for the new page, scripts included: the old one stays in place for a
+   moment, and checks made on it would pass or fail by chance. */
+async function open(path) {
+  await evaluate("window.stale = true");
+  await send("Page.navigate", { url: base + path });
+  await until("!window.stale && document.readyState === 'complete'", path);
+}
 const loaded = () => until(
   "document.querySelector('#progress')?.hidden && !document.querySelector('#results[aria-busy]') && document.querySelector('#results .card') !== null",
   "results");
@@ -97,9 +103,14 @@ before(async () => {
   await send("Page.enable");
 }, { timeout: 120000 });
 
-after(() => {
+after(async () => {
   socket?.close();
-  chrome?.kill();
+  if (chrome && chrome.exitCode === null) {
+    // Wait for it to stop writing to its profile before removing the folder.
+    const gone = new Promise((resolve) => chrome.once("exit", resolve));
+    chrome.kill();
+    await gone;
+  }
   server?.close();
   server?.closeAllConnections();
   if (folder) rmSync(folder, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
