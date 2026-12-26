@@ -1,0 +1,50 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">62</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pline l'Ancien</persName> [<persName xml:lang="eng">Pliny the Elder</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219162/</idno>
+            <idno type="LC">n79-42075</idno>
+        </author>,
+        <title xml:lang="lat">Naturalis Historia / Historia Naturalis</title>,
+        <biblScope unit="ref">9.45</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0978.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0978.phi001.perseus-lat2:9.45">
+    <w ref="9.45" lemma="spongia" pos="NOMcom" msd="Case=Gen|Numb=Plur">Spongearum</w>
+    <w ref="9.45" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Neut">tria</w>
+    <w ref="9.45" lemma="genus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">genera</w>
+    <w ref="9.45" lemma="accipio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">accepimus</w>
+    <w ref="9.45" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="9.45" lemma="spissus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">spissum</w>
+    <w ref="9.45" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="9.45" lemma="praedurus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">praedurum</w>
+    <w ref="9.45" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="9.45" lemma="asper" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">asperum</w>
+    <w ref="9.45" lemma="tragus" pos="NOMcom" msd="Case=Acc|Numb=Plur">tragos</w>
+    <w ref="9.45" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="9.45" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">id</w>
+    <w ref="9.45" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="9.45" lemma="uoco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">vocatur</w>
+    <w ref="9.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.45" lemma="spissus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">spissum</w>
+    <w ref="9.45" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="9.45" lemma="molliter" pos="ADV" msd="Deg=Comp">mollius</w>
+    <w ref="9.45" lemma="manus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">manos</w>
+    <w ref="9.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.45" lemma="tenuis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">tenue</w>
+    <w ref="9.45" lemma="densus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">densumque</w>
+    <w ref="9.45" lemma="que" pos="CON" msd="MORPH=empty">{densumque}</w>
+    <w ref="9.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.45" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="9.45" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="9.45" lemma="penicillum" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">penicilli</w>
+    <w ref="9.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.45" lemma="Achillius" pos="NOMpro" msd="Case=Acc|Numb=Sing">Achillium</w>
+    <w ref="9.45" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

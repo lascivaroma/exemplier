@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">45</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Rudens </title>,
+        <biblScope unit="ref">1307b-1308</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi017.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi017.perseus-lat2:1307b-1308">
+    <w ref="1307b-1308" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">Hac</w>
+    <w ref="1307b-1308" lemma="propior" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">proxima</w>
+    <w ref="1307b-1308" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="1307b-1308" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1307b-1308" lemma="mare" pos="NOMcom" msd="Case=Abl|Numb=Sing">marí</w>
+    <w ref="1307b-1308" lemma="elauo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">elavi</w>
+    <w ref="1307b-1308" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1307b-1308" lemma="confringo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">confracta</w>
+    <w ref="1307b-1308" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1307b-1308" lemma="nauis" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">navis</w>
+    <w ref="1307b-1308" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1307b-1308" lemma="perdo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">perdidi</w>
+    <w ref="1307b-1308" lemma="quisquis1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quidquid</w>
+    <w ref="1307b-1308" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="1307b-1308" lemma="miser" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">miser</w>
+    <w ref="1307b-1308" lemma="ibi" pos="ADV" msd="Deg=Pos">ibi</w>
+    <w ref="1307b-1308" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Neut">omne</w>
+    <w ref="1307b-1308" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

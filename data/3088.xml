@@ -1,0 +1,91 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Quintilien</persName> [<persName xml:lang="eng">Quintilian</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/34451872/</idno>
+            <idno type="LC">n80-46563</idno>
+        </author>,
+        <title xml:lang="lat">Institutio Oratoria / Institutiones Oratoriae</title>,
+        <biblScope unit="ref">5.11.34</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1002.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1002.phi001.perseus-lat2:5.11.34">
+    <w ref="5.11.34" lemma="[Greek]" pos="FOR" msd="MORPH=empty">Ἀναλογίαν</w>
+    <w ref="5.11.34" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">quidam</w>
+    <w ref="5.11.34" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="5.11.34" lemma="similis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">simili</w>
+    <w ref="5.11.34" lemma="separo2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">separaverunt</w>
+    <w ref="5.11.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.11.34" lemma="nos" pos="PROper" msd="Case=Nom|Numb=Plur">nos</w>
+    <w ref="5.11.34" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="5.11.34" lemma="subicio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">subiectam</w>
+    <w ref="5.11.34" lemma="hic1" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">huic</w>
+    <w ref="5.11.34" lemma="genus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">generi</w>
+    <w ref="5.11.34" lemma="puto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">putamus</w>
+    <w ref="5.11.34" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="5.11.34" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="5.11.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.11.34" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="5.11.34" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="5.11.34" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="5.11.34" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="5.11.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.11.34" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="5.11.34" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="5.11.34" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="5.11.34" lemma="centum" pos="ADJcar" msd="Case=Ind">centum</w>
+    <w ref="5.11.34" lemma="similis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">simile</w>
+    <w ref="5.11.34" lemma="certe" pos="ADV" msd="Deg=Pos">certe</w>
+    <w ref="5.11.34" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="5.11.34" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="5.11.34" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="5.11.34" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="5.11.34" lemma="hostis" pos="NOMcom" msd="Case=Nom|Numb=Sing">hostis</w>
+    <w ref="5.11.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.11.34" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="5.11.34" lemma="malus3" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">malus</w>
+    <w ref="5.11.34" lemma="ciuis" pos="NOMcom" msd="Case=Nom|Numb=Sing">civis</w>
+    <w ref="5.11.34" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="5.11.34" lemma="quanquam" pos="ADVrel" msd="MORPH=empty">quanquam</w>
+    <w ref="5.11.34" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="5.11.34" lemma="ulterior" pos="ADJqua" msd="Gend=Neut|Deg=Comp">ulterius</w>
+    <w ref="5.11.34" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="5.11.34" lemma="procedo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">procedere</w>
+    <w ref="5.11.34" lemma="soleo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">solent</w>
+    <w ref="5.11.34" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="5.11.34" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="5.11.34" lemma="turpis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">turpis</w>
+    <w ref="5.11.34" lemma="domina" pos="NOMcom" msd="Case=Gen|Numb=Sing">dominae</w>
+    <w ref="5.11.34" lemma="consuetudo" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">consuetudo</w>
+    <w ref="5.11.34" lemma="pondo" pos="NOMcom" msd="Case=Gen|Numb=Plur">p</w>
+    <w ref="5.11.34" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="5.11.34" lemma="u4" pos="NOMcom" msd="MORPH=empty">v4</w>
+    <w ref="5.11.34" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="5.11.34" lemma="3" pos="ADJcar" msd="MORPH=empty">6</w>
+    <w ref="5.11.34" lemma="pes" pos="NOMcom" msd="Case=Acc|Numb=Plur">p</w>
+    <w ref="5.11.34" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="5.11.34" lemma="3" pos="ADJcar" msd="MORPH=empty">292</w>
+    <w ref="5.11.34" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="5.11.34" lemma="seruus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">servo</w>
+    <w ref="5.11.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.11.34" lemma="turpis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">turpis</w>
+    <w ref="5.11.34" lemma="dominus" pos="NOMcom" msd="Case=Dat|Numb=Sing">domino</w>
+    <w ref="5.11.34" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="5.11.34" lemma="ancilla" pos="NOMcom" msd="Case=Nom|Numb=Sing">ancilla</w>
+    <w ref="5.11.34" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="5.11.34" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="5.11.34" lemma="mutus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">mutis</w>
+    <w ref="5.11.34" lemma="animal" pos="NOMcom" msd="Case=Abl|Numb=Plur">animalibus</w>
+    <w ref="5.11.34" lemma="finis" pos="NOMcom" msd="Case=Nom|Numb=Sing">finis</w>
+    <w ref="5.11.34" lemma="uoluptas" pos="NOMcom" msd="Case=Nom|Numb=Sing">voluptas</w>
+    <w ref="5.11.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.11.34" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idem</w>
+    <w ref="5.11.34" lemma="homo" pos="NOMcom" msd="Case=Dat|Numb=Sing">homini</w>
+    <w ref="5.11.34" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

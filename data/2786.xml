@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">65</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae ad Familiares </title>,
+        <biblScope unit="ref">9.22.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi056.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi056.perseus-lat2:9.22.2">
+    <w ref="9.22.2" lemma="at2" pos="CONcoo" msd="MORPH=empty">at</w>
+    <w ref="9.22.2" lemma="hodie" pos="ADV" msd="Deg=Pos">hodie</w>
+    <w ref="9.22.2" lemma="penis" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">penis</w>
+    <w ref="9.22.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="9.22.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="9.22.2" lemma="obscenus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">obscenis</w>
+    <w ref="9.22.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="9.22.2" lemma="at2" pos="CONcoo" msd="MORPH=empty">at</w>
+    <w ref="9.22.2" lemma="uero3" pos="ADV" msd="Deg=Pos">vero</w>
+    <w ref="9.22.2" lemma="Piso" pos="NOMpro" msd="Case=Nom|Numb=Sing">Piso</w>
+    <w ref="9.22.2" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="9.22.2" lemma="Frugi" pos="NOMpro" msd="Case=Ind">Frugi</w>
+    <w ref="9.22.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="9.22.2" lemma="annalis1" pos="NOMcom" msd="Case=Abl|Numb=Plur">Annalibus</w>
+    <w ref="9.22.2" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="9.22.2" lemma="queror" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">queritur</w>
+    <w ref="9.22.2" lemma="adolescens1" pos="NOMcom" msd="Case=Gen|Numb=Plur">adulescentis</w>
+    <w ref="9.22.2" lemma="penis" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">peni</w>
+    <w ref="9.22.2" lemma="deditus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">deditos</w>
+    <w ref="9.22.2" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="9.22.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="9.22.2" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="9.22.2" lemma="tu" pos="PROper" msd="Case=Nom|Numb=Sing">tu</w>
+    <w ref="9.22.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="9.22.2" lemma="epistola" pos="NOMcom" msd="Case=Abl|Numb=Sing">epistula</w>
+    <w ref="9.22.2" lemma="appello1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">appellas</w>
+    <w ref="9.22.2" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="9.22.2" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="9.22.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.22.2" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="9.22.2" lemma="tecte" pos="ADV" msd="Deg=Comp">tectius</w>
+    <w ref="9.22.2" lemma="penis" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">penem</w>
+    <w ref="9.22.2" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

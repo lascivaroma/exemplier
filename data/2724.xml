@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">154</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">6.12</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:6.12">
+    <w ref="6.12" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="6.12" lemma="nihil" pos="PROind" msd="Case=Ind">nil</w>
+    <w ref="6.12" lemma="stuprum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">stupra</w>
+    <w ref="6.12" lemma="ualeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">valet</w>
+    <w ref="6.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.12" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="6.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.12" lemma="taceo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">tacere</w>
+    <w ref="6.12" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

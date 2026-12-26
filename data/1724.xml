@@ -14,6 +14,11 @@
         <idno type="CTS_URN">urn:cts:latinLit:phi1212.phi002.perseus-lat1</idno>
     </bibl>
     <bibl ref="#TLL"><title>TLL</title>, <biblscope>TLL III.2157.70ff.</biblscope></bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">153</biblScope>
+    </bibl>
   <quote xml:lang="lat" source="urn:cts:latinLit:phi1212.phi002.perseus-lat1:10.5" type="chapter">
     <w ref="10.5" lemma="sedeo" pos="VER" msd="Numb=Sing">sedi</w>
     <w ref="10.5" lemma="frater" pos="NOMcom" msd="Case=Acc|Numb=Sing">fratrem</w>

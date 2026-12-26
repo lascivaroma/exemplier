@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">134, 136</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">6.66.1-6.66.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:6.66.1-6.66.2">
+    <w ref="6.66.1-6.66.2" lemma="fama" pos="NOMcom" msd="Case=Dat|Numb=Sing">Famae</w>
+    <w ref="6.66.1-6.66.2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="6.66.1-6.66.2" lemma="nimium2" pos="ADV" msd="Deg=Pos">nimium</w>
+    <w ref="6.66.1-6.66.2" lemma="bonus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">bonae</w>
+    <w ref="6.66.1-6.66.2" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Sing">puellam</w>
+    <w ref="6.66.1-6.66.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.66.1-6.66.2" lemma="qualis1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=MascFem">Quales</w>
+    <w ref="6.66.1-6.66.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="6.66.1-6.66.2" lemma="medius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">media</w>
+    <w ref="6.66.1-6.66.2" lemma="sedeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">sedent</w>
+    <w ref="6.66.1-6.66.2" lemma="Subura" pos="NOMpro" msd="Case=Nom|Numb=Sing">Subura</w>
+    <w ref="6.66.1-6.66.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

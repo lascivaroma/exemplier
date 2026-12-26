@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">182</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Térence</persName> [<persName xml:lang="eng">Terence</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/5940148947872254950006/</idno>
+            <idno type="LC">n79-66715</idno>
+        </author>,
+        <title xml:lang="lat">Eunuchus </title>,
+        <biblScope unit="ref">319</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi003.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi003.perseus-lat2:319">
+    <w ref="319" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">Fac</w>
+    <w ref="319" lemma="trado" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">tradas</w>
+    <w ref="319" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="319" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">mea</w>
+    <w ref="319" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="319" lemma="refert" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">refert</w>
+    <w ref="319" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="319" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="319" lemma="potior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=1" ana="#montero">potiar</w>
+    <w ref="319" lemma="modus" pos="NOMcom" msd="MORPH=empty">modo</w>
+    <w ref="319" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

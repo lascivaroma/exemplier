@@ -1,0 +1,92 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">33, 235</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Quintilien</persName> [<persName xml:lang="eng">Quintilian</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/34451872/</idno>
+            <idno type="LC">n80-46563</idno>
+        </author>,
+        <title xml:lang="lat">Institutio Oratoria / Institutiones Oratoriae</title>,
+        <biblScope unit="ref">8.3.45</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1002.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1002.phi001.perseus-lat2:8.3.45">
+    <w ref="8.3.45" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="8.3.45" lemma="uito" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">vitandam</w>
+    <w ref="8.3.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.3.45" lemma="quatenus1" pos="ADVrel" msd="MORPH=empty">quatenus</w>
+    <w ref="8.3.45" lemma="uerbum" pos="NOMcom" msd="Case=Acc|Numb=Plur">verba</w>
+    <w ref="8.3.45" lemma="honestus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">honesta</w>
+    <w ref="8.3.45" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Plur">moribus</w>
+    <w ref="8.3.45" lemma="perdo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">perdidimus</w>
+    <w ref="8.3.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.3.45" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.3.45" lemma="uinco" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">vincentibus</w>
+    <w ref="8.3.45" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="8.3.45" lemma="uitium" pos="NOMcom" msd="Case=Abl|Numb=Plur">vitiis</w>
+    <w ref="8.3.45" lemma="cedo1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">cedendum</w>
+    <w ref="8.3.45" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="8.3.45" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="8.3.45" lemma="siue2" pos="CONsub" msd="MORPH=empty">sive</w>
+    <w ref="8.3.45" lemma="iunctura" pos="NOMcom" msd="Case=Nom|Numb=Sing">iunctura</w>
+    <w ref="8.3.45" lemma="deformiter" pos="ADV" msd="Deg=Pos">deformiter</w>
+    <w ref="8.3.45" lemma="sono1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sonat</w>
+    <w ref="8.3.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.3.45" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="8.3.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.3.45" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="8.3.45" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="8.3.45" lemma="homo" pos="NOMcom" msd="Case=Abl|Numb=Plur">hominibus</w>
+    <w ref="8.3.45" lemma="notus2" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">notis</w>
+    <w ref="8.3.45" lemma="loquor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">loqui</w>
+    <w ref="8.3.45" lemma="nos" pos="PROper" msd="Case=Nom|Numb=Plur">nos</w>
+    <w ref="8.3.45" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">dicimus</w>
+    <w ref="8.3.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.3.45" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="8.3.45" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="8.3.45" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">ipsum</w>
+    <w ref="8.3.45" lemma="homo" pos="NOMcom" msd="Case=Dat|Numb=Plur">hominibus</w>
+    <w ref="8.3.45" lemma="medius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">medium</w>
+    <w ref="8.3.45" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="8.3.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.3.45" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="8.3.45" lemma="praefandus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem">praefanda</w>
+    <w ref="8.3.45" lemma="pondo" pos="NOMcom" msd="Case=Gen|Numb=Sing">p</w>
+    <w ref="8.3.45" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+        <w ref="8.3.45" lemma="uideo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=1">videmur</w>
+        <w ref="8.3.45" lemma="incido1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">incidere</w>
+        <w ref="8.3.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="8.3.45" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+        <w ref="8.3.45" lemma="ultimus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">ultima</w>
+        <w ref="8.3.45" lemma="prior" pos="ADJord" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Comp">prioris</w>
+        <w ref="8.3.45" lemma="syllaba" pos="NOMcom" msd="Case=Gen|Numb=Sing">syllabae</w>
+        <w ref="8.3.45" lemma="littera" pos="NOMcom" msd="Case=Nom|Numb=Sing">littera</w>
+        <w ref="8.3.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="8.3.45" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+        <w ref="8.3.45" lemma="exprimo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">exprimi</w>
+        <w ref="8.3.45" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+        <w ref="8.3.45" lemma="labrum1" pos="NOMcom" msd="Case=Abl|Numb=Plur">labris</w>
+        <w ref="8.3.45" lemma="coeo1" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">coeuntibus</w>
+        <w ref="8.3.45" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+        <w ref="8.3.45" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+        <w ref="8.3.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="8.3.45" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+        <w ref="8.3.45" lemma="intersisto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">intersistere</w>
+        <w ref="8.3.45" lemma="nos" pos="PROper" msd="Case=Acc|Numb=Plur">nos</w>
+        <w ref="8.3.45" lemma="indecenter" pos="ADV" msd="Deg=Sup">indecentissime</w>
+        <w ref="8.3.45" lemma="cogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">cogit</w>
+        <w ref="8.3.45" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+        <w ref="8.3.45" lemma="continuo1" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">continuata</w>
+        <w ref="8.3.45" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+        <w ref="8.3.45" lemma="insequor" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">insequente</w>
+        <w ref="8.3.45" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+        <w ref="8.3.45" lemma="natura" pos="NOMcom" msd="Case=Acc|Numb=Sing">naturam</w>
+        <w ref="8.3.45" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+        <w ref="8.3.45" lemma="corrumpo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">corrumpitur</w>
+        <w ref="8.3.45" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

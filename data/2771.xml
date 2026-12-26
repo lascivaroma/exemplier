@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">54</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">In Catilinam / Orationes in Catilinam</title>,
+        <biblScope unit="ref">1.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi013.perseus-lat2:1.4">
+    <w ref="1.4" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">habemus</w>
+    <w ref="1.4" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1.4" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="1.4" lemma="modus" pos="NOMcom" msd="Case=Gen|Numb=Sing">modi</w>
+    <w ref="1.4" lemma="senatus" pos="NOMcom" msd="Case=Gen|Numb=Sing">senatus</w>
+    <w ref="1.4" lemma="consultum" pos="NOMcom" msd="Case=Acc|Numb=Sing">consultum</w>
+    <w ref="1.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4" lemma="uerum4" pos="CONcoo" msd="MORPH=empty">verum</w>
+    <w ref="1.4" lemma="includo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">inclusum</w>
+    <w ref="1.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.4" lemma="tabula" pos="NOMcom" msd="Case=Abl|Numb=Plur">tabulis</w>
+    <w ref="1.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4" lemma="tamquam1" pos="ADVrel" msd="MORPH=empty">tamquam</w>
+    <w ref="1.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.4" lemma="uagina" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">vagina</w>
+    <w ref="1.4" lemma="recondo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">reconditum</w>
+    <w ref="1.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="1.4" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="1.4" lemma="senatus" pos="NOMcom" msd="Case=Gen|Numb=Sing">senatus</w>
+    <w ref="1.4" lemma="consultum" pos="NOMcom" msd="Case=Abl|Numb=Sing">consulto</w>
+    <w ref="1.4" lemma="confestim" pos="ADV" msd="Deg=Pos">confestim</w>
+    <w ref="1.4" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="1.4" lemma="interficio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">interfectum</w>
+    <w ref="1.4" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="1.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4" lemma="Catilina" pos="NOMpro" msd="Case=Nom|Numb=Sing">Catilina</w>
+    <w ref="1.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4" lemma="conuenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">convenit</w>
+    <w ref="1.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

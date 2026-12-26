@@ -1,0 +1,125 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">143</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pétrone</persName> [<persName xml:lang="eng">Petronius Arbiter</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95155909/</idno>
+            <idno type="LC">n79-142770</idno>
+        </author>,
+        <title xml:lang="lat">Satyricon / Satirae</title>,
+        <biblScope unit="ref">130</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0972.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0972.phi001.perseus-lat2:130">
+    <w ref="130" lemma="podagricus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">Podagrici</w>
+    <w ref="130" lemma="pes" pos="NOMcom" msd="Case=Dat|Numb=Plur">pedibus</w>
+    <w ref="130" lemma="suus" pos="PROpos.ref" msd="Case=Dat|Numb=Plur|Gend=Com">suis</w>
+    <w ref="130" lemma="male" pos="ADV" msd="Deg=Pos">male</w>
+    <w ref="130" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicunt</w>
+    <w ref="130" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="130" lemma="chiragrici" pos="NOMcom" msd="Case=Nom|Numb=Plur">chiragrici</w>
+    <w ref="130" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">manibus</w>
+    <w ref="130" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="130" lemma="lippus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">lippi</w>
+    <w ref="130" lemma="oculus" pos="NOMcom" msd="Case=Dat|Numb=Plur">oculis</w>
+    <w ref="130" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="130" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="130" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="130" lemma="offendo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">offenderunt</w>
+    <w ref="130" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="130" lemma="digitus" pos="NOMcom" msd="Case=Acc|Numb=Plur">digitos</w>
+    <w ref="130" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="130" lemma="quisquis1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quicquid</w>
+    <w ref="130" lemma="dolor" pos="NOMcom" msd="Case=Gen|Numb=Sing">doloris</w>
+    <w ref="130" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habent</w>
+    <w ref="130" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="130" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="130" lemma="pes" pos="NOMcom" msd="Case=Acc|Numb=Plur">pedes</w>
+    <w ref="130" lemma="defero" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">deferunt</w>
+    <w ref="130" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="130" lemma="“" pos="PUNC" msd="MORPH=empty">“</w>
+    <w ref="130" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="130" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="130" lemma="constrictus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">constricta</w>
+    <w ref="130" lemma="specto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=2">spectatis</w>
+    <w ref="130" lemma="frons1" pos="NOMcom" msd="Case=Abl|Numb=Sing">fronte</w>
+    <w ref="130" lemma="Catonesdamnes" pos="NOMpro" msd="Case=Gen|Numb=Sing">Catonesdamnatisque</w>
+    <w ref="130" lemma="que" pos="CON" msd="MORPH=empty">{Catonesdamnatisque}</w>
+    <w ref="130" lemma="nouus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">novae</w>
+    <w ref="130" lemma="simplicitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">simplicitatis</w>
+    <w ref="130" lemma="opus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">opus</w>
+    <w ref="130" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="130" lemma="sermo" pos="NOMcom" msd="Case=Gen|Numb=Sing">Sermonis</w>
+    <w ref="130" lemma="purus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">puri</w>
+    <w ref="130" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="130" lemma="tristis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">tristis</w>
+    <w ref="130" lemma="gratia" pos="NOMcom" msd="Case=Nom|Numb=Sing">gratia</w>
+    <w ref="130" lemma="rideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ridet</w>
+    <w ref="130" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="130" lemma="qui" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quodque</w>
+    <w ref="130" lemma="que" pos="CON" msd="MORPH=empty">{quodque}</w>
+    <w ref="130" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">facit</w>
+    <w ref="130" lemma="populus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">populus</w>
+    <w ref="130" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="130" lemma="candidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">candida</w>
+    <w ref="130" lemma="lingua" pos="NOMcom" msd="Case=Nom|Numb=Sing">lingua</w>
+    <w ref="130" lemma="refero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">refert</w>
+    <w ref="130" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="130" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="130" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="130" lemma="concubitus" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">concubitus</w>
+    <w ref="130" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="130" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Veneris</w>
+    <w ref="130" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="130" lemma="gaudium" pos="NOMcom" msd="Case=Acc|Numb=Plur">gaudia</w>
+    <w ref="130" lemma="nescio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">nescit</w>
+    <w ref="130" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="130" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">Quis</w>
+    <w ref="130" lemma="ueto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vetat</w>
+    <w ref="130" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="130" lemma="tepidus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">tepido</w>
+    <w ref="130" lemma="membrum" pos="NOMcom" msd="Case=Acc|Numb=Plur">membra</w>
+    <w ref="130" lemma="caleo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">calere</w>
+    <w ref="130" lemma="torus" pos="NOMcom" msd="Case=Abl|Numb=Sing">toro</w>
+    <w ref="130" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="130" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">Ipse</w>
+    <w ref="130" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Sing">pater</w>
+    <w ref="130" lemma="uerum1" pos="NOMcom" msd="Case=Gen|Numb=Sing">veri</w>
+    <w ref="130" lemma="doctus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">doctos</w>
+    <w ref="130" lemma="Epicurus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Epicurus</w>
+    <w ref="130" lemma="amareo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">amareiussit</w>
+    <w ref="130" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="130" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="130" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="130" lemma="uita" pos="NOMcom" msd="Case=Acc|Numb=Sing">vitam</w>
+    <w ref="130" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dixit</w>
+    <w ref="130" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">habere</w>
+    <w ref="130" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="130" lemma="/" pos="PUNC" msd="MORPH=empty">/</w>
+    <w ref="130" lemma="los" pos="NOMcom" msd="Case=Nom|Numb=Sing">los</w>
+    <w ref="130" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="130" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="130" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="130" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="130" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="130" lemma="”" pos="PUNC" msd="MORPH=empty">”</w>
+    <w ref="130" lemma="”" pos="PUNC" msd="MORPH=empty">”</w>
+    <w ref="130" lemma="“" pos="PUNC" msd="MORPH=empty">“</w>
+    <w ref="130" lemma="nihil" pos="PROind" msd="Case=Ind">Nihil</w>
+    <w ref="130" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="130" lemma="homo" pos="NOMcom" msd="Case=Gen|Numb=Plur">hominum</w>
+    <w ref="130" lemma="ineptus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">inepta</w>
+    <w ref="130" lemma="persuasio" pos="NOMcom" msd="Case=Abl|Numb=Sing">persuasione</w>
+    <w ref="130" lemma="falsus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">falsius</w>
+    <w ref="130" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="130" lemma="fictus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">ficta</w>
+    <w ref="130" lemma="seueritas" pos="NOMcom" msd="Case=Abl|Numb=Sing">severitate</w>
+    <w ref="130" lemma="ineptus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">ineptius</w>
+    <w ref="130" lemma="”" pos="PUNC" msd="MORPH=empty">”</w>
+    <w ref="130" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

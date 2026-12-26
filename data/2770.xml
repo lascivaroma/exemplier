@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">193, 206</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">113.1-113.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:113.1-113.2">
+    <w ref="113.1-113.2" lemma="consul" pos="NOMcom" msd="Case=Abl|Numb=Sing">Consule</w>
+    <w ref="113.1-113.2" lemma="Pompeius" pos="NOMpro" msd="Case=Abl|Numb=Sing">Pompeio</w>
+    <w ref="113.1-113.2" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="113.1-113.2" lemma="duo" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=MascNeut">duo</w>
+    <w ref="113.1-113.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="113.1-113.2" lemma="Cinna" pos="NOMpro" msd="Case=Abl|Numb=Sing">Cinna</w>
+    <w ref="113.1-113.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="113.1-113.2" lemma="soleo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=SemDep|Person=3" ana="#montero">solebant</w>
+    <w ref="113.1-113.2" lemma="Maecilia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Maeciliam</w>
+    <w ref="113.1-113.2" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="113.1-113.2" lemma="facio" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">facto</w>
+    <w ref="113.1-113.2" lemma="consul" pos="NOMcom" msd="Case=Abl|Numb=Sing">consule</w>
+    <w ref="113.1-113.2" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="113.1-113.2" lemma="iterum" pos="ADV" msd="Deg=Pos">iterum</w>
+  </quote>
+</div>

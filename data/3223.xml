@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">144</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">13.64.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:13.64.1">
+    <w ref="13.64.1" lemma="succumbo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">Succumbit</w>
+    <w ref="13.64.1" lemma="sterilis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">sterili</w>
+    <w ref="13.64.1" lemma="frustra" pos="ADV" msd="Deg=Pos">frustra</w>
+    <w ref="13.64.1" lemma="gallina" pos="NOMcom" msd="Case=Nom|Numb=Sing">gallina</w>
+    <w ref="13.64.1" lemma="maritus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">marito</w>
+    <w ref="13.64.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

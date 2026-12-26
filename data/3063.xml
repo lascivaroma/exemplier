@@ -1,0 +1,54 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">183</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pétrone</persName> [<persName xml:lang="eng">Petronius Arbiter</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95155909/</idno>
+            <idno type="LC">n79-142770</idno>
+        </author>,
+        <title xml:lang="lat">Satyricon / Satirae</title>,
+        <biblScope unit="ref">85</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0972.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0972.phi001.perseus-lat2:85">
+    <w ref="85" lemma="quotienscumque" pos="ADVrel" msd="MORPH=empty">Quotiescunque</w>
+    <w ref="85" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="85" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="85" lemma="conuiuium" pos="NOMcom" msd="Case=Abl|Numb=Sing">convivio</w>
+    <w ref="85" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="85" lemma="usus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">usu</w>
+    <w ref="85" lemma="formosus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">formosorum</w>
+    <w ref="85" lemma="mentio1" pos="NOMcom" msd="Case=Nom|Numb=Sing">mentio</w>
+    <w ref="85" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">facta</w>
+    <w ref="85" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="85" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="85" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="85" lemma="uehementer" pos="ADV" msd="Deg=Pos">vehementer</w>
+    <w ref="85" lemma="excandesco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">excandui</w>
+    <w ref="85" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="85" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="85" lemma="seuerus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">severa</w>
+    <w ref="85" lemma="tristitia" pos="NOMcom" msd="Case=Nom|Numb=Sing">tristitia</w>
+    <w ref="85" lemma="uiolo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">violari</w>
+    <w ref="85" lemma="auris" pos="NOMcom" msd="Case=Acc|Numb=Plur">aures</w>
+    <w ref="85" lemma="meus" pos="PROpos" msd="Case=Acc|Numb=Plur|Gend=Fem">meas</w>
+    <w ref="85" lemma="obscenus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">obsceno</w>
+    <w ref="85" lemma="sermo" pos="NOMcom" msd="Case=Abl|Numb=Sing">sermone</w>
+    <w ref="85" lemma="nolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">nolui</w>
+    <w ref="85" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="85" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="85" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="85" lemma="mater" pos="NOMcom" msd="Case=Nom|Numb=Sing">mater</w>
+    <w ref="85" lemma="praecipue" pos="ADV" msd="Deg=Pos">praecipue</w>
+    <w ref="85" lemma="tamquam1" pos="ADVrel" msd="MORPH=empty">tanquam</w>
+    <w ref="85" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="85" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="85" lemma="philosophus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">philosophis</w>
+    <w ref="85" lemma="intueor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">intueretur</w>
+    <w ref="85" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

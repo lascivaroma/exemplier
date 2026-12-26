@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">41, 63</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">5.1-6.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:5.1-6.2">
+    <w ref="5.1-6.2" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">Quam</w>
+    <w ref="5.1-6.2" lemma="puer" pos="NOMcom" msd="Case=Dat|Numb=Sing">puero</w>
+    <w ref="5.1-6.2" lemma="lex" pos="NOMcom" msd="Case=Acc|Numb=Sing">legem</w>
+    <w ref="5.1-6.2" lemma="fero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">fertur</w>
+    <w ref="5.1-6.2" lemma="dico2" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">dixisse</w>
+    <w ref="5.1-6.2" lemma="Priapus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Priapus</w>
+    <w ref="5.1-6.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.1-6.2" lemma="uersus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">uersibus</w>
+    <w ref="5.1-6.2" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="5.1-6.2" lemma="infra2" pos="PRE" msd="MORPH=empty">infra</w>
+    <w ref="5.1-6.2" lemma="scriptum" pos="NOMcom" msd="Case=Acc|Numb=Plur">scripta</w>
+    <w ref="5.1-6.2" lemma="duo" pos="ADJcar" msd="Case=Dat|Numb=Plur|Gend=MascNeut">duobus</w>
+    <w ref="5.1-6.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erit</w>
+    <w ref="5.1-6.2" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="5.1-6.2" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="5.1-6.2" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="5.1-6.2" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Masc">meus</w>
+    <w ref="5.1-6.2" lemma="hortus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">hortus</w>
+    <w ref="5.1-6.2" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="5.1-6.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.1-6.2" lemma="sumo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">sumas</w>
+    <w ref="5.1-6.2" lemma="impune" pos="ADV" msd="Deg=Pos">impune</w>
+    <w ref="5.1-6.2" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">licebit</w>
+    <w ref="5.1-6.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.1-6.2" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="5.1-6.2" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=2">dederis</w>
+    <w ref="5.1-6.2" lemma="nos" pos="PROper" msd="Case=Dat|Numb=Plur">nobis</w>
+    <w ref="5.1-6.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.1-6.2" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="5.1-6.2" lemma="tuus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Masc">tuus</w>
+    <w ref="5.1-6.2" lemma="hortus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">hortus</w>
+    <w ref="5.1-6.2" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="5.1-6.2" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="5.1-6.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="5.1-6.2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="5.1-6.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">sum</w>
+    <w ref="5.1-6.2" lemma="ligneus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">ligneus</w>
+    <w ref="5.1-6.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.1-6.2" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="5.1-6.2" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">uides</w>
+    <w ref="5.1-6.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.1-6.2" lemma="Priapus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Priapus</w>
+    <w ref="5.1-6.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="5.1-6.2" lemma="falx" pos="NOMcom" msd="Case=Nom|Numb=Sing">falx</w>
+    <w ref="5.1-6.2" lemma="ligneus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">lignea</w>
+    <w ref="5.1-6.2" lemma="ligneus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">ligneusque</w>
+    <w ref="5.1-6.2" lemma="que" pos="CON" msd="MORPH=empty">{ligneusque}</w>
+    <w ref="5.1-6.2" lemma="penis" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">penis</w>
+    <w ref="5.1-6.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

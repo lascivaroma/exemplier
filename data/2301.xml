@@ -13,6 +13,11 @@
         <biblScope unit="ref">34.5</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">79</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:34.5" type="line">
     <w ref="34.5" lemma="tot" pos="PROdem" msd="Case=Ind">tot</w>
     <w ana="#mentula" ref="34.5" lemma="uerpa" pos="NOMcom" msd="Case=Acc|Numb=Plur">uerpas</w>

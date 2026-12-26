@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">144</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Amores </title>,
+        <biblScope unit="ref">3.10.43</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi001.perseus-lat2:3.10.43">
+    <w ref="3.10.43" lemma="quod2" pos="CONsub" msd="MORPH=empty">Quod</w>
+    <w ref="3.10.43" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="3.10.43" lemma="secubitus" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#montero">secubitus</w>
+    <w ref="3.10.43" lemma="tristis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">tristes</w>
+    <w ref="3.10.43" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.10.43" lemma="dea" pos="NOMcom" msd="Case=Nom|Numb=Sing">dea</w>
+    <w ref="3.10.43" lemma="flauus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">flava</w>
+    <w ref="3.10.43" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.10.43" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">fuissent</w>
+    <w ref="3.10.43" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

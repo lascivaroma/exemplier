@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">132, 182</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">long_poems.64.400-long_poems.64.403</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:long_poems.64.400-long_poems.64.403">
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="desisto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">destitit</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="exstinguo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">exstinctos</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="natus1" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Masc">natus</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="lugeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">lugere</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="parens1" pos="NOMcom" msd="Case=Acc|Numb=Plur">parentes</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="opto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">optavit</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="genitor" pos="NOMcom" msd="Case=Nom|Numb=Sing">genitor</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="primaeuus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">primaevi</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="funus" pos="NOMcom" msd="Case=Acc|Numb=Plur">funera</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="natus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">nati</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="Liber" pos="NOMpro" msd="Case=Nom|Numb=Sing">Liber</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="innuptus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">innuptae</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="potior" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3" ana="#montero">poteretur</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="flos" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">flore</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="nouerca" pos="NOMcom" msd="Case=Gen|Numb=Sing">novercae</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="ignarus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=MascNeut|Deg=Pos">ignaro</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="mater" pos="NOMcom" msd="Case=Nom|Numb=Sing">mater</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="substerno" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">substernens</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="impius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">impia</w>
+    <w ref="long_poems.64.400-long_poems.64.403" lemma="natus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">nato</w>
+  </quote>
+</div>

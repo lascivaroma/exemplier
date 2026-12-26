@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">172</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tacitus, Cornelius</persName> [<persName xml:lang="eng">Tacitus, Cornelius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100226923/</idno>
+            <idno type="LC">n80-145600</idno>
+        </author>,
+        <title xml:lang="lat">Annales / Ab excessu divi Augusti</title>,
+        <biblScope unit="ref">12.46</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1351.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1351.phi005.perseus-lat2:12.46">
+    <w ref="12.46" lemma="cunctor" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">cunctante</w>
+    <w ref="12.46" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="12.46" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="12.46" lemma="Mithridates" pos="NOMpro" msd="Case=Abl|Numb=Sing">Mithridate</w>
+    <w ref="12.46" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="12.46" lemma="suspectus2" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">suspectis</w>
+    <w ref="12.46" lemma="praefectus" pos="NOMcom" msd="Case=Gen|Numb=Sing">praefecti</w>
+    <w ref="12.46" lemma="consilium" pos="NOMcom" msd="Case=Abl|Numb=Plur">consiliis</w>
+    <w ref="12.46" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="12.46" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="12.46" lemma="pellex" pos="NOMcom" msd="Case=Acc|Numb=Sing">paelicem</w>
+    <w ref="12.46" lemma="regius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">regiam</w>
+    <w ref="12.46" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3" ana="#montero">polluerat</w>
+    <w ref="12.46" lemma="in" pos="PRE" msd="MORPH=empty">inque</w>
+    <w ref="12.46" lemma="que" pos="CON" msd="MORPH=empty">{inque}</w>
+    <w ref="12.46" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascFem">omnem</w>
+    <w ref="12.46" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing">libidinem</w>
+    <w ref="12.46" lemma="uenalis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">venalis</w>
+    <w ref="12.46" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">habebatur</w>
+    <w ref="12.46" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="12.46" lemma="Casperius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Casperius</w>
+    <w ref="12.46" lemma="interim" pos="ADV" msd="Deg=Pos">interim</w>
+    <w ref="12.46" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="12.46" lemma="Pharasmanes" pos="NOMpro" msd="Case=Acc|Numb=Sing">Pharasmanen</w>
+    <w ref="12.46" lemma="peruado2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">pervadit</w>
+    <w ref="12.46" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="12.46" lemma="ut" pos="CONsub" msd="MORPH=empty">utque</w>
+    <w ref="12.46" lemma="que" pos="CON" msd="MORPH=empty">{utque}</w>
+    <w ref="12.46" lemma="Iberi" pos="NOMpro" msd="Case=Nom|Numb=Plur">Hiberi</w>
+    <w ref="12.46" lemma="obsidium1" pos="NOMcom" msd="Case=Abl|Numb=Sing">obsidio</w>
+    <w ref="12.46" lemma="decedo1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">decedant</w>
+    <w ref="12.46" lemma="expostulo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">expostulat</w>
+    <w ref="12.46" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

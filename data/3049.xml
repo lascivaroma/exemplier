@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">244</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Tristia</title>,
+        <biblScope unit="ref">2.1.353-2.1.354</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi008.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi008.perseus-lat2:2.1.353-2.1.354">
+    <w ref="2.1.353-2.1.354" lemma="credo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">crede</w>
+    <w ref="2.1.353-2.1.354" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="2.1.353-2.1.354" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.353-2.1.354" lemma="disto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">distant</w>
+    <w ref="2.1.353-2.1.354" lemma="mos" pos="NOMcom" msd="Case=Nom|Numb=Plur">mores</w>
+    <w ref="2.1.353-2.1.354" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="2.1.353-2.1.354" lemma="carmen1" pos="NOMcom" msd="Case=Abl|Numb=Sing">carmine</w>
+    <w ref="2.1.353-2.1.354" lemma="noster" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=MascNeut">nostro</w>
+    <w ref="2.1.353-2.1.354" lemma="—" pos="PUNC" msd="MORPH=empty">—</w>
+    <w ref="2.1.353-2.1.354" lemma="uita" pos="NOMcom" msd="Case=Nom|Numb=Sing">vita</w>
+    <w ref="2.1.353-2.1.354" lemma="uerecundus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">verecunda</w>
+    <w ref="2.1.353-2.1.354" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="2.1.353-2.1.354" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.353-2.1.354" lemma="Musa" pos="NOMpro" msd="Case=Nom|Numb=Sing">Musa</w>
+    <w ref="2.1.353-2.1.354" lemma="iocosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">iocosa</w>
+    <w ref="2.1.353-2.1.354" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">mea</w>
+    <w ref="2.1.353-2.1.354" lemma="—" pos="PUNC" msd="MORPH=empty">—</w>
+  </quote>
+</div>

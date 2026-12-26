@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">123, 208</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">32.7-32.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:32.7-32.8">
+    <w ref="32.7-32.8" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="32.7-32.8" lemma="domus" pos="NOMcom" msd="Case=Loc|Numb=Sing">domi</w>
+    <w ref="32.7-32.8" lemma="maneo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">maneas</w>
+    <w ref="32.7-32.8" lemma="paro" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=2">paresque</w>
+    <w ref="32.7-32.8" lemma="que" pos="CON" msd="MORPH=empty">{paresque}</w>
+    <w ref="32.7-32.8" lemma="nos" pos="PROper" msd="Case=Dat|Numb=Plur">nobis</w>
+    <w ref="32.7-32.8" lemma="nouem" pos="ADJcar" msd="Case=Ind">novem</w>
+    <w ref="32.7-32.8" lemma="continuus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">continuas</w>
+    <w ref="32.7-32.8" lemma="fututio" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">fututiones</w>
+    <w ref="32.7-32.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

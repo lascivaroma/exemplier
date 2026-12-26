@@ -1,0 +1,65 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">46</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">César</persName> [<persName xml:lang="eng">Caesar, Julius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/286265178/</idno>
+            <idno type="LC">n79-21400</idno>
+        </author>,
+        <title xml:lang="lat">de Bello Gallico / Bellum Gallicum</title>,
+        <biblScope unit="ref">4.29.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0448.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0448.phi001.perseus-lat2:4.29.2">
+    <w ref="4.29.2" lemma="ita" pos="ADV" msd="Deg=Pos">Ita</w>
+    <w ref="4.29.2" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=MascNeut">uno</w>
+    <w ref="4.29.2" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="4.29.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.29.2" lemma="longus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">longas</w>
+    <w ref="4.29.2" lemma="nauis" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">naves</w>
+    <w ref="4.29.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.29.2" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="4.29.2" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="4.29.2" lemma="Caesar" pos="NOMpro" msd="Case=Nom|Numb=Sing">Caesar</w>
+    <w ref="4.29.2" lemma="exercitus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">exercitum</w>
+    <w ref="4.29.2" lemma="transporto" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Adj|Voice=Pass">transportandum</w>
+    <w ref="4.29.2" lemma="curo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">curaverat</w>
+    <w ref="4.29.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.29.2" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="4.29.2" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quas</w>
+    <w ref="4.29.2" lemma="Caesar" pos="NOMpro" msd="Case=Nom|Numb=Sing">Caesar</w>
+    <w ref="4.29.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4.29.2" lemma="aridum" pos="NOMcom" msd="Case=Acc|Numb=Sing">aridum</w>
+    <w ref="4.29.2" lemma="subduco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">subduxerat</w>
+    <w ref="4.29.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.29.2" lemma="aestus" pos="NOMcom" msd="Case=Acc|Numb=Plur">aestus</w>
+    <w ref="4.29.2" lemma="compleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">complebat</w>
+    <w ref="4.29.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.29.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.29.2" lemma="onerarius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">onerarias</w>
+    <w ref="4.29.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.29.2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="4.29.2" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="4.29.2" lemma="ancora" pos="NOMcom" msd="Case=Acc|Numb=Plur">ancoras</w>
+    <w ref="4.29.2" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erant</w>
+    <w ref="4.29.2" lemma="deligo2" pos="VER" msd="Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">deligatae</w>
+    <w ref="4.29.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.29.2" lemma="tempestas" pos="NOMcom" msd="Case=Nom|Numb=Sing">tempestas</w>
+    <w ref="4.29.2" lemma="afflicto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">adflictabat</w>
+    <w ref="4.29.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.29.2" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="4.29.2" lemma="ullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">ulla</w>
+    <w ref="4.29.2" lemma="nostri" pos="PROpos" msd="Case=Dat|Numb=Plur|Gend=Com">nostris</w>
+    <w ref="4.29.2" lemma="facultas" pos="NOMcom" msd="Case=Nom|Numb=Sing">facultas</w>
+    <w ref="4.29.2" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="4.29.2" lemma="administro" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Act">administrandi</w>
+    <w ref="4.29.2" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="4.29.2" lemma="auxilior" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Dep">auxiliandi</w>
+    <w ref="4.29.2" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">dabatur</w>
+    <w ref="4.29.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">70, 82</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">78.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:78.4">
+    <w ref="78.4" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="78.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">es</w>
+    <w ref="78.4" lemma="poeta" pos="NOMcom" msd="Case=Nom|Numb=Sing">poeta</w>
+    <w ref="78.4" lemma="fascinosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp" ana="#montero">fascinosior</w>
+    <w ref="78.4" lemma="noster" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=MascNeut">nostro</w>
+    <w ref="78.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

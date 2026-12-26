@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">70</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Juvénal</persName> [<persName xml:lang="eng">Juvenal</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/83985148/</idno>
+            <idno type="LC">n79-60985</idno>
+        </author>,
+        <title xml:lang="lat">Saturae </title>,
+        <biblScope unit="ref">1.2.95</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:1.2.95">
+    <w ref="1.2.95" lemma="attoleo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">attolens</w>
+    <w ref="1.2.95" lemma="oculus" pos="NOMcom" msd="Case=Acc|Numb=Plur">oculos</w>
+    <w ref="1.2.95" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="1.2.95" lemma="uitreus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">vitreo</w>
+    <w ref="1.2.95" lemma="bibo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">bibit</w>
+    <w ref="1.2.95" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="1.2.95" lemma="priapus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">priapo</w>
+    <w ref="1.2.95" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

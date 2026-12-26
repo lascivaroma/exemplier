@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">143</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tibulle</persName> [<persName xml:lang="eng">Tibullus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219266/</idno>
+            <idno type="LC">n78-87625</idno>
+        </author>,
+        <title xml:lang="lat">Elegiae</title>,
+        <biblScope unit="ref">2.5.53</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0660.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0660.phi001.perseus-lat2:2.5.53">
+    <w ref="2.5.53" lemma="concubitus" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">concubitusque</w>
+    <w ref="2.5.53" lemma="que" pos="CON" msd="MORPH=empty">{concubitusque}</w>
+    <w ref="2.5.53" lemma="tuus" pos="PROpos" msd="Case=Acc|Numb=Plur|Gend=Masc">tuos</w>
+    <w ref="2.5.53" lemma="furtim" pos="ADV" msd="Deg=Pos">furtim</w>
+    <w ref="2.5.53" lemma="uitta" pos="NOMcom" msd="Case=Acc|Numb=Plur">uittasque</w>
+    <w ref="2.5.53" lemma="que" pos="CON" msd="MORPH=empty">{uittasque}</w>
+    <w ref="2.5.53" lemma="iaceo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">iacentes</w>
+  </quote>
+</div>

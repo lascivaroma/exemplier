@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">80</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">4876</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-04800.04876.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-04800.04876.manfred-lat1">
+    <w ref="4876" lemma="Regulus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Regulo</w>
+    <w ref="4876" lemma="feliciter" pos="ADV" msd="Deg=Pos">feliciter</w>
+    <w ref="4876" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="4876" lemma="uerpa" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">verpa</w>
+    <w ref="4876" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="4876" lemma="Regulus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Regulus</w>
+    <w ref="4876" lemma="Regulus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Regulus</w>
+  </quote>
+</div>

@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">200</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno>
+            <idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">4.1215</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1215">
+    <w ref="4.1215" lemma="semen1" pos="NOMcom" msd="Case=Nom|Numb=Plur">semina</w>
+    <w ref="4.1215" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="4.1215" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#montero">Veneris</w>
+    <w ref="4.1215" lemma="stimulus" pos="NOMcom" msd="Case=Abl|Numb=Plur">stimulis</w>
+    <w ref="4.1215" lemma="excio" pos="VER" msd="Numb=Plur|Mood=Par|Tense=Perf|Voice=Pass|Person=2">excita</w>
+    <w ref="4.1215" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="4.1215" lemma="artus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">artus</w>
+  </quote>
+</div>

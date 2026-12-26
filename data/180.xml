@@ -13,6 +13,11 @@
         <biblScope unit="ref">2.4.58</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0660.phi001.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">115</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0660.phi001.perseus-lat2:2.4.58">
         <w lemma="hippomanes" pos="NOMcom" msd="Case=Nom|Numb=Sing">hippomanes</w>
         <w lemma="cupidus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">cupidae</w>

@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">211</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Amphitruo </title>,
+        <biblScope unit="ref">288</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi001.perseus-lat2:288">
+    <w ref="288" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">haec</w>
+    <w ref="288" lemma="nox" pos="NOMcom" msd="Case=Nom|Numb=Sing">nox</w>
+    <w ref="288" lemma="scitus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">scita</w>
+    <w ref="288" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="288" lemma="exerceo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Adj|Voice=Pass" ana="#montero">exercendo</w>
+    <w ref="288" lemma="scortum" pos="NOMcom" msd="Case=Dat|Numb=Sing">scorto</w>
+    <w ref="288" lemma="conduco" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">conducto</w>
+    <w ref="288" lemma="male" pos="ADV" msd="Deg=Pos">male</w>
+    <w ref="288" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

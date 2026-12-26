@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">145</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Térence</persName> [<persName xml:lang="eng">Terence</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/5940148947872254950006/</idno>
+            <idno type="LC">n79-66715</idno>
+        </author>,
+        <title xml:lang="lat">Hecyra </title>,
+        <biblScope unit="ref">539</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi005.perseus-lat2:539">
+    <w ref="539" lemma="cum2" pos="PRE" msd="MORPH=empty">Cum</w>
+    <w ref="539" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="539" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="539" lemma="meretrix" pos="NOMcom" msd="Case=Acc|Numb=Sing">meretricem</w>
+    <w ref="539" lemma="amo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">amaret</w>
+    <w ref="539" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="539" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="539" lemma="pernocto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3" ana="#montero">pernoctaret</w>
+    <w ref="539" lemma="foris2" pos="ADV" msd="Deg=Pos">foris</w>
+    <w ref="539" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

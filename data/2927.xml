@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">201</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">1.2.119</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:1.2.119">
+    <w ref="1.2.119" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.2.119" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="1.2.119" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="1.2.119" lemma="namque" pos="CONcoo" msd="MORPH=empty">namque</w>
+    <w ref="1.2.119" lemma="parabilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">parabilem</w>
+    <w ref="1.2.119" lemma="amo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">amo</w>
+    <w ref="1.2.119" lemma="uenus1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">Venerem</w>
+    <w ref="1.2.119" lemma="facilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">facilemque</w>
+    <w ref="1.2.119" lemma="que" pos="CON" msd="MORPH=empty">{facilemque}</w>
+    <w ref="1.2.119" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

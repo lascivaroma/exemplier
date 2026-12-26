@@ -13,6 +13,11 @@
         <biblScope unit="ref">3.777-3.778</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi004.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">134</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi004.perseus-lat2:3.777-3.778" type="line">
     <w ref="3.777" lemma="numquam" pos="ADVneg" msd="MORPH=empty">numquam</w>
     <w ref="3.778" lemma="theba" pos="NOMcom" msd="Case=Dat|Numb=Plur">Thebaïs</w>

@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">184</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Tusculanae disputationes</title>,
+        <biblScope unit="ref">4.17</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi049.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi049.perseus-lat2:4.17">
+    <w ref="4.17" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="4.17" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="4.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.17" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="4.17" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="4.17" lemma="commodum1" pos="NOMcom" msd="Case=Nom|Numb=Plur">commoda</w>
+    <w ref="4.17" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="4.17" lemma="noceo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">noceant</w>
+    <w ref="4.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.17" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="4.17" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="4.17" lemma="doleo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">doleat</w>
+    <w ref="4.17" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="4.17" lemma="fruor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep" ana="#montero">frui</w>
+    <w ref="4.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.17" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="4.17" lemma="inuideo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">invideat</w>
+    <w ref="4.17" lemma="profecto" pos="ADV" msd="Deg=Pos">profecto</w>
+    <w ref="4.17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="4.17" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="4.17" lemma="aemulatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">aemulatio</w>
+    <w ref="4.17" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="4.17" lemma="dupliciter" pos="ADV" msd="Deg=Pos">dupliciter</w>
+    <w ref="4.17" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="4.17" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="4.17" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicitur</w>
+    <w ref="4.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.17" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="4.17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.17" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4.17" lemma="laus" pos="NOMcom" msd="Case=Abl|Numb=Sing">laude</w>
+    <w ref="4.17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.17" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4.17" lemma="uitium" pos="NOMcom" msd="Case=Abl|Numb=Sing">vitio</w>
+    <w ref="4.17" lemma="nomen" pos="NOMcom" msd="Case=Nom|Numb=Sing">nomen</w>
+    <w ref="4.17" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="4.17" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="4.17" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

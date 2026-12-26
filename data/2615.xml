@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">196</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Miles Gloriosus</title>,
+        <biblScope unit="ref">1076</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi012.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi012.perseus-lat2:1076">
+    <w ref="1076" lemma="contra1" pos="ADV" msd="Deg=Pos">Contra</w>
+    <w ref="1076" lemma="aurum" pos="NOMcom" msd="Case=Abl|Numb=Sing">aúro</w>
+    <w ref="1076" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">alii</w>
+    <w ref="1076" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="1076" lemma="uendo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">vendére</w>
+    <w ref="1076" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">potuit</w>
+    <w ref="1076" lemma="opera" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">operám</w>
+    <w ref="1076" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

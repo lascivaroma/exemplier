@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">153, 162, 164</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Térence</persName> [<persName xml:lang="eng">Terence</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/5940148947872254950006/</idno>
+            <idno type="LC">n79-66715</idno>
+        </author>,
+        <title xml:lang="lat">Phormio </title>,
+        <biblScope unit="ref">1018</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi004.perseus-lat2:1018">
+    <w ref="1018" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">Eam</w>
+    <w ref="1018" lemma="comprimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#montero">compressit</w>
+    <w ref="1018" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1018" lemma="unde1" pos="ADVrel" msd="MORPH=empty">unde</w>
+    <w ref="1018" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">haec</w>
+    <w ref="1018" lemma="nascor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep">nata</w>
+    <w ref="1018" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1018" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1018" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="1018" lemma="postilla" pos="ADV" msd="Deg=Pos">postilla</w>
+    <w ref="1018" lemma="umquam" pos="ADV" msd="Deg=Pos">unquam</w>
+    <w ref="1018" lemma="attingo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#montero">attigit</w>
+    <w ref="1018" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

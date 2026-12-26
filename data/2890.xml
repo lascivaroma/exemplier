@@ -1,0 +1,79 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">231</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Celse</persName> [<persName xml:lang="eng">Celsus, Aulus Cornelius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100172872/</idno>
+            <idno type="LC">n50-34315</idno>
+        </author>,
+        <title xml:lang="lat">De Medicina</title>,
+        <biblScope unit="ref">6.18</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0836.phi002.perseus-lat6</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0836.phi002.perseus-lat6:6.18">
+    <w ref="6.18" lemma="propior" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">Proxima</w>
+    <w ref="6.18" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="6.18" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="6.18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.18" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="6.18" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="6.18" lemma="pars" pos="NOMcom" msd="Case=Acc|Numb=Plur">partes</w>
+    <w ref="6.18" lemma="obscenus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos" ana="#montero">obscenas</w>
+    <w ref="6.18" lemma="pertineo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">pertinent</w>
+    <w ref="6.18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.18" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Plur|Gend=Fem">quarum</w>
+    <w ref="6.18" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="6.18" lemma="Graeci" pos="NOMpro" msd="Case=Acc|Numb=Plur">Graecos</w>
+    <w ref="6.18" lemma="uocabulum" pos="NOMcom" msd="Case=Acc|Numb=Plur">uocabula</w>
+    <w ref="6.18" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6.18" lemma="tolerabiliter" pos="ADV" msd="Deg=Comp">tolerabilius</w>
+    <w ref="6.18" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="6.18" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habent</w>
+    <w ref="6.18" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6.18" lemma="accipio" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">accepta</w>
+    <w ref="6.18" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="6.18" lemma="usus" pos="NOMcom" msd="Case=Abl|Numb=Sing">usu</w>
+    <w ref="6.18" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="6.18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.18" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="6.18" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="6.18" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Com">omni</w>
+    <w ref="6.18" lemma="fere" pos="ADV" msd="Deg=Pos">fere</w>
+    <w ref="6.18" lemma="medicus1" pos="NOMcom" msd="Case=Gen|Numb=Plur">medicorum</w>
+    <w ref="6.18" lemma="uolumen" pos="NOMcom" msd="Case=Abl|Numb=Sing">uolumine</w>
+    <w ref="6.18" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="6.18" lemma="sermo" pos="NOMcom" msd="Case=Abl|Numb=Sing">sermone</w>
+    <w ref="6.18" lemma="iacto" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">iactentur</w>
+    <w ref="6.18" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="6.18" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="6.18" lemma="nos" pos="PROper" msd="Case=Acc|Numb=Plur">nos</w>
+    <w ref="6.18" lemma="foedus2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Comp">foediora</w>
+    <w ref="6.18" lemma="uerbum" pos="NOMcom" msd="Case=Nom|Numb=Plur">uerba</w>
+    <w ref="6.18" lemma="ne3" pos="ADVneg" msd="MORPH=empty">ne</w>
+    <w ref="6.18" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing">consuetudine</w>
+    <w ref="6.18" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="6.18" lemma="aliquis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Fem">aliqua</w>
+    <w ref="6.18" lemma="uerecunde" pos="ADV" msd="Deg=Comp">uerecundius</w>
+    <w ref="6.18" lemma="loquor" pos="VER" msd="Case=Gen|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">loquentium</w>
+    <w ref="6.18" lemma="commendo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">commendata</w>
+    <w ref="6.18" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="6.18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.18" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="6.18" lemma="difficilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">difficilior</w>
+    <w ref="6.18" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">haec</w>
+    <w ref="6.18" lemma="explanatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">explanatio</w>
+    <w ref="6.18" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="6.18" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="6.18" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6.18" lemma="pudor" pos="NOMcom" msd="Case=Acc|Numb=Sing">pudorem</w>
+    <w ref="6.18" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6.18" lemma="ars" pos="NOMcom" msd="Case=Gen|Numb=Sing">artis</w>
+    <w ref="6.18" lemma="praeceptum" pos="NOMcom" msd="Case=Acc|Numb=Plur">praecepta</w>
+    <w ref="6.18" lemma="seruo" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">seruantibus</w>
+    <w ref="6.18" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

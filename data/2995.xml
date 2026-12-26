@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">130</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae (Heroides)</title>,
+        <biblScope unit="ref">19.137-19.138</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi002.perseus-lat2:19.137-19.138">
+    <w ref="19.137-19.138" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">Has</w>
+    <w ref="19.137-19.138" lemma="certe" pos="ADV" msd="Deg=Pos">certe</w>
+    <w ref="19.137-19.138" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Comp">pluresque</w>
+    <w ref="19.137-19.138" lemma="que" pos="CON" msd="MORPH=empty">{pluresque}</w>
+    <w ref="19.137-19.138" lemma="cano" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">canunt</w>
+    <w ref="19.137-19.138" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.137-19.138" lemma="Neptunus" pos="NOMpro" msd="Case=Voc|Numb=Sing">Neptune</w>
+    <w ref="19.137-19.138" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.137-19.138" lemma="poeta" pos="NOMcom" msd="Case=Nom|Numb=Plur">poetae</w>
+    <w ref="19.137-19.138" lemma="mollis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos">Molle</w>
+    <w ref="19.137-19.138" lemma="latus1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">latus</w>
+    <w ref="19.137-19.138" lemma="latus1" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#montero">lateri</w>
+    <w ref="19.137-19.138" lemma="compono" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">conposuisse</w>
+    <w ref="19.137-19.138" lemma="tuus" pos="PROpos" msd="Case=Dat|Numb=Sing|Gend=MascNeut">tuo</w>
+    <w ref="19.137-19.138" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

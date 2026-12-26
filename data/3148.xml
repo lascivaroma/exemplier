@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">213</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Apulée</persName> [<persName xml:lang="eng">Apuleius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/32115433</idno>
+            <idno type="LC">n80-126286</idno>
+        </author>,
+        <title xml:lang="lat">Metamorphoses</title>,
+        <biblScope unit="ref">9.20</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1212.phi002.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1212.phi002.perseus-lat1:9.20">
+    <w ref="9.20" lemma="commodum1" pos="NOMcom" msd="Case=Acc|Numb=Sing">Commodum</w>
+    <w ref="9.20" lemma="nouus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">novis</w>
+    <w ref="9.20" lemma="amplexus" pos="NOMcom" msd="Case=Dat|Numb=Plur">amplexibus</w>
+    <w ref="9.20" lemma="amor" pos="NOMcom" msd="Case=Dat|Numb=Sing">amori</w>
+    <w ref="9.20" lemma="rudis2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">rudi</w>
+    <w ref="9.20" lemma="lito" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">litabant</w>
+    <w ref="9.20" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.20" lemma="commodum1" pos="NOMcom" msd="Case=Acc|Numb=Sing">commodum</w>
+    <w ref="9.20" lemma="primus" pos="ADJord" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Sup">prima</w>
+    <w ref="9.20" lemma="stipendium" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">stipendia</w>
+    <w ref="9.20" lemma="Uenus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Veneri</w>
+    <w ref="9.20" lemma="milito2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">militabant</w>
+    <w ref="9.20" lemma="nudus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">nudi</w>
+    <w ref="9.20" lemma="miles" pos="NOMcom" msd="Case=Nom|Numb=Plur">milites</w>
+    <w ref="9.20" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Quinte-Curce</persName> [<persName xml:lang="eng">Curtius Rufus, Quintus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/73866222/</idno>
+            <idno type="LC">n50-34703</idno>
+        </author>,
+        <title xml:lang="lat">Historiae Alexandri Magni </title>,
+        <biblScope unit="ref">4.10.31</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0860.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0860.phi001.perseus-lat2:4.10.31">
+    <w ref="4.10.31" lemma="ob" pos="PRE" msd="MORPH=empty">Ob</w>
+    <w ref="4.10.31" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="4.10.31" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">ipsa</w>
+    <w ref="4.10.31" lemma="amans1" pos="NOMcom" msd="Case=Gen|Numb=Sing">amantis</w>
+    <w ref="4.10.31" lemma="animus" pos="NOMcom" msd="Case=Nom|Numb=Sing">animus</w>
+    <w ref="4.10.31" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4.10.31" lemma="sollicitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">sollicitudinem</w>
+    <w ref="4.10.31" lemma="suspicio" pos="NOMcom" msd="Case=Acc|Numb=Sing">suspicionemque</w>
+    <w ref="4.10.31" lemma="que" pos="CON" msd="MORPH=empty">{suspicionemque}</w>
+    <w ref="4.10.31" lemma="reuoluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">revolutus</w>
+    <w ref="4.10.31" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="4.10.31" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.10.31" lemma="desiderium" pos="NOMcom" msd="Case=Acc|Numb=Sing">desiderium</w>
+    <w ref="4.10.31" lemma="captiua" pos="NOMcom" msd="Case=Gen|Numb=Sing">captivae</w>
+    <w ref="4.10.31" lemma="profecto" pos="ADV" msd="Deg=Pos">profecto</w>
+    <w ref="4.10.31" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="4.10.31" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">consuetudine</w>
+    <w ref="4.10.31" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="4.10.31" lemma="orior" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Dep">ortum</w>
+    <w ref="4.10.31" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="4.10.31" lemma="coniecto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">coniectans</w>
+    <w ref="4.10.31" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

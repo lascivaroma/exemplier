@@ -1,0 +1,74 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">170</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Natura Deorum / De Deorum Natura</title>,
+        <biblScope unit="ref">2.128</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi050.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.128">
+    <w ref="2.128" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="2.128" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="2.128" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Fem">aliae</w>
+    <w ref="2.128" lemma="mas" pos="NOMcom" msd="Case=Nom|Numb=Plur">mares</w>
+    <w ref="2.128" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Fem">aliae</w>
+    <w ref="2.128" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Plur">feminae</w>
+    <w ref="2.128" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="2.128" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.128" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="2.128" lemma="perpetuitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">perpetuitatis</w>
+    <w ref="2.128" lemma="causa" pos="NOMcom" msd="Case=Nom|Numb=Sing">causa</w>
+    <w ref="2.128" lemma="machinor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem">machinata</w>
+    <w ref="2.128" lemma="natura" pos="NOMcom" msd="Case=Nom|Numb=Sing">natura</w>
+    <w ref="2.128" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="2.128" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.128" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="2.128" lemma="pars" pos="NOMcom" msd="Case=Acc|Numb=Plur">partes</w>
+    <w ref="2.128" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="2.128" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.128" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="2.128" lemma="procreo" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Ger|Voice=Act">procreandum</w>
+    <w ref="2.128" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.128" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="2.128" lemma="concipio" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Ger|Voice=Act">concipiendum</w>
+    <w ref="2.128" lemma="aptus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup">aptissimae</w>
+    <w ref="2.128" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.128" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.128" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.128" lemma="mare" pos="NOMcom" msd="Case=Abl|Numb=Sing">mari</w>
+    <w ref="2.128" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.128" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.128" lemma="femina" pos="NOMcom" msd="Case=Abl|Numb=Sing">femina</w>
+    <w ref="2.128" lemma="commisceo" pos="VER" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Mood=Adj|Voice=Pass" ana="#montero">commiscendorum</w>
+    <w ref="2.128" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Plur">corporum</w>
+    <w ref="2.128" lemma="mirus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">mirae</w>
+    <w ref="2.128" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Plur">libidines</w>
+    <w ref="2.128" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.128" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="2.128" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="2.128" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.128" lemma="locus" pos="NOMcom" msd="Case=Abl|Numb=Plur">locis</w>
+    <w ref="2.128" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">semen</w>
+    <w ref="2.128" lemma="insideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">insedit</w>
+    <w ref="2.128" lemma="rapio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">rapit</w>
+    <w ref="2.128" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascFem">omnem</w>
+    <w ref="2.128" lemma="fere" pos="ADV" msd="Deg=Pos">fere</w>
+    <w ref="2.128" lemma="cibus" pos="NOMcom" msd="Case=Acc|Numb=Sing">cibum</w>
+    <w ref="2.128" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="2.128" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">sese</w>
+    <w ref="2.128" lemma="is" pos="PROdem" msd="Numb=Sing|Gend=MascNeut|Deg=Pos">eoque</w>
+    <w ref="2.128" lemma="que" pos="CON" msd="MORPH=empty">{eoque}</w>
+    <w ref="2.128" lemma="saepio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">saeptum</w>
+    <w ref="2.128" lemma="fingo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fingit</w>
+    <w ref="2.128" lemma="animal" pos="NOMcom" msd="Case=Acc|Numb=Sing">animal</w>
+    <w ref="2.128" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

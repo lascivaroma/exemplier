@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">125</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno>
+            <idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">1.184-1.185</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:1.184-1.185">
+    <w ref="1.184-1.185" lemma="nec2" pos="CONcoo" msd="MORPH=empty">Nec</w>
+    <w ref="1.184-1.185" lemma="porro" pos="ADV" msd="Deg=Pos">porro</w>
+    <w ref="1.184-1.185" lemma="augeo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Adj|Voice=Pass">augendis</w>
+    <w ref="1.184-1.185" lemma="res" pos="NOMcom" msd="Case=Dat|Numb=Plur">rebus</w>
+    <w ref="1.184-1.185" lemma="spatium" pos="NOMcom" msd="Case=Abl|Numb=Sing">spatio</w>
+    <w ref="1.184-1.185" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Par|Tense=Fut|Voice=Act">foret</w>
+    <w ref="1.184-1.185" lemma="usus" pos="NOMcom" msd="Case=Nom|Numb=Sing">usus</w>
+    <w ref="1.184-1.185" lemma="semen1" pos="NOMcom" msd="Case=Gen|Numb=Sing">seminis</w>
+    <w ref="1.184-1.185" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1.184-1.185" lemma="coitus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">coitum</w>
+    <w ref="1.184-1.185" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.184-1.185" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1.184-1.185" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="1.184-1.185" lemma="nihilum" pos="NOMcom" msd="Case=Abl|Numb=Sing">nilo</w>
+    <w ref="1.184-1.185" lemma="cresco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">crescere</w>
+    <w ref="1.184-1.185" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">possent</w>
+    <w ref="1.184-1.185" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

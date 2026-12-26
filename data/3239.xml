@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">158</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Arnobe</persName> [<persName xml:lang="eng">Arnobius, of Sicca</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100902203/</idno>
+            <idno type="LC">n79-63599</idno>
+        </author>,
+        <title xml:lang="lat">Adversus Nationes \ Disputationum Adversus Gentes</title>,
+        <biblScope unit="ref">7.9</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0034.stoa001.opp-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0034.stoa001.opp-lat1:7.9">
+    <w ref="7.9" lemma="amo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">amant</w>
+    <w ref="7.9" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Masc">suos</w>
+    <w ref="7.9" lemma="fetus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">fetus</w>
+    <w ref="7.9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="7.9" lemma="gigno" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Mood=Adj|Voice=Pass">gignendis</w>
+    <w ref="7.9" lemma="conuenio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">conueniunt</w>
+    <w ref="7.9" lemma="liberi" pos="NOMcom" msd="Case=Dat|Numb=Plur">liberis</w>
+    <w ref="7.9" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="7.9" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="7.9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="7.9" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="7.9" lemma="proles" pos="NOMcom" msd="Case=Gen|Numb=Sing">prolis</w>
+    <w ref="7.9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="7.9" lemma="subrogo" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">subrogandae</w>
+    <w ref="7.9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="7.9" lemma="cura" pos="NOMcom" msd="Case=Nom|Numb=Sing">cura</w>
+    <w ref="7.9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="7.9" lemma="dulcedo" pos="NOMcom" msd="Case=Nom|Numb=Sing">dulcedo</w>
+    <w ref="7.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="7.9" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="7.9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="7.9" lemma="procreo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">procreata</w>
+    <w ref="7.9" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">197</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Amores </title>,
+        <biblScope unit="ref">3.7.68</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi001.perseus-lat2:3.7.68">
+    <w ref="3.7.68" lemma="nunc" pos="ADV" msd="Deg=Pos">Nunc</w>
+    <w ref="3.7.68" lemma="opus1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">opus</w>
+    <w ref="3.7.68" lemma="exposco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">exposcunt</w>
+    <w ref="3.7.68" lemma="militia" pos="NOMcom" msd="Case=Acc|Numb=Sing">militiamque</w>
+    <w ref="3.7.68" lemma="que" pos="CON" msd="MORPH=empty">{militiamque}</w>
+    <w ref="3.7.68" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="3.7.68" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

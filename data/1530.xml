@@ -14,6 +14,11 @@
         <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi004.perseus-lat2</idno>
     </bibl>
     <bibl ref="#TLL"><title>TLL</title>, <biblscope>VII.1.15.38ff</biblscope></bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">145</biblScope>
+    </bibl>
   <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi004.perseus-lat2:2.580" type="line">
     <w ref="2.580" lemma="implico" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">Impliciti</w>
     <w ref="2.580" lemma="laqueus" pos="NOMcom" msd="Case=Abl|Numb=Plur">laqueis</w>

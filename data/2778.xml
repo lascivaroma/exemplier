@@ -1,0 +1,61 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">29</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Orator</title>,
+        <biblScope unit="ref">154</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi040.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi040.perseus-lat2:154">
+    <w ref="154" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="154" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="154" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">illud</w>
+    <w ref="154" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="154" lemma="oleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">olet</w>
+    <w ref="154" lemma="unde2" pos="ADVint" msd="MORPH=empty">unde</w>
+    <w ref="154" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="154" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="154" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="154" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicitur</w>
+    <w ref="154" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="154" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Masc">illis</w>
+    <w ref="154" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="154" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="154" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="154" lemma="nos" pos="PROper" msd="Case=Dat|Numb=Plur">nobis</w>
+    <w ref="154" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="154" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicitur</w>
+    <w ref="154" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="154" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="154" lemma="nos" pos="PROper" msd="Case=Abl|Numb=Plur">nobiscum</w>
+    <w ref="154" lemma="cum3" pos="CON" msd="MORPH=empty">{nobiscum}</w>
+    <w ref="154" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="154" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="154" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="154" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="154" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">diceretur</w>
+    <w ref="154" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="154" lemma="obscaenter" pos="ADV" msd="Deg=Comp">obscaenius</w>
+    <w ref="154" lemma="concurro" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">concurrerent</w>
+    <w ref="154" lemma="littera" pos="NOMcom" msd="Case=Nom|Numb=Plur">litterae</w>
+    <w ref="154" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="154" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="154" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="154" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="154" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="154" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="154" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="154" lemma="interpono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=1">interposuissem</w>
+    <w ref="154" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="154" lemma="concurro" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">concurrissent</w>
+    <w ref="154" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

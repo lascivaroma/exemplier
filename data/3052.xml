@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">110</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Ibis</title>,
+        <biblScope unit="ref">454</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi010.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi010.perseus-lat2:454">
+    <w ref="454" lemma="incito1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Incitat</w>
+    <w ref="454" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="454" lemma="Phrygius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">Phrygios</w>
+    <w ref="454" lemma="uilis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">vilia</w>
+    <w ref="454" lemma="membrum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">membra</w>
+    <w ref="454" lemma="modus" pos="NOMcom" msd="Case=Acc|Numb=Plur">modos</w>
+    <w ref="454" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

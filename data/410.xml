@@ -13,6 +13,11 @@
         <biblScope unit="ref">4.241-4.242</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi007.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">109, 116</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi007.perseus-lat2:4.241-4.242">
         <w ana="#male #testicules" lemma="onus" pos="NOMcom" msd="Case=Acc|Numb=Sing">onus</w>
         <w lemma="inguen" pos="NOMcom" msd="Case=Gen|Numb=Sing">inguinis</w>

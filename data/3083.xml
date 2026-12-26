@@ -1,0 +1,73 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">52</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pline l'Ancien</persName> [<persName xml:lang="eng">Pliny the Elder</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219162/</idno>
+            <idno type="LC">n79-42075</idno>
+        </author>,
+        <title xml:lang="lat">Naturalis Historia / Historia Naturalis</title>,
+        <biblScope unit="ref">11.37</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0978.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0978.phi001.perseus-lat2:11.37">
+    <w ref="11.37" lemma="femina" pos="NOMcom" msd="Case=Dat|Numb=Plur">Feminis</w>
+    <w ref="11.37" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">eadem</w>
+    <w ref="11.37" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="11.37" lemma="praeter" pos="PRE" msd="MORPH=empty">praeterque</w>
+    <w ref="11.37" lemma="que" pos="CON" msd="MORPH=empty">{praeterque}</w>
+    <w ref="11.37" lemma="uesica" pos="NOMcom" msd="Case=Gen|Numb=Sing">vesicae</w>
+    <w ref="11.37" lemma="iungo" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">iunctus</w>
+    <w ref="11.37" lemma="utriculus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">utriculus</w>
+    <w ref="11.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.37" lemma="unde1" pos="ADVrel" msd="MORPH=empty">unde</w>
+    <w ref="11.37" lemma="dico2" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">dictus</w>
+    <w ref="11.37" lemma="uterus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">uterus</w>
+    <w ref="11.37" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="11.37" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="11.37" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">alio</w>
+    <w ref="11.37" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="11.37" lemma="locus" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">locos</w>
+    <w ref="11.37" lemma="appello1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">appellant</w>
+    <w ref="11.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.37" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="11.37" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11.37" lemma="reliquus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">reliquis</w>
+    <w ref="11.37" lemma="animal" pos="NOMcom" msd="Case=Abl|Numb=Plur">animalibus</w>
+    <w ref="11.37" lemma="uoluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">volvam</w>
+    <w ref="11.37" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="11.37" lemma="uipera" pos="NOMcom" msd="Case=Nom|Numb=Plur">viperae</w>
+    <w ref="11.37" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="11.37" lemma="intra2" pos="PRE" msd="MORPH=empty">intra</w>
+    <w ref="11.37" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="11.37" lemma="pario2" pos="NOMcom" msd="Case=Abl|Numb=Plur">parientibus</w>
+    <w ref="11.37" lemma="duplex" pos="ADJmul" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">duplex</w>
+    <w ref="11.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.37" lemma="ouum" pos="NOMcom" msd="Case=Acc|Numb=Plur">ova</w>
+    <w ref="11.37" lemma="genero" pos="VER" msd="Case=Gen|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">generantium</w>
+    <w ref="11.37" lemma="annecto" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">adnexa</w>
+    <w ref="11.37" lemma="praecordia" pos="NOMcom" msd="Case=Abl|Numb=Plur">praecordiis</w>
+    <w ref="11.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.37" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="11.37" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11.37" lemma="mulnus" pos="NOMcom" msd="Case=Abl|Numb=Sing">mulnere</w>
+    <w ref="11.37" lemma="geminus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">geminos</w>
+    <w ref="11.37" lemma="sinus" pos="NOMcom" msd="Case=Acc|Numb=Plur">sinus</w>
+    <w ref="11.37" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="11.37" lemma="uterque" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">utraque</w>
+    <w ref="11.37" lemma="pars" pos="NOMcom" msd="Case=Abl|Numb=Sing">parte</w>
+    <w ref="11.37" lemma="latus1" pos="NOMcom" msd="Case=Gen|Numb=Plur">laterum</w>
+    <w ref="11.37" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="11.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.37" lemma="funebris" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">funebris</w>
+    <w ref="11.37" lemma="quotiens1" pos="ADVrel" msd="MORPH=empty">quotiens</w>
+    <w ref="11.37" lemma="uerto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">versa</w>
+    <w ref="11.37" lemma="spiritus" pos="NOMcom" msd="Case=Acc|Numb=Sing">spiritum</w>
+    <w ref="11.37" lemma="includo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">inclusit</w>
+    <w ref="11.37" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

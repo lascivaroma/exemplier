@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pline l'Ancien</persName> [<persName xml:lang="eng">Pliny the Elder</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219162/</idno>
+            <idno type="LC">n79-42075</idno>
+        </author>,
+        <title xml:lang="lat">Naturalis Historia / Historia Naturalis</title>,
+        <biblScope unit="ref">20.16</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0978.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0978.phi001.perseus-lat2:20.16">
+    <w ref="20.16" lemma="sedo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sedat</w>
+    <w ref="20.16" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="20.16" lemma="tumor" pos="NOMcom" msd="Case=Nom|Numb=Plur">tumores</w>
+    <w ref="20.16" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="20.16" lemma="uirilis" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos" ana="#montero">virilium</w>
+    <w ref="20.16" lemma="malum1" pos="NOMcom" msd="Case=Acc|Numb=Plur">mala</w>
+    <w ref="20.16" lemma="siccus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">sicca</w>
+    <w ref="20.16" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="20.16" lemma="folium" pos="NOMcom" msd="Case=Abl|Numb=Plur">foliis</w>
+    <w ref="20.16" lemma="tero" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">tritis</w>
+    <w ref="20.16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="20.16" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="20.16" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Com">omni</w>
+    <w ref="20.16" lemma="usus" pos="NOMcom" msd="Case=Abl|Numb=Sing">usu</w>
+    <w ref="20.16" lemma="mire" pos="ADV" msd="Deg=Pos">mire</w>
+    <w ref="20.16" lemma="congruo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">congruens</w>
+    <w ref="20.16" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="20.16" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

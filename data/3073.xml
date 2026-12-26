@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">160</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pétrone</persName> [<persName xml:lang="eng">Petronius Arbiter</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95155909/</idno>
+            <idno type="LC">n79-142770</idno>
+        </author>,
+        <title xml:lang="lat">Satyricon / Satirae</title>,
+        <biblScope unit="ref">140</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0972.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0972.phi001.perseus-lat2:140">
+    <w ref="140" lemma="sic" pos="ADV" msd="Deg=Pos">Sic</w>
+    <w ref="140" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="140" lemma="mercenarius1" pos="NOMcom" msd="Case=Acc|Numb=Sing">mercennarium</w>
+    <w ref="140" lemma="amica" pos="NOMcom" msd="Case=Acc|Numb=Sing">amicamque</w>
+    <w ref="140" lemma="que" pos="CON" msd="MORPH=empty">{amicamque}</w>
+    <w ref="140" lemma="pono" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">positus</w>
+    <w ref="140" lemma="senex1" pos="NOMcom" msd="Case=Nom|Numb=Sing">senex</w>
+    <w ref="140" lemma="uelut1" pos="ADVrel" msd="MORPH=empty">veluti</w>
+    <w ref="140" lemma="oscillatio" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">oscillatione</w>
+    <w ref="140" lemma="ludo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">ludebat</w>
+    <w ref="140" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

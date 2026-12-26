@@ -1,0 +1,65 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">143</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tite-Live</persName> [<persName xml:lang="eng">Livy</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/76310470/</idno>
+            <idno type="LC">n79-15690</idno>
+        </author>,
+        <title xml:lang="lat">Ab Urbe Condita / ab Vrbe Condita </title>,
+        <biblScope unit="ref">1.4.2.6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0914.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0914.phi001.perseus-lat2:1.4.2.6">
+    <w ref="1.4.2.6" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="1.4.2.6" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1.4.2.6" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">aliam</w>
+    <w ref="1.4.2.6" lemma="uis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vim</w>
+    <w ref="1.4.2.6" lemma="connubium" pos="NOMcom" msd="Case=Acc|Numb=Plur">conubia</w>
+    <w ref="1.4.2.6" lemma="promiscuus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">promiscua</w>
+    <w ref="1.4.2.6" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">habere</w>
+    <w ref="1.4.2.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4.2.6" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="1.4.2.6" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1.4.2.6" lemma="fera" pos="NOMcom" msd="Case=Gen|Numb=Plur">ferarum</w>
+    <w ref="1.4.2.6" lemma="prope1" pos="ADV" msd="Deg=Pos">prope</w>
+    <w ref="1.4.2.6" lemma="ritus" pos="NOMcom" msd="Case=Abl|Numb=Sing">ritu</w>
+    <w ref="1.4.2.6" lemma="uulgo1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">vulgentur</w>
+    <w ref="1.4.2.6" lemma="concubitus" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#montero">concubitus</w>
+    <w ref="1.4.2.6" lemma="plebs" pos="NOMcom" msd="Case=Gen|Numb=Sing">plebis</w>
+    <w ref="1.4.2.6" lemma="pater" pos="NOMcom" msd="Case=Gen|Numb=Plur">patrumque</w>
+    <w ref="1.4.2.6" lemma="que" pos="CON" msd="MORPH=empty">{patrumque}</w>
+    <w ref="1.4.2.6" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="1.4.2.6" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1.4.2.6" lemma="qui3" pos="ADVint" msd="Case=Nom">qui</w>
+    <w ref="1.4.2.6" lemma="nascor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc">natus</w>
+    <w ref="1.4.2.6" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="1.4.2.6" lemma="ignoro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">ignoret</w>
+    <w ref="1.4.2.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4.2.6" lemma="quis1" pos="PROint" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="1.4.2.6" lemma="sanguis" pos="NOMcom" msd="Case=Gen|Numb=Sing">sanguinis</w>
+    <w ref="1.4.2.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4.2.6" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Plur|Gend=MascNeut">quorum</w>
+    <w ref="1.4.2.6" lemma="sacrum" pos="NOMcom" msd="Case=Gen|Numb=Plur">sacrorum</w>
+    <w ref="1.4.2.6" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="1.4.2.6" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="1.4.2.6" lemma="dimidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">dimidius</w>
+    <w ref="1.4.2.6" lemma="pater" pos="NOMcom" msd="Case=Gen|Numb=Plur">patrum</w>
+    <w ref="1.4.2.6" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="1.4.2.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4.2.6" lemma="dimidius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Deg=Comp">dimidius</w>
+    <w ref="1.4.2.6" lemma="plebs" pos="NOMcom" msd="Case=Gen|Numb=Sing">plebis</w>
+    <w ref="1.4.2.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.4.2.6" lemma="ne3" pos="ADVneg" msd="MORPH=empty">ne</w>
+    <w ref="1.4.2.6" lemma="sui" pos="PROref" msd="Case=Abl|Numb=Sing">secum</w>
+    <w ref="1.4.2.6" lemma="cum3" pos="CON" msd="MORPH=empty">{secum}</w>
+    <w ref="1.4.2.6" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="1.4.2.6" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="1.4.2.6" lemma="concors" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">concors</w>
+    <w ref="1.4.2.6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">53</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tacitus, Cornelius</persName> [<persName xml:lang="eng">Tacitus, Cornelius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100226923/</idno>
+            <idno type="LC">n80-145600</idno>
+        </author>,
+        <title xml:lang="lat">Annales / Ab excessu divi Augusti</title>,
+        <biblScope unit="ref">6.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1351.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1351.phi005.perseus-lat2:6.1">
+    <w ref="6.1" lemma="tunc" pos="ADV" msd="Deg=Pos">tuncque</w>
+    <w ref="6.1" lemma="que" pos="CON" msd="MORPH=empty">{tuncque}</w>
+    <w ref="6.1" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="6.1" lemma="ignotus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">ignota</w>
+    <w ref="6.1" lemma="antea" pos="ADV" msd="Deg=Pos">antea</w>
+    <w ref="6.1" lemma="uocabulum" pos="NOMcom" msd="Case=Nom|Numb=Plur">vocabula</w>
+    <w ref="6.1" lemma="reperio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">reperta</w>
+    <w ref="6.1" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="6.1" lemma="sellarius" pos="NOMcom" msd="Case=Gen|Numb=Plur">sellariorum</w>
+    <w ref="6.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6.1" lemma="spintria" pos="NOMcom" msd="Case=Gen|Numb=Plur">spintriarum</w>
+    <w ref="6.1" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="6.1" lemma="foeditas" pos="NOMcom" msd="Case=Abl|Numb=Sing">foeditate</w>
+    <w ref="6.1" lemma="locus" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#montero">loci</w>
+    <w ref="6.1" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="6.1" lemma="multiplex" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">multiplici</w>
+    <w ref="6.1" lemma="patientia" pos="NOMcom" msd="Case=Abl|Numb=Sing">patientia</w>
+    <w ref="6.1" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">204</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Pseudolus </title>,
+        <biblScope unit="ref">785-787</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi016.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi016.perseus-lat2:785-787">
+    <w ref="785-787" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="785-787" lemma="quispiam" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quispiam</w>
+    <w ref="785-787" lemma="do" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">det</w>
+    <w ref="785-787" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="785-787" lemma="manus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">manus</w>
+    <w ref="785-787" lemma="grauis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">gravior</w>
+    <w ref="785-787" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">siet</w>
+    <w ref="785-787" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785-787" lemma="quamquam2" pos="CONsub" msd="MORPH=empty">quamquam</w>
+    <w ref="785-787" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">illud</w>
+    <w ref="785-787" lemma="aio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">aiunt</w>
+    <w ref="785-787" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">magno</w>
+    <w ref="785-787" lemma="gemitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">gemitu</w>
+    <w ref="785-787" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fieri</w>
+    <w ref="785-787" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785-787" lemma="comprimo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">comprimere</w>
+    <w ref="785-787" lemma="dens" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">dentes</w>
+    <w ref="785-787" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=1">videor</w>
+    <w ref="785-787" lemma="possum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">posse</w>
+    <w ref="785-787" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">aliquo</w>
+    <w ref="785-787" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="785-787" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

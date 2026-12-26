@@ -13,6 +13,11 @@
         <biblScope unit="ref">33.5-33.6</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">66, 112</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:33.5-33.6" type="line">
     <w ref="33.5" lemma="turpis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">turpe</w>
     <w ref="33.5" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>

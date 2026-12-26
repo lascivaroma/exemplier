@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">211</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">68a.28-68a.30</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:68a.28-68a.30">
+    <w ref="68a.28-68a.30" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">isque</w>
+    <w ref="68a.28-68a.30" lemma="que" pos="CON" msd="MORPH=empty">{isque}</w>
+    <w ref="68a.28-68a.30" lemma="domus" pos="NOMcom" msd="Case=Acc|Numb=Sing">domum</w>
+    <w ref="68a.28-68a.30" lemma="nos" pos="PROper" msd="Case=Dat|Numb=Plur">nobis</w>
+    <w ref="68a.28-68a.30" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">isque</w>
+    <w ref="68a.28-68a.30" lemma="que" pos="CON" msd="MORPH=empty">{isque}</w>
+    <w ref="68a.28-68a.30" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dedit</w>
+    <w ref="68a.28-68a.30" lemma="domina" pos="NOMcom" msd="Case=Dat|Numb=Sing">dominae</w>
+    <w ref="68a.28-68a.30" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="68a.28-68a.30" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="68a.28-68a.30" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="68a.28-68a.30" lemma="communis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">communes</w>
+    <w ref="68a.28-68a.30" lemma="exerceo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=1" ana="#montero">exerceremus</w>
+    <w ref="68a.28-68a.30" lemma="amor" pos="NOMcom" msd="Case=Acc|Numb=Plur">amores</w>
+    <w ref="68a.28-68a.30" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="68a.28-68a.30" lemma="quo3" pos="ADVint" msd="Case=Abl">quo</w>
+    <w ref="68a.28-68a.30" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">mea</w>
+    <w ref="68a.28-68a.30" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="68a.28-68a.30" lemma="mollis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">molli</w>
+    <w ref="68a.28-68a.30" lemma="candidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">candida</w>
+    <w ref="68a.28-68a.30" lemma="diua" pos="NOMcom" msd="Case=Voc|Numb=Sing">diva</w>
+    <w ref="68a.28-68a.30" lemma="pes" pos="NOMcom" msd="Case=Abl|Numb=Sing">pede</w>
+  </quote>
+</div>

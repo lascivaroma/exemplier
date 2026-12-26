@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">192</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pétrone</persName> [<persName xml:lang="eng">Petronius Arbiter</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95155909/</idno>
+            <idno type="LC">n79-142770</idno>
+        </author>,
+        <title xml:lang="lat">Satyricon / Satirae</title>,
+        <biblScope unit="ref">140</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0972.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0972.phi001.perseus-lat2:140">
+    <w ref="140" lemma="cum3" pos="CONsub" msd="MORPH=empty">Cum</w>
+    <w ref="140" lemma="ergo2" pos="CONcoo" msd="MORPH=empty">ergo</w>
+    <w ref="140" lemma="res" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">res</w>
+    <w ref="140" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="140" lemma="effectus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">effectum</w>
+    <w ref="140" lemma="specto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">spectaret</w>
+    <w ref="140" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="140" lemma="clarus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">clara</w>
+    <w ref="140" lemma="Eumolpus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Eumolpus</w>
+    <w ref="140" lemma="uox" pos="NOMcom" msd="Case=Abl|Numb=Sing">voce</w>
+    <w ref="140" lemma="exhortor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Dep|Person=3">exhortabatur</w>
+    <w ref="140" lemma="Corax" pos="NOMpro" msd="Case=Nom|Numb=Sing">Coraca</w>
+    <w ref="140" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="140" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="140" lemma="spisso" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">spissaret</w>
+    <w ref="140" lemma="officium" pos="NOMcom" msd="Case=Acc|Numb=Sing">officium</w>
+    <w ref="140" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

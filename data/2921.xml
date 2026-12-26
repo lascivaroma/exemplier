@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">151</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">1.2.33-1.2.35</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:1.2.33-1.2.35">
+    <w ref="1.2.33-1.2.35" lemma="‘" pos="PUNC" msd="MORPH=empty">‘</w>
+    <w ref="1.2.33-1.2.35" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="1.2.33-1.2.35" lemma="simul3" pos="CONsub" msd="MORPH=empty">simul</w>
+    <w ref="1.2.33-1.2.35" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="1.2.33-1.2.35" lemma="uena" pos="NOMcom" msd="Case=Acc|Numb=Plur">venas</w>
+    <w ref="1.2.33-1.2.35" lemma="inflo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">inflavit</w>
+    <w ref="1.2.33-1.2.35" lemma="teter" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">taetra</w>
+    <w ref="1.2.33-1.2.35" lemma="libido" pos="NOMcom" msd="Case=Nom|Numb=Sing">libido</w>
+    <w ref="1.2.33-1.2.35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.33-1.2.35" lemma="huc" pos="ADV" msd="Deg=Pos">huc</w>
+    <w ref="1.2.33-1.2.35" lemma="iuuenis1" pos="NOMcom" msd="Case=Nom|Numb=Plur">iuvenes</w>
+    <w ref="1.2.33-1.2.35" lemma="aequus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">aequom</w>
+    <w ref="1.2.33-1.2.35" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.2.33-1.2.35" lemma="descendo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">descendere</w>
+    <w ref="1.2.33-1.2.35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.33-1.2.35" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.2.33-1.2.35" lemma="alienus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">alienas</w>
+    <w ref="1.2.33-1.2.35" lemma="permolo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">permolere</w>
+    <w ref="1.2.33-1.2.35" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Plur">uxores</w>
+    <w ref="1.2.33-1.2.35" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.2.33-1.2.35" lemma="’" pos="PUNC" msd="MORPH=empty">’</w>
+    <w ref="1.2.33-1.2.35" lemma="‘" pos="PUNC" msd="MORPH=empty">‘</w>
+    <w ref="1.2.33-1.2.35" lemma="nolo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">nolim</w>
+    <w ref="1.2.33-1.2.35" lemma="laudo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">laudarier</w>
+    <w ref="1.2.33-1.2.35" lemma="’" pos="PUNC" msd="MORPH=empty">’</w>
+    <w ref="1.2.33-1.2.35" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+  </quote>
+</div>

@@ -1,0 +1,84 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tite-Live</persName> [<persName xml:lang="eng">Livy</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/76310470/</idno>
+            <idno type="LC">n79-15690</idno>
+        </author>,
+        <title xml:lang="lat">Ab Urbe Condita / ab Vrbe Condita </title>,
+        <biblScope unit="ref">3bis.39.9.6-3bis.39.9.7</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0914.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0914.phi001.perseus-lat2:3bis.39.9.6-3bis.39.9.7">
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="hic1" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">huic</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="consuetudo" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">consuetudo</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="iuxta2" pos="PRE" msd="MORPH=empty">iuxta</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="uicinitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">vicinitatem</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="Aebutius" pos="NOMpro" msd="Case=Abl|Numb=Sing">Aebutio</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="parum2" pos="ADV" msd="Deg=Sup">minime</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="adolescens1" pos="NOMcom" msd="Case=Gen|Numb=Sing">adulescentis</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="res" pos="NOMcom" msd="Case=Gen|Numb=Sing">rei</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="fama" pos="NOMcom" msd="Case=Dat|Numb=Sing">famae</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="damnosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">damnosa</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="ultro" pos="ADV" msd="Deg=Pos">ultro</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="amo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc">amatus</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="appetitus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Deg=Pos">appetitusque</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="que" pos="CON" msd="MORPH=empty">{appetitusque}</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="maligne" pos="ADV" msd="Deg=Pos">maligne</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="praebeo" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">praebentibus</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="sui2" pos="PROpos.ref" msd="Case=Dat|Numb=Plur|Gend=Com">suis</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="meretricula" pos="NOMcom" msd="Case=Gen|Numb=Sing">meretriculae</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="munificentia" pos="NOMcom" msd="Case=Nom|Numb=Sing">munificentia</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="sustineo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">sustinebatur</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="quin1" pos="ADV" msd="Deg=Pos">quin</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">eo</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="procedo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">processerat</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">consuetudine</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="capio2" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">capta</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="patronus" pos="NOMcom" msd="Case=Gen|Numb=Sing">patroni</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="mors" pos="NOMcom" msd="Case=Acc|Numb=Sing">mortem</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="nullus" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">nullius</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">manu</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="tutor1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tutore</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="tribunus" pos="NOMcom" msd="Case=Abl|Numb=Plur">tribunis</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="praetor" pos="NOMcom" msd="Case=Abl|Numb=Sing">praetore</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="peto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">petito</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="testamentum" pos="NOMcom" msd="Case=Acc|Numb=Sing">testamentum</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">faceret</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="Aebutius" pos="NOMpro" msd="Case=Acc|Numb=Sing">Aebutium</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="instituo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">institueret</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="heres" pos="NOMcom" msd="Case=Acc|Numb=Sing">heredem</w>
+    <w ref="3bis.39.9.6-3bis.39.9.7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

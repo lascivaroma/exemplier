@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">126</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 4 B.C.-65 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/90637919/</idno>
+            <idno type="LC">n79-4229</idno>
+        </author>,
+        <title xml:lang="lat">Phaedra / Hippolytus</title>,
+        <biblScope unit="ref">160</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1017.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1017.phi005.perseus-lat2:160">
+    <w ref="160" lemma="coitus" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">coitus</w>
+    <w ref="160" lemma="nefandus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">nefandos</w>
+    <w ref="160" lemma="ut" pos="CONsub" msd="MORPH=empty">utque</w>
+    <w ref="160" lemma="que" pos="CON" msd="MORPH=empty">{utque}</w>
+    <w ref="160" lemma="contingo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">contingat</w>
+    <w ref="160" lemma="stuprum" pos="NOMcom" msd="Case=Abl|Numb=Sing">stupro</w>
+  </quote>
+</div>

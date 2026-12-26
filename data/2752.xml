@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">203</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">66.81</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66.81">
+    <w ref="66.81" lemma="trado" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2" ana="#montero">tradite</w>
+    <w ref="66.81" lemma="nudo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">nudantes</w>
+    <w ref="66.81" lemma="reicio" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">reiecta</w>
+    <w ref="66.81" lemma="uestis" pos="NOMcom" msd="Case=Abl|Numb=Sing">veste</w>
+    <w ref="66.81" lemma="papilla" pos="NOMcom" msd="Case=Acc|Numb=Plur">papillas</w>
+    <w ref="66.81" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

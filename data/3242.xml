@@ -1,0 +1,67 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">229</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Isidore de Séville</persName> [<persName xml:lang="eng">Isidore, of Seville, Saint, d. 636</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/803890/</idno>
+            <idno type="LC">n80-139470</idno>
+        </author>,
+        <title xml:lang="lat">Origines (Etymologiarum)</title>,
+        <biblScope unit="ref">1.37</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0159.stoa004.thayer-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0159.stoa004.thayer-lat1:1.37">
+    <w ref="1.37" lemma="significo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">Significavit</w>
+    <w ref="1.37" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1.37" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="1.37" lemma="copulatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">copulationem</w>
+    <w ref="1.37" lemma="uerbum" pos="NOMcom" msd="Case=Gen|Numb=Plur">verborum</w>
+    <w ref="1.37" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=Fem">unam</w>
+    <w ref="1.37" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Sing">rem</w>
+    <w ref="1.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.37" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="1.37" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.37" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vivit</w>
+    <w ref="1.37" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.37" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">Hic</w>
+    <w ref="1.37" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="1.37" lemma="tropus" pos="NOMcom" msd="Case=Nom|Numb=Sing">tropus</w>
+    <w ref="1.37" lemma="geminus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">geminus</w>
+    <w ref="1.37" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.37" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.37" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="1.37" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1.37" lemma="ueritas" pos="NOMcom" msd="Case=Acc|Numb=Sing">veritatem</w>
+    <w ref="1.37" lemma="splendide" pos="ADV" msd="Deg=Pos">splendide</w>
+    <w ref="1.37" lemma="produco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">producit</w>
+    <w ref="1.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.37" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1.37" lemma="foeditas" pos="NOMcom" msd="Case=Acc|Numb=Sing">foeditatem</w>
+    <w ref="1.37" lemma="circuitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">circuitu</w>
+    <w ref="1.37" lemma="euito" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">evitat</w>
+    <w ref="1.37" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.37" lemma="ueritas" pos="NOMcom" msd="Case=Acc|Numb=Sing">Veritatem</w>
+    <w ref="1.37" lemma="splendide" pos="ADV" msd="Deg=Pos">splendide</w>
+    <w ref="1.37" lemma="produco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">producit</w>
+    <w ref="1.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.37" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="1.37" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="1.37" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Sing">Virg</w>
+    <w ref="1.37" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.37" lemma="aen" pos="INJ" msd="MORPH=empty">Aen</w>
+    <w ref="1.37" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.37" lemma="3" pos="ADJcar" msd="MORPH=empty">4</w>
+    <w ref="1.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.37" lemma="3" pos="ADJcar" msd="MORPH=empty">584</w>
+    <w ref="1.37" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="1.37" lemma="3" pos="ADJcar" msd="MORPH=empty">9</w>
+    <w ref="1.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.37" lemma="3" pos="ADJcar" msd="MORPH=empty">459</w>
+    <w ref="1.37" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="1.37" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

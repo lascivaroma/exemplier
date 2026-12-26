@@ -13,6 +13,11 @@
         <biblScope unit="ref">1.58.5-1.58.6</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">58</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:1.58.5-1.58.6" type="line">
     <w ref="1.58.5" lemma="sed" pos="CONcoo" msd="MORPH=empty">Sed</w>
     <w ref="1.58.5" lemma="sestertiolus" pos="NOMcom" msd="Case=Acc|Numb=Sing">sestertiolum</w>

@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">154, 194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Caligula</title>,
+        <biblScope unit="ref">24.1-24.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo014.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo014.perseus-lat2:24.1-24.3">
+    <w ref="24.1-24.3" lemma="cum2" pos="PRE" msd="MORPH=empty">Cum</w>
+    <w ref="24.1-24.3" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="24.1-24.3" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Plur">sororibus</w>
+    <w ref="24.1-24.3" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="24.1-24.3" lemma="consuetudo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">consuetudinem</w>
+    <w ref="24.1-24.3" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#montero">stupri</w>
+    <w ref="24.1-24.3" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fecit</w>
+    <w ref="24.1-24.3" lemma="plenus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">plenoque</w>
+    <w ref="24.1-24.3" lemma="que" pos="CON" msd="MORPH=empty">{plenoque}</w>
+    <w ref="24.1-24.3" lemma="conuiuium" pos="NOMcom" msd="Case=Abl|Numb=Sing">conuiuio</w>
+    <w ref="24.1-24.3" lemma="singulus" pos="ADJdis" msd="Case=Acc|Numb=Plur|Gend=Fem">singulas</w>
+    <w ref="24.1-24.3" lemma="infra2" pos="PRE" msd="MORPH=empty">infra</w>
+    <w ref="24.1-24.3" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="24.1-24.3" lemma="uicissim" pos="ADV" msd="Deg=Pos">uicissim</w>
+    <w ref="24.1-24.3" lemma="colloco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">conlocabat</w>
+    <w ref="24.1-24.3" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="24.1-24.3" lemma="supra1" pos="ADV" msd="Deg=Pos">supra</w>
+    <w ref="24.1-24.3" lemma="cubo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">cubante</w>
+    <w ref="24.1-24.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

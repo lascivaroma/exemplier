@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">166</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Juvénal</persName> [<persName xml:lang="eng">Juvenal</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/83985148/</idno>
+            <idno type="LC">n79-60985</idno>
+        </author>,
+        <title xml:lang="lat">Saturae </title>,
+        <biblScope unit="ref">1.1.131</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:1.1.131">
+    <w ref="1.1.131" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="1.1.131" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1.1.131" lemma="effigies" pos="NOMcom" msd="Case=Acc|Numb=Sing">effigiem</w>
+    <w ref="1.1.131" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.1.131" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="1.1.131" lemma="meio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">meiere</w>
+    <w ref="1.1.131" lemma="fas" pos="NOMcom" msd="Case=Ind">fas</w>
+    <w ref="1.1.131" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.1.131" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

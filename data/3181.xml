@@ -1,0 +1,59 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">208</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">3.76.1-3.76.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:3.76.1-3.76.4">
+    <w ref="3.76.1-3.76.4" lemma="Arrigas" pos="NOMpro" msd="Case=Gen|Numb=Sing">Arrigis</w>
+    <w ref="3.76.1-3.76.4" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="3.76.1-3.76.4" lemma="uetulus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">vetulas</w>
+    <w ref="3.76.1-3.76.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.76.1-3.76.4" lemma="fastidio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">fastidis</w>
+    <w ref="3.76.1-3.76.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.76.1-3.76.4" lemma="Bassus" pos="NOMpro" msd="Case=Voc|Numb=Sing">Basse</w>
+    <w ref="3.76.1-3.76.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.76.1-3.76.4" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Plur">puellas</w>
+    <w ref="3.76.1-3.76.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.76.1-3.76.4" lemma="nec2" pos="CONcoo" msd="MORPH=empty">Nec</w>
+    <w ref="3.76.1-3.76.4" lemma="formosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">formosa</w>
+    <w ref="3.76.1-3.76.4" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="3.76.1-3.76.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.76.1-3.76.4" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="3.76.1-3.76.4" lemma="morior" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Fut|Voice=Dep">moritura</w>
+    <w ref="3.76.1-3.76.4" lemma="placeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">placet</w>
+    <w ref="3.76.1-3.76.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="3.76.1-3.76.4" lemma="hic2" pos="ADV" msd="Gend=Masc|Deg=Pos">Hic</w>
+    <w ref="3.76.1-3.76.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.76.1-3.76.4" lemma="rogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">rogo</w>
+    <w ref="3.76.1-3.76.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.76.1-3.76.4" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="3.76.1-3.76.4" lemma="furor1" pos="NOMcom" msd="Case=Nom|Numb=Sing">furor</w>
+    <w ref="3.76.1-3.76.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="3.76.1-3.76.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.76.1-3.76.4" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="3.76.1-3.76.4" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">haec</w>
+    <w ref="3.76.1-3.76.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="3.76.1-3.76.4" lemma="mentula" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">mentula</w>
+    <w ref="3.76.1-3.76.4" lemma="demens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">demens</w>
+    <w ref="3.76.1-3.76.4" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="3.76.1-3.76.4" lemma="cum3" pos="CONsub" msd="MORPH=empty">Cum</w>
+    <w ref="3.76.1-3.76.4" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">possis</w>
+    <w ref="3.76.1-3.76.4" lemma="Hecabe" pos="NOMpro" msd="Case=Acc|Numb=Sing">Hecaben</w>
+    <w ref="3.76.1-3.76.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.76.1-3.76.4" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="3.76.1-3.76.4" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">potes</w>
+    <w ref="3.76.1-3.76.4" lemma="Andromacha" pos="NOMpro" msd="Case=Acc|Numb=Sing">Andromachen</w>
+    <w ref="3.76.1-3.76.4" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+  </quote>
+</div>

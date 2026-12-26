@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">202</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Apulée</persName> [<persName xml:lang="eng">Apuleius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/32115433</idno>
+            <idno type="LC">n80-126286</idno>
+        </author>,
+        <title xml:lang="lat">Metamorphoses</title>,
+        <biblScope unit="ref">7.14</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1212.phi002.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1212.phi002.perseus-lat1:7.14">
+    <w ref="7.14" lemma="post2" pos="PRE" msd="MORPH=empty">Post</w>
+    <w ref="7.14" lemma="nox" pos="NOMcom" msd="Case=Acc|Numb=Sing">noctem</w>
+    <w ref="7.14" lemma="unicus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">unicam</w>
+    <w ref="7.14" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="7.14" lemma="rudimentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">rudimenta</w>
+    <w ref="7.14" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#montero">Veneris</w>
+    <w ref="7.14" lemma="recens1" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">recens</w>
+    <w ref="7.14" lemma="nupta" pos="NOMcom" msd="Case=Nom|Numb=Sing|Mood=Par|Tense=Perf|Voice=Pass">nupta</w>
+    <w ref="7.14" lemma="gratia" pos="NOMcom" msd="Case=Acc|Numb=Plur">gratias</w>
+    <w ref="7.14" lemma="superus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Sup">summas</w>
+    <w ref="7.14" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="7.14" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Masc">suos</w>
+    <w ref="7.14" lemma="parens1" pos="NOMcom" msd="Case=Acc|Numb=Plur">parentes</w>
+    <w ref="7.14" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="7.14" lemma="maritus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">maritum</w>
+    <w ref="7.14" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="7.14" lemma="memini" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">meminisse</w>
+    <w ref="7.14" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="7.14" lemma="desisto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">destitit</w>
+    <w ref="7.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="7.14" lemma="quoad1" pos="ADVrel" msd="MORPH=empty">quoad</w>
+    <w ref="7.14" lemma="superus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">summos</w>
+    <w ref="7.14" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">illi</w>
+    <w ref="7.14" lemma="promitto" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">promitterent</w>
+    <w ref="7.14" lemma="honor" pos="NOMcom" msd="Case=Acc|Numb=Plur">honores</w>
+    <w ref="7.14" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Fut|Voice=Act">habituri</w>
+    <w ref="7.14" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="7.14" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

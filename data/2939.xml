@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">203</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">2.5.76</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:2.5.76">
+    <w ref="2.5.76" lemma="Penelope" pos="NOMpro" msd="Case=Acc|Numb=Sing">Penelopam</w>
+    <w ref="2.5.76" lemma="facilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">facilis</w>
+    <w ref="2.5.76" lemma="potis" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Com|Deg=Comp">potiori</w>
+    <w ref="2.5.76" lemma="trado" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2" ana="#montero">trade</w>
+    <w ref="2.5.76" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.5.76" lemma="’" pos="PUNC" msd="MORPH=empty">’</w>
+    <w ref="2.5.76" lemma="‘" pos="PUNC" msd="MORPH=empty">‘</w>
+    <w ref="2.5.76" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">putasne</w>
+    <w ref="2.5.76" lemma="ne2" pos="ADV" msd="MORPH=empty">{putasne}</w>
+  </quote>
+</div>

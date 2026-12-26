@@ -13,6 +13,11 @@
         <biblScope unit="ref">2.33a.22</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0620.phi001.perseus-lat3</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">208</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0620.phi001.perseus-lat3:2.33a.22" type="line">
     <w ref="2.33a.22" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Plur">noctibus</w>
     <w ref="2.33a.22" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>

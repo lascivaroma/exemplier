@@ -1,0 +1,161 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">243</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Orator</title>,
+        <biblScope unit="ref">70-71</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi040.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi040.perseus-lat2:70-71">
+    <w ref="70-71" lemma="sed" pos="CONcoo" msd="MORPH=empty">Sed</w>
+    <w ref="70-71" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="70-71" lemma="eloquentia" pos="NOMcom" msd="Case=Dat|Numb=Sing">eloquentiae</w>
+    <w ref="70-71" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="70-71" lemma="reliquus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Fem|Deg=Pos">reliquarum</w>
+    <w ref="70-71" lemma="res" pos="NOMcom" msd="Case=Gen|Numb=Plur">rerum</w>
+    <w ref="70-71" lemma="fundamentum" pos="NOMcom" msd="Case=Nom|Numb=Sing">fundamentum</w>
+    <w ref="70-71" lemma="sapientia" pos="NOMcom" msd="Case=Nom|Numb=Sing">sapientia</w>
+    <w ref="70-71" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="70-71" lemma="ut1" pos="ADVrel" msd="MORPH=empty">Vt</w>
+    <w ref="70-71" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="70-71" lemma="uita" pos="NOMcom" msd="Case=Abl|Numb=Sing">vita</w>
+    <w ref="70-71" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="70-71" lemma="oratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">oratione</w>
+    <w ref="70-71" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="70-71" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="70-71" lemma="difficilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">difficilius</w>
+    <w ref="70-71" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="70-71" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="70-71" lemma="decet" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">deceat</w>
+    <w ref="70-71" lemma="uideo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">videre</w>
+    <w ref="70-71" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="70-71" lemma="[Greek]" pos="FOR" msd="MORPH=empty">πρέπον</w>
+    <w ref="70-71" lemma="appello1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">appellant</w>
+    <w ref="70-71" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="70-71" lemma="Graeci" pos="NOMpro" msd="Case=Nom|Numb=Plur">Graeci</w>
+    <w ref="70-71" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="70-71" lemma="nos" pos="PROper" msd="Case=Nom|Numb=Plur">nos</w>
+    <w ref="70-71" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=1">dicamus</w>
+    <w ref="70-71" lemma="sane" pos="ADV" msd="Deg=Pos">sane</w>
+    <w ref="70-71" lemma="decorus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Deg=Pos">decorum</w>
+    <w ref="70-71" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="70-71" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="70-71" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="70-71" lemma="praeclare" pos="ADV" msd="Deg=Pos">praeclare</w>
+    <w ref="70-71" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="70-71" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">multa</w>
+    <w ref="70-71" lemma="praecipio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">praecipiuntur</w>
+    <w ref="70-71" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="70-71" lemma="res" pos="NOMcom" msd="Case=Nom|Numb=Sing">res</w>
+    <w ref="70-71" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="70-71" lemma="cognitio" pos="NOMcom" msd="Case=Abl|Numb=Sing">cognitione</w>
+    <w ref="70-71" lemma="dignus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Sup">dignissima</w>
+    <w ref="70-71" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="70-71" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">huius</w>
+    <w ref="70-71" lemma="ignoratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">ignoratione</w>
+    <w ref="70-71" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="70-71" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="70-71" lemma="uita" pos="NOMcom" msd="Case=Abl|Numb=Sing">vita</w>
+    <w ref="70-71" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="70-71" lemma="saepe" pos="ADV" msd="Deg=Sup">saepissime</w>
+    <w ref="70-71" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="70-71" lemma="poema" pos="NOMcom" msd="Case=Abl|Numb=Plur">poematis</w>
+    <w ref="70-71" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="70-71" lemma="oratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">oratione</w>
+    <w ref="70-71" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">peccatur</w>
+    <w ref="70-71" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="70-71" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="70-71" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="70-71" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="70-71" lemma="decet" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">deceat</w>
+    <w ref="70-71" lemma="orator" pos="NOMcom" msd="Case=Dat|Numb=Sing">oratori</w>
+    <w ref="70-71" lemma="uideo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">videndum</w>
+    <w ref="70-71" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="70-71" lemma="sententia" pos="NOMcom" msd="Case=Abl|Numb=Plur">sententiis</w>
+    <w ref="70-71" lemma="solum2" pos="ADV" msd="Deg=Pos">solum</w>
+    <w ref="70-71" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="70-71" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="70-71" lemma="uerbum" pos="NOMcom" msd="Case=Abl|Numb=Plur">verbis</w>
+    <w ref="70-71" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="70-71" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="70-71" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="70-71" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">omnis</w>
+    <w ref="70-71" lemma="fortuna" pos="NOMcom" msd="Case=Nom|Numb=Sing">fortuna</w>
+    <w ref="70-71" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="70-71" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="70-71" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">omnis</w>
+    <w ref="70-71" lemma="honor" pos="NOMcom" msd="Case=Nom|Numb=Sing">honos</w>
+    <w ref="70-71" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="70-71" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="70-71" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">omnis</w>
+    <w ref="70-71" lemma="auctoritas" pos="NOMcom" msd="Case=Nom|Numb=Sing">auctoritas</w>
+    <w ref="70-71" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="70-71" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="70-71" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">omnis</w>
+    <w ref="70-71" lemma="aetas" pos="NOMcom" msd="Case=Nom|Numb=Sing">aetas</w>
+    <w ref="70-71" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="70-71" lemma="uero4" pos="CONcoo" msd="Deg=Pos">vero</w>
+    <w ref="70-71" lemma="locus" pos="NOMcom" msd="Case=Nom|Numb=Sing">locus</w>
+    <w ref="70-71" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="70-71" lemma="tempus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">tempus</w>
+    <w ref="70-71" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="70-71" lemma="auditor" pos="NOMcom" msd="Case=Nom|Numb=Sing">auditor</w>
+    <w ref="70-71" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">omnis</w>
+    <w ref="70-71" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eodem</w>
+    <w ref="70-71" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="70-71" lemma="uerbum" pos="NOMcom" msd="Case=Gen|Numb=Plur">verborum</w>
+    <w ref="70-71" lemma="genus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">genere</w>
+    <w ref="70-71" lemma="tracto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Adj|Voice=Pass">tractandus</w>
+    <w ref="70-71" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="70-71" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="70-71" lemma="sententia" pos="NOMcom" msd="Case=Gen|Numb=Plur">sententiarum</w>
+    <w ref="70-71" lemma="semper" pos="ADV" msd="Deg=Pos">semperque</w>
+    <w ref="70-71" lemma="que" pos="CON" msd="MORPH=empty">{semperque}</w>
+    <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="70-71" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Com">omni</w>
+    <w ref="70-71" lemma="pars" pos="NOMcom" msd="Case=Abl|Numb=Sing">parte</w>
+    <w ref="70-71" lemma="oratio" pos="NOMcom" msd="Case=Gen|Numb=Sing">orationis</w>
+    <w ref="70-71" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="70-71" lemma="uita" pos="NOMcom" msd="Case=Gen|Numb=Sing">vitae</w>
+    <w ref="70-71" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="70-71" lemma="decet" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">deceat</w>
+    <w ref="70-71" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="70-71" lemma="considero" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">considerandum</w>
+    <w ref="70-71" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+        <w ref="70-71" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+        <w ref="70-71" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+        <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+        <w ref="70-71" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Sing">re</w>
+        <w ref="70-71" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+        <w ref="70-71" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+        <w ref="70-71" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">agitur</w>
+        <w ref="70-71" lemma="pono" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">positum</w>
+        <w ref="70-71" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+        <w ref="70-71" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+        <w ref="70-71" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+        <w ref="70-71" lemma="persona" pos="NOMcom" msd="Case=Abl|Numb=Plur">personis</w>
+        <w ref="70-71" lemma="eterus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">eteorum</w>
+        <w ref="70-71" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+        <w ref="70-71" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicunt</w>
+        <w ref="70-71" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+        <w ref="70-71" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Masc">eorum</w>
+        <w ref="70-71" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+        <w ref="70-71" lemma="audio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">audiunt</w>
+        <w ref="70-71" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

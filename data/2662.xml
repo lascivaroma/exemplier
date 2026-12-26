@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">44</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Rudens </title>,
+        <biblScope unit="ref">932</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi017.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi017.perseus-lat2:932">
+    <w ref="932" lemma="post1" pos="ADV" msd="Deg=Pos">post</w>
+    <w ref="932" lemma="animus" pos="NOMcom" msd="Case=Gen|Numb=Sing">ánimi</w>
+    <w ref="932" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="932" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">míhi</w>
+    <w ref="932" lemma="nauis" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">navem</w>
+    <w ref="932" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">faciam</w>
+    <w ref="932" lemma="atque1" pos="CONcoo" msd="MORPH=empty">átque</w>
+    <w ref="932" lemma="imitor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=1">imitabor</w>
+    <w ref="932" lemma="Stratonicus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Strátonicum</w>
+    <w ref="932" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">182</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Térence</persName> [<persName xml:lang="eng">Terence</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/5940148947872254950006/</idno>
+            <idno type="LC">n79-66715</idno>
+        </author>,
+        <title xml:lang="lat">Heauton Timorumenos  / Hautontimorumenos</title>,
+        <biblScope unit="ref">322-323</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi002.perseus-lat2:322-323">
+    <w ref="322-323" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">Vis</w>
+    <w ref="322-323" lemma="amo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">amare</w>
+    <w ref="322-323" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="322-323" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">vis</w>
+    <w ref="322-323" lemma="potior" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep" ana="#montero">potiri</w>
+    <w ref="322-323" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="322-323" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">vis</w>
+    <w ref="322-323" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="322-323" lemma="do" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">des</w>
+    <w ref="322-323" lemma="ille" pos="PROdem" msd="Gend=Com">illi</w>
+    <w ref="322-323" lemma="efficio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">effici</w>
+    <w ref="322-323" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="322-323" lemma="tuus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=MascNeut">Tuum</w>
+    <w ref="322-323" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="322-323" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="322-323" lemma="potior" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Dep" ana="#montero">potiendo</w>
+    <w ref="322-323" lemma="periculum" pos="NOMcom" msd="Case=Acc|Numb=Sing">periclum</w>
+    <w ref="322-323" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="322-323" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">vis</w>
+    <w ref="322-323" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="322-323" lemma="haud" pos="ADVneg" msd="MORPH=empty">haud</w>
+    <w ref="322-323" lemma="stulte" pos="ADV" msd="Deg=Pos">stulte</w>
+    <w ref="322-323" lemma="sapio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">sapis</w>
+    <w ref="322-323" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">206</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">4.81.2-4.81.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:4.81.2-4.81.4">
+    <w ref="4.81.2-4.81.4" lemma="nego" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">Negare</w>
+    <w ref="4.81.2-4.81.4" lemma="nullus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">nullam</w>
+    <w ref="4.81.2-4.81.4" lemma="quo1" pos="ADVrel" msd="Gend=MascNeut">quo</w>
+    <w ref="4.81.2-4.81.4" lemma="queror" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">queror</w>
+    <w ref="4.81.2-4.81.4" lemma="puella" pos="NOMcom" msd="Case=Gen|Numb=Plur">puellarum</w>
+    <w ref="4.81.2-4.81.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.81.2-4.81.4" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">Semel</w>
+    <w ref="4.81.2-4.81.4" lemma="rogo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">rogata</w>
+    <w ref="4.81.2-4.81.4" lemma="bis" pos="ADJadv.mul" msd="MORPH=empty">bisque</w>
+    <w ref="4.81.2-4.81.4" lemma="que" pos="CON" msd="MORPH=empty">{bisque}</w>
+    <w ref="4.81.2-4.81.4" lemma="ter" pos="ADJadv.mul" msd="MORPH=empty">terque</w>
+    <w ref="4.81.2-4.81.4" lemma="que" pos="CON" msd="MORPH=empty">{terque}</w>
+    <w ref="4.81.2-4.81.4" lemma="negligo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#montero">neglexit</w>
+    <w ref="4.81.2-4.81.4" lemma="prex" pos="NOMcom" msd="Case=Acc|Numb=Plur">Preces</w>
+    <w ref="4.81.2-4.81.4" lemma="amans1" pos="VER" msd="Case=Gen|Numb=Plur">amantis</w>
+    <w ref="4.81.2-4.81.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="4.81.2-4.81.4" lemma="iam" pos="ADV" msd="Deg=Pos">Iam</w>
+    <w ref="4.81.2-4.81.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.81.2-4.81.4" lemma="Fabulla" pos="NOMpro" msd="Case=Voc|Numb=Sing">Fabulla</w>
+    <w ref="4.81.2-4.81.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.81.2-4.81.4" lemma="promitto" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2" ana="#montero">promitte</w>
+    <w ref="4.81.2-4.81.4" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

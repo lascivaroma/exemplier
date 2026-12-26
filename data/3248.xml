@@ -1,0 +1,101 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">152</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Nonius Marcellus</persName> [<persName xml:lang="eng">Nonius Marcellus, 4th cent.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/59182520/</idno>
+            <idno type="LC">n86-113590</idno>
+        </author>,
+        <title xml:lang="lat">De conpendiosa doctrina </title>,
+        <biblScope unit="ref">2.h.17</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0213a.stoa001.digilibLT-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0213a.stoa001.digilibLT-lat1:2.h.17">
+    <w ref="2.h.17" lemma="HINNi" pos="NOMpro" msd="Case=Acc|Numb=Plur">HINNOS</w>
+    <w ref="2.h.17" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="2.h.17" lemma="hinnio" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">hinnas</w>
+    <w ref="2.h.17" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="2.h.17" lemma="quis1" pos="PROint" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="2.h.17" lemma="sensus" pos="NOMcom" msd="Case=Abl|Numb=Sing">sensu</w>
+    <w ref="2.h.17" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">accipere</w>
+    <w ref="2.h.17" lemma="debeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=1">debeamus</w>
+    <w ref="2.h.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.h.17" lemma="Uarro" pos="NOMpro" msd="Case=Nom|Numb=Sing">Varro</w>
+    <w ref="2.h.17" lemma="designo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">designat</w>
+    <w ref="2.h.17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.h.17" lemma="aio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Ait</w>
+    <w ref="2.h.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.h.17" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="2.h.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.h.17" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="2.h.17" lemma="equus" pos="NOMcom" msd="Case=Abl|Numb=Plur">equis</w>
+    <w ref="2.h.17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.h.17" lemma="hinnulus" pos="NOMcom" msd="Case=Abl|Numb=Plur">hinnulis</w>
+    <w ref="2.h.17" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="2.h.17" lemma="nascor" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">nascantur</w>
+    <w ref="2.h.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.h.17" lemma="hinna" pos="NOMcom" msd="Case=Acc|Numb=Plur">hinnos</w>
+    <w ref="2.h.17" lemma="uoco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">vocari</w>
+    <w ref="2.h.17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.h.17" lemma="HILLAs" pos="NOMpro" msd="Case=Nom|Numb=Sing" ana="#montero">HILLAS</w>
+    <w ref="2.h.17" lemma="intestinum" pos="NOMcom" msd="Case=Acc|Numb=Plur">intestina</w>
+    <w ref="2.h.17" lemma="uetus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">veteres</w>
+    <w ref="2.h.17" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="2.h.17" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dixerunt</w>
+    <w ref="2.h.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.h.17" lemma="unde1" pos="ADVrel" msd="MORPH=empty">unde</w>
+    <w ref="2.h.17" lemma="Bohillae" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#montero">Bohillae</w>
+    <w ref="2.h.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.h.17" lemma="oppidum" pos="NOMcom" msd="Case=Nom|Numb=Sing">oppidum</w>
+    <w ref="2.h.17" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.h.17" lemma="Italia" pos="NOMpro" msd="Case=Abl|Numb=Sing">Italia</w>
+    <w ref="2.h.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.h.17" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="2.h.17" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="2.h.17" lemma="bos" pos="NOMcom" msd="Case=Nom|Numb=Sing">bos</w>
+    <w ref="2.h.17" lemma="intestinum" pos="NOMcom" msd="Case=Nom|Numb=Plur">intestina</w>
+    <w ref="2.h.17" lemma="uulnus" pos="NOMcom" msd="Case=Abl|Numb=Sing">vulnere</w>
+    <w ref="2.h.17" lemma="traho" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">trahens</w>
+    <w ref="2.h.17" lemma="aduenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">advenerit</w>
+    <w ref="2.h.17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.h.17" lemma="laberiusLo" pos="VER" msd="Numb=Plur|Mood=Inf|Tense=Perf|Voice=Act|Person=2">LaberiusLavite</w>
+    <w ref="2.h.17" lemma="item" pos="ADV" msd="Deg=Pos">item</w>
+    <w ref="2.h.17" lemma="hilla" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">hillam</w>
+    <w ref="2.h.17" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+    <w ref="2.h.17" lemma="Cocus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Cocus</w>
+    <w ref="2.h.17" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="2.h.17" lemma="lumbus" pos="NOMcom" msd="Case=Acc|Numb=Sing">lumbum</w>
+    <w ref="2.h.17" lemma="aduro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">adussit</w>
+    <w ref="2.h.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.h.17" lemma="flagrum" pos="NOMcom" msd="Case=Dat|Numb=Plur">flagris</w>
+    <w ref="2.h.17" lemma="caedo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">caeditur</w>
+    <w ref="2.h.17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.h.17" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">Idem</w>
+    <w ref="2.h.17" lemma="Catularius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Catulario</w>
+    <w ref="2.h.17" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="2.h.17" lemma="neue1" pos="CONcoo" msd="MORPH=empty">neve</w>
+    <w ref="2.h.17" lemma="aliter" pos="ADV" msd="Deg=Pos">aliter</w>
+    <w ref="2.h.17" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">hunc</w>
+    <w ref="2.h.17" lemma="paedico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">pedicabis</w>
+    <w ref="2.h.17" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="2.h.17" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.h.17" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.h.17" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="2.h.17" lemma="quomodo2" pos="ADVint" msd="MORPH=empty">quomodo</w>
+    <w ref="2.h.17" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="2.h.17" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="2.h.17" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="2.h.17" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">video</w>
+    <w ref="2.h.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.h.17" lemma="adolescens1" pos="NOMcom" msd="Case=Dat|Numb=Sing">adulescenti</w>
+    <w ref="2.h.17" lemma="noster" pos="PROpos" msd="Case=Dat|Numb=Sing|Gend=MascNeut">nostro</w>
+    <w ref="2.h.17" lemma="caedes" pos="NOMcom" msd="Case=Gen|Numb=Sing">caedis</w>
+    <w ref="2.h.17" lemma="hilla" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">hillam</w>
+    <w ref="2.h.17" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="2.h.17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

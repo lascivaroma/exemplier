@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">88</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">2.1-2.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:2.1-2.2">
+    <w ref="2.1-2.2" lemma="passer" pos="NOMcom" msd="Case=Voc|Numb=Sing" ana="#montero">Passer</w>
+    <w ref="2.1-2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1-2.2" lemma="delicia1" pos="NOMcom" msd="Case=Voc|Numb=Plur">deliciae</w>
+    <w ref="2.1-2.2" lemma="meus" pos="PROpos" msd="Case=Gen|Numb=Sing|Gend=Fem">meae</w>
+    <w ref="2.1-2.2" lemma="puella" pos="NOMcom" msd="Case=Gen|Numb=Sing">puellae</w>
+    <w ref="2.1-2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1-2.2" lemma="qui" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Com">quicum</w>
+    <w ref="2.1-2.2" lemma="cum3" pos="CON" msd="MORPH=empty">{quicum}</w>
+    <w ref="2.1-2.2" lemma="ludo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ludere</w>
+    <w ref="2.1-2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1-2.2" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="2.1-2.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.1-2.2" lemma="sinus" pos="NOMcom" msd="Case=Abl|Numb=Sing">sinu</w>
+    <w ref="2.1-2.2" lemma="teneo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">tenere</w>
+    <w ref="2.1-2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

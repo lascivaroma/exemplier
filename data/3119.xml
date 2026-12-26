@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">63, 110</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">37.1-37.7</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:37.1-37.7">
+    <w ref="37.1-37.7" lemma="cur" pos="ADVint" msd="MORPH=empty">Cur</w>
+    <w ref="37.1-37.7" lemma="pingo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">pictum</w>
+    <w ref="37.1-37.7" lemma="memor" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">memori</w>
+    <w ref="37.1-37.7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="37.1-37.7" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="37.1-37.7" lemma="tabella" pos="NOMcom" msd="Case=Abl|Numb=Sing">tabella</w>
+    <w ref="37.1-37.7" lemma="membrum" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">membrum</w>
+    <w ref="37.1-37.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="37.1-37.7" lemma="quaero" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=2">quaeritis</w>
+    <w ref="37.1-37.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="37.1-37.7" lemma="unde2" pos="ADVint" msd="MORPH=empty">unde</w>
+    <w ref="37.1-37.7" lemma="procreo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=1">procreamur</w>
+    <w ref="37.1-37.7" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="37.1-37.7" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="37.1-37.7" lemma="penis" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">penis</w>
+    <w ref="37.1-37.7" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="37.1-37.7" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="37.1-37.7" lemma="laedo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">laesus</w>
+    <w ref="37.1-37.7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+        <w ref="37.1-37.7" lemma="chirurgus" pos="NOMcom" msd="Case=Gen|Numb=Sing">chirurgique</w>
+        <w ref="37.1-37.7" lemma="que" pos="CON" msd="MORPH=empty">{chirurgique}</w>
+        <w ref="37.1-37.7" lemma="manus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">manum</w>
+        <w ref="37.1-37.7" lemma="miser" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">miser</w>
+        <w ref="37.1-37.7" lemma="timeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">timerem</w>
+        <w ref="37.1-37.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="37.1-37.7" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Plur">dis</w>
+        <w ref="37.1-37.7" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+        <w ref="37.1-37.7" lemma="legitimus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">legitimis</w>
+        <w ref="37.1-37.7" lemma="nimis" pos="ADV" msd="Deg=Pos">nimisque</w>
+        <w ref="37.1-37.7" lemma="que" pos="CON" msd="MORPH=empty">{nimisque}</w>
+        <w ref="37.1-37.7" lemma="magnus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">magnis</w>
+        <w ref="37.1-37.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="37.1-37.7" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+        <w ref="37.1-37.7" lemma="Phoebus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Phoebo</w>
+        <w ref="37.1-37.7" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">puta</w>
+        <w ref="37.1-37.7" lemma="filius" pos="NOMcom" msd="Case=Dat|Numb=Sing">filioque</w>
+        <w ref="37.1-37.7" lemma="que" pos="CON" msd="MORPH=empty">{filioque}</w>
+        <w ref="37.1-37.7" lemma="Phoebus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Phoebi</w>
+        <w ref="37.1-37.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="37.1-37.7" lemma="curo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">Curandam</w>
+        <w ref="37.1-37.7" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+        <w ref="37.1-37.7" lemma="mentula" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">mentulam</w>
+        <w ref="37.1-37.7" lemma="uereor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Dep|Person=1">uerebar</w>
+        <w ref="37.1-37.7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

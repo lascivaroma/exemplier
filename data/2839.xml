@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">184</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Properce</persName> [<persName xml:lang="eng">Propertius, Sextus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100907186/</idno>
+            <idno type="LC">n79-42233</idno>
+        </author>,
+        <title xml:lang="lat">Elegiae</title>,
+        <biblScope unit="ref">2.4.18</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0620.phi001.perseus-lat3</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0620.phi001.perseus-lat3:2.4.18">
+    <w ref="2.4.18" lemma="gaudeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=SemDep|Person=3" ana="#montero">gaudeat</w>
+    <w ref="2.4.18" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.4.18" lemma="puer" pos="NOMcom" msd="Case=Abl|Numb=Sing">puero</w>
+    <w ref="2.4.18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4.18" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="2.4.18" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.4.18" lemma="amicus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">amicus</w>
+    <w ref="2.4.18" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erit</w>
+    <w ref="2.4.18" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

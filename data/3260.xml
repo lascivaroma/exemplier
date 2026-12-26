@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">33, 51</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">1830</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-01800.01830.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-01800.01830.manfred-lat1">
+    <w ref="1830" lemma="futuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">Futuitur</w>
+    <w ref="1830" lemma="cunnus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">cunnus</w>
+    <w ref="1830" lemma="pirossus" pos="NOMpro" msd="Case=Nom|Numb=Sing">pirossus</w>
+    <w ref="1830" lemma="multo2" pos="ADV" msd="Deg=Pos">multo</w>
+    <w ref="1830" lemma="bene" pos="ADV" msd="Deg=Comp">melius</w>
+    <w ref="1830" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="1830" lemma="glaber2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">glaber</w>
+    <w ref="1830" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">eadem</w>
+    <w ref="1830" lemma="contineo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">continet</w>
+    <w ref="1830" lemma="uapor" pos="NOMcom" msd="Case=Acc|Numb=Sing">vaporem</w>
+    <w ref="1830" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1830" lemma="idem" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">eadem</w>
+    <w ref="1830" lemma="uello" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vellit</w>
+    <w ref="1830" lemma="mentula" pos="NOMcom" msd="Case=Acc|Numb=Sing">mentulam</w>
+  </quote>
+</div>

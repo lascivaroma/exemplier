@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">137</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Aulularia </title>,
+        <biblScope unit="ref">738</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi003.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi003.perseus-lat2:738">
+    <w ref="738" lemma="fateor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">Fateor</w>
+    <w ref="738" lemma="pecco" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act" ana="#montero">peccavisse</w>
+    <w ref="738" lemma="et2" pos="CONcoo" msd="MORPH=empty">ét</w>
+    <w ref="738" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="738" lemma="culpa" pos="NOMcom" msd="Case=Acc|Numb=Sing">culpam</w>
+    <w ref="738" lemma="commereor" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">commeritum</w>
+    <w ref="738" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">scio</w>
+    <w ref="738" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

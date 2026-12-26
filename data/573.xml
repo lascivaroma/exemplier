@@ -13,6 +13,11 @@
         <biblScope unit="ref">4.15.12-4.15.13</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0975.phi001.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">109</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0975.phi001.perseus-lat2:4.15.12-4.15.13">
         <w lemma="applico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">Applicuit</w>
         <w lemma="uirginalis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">virginale</w>

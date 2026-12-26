@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">47</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Menaechmi </title>,
+        <biblScope unit="ref">402b-404</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi010.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi010.perseus-lat2:402b-404">
+    <w ref="402b-404" lemma="ligneus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">Ligneam</w>
+    <w ref="402b-404" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="402b-404" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="402b-404" lemma="tero" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">tritam</w>
+    <w ref="402b-404" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="402b-404" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="402b-404" lemma="figo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">fixam</w>
+    <w ref="402b-404" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="402b-404" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="402b-404" lemma="excutio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">excussam</w>
+    <w ref="402b-404" lemma="malleus" pos="NOMcom" msd="Case=Abl|Numb=Sing|Person=1">malleo</w>
+    <w ref="402b-404" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="402b-404" lemma="quasi1" pos="ADVrel" msd="MORPH=empty">quasi</w>
+    <w ref="402b-404" lemma="supellex" pos="NOMcom" msd="Case=Nom|Numb=Sing">supellex</w>
+    <w ref="402b-404" lemma="pellio" pos="NOMcom" msd="Case=Gen|Numb=Sing">pellionis</w>
+    <w ref="402b-404" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="402b-404" lemma="palus2" pos="NOMcom" msd="Case=Nom|Numb=Sing">palus</w>
+    <w ref="402b-404" lemma="palus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">palo</w>
+    <w ref="402b-404" lemma="propior" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">proxumust</w>
+    <w ref="402b-404" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">{proxumust}</w>
+    <w ref="402b-404" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

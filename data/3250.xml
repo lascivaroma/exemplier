@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">50</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Paulus Diaconus</persName> [<persName xml:lang="eng">Paulus Diaconus (Paul, the Deacon, ca. 720-799?)</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/40174477/</idno>
+            <idno type="LC">n80-56870</idno>
+        </author>,
+        <title xml:lang="lat">Epitoma Festi</title>,
+        <biblScope unit="ref">1.31.beneventum-1.31.bulgas</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0224.stoa004.alim-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0224.stoa004.alim-lat1:1.31.beneventum-1.31.bulgas">
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="colonia" pos="NOMcom" msd="Case=Nom|Numb=Sing">colonia</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="deduco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">deduceretur</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="appello1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">appellari</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="coepio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">coeptum</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="bonus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Comp">melioris</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="omen" pos="NOMcom" msd="Case=Gen|Numb=Sing">ominis</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="causa" pos="NOMcom" msd="Case=Nom|Numb=Sing">causa</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="namque" pos="CONcoo" msd="MORPH=empty">Namque</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="urbs" pos="NOMcom" msd="Case=Acc|Numb=Sing">urbem</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="antea" pos="ADV" msd="Deg=Pos">antea</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="Graeci" pos="NOMpro" msd="Case=Nom|Numb=Plur">Graeci</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="incolo2" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">incolentes</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="Maloenton" pos="NOMpro" msd="Case=Acc|Numb=Sing">Maloenton</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="appello1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">appellarunt</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="Galli" pos="NOMpro" msd="Case=Nom|Numb=Plur">Galli</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="sacculus" pos="NOMcom" msd="Case=Acc|Numb=Plur">sacculos</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="scorteus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">scorteos</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="appello1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">appellant</w>
+    <w ref="1.31.beneventum-1.31.bulgas" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

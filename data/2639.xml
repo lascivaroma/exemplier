@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Pseudolus </title>,
+        <biblScope unit="ref">64</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi016.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi016.perseus-lat2:64">
+    <w ref="64" lemma="“" pos="PUNC" msd="MORPH=empty">“</w>
+    <w ref="64" lemma="nunc" pos="ADV" msd="Deg=Pos">Nunc</w>
+    <w ref="64" lemma="noster" pos="PROpos" msd="Case=Nom|Numb=Plur|Gend=Masc">nostri</w>
+    <w ref="64" lemma="amor" pos="NOMcom" msd="Case=Nom|Numb=Plur">amores</w>
+    <w ref="64" lemma="mos" pos="NOMcom" msd="Case=Nom|Numb=Plur">mores</w>
+    <w ref="64" lemma="consuetudo" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">consuetudines</w>
+    <w ref="64" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

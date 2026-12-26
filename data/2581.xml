@@ -1,0 +1,91 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">75, 85</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Casina </title>,
+        <biblScope unit="ref">909-914</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi006.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi006.perseus-lat2:909-914">
+        <w ref="909-914" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+        <w ref="909-914" lemma="gladius" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">gladium</w>
+        <w ref="909-914" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">quaero</w>
+        <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="909-914" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+        <w ref="909-914" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+        <w ref="909-914" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+        <w ref="909-914" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+        <w ref="909-914" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+        <w ref="909-914" lemma="ne3" pos="ADVneg" msd="MORPH=empty">ne</w>
+        <w ref="909-914" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">habeat</w>
+        <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="909-914" lemma="arripio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">arripio</w>
+        <w ref="909-914" lemma="capulus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">capulum</w>
+        <w ref="909-914" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="909-914" lemma="sed" pos="CONcoo" msd="MORPH=empty">séd</w>
+    <w ref="909-914" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="909-914" lemma="cogito" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">cogitó</w>
+    <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="909-914" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="909-914" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">habuit</w>
+    <w ref="909-914" lemma="gladius" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">gládium</w>
+    <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="909-914" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="909-914" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="909-914" lemma="frigidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">frígidus</w>
+    <w ref="909-914" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="909-914" lemma="eloquor" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Dep|Person=2">Éloquere</w>
+    <w ref="909-914" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="909-914" lemma="at2" pos="CONcoo" msd="MORPH=empty">At</w>
+    <w ref="909-914" lemma="pudeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">pudét</w>
+    <w ref="909-914" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="909-914" lemma="num" pos="ADVint" msd="MORPH=empty">Num</w>
+    <w ref="909-914" lemma="radix" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">radix</w>
+    <w ref="909-914" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fúit</w>
+    <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="909-914" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="909-914" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuít</w>
+    <w ref="909-914" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="909-914" lemma="num" pos="ADVint" msd="MORPH=empty">Num</w>
+    <w ref="909-914" lemma="cucumis" pos="NOMcom" msd="Numb=Sing" ana="#montero">cucumis</w>
+    <w ref="909-914" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="909-914" lemma="profecto" pos="ADV" msd="Deg=Pos">Profecto</w>
+    <w ref="909-914" lemma="hercules" pos="INJ" msd="MORPH=empty">hercle</w>
+    <w ref="909-914" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="909-914" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="909-914" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="909-914" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="909-914" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="909-914" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="909-914" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="909-914" lemma="quisquam" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Neut">quicquam</w>
+    <w ref="909-914" lemma="olus" pos="NOMcom" msd="Case=Gen|Numb=Plur">holerum</w>
+    <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="909-914" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisí</w>
+    <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="909-914" lemma="quisquis1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quidquid</w>
+    <w ref="909-914" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="909-914" lemma="calamitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">cálamitas</w>
+    <w ref="909-914" lemma="profecto" pos="ADV" msd="Deg=Pos">profécto</w>
+    <w ref="909-914" lemma="attingo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">attigerat</w>
+    <w ref="909-914" lemma="numquam" pos="ADVneg" msd="MORPH=empty">númquam</w>
+    <w ref="909-914" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+        <w ref="909-914" lemma="ita" pos="ADV" msd="Deg=Pos">íta</w>
+        <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="909-914" lemma="quisquis1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quidquid</w>
+        <w ref="909-914" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+        <w ref="909-914" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="909-914" lemma="grandis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">grande</w>
+        <w ref="909-914" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+        <w ref="909-914" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

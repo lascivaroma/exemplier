@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">134, 136</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae ex Ponto</title>,
+        <biblScope unit="ref">2.3.19-2.3.20</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi009.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi009.perseus-lat2:2.3.19-2.3.20">
+    <w ref="2.3.19-2.3.20" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">illud</w>
+    <w ref="2.3.19-2.3.20" lemma="amicitia" pos="NOMcom" msd="Case=Gen|Numb=Sing">amicitiae</w>
+    <w ref="2.3.19-2.3.20" lemma="quondam" pos="ADV" msd="Deg=Pos">quondam</w>
+    <w ref="2.3.19-2.3.20" lemma="uenerabilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">venerabile</w>
+    <w ref="2.3.19-2.3.20" lemma="numen" pos="NOMcom" msd="Case=Nom|Numb=Sing">numen</w>
+    <w ref="2.3.19-2.3.20" lemma="prosto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">prostat</w>
+    <w ref="2.3.19-2.3.20" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.3.19-2.3.20" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.3.19-2.3.20" lemma="quaestus" pos="NOMcom" msd="Case=Abl|Numb=Sing">quaestu</w>
+    <w ref="2.3.19-2.3.20" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="2.3.19-2.3.20" lemma="meretrix" pos="NOMcom" msd="Case=Abl|Numb=Sing">meretrice</w>
+    <w ref="2.3.19-2.3.20" lemma="sedeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">sedet</w>
+    <w ref="2.3.19-2.3.20" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

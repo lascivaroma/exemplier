@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">211, 212</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Bacchides </title>,
+        <biblScope unit="ref">428-429</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi004.perseus-lat2:428-429">
+    <w ref="428-429" lemma="ibi" pos="ADV" msd="Deg=Pos">ibi</w>
+    <w ref="428-429" lemma="cursus" pos="NOMcom" msd="Case=Abl|Numb=Sing">cursu</w>
+    <w ref="428-429" lemma="luctor" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Dep" ana="#montero">luctando</w>
+    <w ref="428-429" lemma="hasta" pos="NOMcom" msd="Case=Abl|Numb=Sing">hásta</w>
+    <w ref="428-429" lemma="discus" pos="NOMcom" msd="Case=Abl|Numb=Sing">disco</w>
+    <w ref="428-429" lemma="pugilatus" pos="NOMcom" msd="Case=Abl|Numb=Sing">pugilatu</w>
+    <w ref="428-429" lemma="pila?" pos="NOMcom" msd="Case=Abl|Numb=Sing">pila</w>
+    <w ref="428-429" lemma="salio1" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">saliendo</w>
+    <w ref="428-429" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">sese</w>
+    <w ref="428-429" lemma="exerceo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3" ana="#montero">exercebant</w>
+    <w ref="428-429" lemma="magis2" pos="ADV" msd="Deg=Comp">magis</w>
+    <w ref="428-429" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="428-429" lemma="scortum" pos="NOMcom" msd="Case=Abl|Numb=Sing">scorto</w>
+    <w ref="428-429" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="428-429" lemma="suauium" pos="NOMcom" msd="Case=Abl|Numb=Plur">saviis</w>
+    <w ref="428-429" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

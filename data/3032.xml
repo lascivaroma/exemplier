@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">163</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Remedia Amoris </title>,
+        <biblScope unit="ref">783</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi005.perseus-lat2:783">
+    <w ref="783" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="783" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="783" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="783" lemma="numquam" pos="ADVneg" msd="MORPH=empty">numquam</w>
+    <w ref="783" lemma="tango" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass" ana="#montero">tactam</w>
+    <w ref="783" lemma="Briseis" pos="NOMpro" msd="Case=Acc|Numb=Sing">Briseida</w>
+    <w ref="783" lemma="iuro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">iurat</w>
+  </quote>
+</div>

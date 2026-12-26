@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">77</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">8.5-9.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:8.5-9.2">
+    <w ref="8.5-9.2" lemma="matrona" pos="NOMcom" msd="Case=Nom|Numb=Plur">matronae</w>
+    <w ref="8.5-9.2" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="8.5-9.2" lemma="mentula" pos="NOMcom" msd="Case=Acc|Numb=Sing">mentulam</w>
+    <w ref="8.5-9.2" lemma="libenter" pos="ADV" msd="Deg=Pos">libenter</w>
+    <w ref="8.5-9.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8.5-9.2" lemma="cur" pos="ADVint" msd="MORPH=empty">Cur</w>
+    <w ref="8.5-9.2" lemma="obscenus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">obscena</w>
+    <w ref="8.5-9.2" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="8.5-9.2" lemma="pars" pos="NOMcom" msd="Case=Nom|Numb=Sing">pars</w>
+    <w ref="8.5-9.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="8.5-9.2" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="8.5-9.2" lemma="uestis" pos="NOMcom" msd="Case=Abl|Numb=Sing">ueste</w>
+    <w ref="8.5-9.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.5-9.2" lemma="requiro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">requiris</w>
+    <w ref="8.5-9.2" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="8.5-9.2" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">quaere</w>
+    <w ref="8.5-9.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.5-9.2" lemma="tego" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">tegat</w>
+    <w ref="8.5-9.2" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">nullus</w>
+    <w ref="8.5-9.2" lemma="cur" pos="ADVint" msd="MORPH=empty">cur</w>
+    <w ref="8.5-9.2" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Neut">sua</w>
+    <w ref="8.5-9.2" lemma="telum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">tela</w>
+    <w ref="8.5-9.2" lemma="deus" pos="NOMcom" msd="Case=Nom|Numb=Sing">deus</w>
+    <w ref="8.5-9.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

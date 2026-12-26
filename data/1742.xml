@@ -13,6 +13,11 @@
         <biblScope unit="ref">11.29.7-11.29.8</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">160, 161</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:11.29.7-11.29.8" type="line">
     <w ref="11.29.7" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
     <w ref="11.29.8" lemma="nihil" pos="PROind" msd="Case=Ind">Nil</w>

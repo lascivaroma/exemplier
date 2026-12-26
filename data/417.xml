@@ -13,6 +13,11 @@
         <biblScope unit="ref">106-107</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:stoa0045.stoa003.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">91</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:stoa0045.stoa003.perseus-lat2:106-107">
         <w lemma="sanguineus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">sanguineis</w>
         <w lemma="ebulum" pos="NOMcom" msd="Case=Nom|Numb=Sing">ebuli</w>

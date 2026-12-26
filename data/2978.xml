@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">213</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Amores </title>,
+        <biblScope unit="ref">3.7.64-3.7.68</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi001.perseus-lat2:3.7.64-3.7.68">
+    <w ref="3.7.64-3.7.68" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Plur|Gend=Masc">Quos</w>
+    <w ref="3.7.64-3.7.68" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="3.7.64-3.7.68" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="3.7.64-3.7.68" lemma="fingo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">finxi</w>
+    <w ref="3.7.64-3.7.68" lemma="dispono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">disposuique</w>
+    <w ref="3.7.64-3.7.68" lemma="que" pos="CON" msd="MORPH=empty">{disposuique}</w>
+    <w ref="3.7.64-3.7.68" lemma="modus" pos="NOMcom" msd="Case=Acc|Numb=Plur">modos</w>
+    <w ref="3.7.64-3.7.68" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+    <w ref="3.7.64-3.7.68" lemma="noster" pos="PROpos" msd="Case=Nom|Numb=Plur|Gend=Neut">Nostra</w>
+    <w ref="3.7.64-3.7.68" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="3.7.64-3.7.68" lemma="iaceo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">iacuere</w>
+    <w ref="3.7.64-3.7.68" lemma="uelut1" pos="ADVrel" msd="MORPH=empty">velut</w>
+    <w ref="3.7.64-3.7.68" lemma="praemorior" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Dep">praemortua</w>
+    <w ref="3.7.64-3.7.68" lemma="membrum" pos="NOMcom" msd="Case=Nom|Numb=Plur">membra</w>
+    <w ref="3.7.64-3.7.68" lemma="turpiter" pos="ADV" msd="Deg=Pos">Turpiter</w>
+    <w ref="3.7.64-3.7.68" lemma="hesternus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">hesterna</w>
+    <w ref="3.7.64-3.7.68" lemma="languidus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Comp">languidiora</w>
+    <w ref="3.7.64-3.7.68" lemma="rosa" pos="NOMcom" msd="Case=Abl|Numb=Sing">rosa</w>
+    <w ref="3.7.64-3.7.68" lemma="—" pos="PUNC" msd="MORPH=empty">—</w>
+    <w ref="3.7.64-3.7.68" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">Quae</w>
+    <w ref="3.7.64-3.7.68" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="3.7.64-3.7.68" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.7.64-3.7.68" lemma="ecce" pos="INJ" msd="MORPH=empty">ecce</w>
+    <w ref="3.7.64-3.7.68" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.7.64-3.7.68" lemma="uigeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vigent</w>
+    <w ref="3.7.64-3.7.68" lemma="intempestiuus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">intempestiva</w>
+    <w ref="3.7.64-3.7.68" lemma="ualeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">valentque</w>
+    <w ref="3.7.64-3.7.68" lemma="que" pos="CON" msd="MORPH=empty">{valentque}</w>
+    <w ref="3.7.64-3.7.68" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="3.7.64-3.7.68" lemma="nunc" pos="ADV" msd="Deg=Pos">Nunc</w>
+        <w ref="3.7.64-3.7.68" lemma="opus1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">opus</w>
+        <w ref="3.7.64-3.7.68" lemma="exposco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">exposcunt</w>
+        <w ref="3.7.64-3.7.68" lemma="militia" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">militiamque</w>
+        <w ref="3.7.64-3.7.68" lemma="que" pos="CON" msd="MORPH=empty">{militiamque}</w>
+        <w ref="3.7.64-3.7.68" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+        <w ref="3.7.64-3.7.68" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

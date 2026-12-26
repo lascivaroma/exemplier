@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">145</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Casina </title>,
+        <biblScope unit="ref">882</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi006.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi006.perseus-lat2:882">
+    <w ref="882" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="882" lemma="tenebrae" pos="NOMcom" msd="Case=Nom|Numb=Plur">ténebrae</w>
+    <w ref="882" lemma="ibi" pos="ADV" msd="Deg=Pos">ibi</w>
+    <w ref="882" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erant</w>
+    <w ref="882" lemma="tamquam1" pos="ADVrel" msd="MORPH=empty">tamquam</w>
+    <w ref="882" lemma="in" pos="PRE" msd="MORPH=empty">ín</w>
+    <w ref="882" lemma="puteus" pos="NOMcom" msd="Case=Abl|Numb=Sing">puteo</w>
+    <w ref="882" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="882" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="882" lemma="senex1" pos="NOMcom" msd="Case=Nom|Numb=Sing">sénex</w>
+    <w ref="882" lemma="absum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">abest</w>
+    <w ref="882" lemma="decumbo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2" ana="#montero">decumbe</w>
+    <w ref="882" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">ínquam</w>
+    <w ref="882" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

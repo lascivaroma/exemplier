@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">164</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Cistellaria </title>,
+        <biblScope unit="ref">648</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi007.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi007.perseus-lat2:648">
+    <w ref="648" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="648" lemma="hercules" pos="INJ" msd="MORPH=empty">hercle</w>
+    <w ref="648" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="648" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="648" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="648" lemma="alglutino" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass" ana="#montero">adglutinandam</w>
+    <w ref="648" lemma="totus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">totam</w>
+    <w ref="648" lemma="decretum" pos="NOMcom" msd="Case=Nom|Numb=Sing|Mood=Par|Tense=Perf|Voice=Pass">decretum</w>
+    <w ref="648" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="648" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+    <w ref="648" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

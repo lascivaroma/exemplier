@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">32</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">1.3.107</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:1.3.107">
+    <w ref="1.3.107" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="1.3.107" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="1.3.107" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="1.3.107" lemma="Helena" pos="NOMpro" msd="Case=Acc|Numb=Sing">Helenam</w>
+    <w ref="1.3.107" lemma="cunnus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">cunnus</w>
+    <w ref="1.3.107" lemma="teter" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup">taeterrima</w>
+    <w ref="1.3.107" lemma="bellum" pos="NOMcom" msd="Case=Gen|Numb=Sing">belli</w>
+  </quote>
+</div>

@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">180</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Virgile</persName> [<persName xml:lang="eng">Vergil/Virgil</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8194433/</idno>
+            <idno type="LC">n79-14062</idno>
+        </author>,
+        <title xml:lang="lat">Aeneis  / Aeneid</title>,
+        <biblScope unit="ref">4.550</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0690.phi003.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0690.phi003.perseus-lat2:4.550">
+    <w ref="4.550" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="4.550" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">licuit</w>
+    <w ref="4.550" lemma="thalamus" pos="NOMcom" msd="Case=Gen|Numb=Sing">thalami</w>
+    <w ref="4.550" lemma="expers" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos" ana="#montero">expertem</w>
+    <w ref="4.550" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="4.550" lemma="crimen" pos="NOMcom" msd="Case=Abl|Numb=Sing">crimine</w>
+    <w ref="4.550" lemma="uita" pos="NOMcom" msd="Case=Acc|Numb=Sing">vitam</w>
+  </quote>
+</div>

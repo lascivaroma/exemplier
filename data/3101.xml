@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">180</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Stace</persName> [<persName xml:lang="eng">Statius, P. Papinius (Publius Papinius)</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100904338/</idno>
+            <idno type="LC">n79-108865</idno>
+        </author>,
+        <title xml:lang="lat">Thebais</title>,
+        <biblScope unit="ref">10.62</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1020.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1020.phi001.perseus-lat2:10.62">
+    <w ref="10.62" lemma="expers" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos" ana="#montero">expers</w>
+    <w ref="10.62" lemma="connubium" pos="NOMcom" msd="Case=Gen|Numb=Sing">conubii</w>
+    <w ref="10.62" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="10.62" lemma="timide" pos="ADV" msd="Deg=Pos">timide</w>
+    <w ref="10.62" lemma="pono" pos="NOMcom" msd="Case=Nom|Numb=Sing|Mood=Par|Tense=Fut|Voice=Act">positura</w>
+    <w ref="10.62" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Sing">sororem</w>
+    <w ref="10.62" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

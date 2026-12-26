@@ -13,6 +13,11 @@
         <biblScope unit="ref">33.1-33.2</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">82</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:33.1-33.2">
         <w lemma="Nais" pos="NOMpro" msd="Case=Acc|Numb=Plur">Naidas</w>
         <w lemma="antiquus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">antiqui</w>

@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">102</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">53.1-53.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:53.1-53.5">
+    <w ref="53.1-53.5" lemma="rideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">Risi</w>
+    <w ref="53.1-53.5" lemma="nescio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">nescio</w>
+    <w ref="53.1-53.5" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="53.1-53.5" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="53.1-53.5" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="53.1-53.5" lemma="corona" pos="NOMcom" msd="Case=Abl|Numb=Sing">corona</w>
+    <w ref="53.1-53.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="53.1-53.5" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="53.1-53.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="53.1-53.5" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="53.1-53.5" lemma="mirifice" pos="ADV" msd="Deg=Pos">mirifice</w>
+    <w ref="53.1-53.5" lemma="Uatinianus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">Vatiniana</w>
+    <w ref="53.1-53.5" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Masc">meus</w>
+    <w ref="53.1-53.5" lemma="crimen" pos="NOMcom" msd="Case=Acc|Numb=Plur">crimina</w>
+    <w ref="53.1-53.5" lemma="Caluus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Calvus</w>
+    <w ref="53.1-53.5" lemma="explico" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">explicasset</w>
+    <w ref="53.1-53.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="53.1-53.5" lemma="admiror" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">admirans</w>
+    <w ref="53.1-53.5" lemma="aio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ait</w>
+    <w ref="53.1-53.5" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="53.1-53.5" lemma="manus" pos="NOMcom" msd="Case=Acc|Numb=Plur">manusque</w>
+    <w ref="53.1-53.5" lemma="que" pos="CON" msd="MORPH=empty">{manusque}</w>
+    <w ref="53.1-53.5" lemma="tollo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">tollens</w>
+    <w ref="53.1-53.5" lemma="deus" pos="NOMcom" msd="Case=Voc|Numb=Plur">di</w>
+    <w ref="53.1-53.5" lemma="magnus" pos="ADJqua" msd="Case=Voc|Numb=Plur|Gend=Masc|Deg=Pos">magni</w>
+    <w ref="53.1-53.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="53.1-53.5" lemma="salaputium" pos="NOMcom" msd="Case=Gen|Numb=Sing">salaputium</w>
+    <w ref="53.1-53.5" lemma="disertus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">disertum</w>
+    <w ref="53.1-53.5" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+  </quote>
+</div>

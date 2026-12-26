@@ -13,6 +13,11 @@
         <biblScope unit="ref">9.37.9-9.37.10</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">116</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:9.37.9-9.37.10" type="line">
     <w ref="9.37.9" lemma="promitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">Promittis</w>
     <w ref="9.37.9" lemma="sescenti" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=Fem">sescenta</w>

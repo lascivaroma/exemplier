@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">184</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pétrone</persName> [<persName xml:lang="eng">Petronius Arbiter</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95155909/</idno>
+            <idno type="LC">n79-142770</idno>
+        </author>,
+        <title xml:lang="lat">Satyricon / Satirae</title>,
+        <biblScope unit="ref">11</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0972.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0972.phi001.perseus-lat2:11">
+    <w ref="11" lemma="postquam" pos="CONsub" msd="MORPH=empty">Postquam</w>
+    <w ref="11" lemma="lustro2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">lustravi</w>
+    <w ref="11" lemma="oculus" pos="NOMcom" msd="Case=Abl|Numb=Plur">oculis</w>
+    <w ref="11" lemma="totus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">totam</w>
+    <w ref="11" lemma="urbs" pos="NOMcom" msd="Case=Acc|Numb=Sing">urbem</w>
+    <w ref="11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11" lemma="cellula" pos="NOMcom" msd="Case=Acc|Numb=Sing">cellulam</w>
+    <w ref="11" lemma="redeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">redii</w>
+    <w ref="11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11" lemma="osculum" pos="NOMcom" msd="Case=Abl|Numb=Plur">osculisque</w>
+    <w ref="11" lemma="que" pos="CON" msd="MORPH=empty">{osculisque}</w>
+    <w ref="11" lemma="tandem" pos="ADV" msd="Deg=Pos">tandem</w>
+    <w ref="11" lemma="bonus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">bona</w>
+    <w ref="11" lemma="fides2" pos="NOMcom" msd="Case=Abl|Numb=Sing">fide</w>
+    <w ref="11" lemma="exigo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">exactis</w>
+    <w ref="11" lemma="alligo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">alligo</w>
+    <w ref="11" lemma="artus2" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Sup">artissimis</w>
+    <w ref="11" lemma="complexus" pos="NOMcom" msd="Case=Abl|Numb=Plur">complexibus</w>
+    <w ref="11" lemma="puer" pos="NOMcom" msd="Case=Acc|Numb=Sing">puerum</w>
+    <w ref="11" lemma="fruor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=1" ana="#montero">fruorque</w>
+    <w ref="11" lemma="que" pos="CON" msd="MORPH=empty">{fruorque}</w>
+    <w ref="11" lemma="uotum" pos="NOMcom" msd="Case=Abl|Numb=Plur">votis</w>
+    <w ref="11" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="11" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="11" lemma="inuidia" pos="NOMcom" msd="Case=Acc|Numb=Sing">invidiam</w>
+    <w ref="11" lemma="felix" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">felicibus</w>
+    <w ref="11" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

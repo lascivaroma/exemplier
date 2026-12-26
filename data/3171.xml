@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">202</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">1.103.10</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:1.103.10">
+    <w ref="1.103.10" lemma="as" pos="NOMcom" msd="MORPH=empty">Asse</w>
+    <w ref="1.103.10" lemma="cicer" pos="NOMcom" msd="Case=Nom|Numb=Sing">cicer</w>
+    <w ref="1.103.10" lemma="tepidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascNeut|Deg=Pos">tepidum</w>
+    <w ref="1.103.10" lemma="consto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">constat</w>
+    <w ref="1.103.10" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.103.10" lemma="as" pos="NOMcom" msd="Case=Abl|Numb=Sing">asse</w>
+    <w ref="1.103.10" lemma="Uenus" pos="NOMpro" msd="Case=Nom|Numb=Sing" ana="#montero">Venus</w>
+    <w ref="1.103.10" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

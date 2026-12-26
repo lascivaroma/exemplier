@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">233, 234</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Bacchides </title>,
+        <biblScope unit="ref">896-897</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi004.perseus-lat2:896-897">
+    <w ref="896-897" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="896-897" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="896-897" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="896-897" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="896-897" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="896-897" lemma="cubo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">cubat</w>
+    <w ref="896-897" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="896-897" lemma="ambulo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ambulat</w>
+    <w ref="896-897" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="896-897" lemma="osculor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">osculatur</w>
+    <w ref="896-897" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="896-897" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut" ana="#montero">illud</w>
+    <w ref="896-897" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="896-897" lemma="dico2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">dici</w>
+    <w ref="896-897" lemma="soleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">solet</w>
+    <w ref="896-897" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

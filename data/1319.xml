@@ -13,6 +13,11 @@
         <biblScope unit="ref">5.21</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1212.phi002.perseus-lat1</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">213</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1212.phi002.perseus-lat1:5.21" type="chapter">
     <w ref="5.21" lemma="nox" pos="NOMcom" msd="Case=Nom|Numb=Sing">nox</w>
     <w ref="5.21" lemma="assum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">aderat</w>

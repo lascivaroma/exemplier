@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">125, 185</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Fasti </title>,
+        <biblScope unit="ref">4.99-4.100</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi007.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi007.perseus-lat2:4.99-4.100">
+    <w ref="4.99-4.100" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="4.99-4.100" lemma="genus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">genus</w>
+    <w ref="4.99-4.100" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Neut">omne</w>
+    <w ref="4.99-4.100" lemma="creo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">creat</w>
+    <w ref="4.99-4.100" lemma="uolucris" pos="NOMcom" msd="Case=Gen|Numb=Plur">volucrum</w>
+    <w ref="4.99-4.100" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.99-4.100" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="4.99-4.100" lemma="blandus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">blanda</w>
+    <w ref="4.99-4.100" lemma="uoluptas" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">voluptas</w>
+    <w ref="4.99-4.100" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="4.99-4.100" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="4.99-4.100" lemma="coeo1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">coeant</w>
+    <w ref="4.99-4.100" lemma="pecus2" pos="NOMcom" msd="Case=Nom|Numb=Plur">pecudes</w>
+    <w ref="4.99-4.100" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.99-4.100" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="4.99-4.100" lemma="leuis1" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">levis</w>
+    <w ref="4.99-4.100" lemma="absum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">absit</w>
+    <w ref="4.99-4.100" lemma="amor" pos="NOMcom" msd="Case=Nom|Numb=Sing">amor</w>
+    <w ref="4.99-4.100" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

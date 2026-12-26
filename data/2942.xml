@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">35</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae  / Epistles</title>,
+        <biblScope unit="ref">1.15.40-1.15.41</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi005.perseus-lat2:1.15.40-1.15.41">
+    <w ref="1.15.40-1.15.41" lemma="aio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">aiebat</w>
+    <w ref="1.15.40-1.15.41" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.15.40-1.15.41" lemma="“" pos="PUNC" msd="MORPH=empty">“</w>
+    <w ref="1.15.40-1.15.41" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1.15.40-1.15.41" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1.15.40-1.15.41" lemma="comedo2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">comedunt</w>
+    <w ref="1.15.40-1.15.41" lemma="bonum" pos="NOMcom" msd="Case=Acc|Numb=Plur">bona</w>
+    <w ref="1.15.40-1.15.41" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.15.40-1.15.41" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.15.40-1.15.41" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="1.15.40-1.15.41" lemma="obesus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">obeso</w>
+    <w ref="1.15.40-1.15.41" lemma="nihil" pos="PROind" msd="Case=Ind">nil</w>
+    <w ref="1.15.40-1.15.41" lemma="bonus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">melius</w>
+    <w ref="1.15.40-1.15.41" lemma="turdus" pos="NOMcom" msd="Case=Nom|Numb=Sing">turdo</w>
+    <w ref="1.15.40-1.15.41" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.15.40-1.15.41" lemma="nihil" pos="PROind" msd="Case=Ind">nil</w>
+    <w ref="1.15.40-1.15.41" lemma="uulua" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">vulva</w>
+    <w ref="1.15.40-1.15.41" lemma="pulcher" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">pulchrius</w>
+    <w ref="1.15.40-1.15.41" lemma="amplus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">ampla</w>
+    <w ref="1.15.40-1.15.41" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.15.40-1.15.41" lemma="”" pos="PUNC" msd="MORPH=empty">”</w>
+  </quote>
+</div>

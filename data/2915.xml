@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">213</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Carmina  / Odae</title>,
+        <biblScope unit="ref">4.1.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi001.perseus-lat2:4.1.2">
+    <w ref="4.1.2" lemma="rursus" pos="ADV" msd="Deg=Pos">rursus</w>
+    <w ref="4.1.2" lemma="bellum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">bella</w>
+    <w ref="4.1.2" lemma="moueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">moves</w>
+    <w ref="4.1.2" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="4.1.2" lemma="parco" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">parce</w>
+    <w ref="4.1.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.1.2" lemma="precor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">precor</w>
+    <w ref="4.1.2" lemma="precor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">precor</w>
+    <w ref="4.1.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

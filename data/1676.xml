@@ -13,6 +13,11 @@
         <biblScope unit="ref">1261</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi016.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">164</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi016.perseus-lat2:1261" type="line">
     <w ref="1261" lemma="ubi3" pos="CONsub" msd="MORPH=empty">ubi</w>
     <w ana="#acte #composite #join #metonymie" ref="1261" lemma="mamma" pos="NOMcom" msd="Case=Acc|Numb=Sing">mámmam</w>

@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">94, 137</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Ars Amatoria</title>,
+        <biblScope unit="ref">3.777-3.778</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi004.perseus-lat2:3.777-3.778">
+    <w ref="3.777-3.778" lemma="paruus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">Parva</w>
+    <w ref="3.777-3.778" lemma="ueho" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">vehatur</w>
+    <w ref="3.777-3.778" lemma="equus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">equo</w>
+    <w ref="3.777-3.778" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="3.777-3.778" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="3.777-3.778" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="3.777-3.778" lemma="longus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup">longissima</w>
+    <w ref="3.777-3.778" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.777-3.778" lemma="numquam" pos="ADVneg" msd="MORPH=empty">numquam</w>
+    <w ref="3.777-3.778" lemma="Thebais" pos="NOMpro" msd="Case=Nom|Numb=Sing">Thebaïs</w>
+    <w ref="3.777-3.778" lemma="Hectoreus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">Hectoreo</w>
+    <w ref="3.777-3.778" lemma="nupta" pos="NOMcom" msd="Case=Nom|Numb=Sing">nupta</w>
+    <w ref="3.777-3.778" lemma="resido" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">resedit</w>
+    <w ref="3.777-3.778" lemma="equus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">equo</w>
+    <w ref="3.777-3.778" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">82</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">79.11</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:79.11">
+    <w ref="79.11" lemma="huc" pos="ADV" msd="Deg=Pos">huc</w>
+    <w ref="79.11" lemma="assum1" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">ades</w>
+    <w ref="79.11" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="79.11" lemma="neruus" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#montero">neruis</w>
+    <w ref="79.11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="79.11" lemma="tendo" pos="VER" msd="Case=Voc|Numb=Sing|Gend=Com|Mood=Imp|Tense=Pres|Voice=Act">tente</w>
+    <w ref="79.11" lemma="Priapus" pos="NOMpro" msd="Case=Voc|Numb=Sing">Priape</w>
+    <w ref="79.11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="79.11" lemma="faueo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">faue</w>
+    <w ref="79.11" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

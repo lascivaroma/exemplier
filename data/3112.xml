@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">77</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">20.1-20.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:20.1-20.5">
+    <w ref="20.1-20.5" lemma="fulmen" pos="NOMcom" msd="Case=Nom|Numb=Plur">Fulmina</w>
+    <w ref="20.1-20.5" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="20.1-20.5" lemma="Iuppiter" pos="NOMpro" msd="Case=Abl|Numb=Sing">Ioue</w>
+    <w ref="20.1-20.5" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="20.1-20.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="20.1-20.5" lemma="Neptunus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Neptuni</w>
+    <w ref="20.1-20.5" lemma="fuscina" pos="NOMcom" msd="Case=Nom|Numb=Sing">fuscina</w>
+    <w ref="20.1-20.5" lemma="telum" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">telum</w>
+    <w ref="20.1-20.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="20.1-20.5" lemma="Hercules" pos="NOMpro" msd="Case=Gen|Numb=Sing">Herculis</w>
+    <w ref="20.1-20.5" lemma="armo" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">armata</w>
+    <w ref="20.1-20.5" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="20.1-20.5" lemma="inuictus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">inuicta</w>
+    <w ref="20.1-20.5" lemma="dextera" pos="NOMcom" msd="Case=Nom|Numb=Sing">dextera</w>
+    <w ref="20.1-20.5" lemma="claua" pos="NOMcom" msd="Case=Nom|Numb=Sing">claua</w>
+    <w ref="20.1-20.5" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

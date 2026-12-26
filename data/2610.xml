@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">164</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Miles Gloriosus</title>,
+        <biblScope unit="ref">652</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi012.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi012.perseus-lat2:652">
+    <w ref="652" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="652" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="652" lemma="umquam" pos="ADV" msd="Deg=Pos">úmquam</w>
+    <w ref="652" lemma="alienus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">alienum</w>
+    <w ref="652" lemma="scortum" pos="NOMcom" msd="Case=Acc|Numb=Sing">scortum</w>
+    <w ref="652" lemma="subigo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Fut|Voice=Act|Person=2" ana="#montero">subigito</w>
+    <w ref="652" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="652" lemma="conuiuium" pos="NOMcom" msd="Case=Abl|Numb=Sing">convivio</w>
+    <w ref="652" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

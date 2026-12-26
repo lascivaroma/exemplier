@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">200</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Virgile</persName> [<persName xml:lang="eng">Vergil/Virgil</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8194433/</idno>
+            <idno type="LC">n79-14062</idno>
+        </author>,
+        <title xml:lang="lat">Georgica</title>,
+        <biblScope unit="ref">3.137</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0690.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0690.phi002.perseus-lat2:3.137">
+    <w ref="3.137" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="3.137" lemma="rapio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">rapiat</w>
+    <w ref="3.137" lemma="sitio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">sitiens</w>
+    <w ref="3.137" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing" ana="#montero">Venerem</w>
+    <w ref="3.137" lemma="intra" pos="ADV" msd="Deg=Comp">interiusque</w>
+    <w ref="3.137" lemma="que" pos="CON" msd="MORPH=empty">{interiusque}</w>
+    <w ref="3.137" lemma="recondo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">recondat</w>
+    <w ref="3.137" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

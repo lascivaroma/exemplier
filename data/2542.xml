@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">90</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Asinaria</title>,
+        <biblScope unit="ref">666</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi002.perseus-lat2:666">
+    <w ref="666" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">Dic</w>
+    <w ref="666" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="666" lemma="igitur" pos="CONcoo" msd="MORPH=empty">igitur</w>
+    <w ref="666" lemma="tuus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=MascNeut">tuom</w>
+    <w ref="666" lemma="passerculus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">passerculum</w>
+    <w ref="666" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="666" lemma="gallina" pos="NOMcom" msd="Case=Acc|Numb=Sing">gallinam</w>
+    <w ref="666" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="666" lemma="coturnix" pos="NOMcom" msd="Case=Acc|Numb=Sing">coturnicem</w>
+    <w ref="666" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

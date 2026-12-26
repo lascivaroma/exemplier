@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">145</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">6.4-6.6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:6.4-6.6">
+    <w ref="6.4-6.6" lemma="uerum4" pos="CONcoo" msd="MORPH=empty">verum</w>
+    <w ref="6.4-6.6" lemma="nescio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">nescio</w>
+    <w ref="6.4-6.6" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="6.4-6.6" lemma="febriculosus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">febriculosi</w>
+    <w ref="6.4-6.6" lemma="scortum" pos="NOMcom" msd="Case=Gen|Numb=Sing">scorti</w>
+    <w ref="6.4-6.6" lemma="diligo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">diligis</w>
+    <w ref="6.4-6.6" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="6.4-6.6" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="6.4-6.6" lemma="pudeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">pudet</w>
+    <w ref="6.4-6.6" lemma="fateor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">fateri</w>
+    <w ref="6.4-6.6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="6.4-6.6" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="6.4-6.6" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="6.4-6.6" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="6.4-6.6" lemma="uiduus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">viduas</w>
+    <w ref="6.4-6.6" lemma="iaceo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">iacere</w>
+    <w ref="6.4-6.6" lemma="nox" pos="NOMcom" msd="Case=Acc|Numb=Plur">noctes</w>
+  </quote>
+</div>

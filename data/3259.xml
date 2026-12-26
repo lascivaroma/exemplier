@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">97</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">1824</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-01800.01824.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-01800.01824.manfred-lat1">
+    <w ref="1824" lemma="quisquis1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=MascFem">Quisquis</w>
+    <w ref="1824" lemma="amo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">amat</w>
+    <w ref="1824" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">veniat</w>
+    <w ref="1824" lemma="Uenus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Veneri</w>
+    <w ref="1824" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">volo</w>
+    <w ref="1824" lemma="frango" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">frangere</w>
+    <w ref="1824" lemma="costa" pos="NOMcom" msd="Case=Acc|Numb=Plur">costas</w>
+    <w ref="1824" lemma="fustis" pos="NOMcom" msd="Case=Dat|Numb=Plur">fustibus</w>
+    <w ref="1824" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1824" lemma="lumbus" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">lumbos</w>
+    <w ref="1824" lemma="debilito" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">debilitare</w>
+    <w ref="1824" lemma="dea" pos="NOMcom" msd="Case=Dat|Numb=Sing">deae</w>
+    <w ref="1824" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1824" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="1824" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="1824" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="1824" lemma="tener" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">tenerum</w>
+    <w ref="1824" lemma="pertundo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">pertundere</w>
+    <w ref="1824" lemma="pectus" pos="NOMcom" msd="Case=Acc|Numb=Sing">pectus</w>
+    <w ref="1824" lemma="queo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">quit</w>
+    <w ref="1824" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="1824" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1824" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">possim</w>
+    <w ref="1824" lemma="caput" pos="NOMcom" msd="Case=Acc|Numb=Sing">caput</w>
+    <w ref="1824" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Fem">illae</w>
+    <w ref="1824" lemma="frango" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">frangere</w>
+    <w ref="1824" lemma="fustis" pos="NOMcom" msd="Case=Abl|Numb=Sing">fuste</w>
+  </quote>
+</div>

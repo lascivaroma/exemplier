@@ -1,0 +1,95 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">207</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">9251</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-09200.09251.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-09200.09251.manfred-lat1">
+    <w ref="9251" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="9251" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="9251" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="9251" lemma="ssus" pos="NOMcom" msd="Case=Abl|Numb=Sing">ssun</w>
+    <w ref="9251" lemma="ne2" pos="ADV" msd="MORPH=empty">{ssun}</w>
+    <w ref="9251" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="9251" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="9251" lemma="philematio" pos="NOMcom" msd="Case=Nom|Numb=Sing">Philematio</w>
+    <w ref="9251" lemma="Hostilus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Com|Deg=Pos">Hostili</w>
+    <w ref="9251" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">faciam</w>
+    <w ref="9251" lemma="capillus" pos="NOMcom" msd="Case=Acc|Numb=Sing">capillum</w>
+    <w ref="9251" lemma="cerebrum" pos="NOMcom" msd="Case=Acc|Numb=Sing">cerebrum</w>
+    <w ref="9251" lemma="flatus" pos="NOMcom" msd="Case=Gen|Numb=Plur|Gend=Masc">flatus</w>
+    <w ref="9251" lemma="renes" pos="NOMcom" msd="Case=Acc|Numb=Plur">renes</w>
+    <w ref="9251" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="9251" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">illaeI</w>
+    <w ref="9251" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="9251" lemma="succedo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">succedat</w>
+    <w ref="9251" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="9251" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="9251" lemma="praec" pos="ADV" msd="MORPH=empty">praec</w>
+    <w ref="9251" lemma="odium" pos="NOMcom" msd="Case=Acc|Numb=Sing">odium</w>
+    <w ref="9251" lemma="uir" pos="NOMcom" msd="MORPH=empty">v</w>
+    <w ref="9251" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="9251" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">illeIC</w>
+    <w ref="9251" lemma="illic1" pos="PROdem" msd="Case=Nom|Numb=Sing">illamC</w>
+    <w ref="9251" lemma="oderio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">odeIriat</w>
+    <w ref="9251" lemma="uCuomodo" pos="ADVrel" msd="MORPH=empty">qCuomodo</w>
+    <w ref="9251" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="9251" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="9251" lemma="ago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">agere</w>
+    <w ref="9251" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="9251" lemma="illic2" pos="ADV" msd="Case=Acc|Deg=Pos">illaeIc</w>
+    <w ref="9251" lemma="quisquam" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">quicquam</w>
+    <w ref="9251" lemma="ago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">agere</w>
+    <w ref="9251" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possit</w>
+    <w ref="9251" lemma="ullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">ulla</w>
+    <w ref="9251" lemma="ex" pos="PRE" msd="MORPH=empty">E</w>
+    <w ref="9251" lemma="ex" pos="PRE" msd="MORPH=empty">E</w>
+    <w ref="9251" lemma="pos" pos="NOMcom" msd="Case=Gen|Numb=Sing">pos</w>
+    <w ref="9251" lemma="philematio" pos="NOMcom" msd="Case=Nom|Numb=Sing">Philematio</w>
+    <w ref="9251" lemma="hostilis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">Hostili</w>
+    <w ref="9251" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="9251" lemma="ago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">agere</w>
+    <w ref="9251" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="9251" lemma="lingua" pos="NOMcom" msd="Case=Nom|Numb=Sing">lingua</w>
+    <w ref="9251" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="9251" lemma="ullus" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Fem">ullas</w>
+    <w ref="9251" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Plur">res</w>
+    <w ref="9251" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possit</w>
+    <w ref="9251" lemma="peto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">petere</w>
+    <w ref="9251" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="9251" lemma="ullus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">ullo</w>
+    <w ref="9251" lemma="humanus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=MascNeut|Deg=Pos">humano</w>
+    <w ref="9251" lemma="uCuomodo" pos="ADVint" msd="MORPH=empty">qCuomodo</w>
+    <w ref="9251" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="9251" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Plur|Gend=Com">eis</w>
+    <w ref="9251" lemma="desero2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">desertus</w>
+    <w ref="9251" lemma="illic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illaec</w>
+    <w ref="9251" lemma="desero2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">deserta</w>
+    <w ref="9251" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="9251" lemma="cunnus" pos="NOMcom" msd="Case=Abl|Numb=Sing">cunno</w>
+    <w ref="9251" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="9251" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Sing">diem</w>
+    <w ref="9251" lemma="nonus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">Nonum</w>
+    <w ref="9251" lemma="KCalendes" pos="NOMpro" msd="Case=Acc|Numb=Plur">KCalendas</w>
+    <w ref="9251" lemma="Nouember" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">Novembres</w>
+    <w ref="9251" lemma="deIfixCDus" pos="NOMcom" msd="Case=Acc|Numb=Plur">deIfixCDos</w>
+    <w ref="9251" lemma="ab" pos="INJ" msd="MORPH=empty">a</w>
+    <w ref="9251" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">dic</w>
+    <w ref="9251" lemma="illic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illaec</w>
+    <w ref="9251" lemma="desero2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem">deserta</w>
+    <w ref="9251" lemma="ida" pos="NOMpro" msd="Case=Nom|Numb=Sing">ida</w>
+    <w ref="9251" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">fiat</w>
+    <w ref="9251" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">dic</w>
+    <w ref="9251" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Plur|Gend=Fem">illae</w>
+    <w ref="9251" lemma="uestilium" pos="NOMcom" msd="Case=Acc|Numb=Plur">Vestilia</w>
+    <w ref="9251" lemma="Hostilus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Com|Deg=Pos">Hostili</w>
+  </quote>
+</div>

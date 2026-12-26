@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">58, 233</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">6.4-6.6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:6.4-6.6">
+    <w ref="6.4-6.6" lemma="totus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">totamque</w>
+    <w ref="6.4-6.6" lemma="que" pos="CON" msd="MORPH=empty">{totamque}</w>
+    <w ref="6.4-6.6" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#montero">hanc</w>
+    <w ref="6.4-6.6" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="6.4-6.6" lemma="fraus" pos="NOMcom" msd="Case=Abl|Numb=Sing">fraude</w>
+    <w ref="6.4-6.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.4-6.6" lemma="quantuscumque" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quantacumque</w>
+    <w ref="6.4-6.6" lemma="que" pos="CON" msd="MORPH=empty">{quantacumque}</w>
+    <w ref="6.4-6.6" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="6.4-6.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.4-6.6" lemma="tormentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">tormento</w>
+    <w ref="6.4-6.6" lemma="cithara" pos="NOMcom" msd="Case=Abl|Numb=Sing">citharaque</w>
+    <w ref="6.4-6.6" lemma="que" pos="CON" msd="MORPH=empty">{citharaque}</w>
+    <w ref="6.4-6.6" lemma="tensus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Comp">tensiorem</w>
+    <w ref="6.4-6.6" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="6.4-6.6" lemma="costa" pos="NOMcom" msd="Case=Acc|Numb=Sing">costam</w>
+    <w ref="6.4-6.6" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="6.4-6.6" lemma="septimus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">septimam</w>
+    <w ref="6.4-6.6" lemma="recondo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">recondam</w>
+    <w ref="6.4-6.6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>
