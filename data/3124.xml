@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">206</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">50.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:50.3">
+    <w ref="50.3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="50.3" lemma="neque" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="50.3" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dat</w>
+    <w ref="50.3" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="50.3" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="50.3" lemma="nego" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">negat</w>
+    <w ref="50.3" lemma="do" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Fut|Voice=Act">daturam</w>
+    <w ref="50.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

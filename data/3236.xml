@@ -1,0 +1,73 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Arnobe</persName> [<persName xml:lang="eng">Arnobius, of Sicca</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100902203/</idno>
+            <idno type="LC">n79-63599</idno>
+        </author>,
+        <title xml:lang="lat">Adversus Nationes \ Disputationum Adversus Gentes</title>,
+        <biblScope unit="ref">5.17</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0034.stoa001.opp-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0034.stoa001.opp-lat1:5.17">
+    <w ref="5.17" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="5.17" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="5.17" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="5.17" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="5.17" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">dicimus</w>
+    <w ref="5.17" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="5.17" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="5.17" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="5.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.17" lemma="uos" pos="PROper" msd="Case=Nom|Numb=Plur">uos</w>
+    <w ref="5.17" lemma="edissertatus" pos="VER" msd="Case=Abl|Numb=Sing">edissertate</w>
+    <w ref="5.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.17" lemma="uos" pos="PROper" msd="Case=Nom|Numb=Plur">uos</w>
+    <w ref="5.17" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2">dicite</w>
+    <w ref="5.17" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="5.17" lemma="euiro" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#montero">euirati</w>
+    <w ref="5.17" lemma="iste" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">isti</w>
+    <w ref="5.17" lemma="mollis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">mollesque</w>
+    <w ref="5.17" lemma="que" pos="CON" msd="MORPH=empty">{mollesque}</w>
+    <w ref="5.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.17" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Masc">quos</w>
+    <w ref="5.17" lemma="intersum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">interesse</w>
+    <w ref="5.17" lemma="uos" pos="PROper" msd="Case=Abl|Numb=Plur">uobiscum</w>
+    <w ref="5.17" lemma="cum3" pos="CON" msd="MORPH=empty">{uobiscum}</w>
+    <w ref="5.17" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="5.17" lemma="iste" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">istius</w>
+    <w ref="5.17" lemma="numen" pos="NOMcom" msd="Case=Gen|Numb=Sing">numinis</w>
+    <w ref="5.17" lemma="uideo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">uidemus</w>
+    <w ref="5.17" lemma="sacrum" pos="NOMcom" msd="Case=Abl|Numb=Plur">sacris</w>
+    <w ref="5.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.17" lemma="quisnam" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quidnam</w>
+    <w ref="5.17" lemma="istic2" pos="ADV" msd="Deg=Pos">istic</w>
+    <w ref="5.17" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">habeant</w>
+    <w ref="5.17" lemma="negotium" pos="NOMcom" msd="Case=Nom|Numb=Sing">negotii</w>
+    <w ref="5.17" lemma="sollicitudo" pos="NOMcom" msd="Case=Gen|Numb=Sing">sollicitudinis</w>
+    <w ref="5.17" lemma="cura" pos="NOMcom" msd="Case=Gen|Numb=Sing">curae</w>
+    <w ref="5.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="5.17" lemma="cur" pos="ADVint" msd="MORPH=empty">cur</w>
+    <w ref="5.17" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing">more</w>
+    <w ref="5.17" lemma="lugeo" pos="VER" msd="Case=Gen|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">lugentium</w>
+    <w ref="5.17" lemma="caedo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">caedant</w>
+    <w ref="5.17" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="5.17" lemma="pectus" pos="NOMcom" msd="Case=Abl|Numb=Plur">pectoribus</w>
+    <w ref="5.17" lemma="lacertus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">lacertos</w>
+    <w ref="5.17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="5.17" lemma="fortuna" pos="NOMcom" msd="Case=Acc|Numb=Sing">fortunam</w>
+    <w ref="5.17" lemma="imitor" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">imitentur</w>
+    <w ref="5.17" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="5.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.17" lemma="lamentabilis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">lamentabili</w>
+    <w ref="5.17" lemma="constituo" pos="VER" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">constitutorum</w>
+    <w ref="5.17" lemma="sors" pos="NOMcom" msd="Case=Abl|Numb=Sing">sorte</w>
+    <w ref="5.17" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

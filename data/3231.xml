@@ -1,0 +1,51 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">172</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tacitus, Cornelius</persName> [<persName xml:lang="eng">Tacitus, Cornelius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100226923/</idno>
+            <idno type="LC">n80-145600</idno>
+        </author>,
+        <title xml:lang="lat">Agricola</title>,
+        <biblScope unit="ref">31.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1351.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1351.phi001.perseus-lat2:31.1">
+    <w ref="31.1" lemma="liberi" pos="NOMcom" msd="Case=Acc|Numb=Plur">Liberos</w>
+    <w ref="31.1" lemma="quisque2" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">cuique</w>
+    <w ref="31.1" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="31.1" lemma="propinquus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">propinquos</w>
+    <w ref="31.1" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Masc">suos</w>
+    <w ref="31.1" lemma="natura" pos="NOMcom" msd="Case=Nom|Numb=Sing">natura</w>
+    <w ref="31.1" lemma="carus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">carissimos</w>
+    <w ref="31.1" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="31.1" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">voluit</w>
+    <w ref="31.1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="31.1" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">hi</w>
+    <w ref="31.1" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="31.1" lemma="dilectus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">dilectus</w>
+    <w ref="31.1" lemma="alibi" pos="ADV" msd="Deg=Pos">alibi</w>
+    <w ref="31.1" lemma="seruio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Fut|Voice=Act">servituri</w>
+    <w ref="31.1" lemma="aufero" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">auferuntur</w>
+    <w ref="31.1" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="31.1" lemma="coniux" pos="NOMcom" msd="Case=Nom|Numb=Plur">coniuges</w>
+    <w ref="31.1" lemma="soror" pos="NOMcom" msd="Case=Nom|Numb=Plur">sororesque</w>
+    <w ref="31.1" lemma="que" pos="CON" msd="MORPH=empty">{sororesque}</w>
+    <w ref="31.1" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="31.1" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="31.1" lemma="hostilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">hostilem</w>
+    <w ref="31.1" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing">libidinem</w>
+    <w ref="31.1" lemma="effugio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">effugiant</w>
+    <w ref="31.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="31.1" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="31.1" lemma="amicus1" pos="NOMcom" msd="Case=Gen|Numb=Plur">amicorum</w>
+    <w ref="31.1" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="31.1" lemma="hospes" pos="NOMcom" msd="Case=Gen|Numb=Plur">hospitum</w>
+    <w ref="31.1" lemma="polluo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3" ana="#montero">polluuntur</w>
+    <w ref="31.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">164</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tibulle</persName> [<persName xml:lang="eng">Tibullus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219266/</idno>
+            <idno type="LC">n78-87625</idno>
+        </author>,
+        <title xml:lang="lat">Elegiae</title>,
+        <biblScope unit="ref">1.6.53</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0660.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0660.phi001.perseus-lat2:1.6.53">
+    <w ref="1.6.53" lemma="attingo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#montero">Adtigerit</w>
+    <w ref="1.6.53" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.6.53" lemma="labor2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Dep|Person=3">labentur</w>
+    <w ref="1.6.53" lemma="ops" pos="NOMcom" msd="Case=Acc|Numb=Plur">opes</w>
+    <w ref="1.6.53" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.6.53" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="1.6.53" lemma="uulnus" pos="NOMcom" msd="Case=Abl|Numb=Sing">volnere</w>
+    <w ref="1.6.53" lemma="noster" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=MascNeut">nostro</w>
+  </quote>
+</div>

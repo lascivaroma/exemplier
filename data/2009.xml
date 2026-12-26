@@ -13,6 +13,11 @@
         <biblScope unit="ref">26.3-26.6</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">90</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:26.3-26.6" type="line">
     <w ref="26.3" lemma="quod1" pos="PROrel" msd="Case=Acc|Numb=Sing">quod</w>
     <w ref="26.3" lemma="totus" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">totis</w>

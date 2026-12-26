@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">143</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">De inventione</title>,
+        <biblScope unit="ref">1.44</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi036.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi036.perseus-lat2:1.44">
+    <w ref="1.44" lemma="necessarie" pos="ADV" msd="Deg=Pos">Necessarie</w>
+    <w ref="1.44" lemma="demonstro" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">demonstrantur</w>
+    <w ref="1.44" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="1.44" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.44" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="1.44" lemma="aliter" pos="ADV" msd="Deg=Pos">aliter</w>
+    <w ref="1.44" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="1.44" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicuntur</w>
+    <w ref="1.44" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="1.44" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fieri</w>
+    <w ref="1.44" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="1.44" lemma="probo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">probari</w>
+    <w ref="1.44" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">possunt</w>
+    <w ref="1.44" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.44" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">hoc</w>
+    <w ref="1.44" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="1.44" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1.44" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1.44" lemma="pario2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">peperit</w>
+    <w ref="1.44" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.44" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1.44" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="1.44" lemma="concumbo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#montero">concubuit</w>
+    <w ref="1.44" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

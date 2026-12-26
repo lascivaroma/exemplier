@@ -13,6 +13,11 @@
         <biblScope unit="ref">372</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi003.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">145, 162, 188</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi003.perseus-lat2:372" type="line">
     <w ref="372" lemma="cibus" pos="NOMcom" msd="Case=Acc|Numb=Sing">Cibum</w>
     <w ref="372" lemma="una" pos="ADV" msd="MORPH=empty">una</w>

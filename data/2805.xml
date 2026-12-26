@@ -1,0 +1,67 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">182, 185, 253</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno>
+            <idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">4.1073-4.1078</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1073-4.1078">
+    <w ref="4.1073-4.1078" lemma="nec2" pos="CONcoo" msd="MORPH=empty">Nec</w>
+    <w ref="4.1073-4.1078" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#montero">Veneris</w>
+    <w ref="4.1073-4.1078" lemma="fructus" pos="NOMcom" msd="Case=Abl|Numb=Sing">fructu</w>
+    <w ref="4.1073-4.1078" lemma="careo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">caret</w>
+    <w ref="4.1073-4.1078" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="4.1073-4.1078" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="4.1073-4.1078" lemma="uito" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vitat</w>
+    <w ref="4.1073-4.1078" lemma="amor" pos="NOMcom" msd="Case=Acc|Numb=Sing">amorem</w>
+    <w ref="4.1073-4.1078" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.1073-4.1078" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="4.1073-4.1078" lemma="potius" pos="ADV" msd="Deg=Comp">potius</w>
+    <w ref="4.1073-4.1078" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="4.1073-4.1078" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="4.1073-4.1078" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="4.1073-4.1078" lemma="poena" pos="NOMcom" msd="Case=Abl|Numb=Sing">poena</w>
+    <w ref="4.1073-4.1078" lemma="commodum1" pos="NOMcom" msd="Case=Nom|Numb=Plur">commoda</w>
+    <w ref="4.1073-4.1078" lemma="sumo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sumit</w>
+    <w ref="4.1073-4.1078" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="4.1073-4.1078" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="4.1073-4.1078" lemma="certe" pos="ADV" msd="Deg=Pos">certe</w>
+    <w ref="4.1073-4.1078" lemma="purus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">purast</w>
+    <w ref="4.1073-4.1078" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">{purast}</w>
+    <w ref="4.1073-4.1078" lemma="sanus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">sanis</w>
+    <w ref="4.1073-4.1078" lemma="magis2" pos="ADV" msd="Deg=Comp">magis</w>
+    <w ref="4.1073-4.1078" lemma="inde" pos="ADV" msd="Deg=Pos">inde</w>
+    <w ref="4.1073-4.1078" lemma="uoluptas" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">voluptas</w>
+    <w ref="4.1073-4.1078" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="4.1073-4.1078" lemma="miser" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">miseris</w>
+    <w ref="4.1073-4.1078" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="4.1073-4.1078" lemma="etenim" pos="CONcoo" msd="MORPH=empty">etenim</w>
+    <w ref="4.1073-4.1078" lemma="potior" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Com|Mood=Ger|Voice=Dep" ana="#montero">potiundi</w>
+    <w ref="4.1073-4.1078" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="4.1073-4.1078" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4.1073-4.1078" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">ipso</w>
+    <w ref="4.1073-4.1078" lemma="fluctuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fluctuat</w>
+    <w ref="4.1073-4.1078" lemma="incertus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">incertis</w>
+    <w ref="4.1073-4.1078" lemma="error" pos="NOMcom" msd="Case=Abl|Numb=Plur">erroribus</w>
+    <w ref="4.1073-4.1078" lemma="ardor" pos="NOMcom" msd="Case=Nom|Numb=Sing">ardor</w>
+    <w ref="4.1073-4.1078" lemma="amans1" pos="NOMcom" msd="Case=Gen|Numb=Plur">amantum</w>
+    <w ref="4.1073-4.1078" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="4.1073-4.1078" lemma="consto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">constat</w>
+    <w ref="4.1073-4.1078" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="4.1073-4.1078" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="4.1073-4.1078" lemma="oculus" pos="NOMcom" msd="Case=Abl|Numb=Plur">oculis</w>
+    <w ref="4.1073-4.1078" lemma="manus" pos="NOMcom" msd="Case=Abl|Numb=Plur">manibusque</w>
+    <w ref="4.1073-4.1078" lemma="que" pos="CON" msd="MORPH=empty">{manibusque}</w>
+    <w ref="4.1073-4.1078" lemma="fruor" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Dep|Person=3" ana="#montero">fruantur</w>
+    <w ref="4.1073-4.1078" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

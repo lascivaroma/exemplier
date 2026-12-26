@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">178</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Amores </title>,
+        <biblScope unit="ref">3.7.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi001.perseus-lat2:3.7.3">
+    <w ref="3.7.3" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">Hanc</w>
+    <w ref="3.7.3" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="3.7.3" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="3.7.3" lemma="nullus" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Masc">nullos</w>
+    <w ref="3.7.3" lemma="teneo" pos="VER" msd="Numb=Sing|Gend=Com|Mood=Ind|Tense=Perf|Voice=Act|Person=1" ana="#montero">tenui</w>
+    <w ref="3.7.3" lemma="male" pos="ADV" msd="Deg=Pos">male</w>
+    <w ref="3.7.3" lemma="languidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">languidus</w>
+    <w ref="3.7.3" lemma="usus" pos="NOMcom" msd="Case=Nom|Numb=Sing">usus</w>
+    <w ref="3.7.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

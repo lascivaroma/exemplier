@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">154</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Quintilien</persName> [<persName xml:lang="eng">Quintilian</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/34451872/</idno>
+            <idno type="LC">n80-46563</idno>
+        </author>,
+        <title xml:lang="lat">Institutio Oratoria / Institutiones Oratoriae</title>,
+        <biblScope unit="ref">11.1.84</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1002.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1002.phi001.perseus-lat2:11.1.84">
+    <w ref="11.1.84" lemma="illic2" pos="ADV" msd="Deg=Pos">illic</w>
+    <w ref="11.1.84" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">maior</w>
+    <w ref="11.1.84" lemma="aestus" pos="NOMcom" msd="Case=Nom|Numb=Sing">aestus</w>
+    <w ref="11.1.84" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.1.84" lemma="ubi3" pos="CONsub" msd="MORPH=empty">ubi</w>
+    <w ref="11.1.84" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="11.1.84" lemma="pudendus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">pudenda</w>
+    <w ref="11.1.84" lemma="queror" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">queritur</w>
+    <w ref="11.1.84" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.1.84" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="11.1.84" lemma="stuprum" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">stuprum</w>
+    <w ref="11.1.84" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.1.84" lemma="praecipue" pos="ADV" msd="Deg=Pos">praecipue</w>
+    <w ref="11.1.84" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11.1.84" lemma="mas" pos="NOMcom" msd="Case=Abl|Numb=Plur">maribus</w>
+    <w ref="11.1.84" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.1.84" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="11.1.84" lemma="os1" pos="NOMcom" msd="Case=Acc|Numb=Sing">os</w>
+    <w ref="11.1.84" lemma="profano2" pos="VER" msd="Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">profanatum</w>
+    <w ref="11.1.84" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

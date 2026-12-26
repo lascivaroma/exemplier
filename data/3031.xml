@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">210</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Remedia Amoris </title>,
+        <biblScope unit="ref">780-781</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi005.perseus-lat2:780-781">
+    <w ref="780-781" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">Quod</w>
+    <w ref="780-781" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="780-781" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="780-781" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3" ana="#montero">faceret</w>
+    <w ref="780-781" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="780-781" lemma="turpiter" pos="ADV" msd="Deg=Pos">turpiter</w>
+    <w ref="780-781" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="780-781" lemma="iners" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">iners</w>
+    <w ref="780-781" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="780-781" lemma="certe" pos="ADV" msd="Deg=Pos">Certe</w>
+    <w ref="780-781" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="780-781" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=1" ana="#montero">fecissem</w>
+    <w ref="780-781" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="780-781" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="780-781" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">sum</w>
+    <w ref="780-781" lemma="sapiens2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">sapientior</w>
+    <w ref="780-781" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">illo</w>
+    <w ref="780-781" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

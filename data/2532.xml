@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">47</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Amphitruo </title>,
+        <biblScope unit="ref">823b</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi001.perseus-lat2:823b">
+    <w ref="823b" lemma="Cenaui" pos="NOMpro" msd="Case=Nom|Numb=Sing">Cenavin</w>
+    <w ref="823b" lemma="ne2" pos="ADV" msd="MORPH=empty">{Cenavin}</w>
+    <w ref="823b" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="823b" lemma="heri" pos="ADV" msd="Deg=Pos">heri</w>
+    <w ref="823b" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="823b" lemma="nauis" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">navi</w>
+    <w ref="823b" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="823b" lemma="portus" pos="NOMcom" msd="Case=Abl|Numb=Sing">portu</w>
+    <w ref="823b" lemma="Persicus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">Persico</w>
+    <w ref="823b" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

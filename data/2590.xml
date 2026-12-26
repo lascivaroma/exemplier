@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">42, 141</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Curculio </title>,
+        <biblScope unit="ref">55-57</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi008.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi008.perseus-lat2:55-57">
+    <w ref="55-57" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="55-57" lemma="ex" pos="PRE" msd="MORPH=empty">é</w>
+    <w ref="55-57" lemma="nux" pos="NOMcom" msd="Case=Abl|Numb=Sing">nuce</w>
+    <w ref="55-57" lemma="nucleus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">nuculeum</w>
+    <w ref="55-57" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="55-57" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">volt</w>
+    <w ref="55-57" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="55-57" lemma="frango" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">frangit</w>
+    <w ref="55-57" lemma="nux" pos="NOMcom" msd="Case=Acc|Numb=Sing">nucem</w>
+    <w ref="55-57" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="55-57" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="55-57" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">volt</w>
+    <w ref="55-57" lemma="cubo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">cubare</w>
+    <w ref="55-57" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="55-57" lemma="pando2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">pandit</w>
+    <w ref="55-57" lemma="saltus2" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">saltum</w>
+    <w ref="55-57" lemma="suauium" pos="NOMcom" msd="Case=Abl|Numb=Plur">saviis</w>
+    <w ref="55-57" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="55-57" lemma="at2" pos="CONcoo" msd="MORPH=empty">At</w>
+    <w ref="55-57" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="55-57" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ést</w>
+    <w ref="55-57" lemma="pudicus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">pudica</w>
+    <w ref="55-57" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="55-57" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="55-57" lemma="cubito" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">cubitat</w>
+    <w ref="55-57" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="55-57" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Plur">viris</w>
+    <w ref="55-57" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

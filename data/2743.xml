@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">188</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">long_poems.61.209-long_poems.61.212</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:long_poems.61.209-long_poems.61.212">
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="uos" pos="PROper" msd="Case=Gen|Numb=Plur">vestri</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="numero1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">numerare</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vult</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">multa</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="mille" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Neut">milia</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="ludus" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#montero">ludi</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="ludo" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2" ana="#montero">ludite</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="libet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">libet</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="breui" pos="ADV" msd="Deg=Pos">brevi</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="liberi" pos="NOMcom" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">liberos</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="do" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2">date</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="long_poems.61.209-long_poems.61.212" lemma="decet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">decet</w>
+  </quote>
+</div>

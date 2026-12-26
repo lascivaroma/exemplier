@@ -1,0 +1,103 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">172</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">long_poems.62.39-long_poems.62.48</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:long_poems.62.39-long_poems.62.48">
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="flos" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">flos</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="saepio" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">saeptis</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="secretus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">secretus</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="nascor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">nascitur</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="hortus" pos="NOMcom" msd="Case=Abl|Numb=Plur">hortis</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="ignotus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">ignotus</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="pecus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">pecori</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="nullus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">nullo</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="conuello" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">convulsus</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="aratrum" pos="NOMcom" msd="Case=Abl|Numb=Sing">aratro</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="mulceo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">mulcent</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="aura" pos="NOMcom" msd="Case=Nom|Numb=Plur">aurae</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="firmo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">firmat</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="sol" pos="NOMcom" msd="Case=Nom|Numb=Sing">sol</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="educo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">educat</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="imber" pos="NOMcom" msd="Case=Nom|Numb=Sing">imber</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">multi</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">illum</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">pueri</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">multae</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="opto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">optavere</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Plur">puellae</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idem</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="tenuis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">tenui</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="carpo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">carptus</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="defloresco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#montero">defloruit</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="unguis" pos="NOMcom" msd="Case=Abl|Numb=Sing">ungui</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">nulli</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">illum</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">pueri</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Fem">nullae</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="opto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">optavere</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Plur">puellae</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Sing">virgo</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="intactus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">intacta</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="maneo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">manet</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="dum1" pos="ADV" msd="Deg=Pos">dum</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="carus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">cara</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="sui2" pos="PROpos.ref" msd="Case=Dat|Numb=Plur|Gend=Com">suis</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="castus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">castum</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="amitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">amisit</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="polluo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass" ana="#montero">polluto</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="corpus" pos="NOMcom" msd="Case=Abl|Numb=Sing">corpore</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="flos" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">florem</w>
+    <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="puer" pos="NOMcom" msd="Case=Dat|Numb=Plur">pueris</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="iucundus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">iucunda</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="maneo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">manet</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="carus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">cara</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="puella" pos="NOMcom" msd="Case=Dat|Numb=Plur">puellis</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="Hymen" pos="NOMpro" msd="Case=Voc|Numb=Sing">Hymen</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="o" pos="INJ" msd="MORPH=empty">o</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="Hymenaeus" pos="NOMpro" msd="Case=Voc|Numb=Sing">Hymenaee</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="Hymen" pos="NOMpro" msd="Case=Voc|Numb=Sing">Hymen</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="assum1" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">ades</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="o" pos="INJ" msd="MORPH=empty">o</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="Hymenaeus" pos="NOMpro" msd="Case=Voc|Numb=Sing">Hymenaee</w>
+        <w ref="long_poems.62.39-long_poems.62.48" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

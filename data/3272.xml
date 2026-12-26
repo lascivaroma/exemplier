@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">33</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">3932</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-03900.03932.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-03900.03932.manfred-lat1">
+    <w ref="3932" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="3932" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="3932" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="3932" lemma="doleo" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2">dolete</w>
+    <w ref="3932" lemma="puella" pos="NOMcom" msd="Case=Voc|Numb=Plur">puellae</w>
+    <w ref="3932" lemma="peldico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">paedicat</w>
+    <w ref="3932" lemma="cunnus" pos="NOMcom" msd="MORPH=empty" ana="#montero">cunne</w>
+    <w ref="3932" lemma="superbe" pos="ADV" msd="Deg=Pos">superbe</w>
+    <w ref="3932" lemma="ualeo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">vale</w>
+    <w ref="3932" lemma="amplio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">Ampliatus</w>
+    <w ref="3932" lemma="totiens" pos="ADV" msd="Deg=Pos">toties</w>
+    <w ref="3932" lemma="scribo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">scribet</w>
+    <w ref="3932" lemma="totiens" pos="ADV" msd="Deg=Pos">toties</w>
+    <w ref="3932" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">venit</w>
+    <w ref="3932" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">hoc</w>
+    <w ref="3932" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="3932" lemma="futuo" pos="VER" msd="Numb=Sing|Gend=MascNeut|Mood=Ind|Tense=Perf|Voice=Act">fututui</w>
+    <w ref="3932" lemma="futuus" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">futui</w>
+    <w ref="3932" lemma="cardo" pos="NOMcom" msd="Case=Abl|Numb=Sing">cardBine</w>
+    <w ref="3932" lemma="nego" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2">negate</w>
+    <w ref="3932" lemma="locus" pos="NOMcom" msd="Case=Gen|Numb=Plur">locorum</w>
+    <w ref="3932" lemma="car" pos="NOMcom" msd="Case=Nom|Numb=Sing">car</w>
+    <w ref="3932" lemma="hic2" pos="ADV" msd="Deg=Pos">hic</w>
+    <w ref="3932" lemma="recareo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">recareas</w>
+    <w ref="3932" lemma="meus" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=MascNeut">meo</w>
+    <w ref="3932" lemma="ara" pos="NOMcom" msd="Case=Nom|Numb=Sing">ara</w>
+  </quote>
+</div>

@@ -1,0 +1,101 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">245</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Quintilien</persName> [<persName xml:lang="eng">Quintilian</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/34451872/</idno>
+            <idno type="LC">n80-46563</idno>
+        </author>,
+        <title xml:lang="lat">Institutio Oratoria / Institutiones Oratoriae</title>,
+        <biblScope unit="ref">10.1.9</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1002.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1002.phi001.perseus-lat2:10.1.9">
+    <w ref="10.1.9" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="10.1.9" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="10.1.9" lemma="fere" pos="ADV" msd="Deg=Pos">fere</w>
+    <w ref="10.1.9" lemma="uerbum" pos="NOMcom" msd="Case=Abl|Numb=Plur">verbis</w>
+    <w ref="10.1.9" lemma="praeter2" pos="PRE" msd="MORPH=empty">praeter</w>
+    <w ref="10.1.9" lemma="paucus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">pauca</w>
+    <w ref="10.1.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1.9" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="10.1.9" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="10.1.9" lemma="parum2" pos="ADV" msd="Deg=Pos">parum</w>
+    <w ref="10.1.9" lemma="uerecundus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">verecunda</w>
+    <w ref="10.1.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1.9" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="10.1.9" lemma="oratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">oratione</w>
+    <w ref="10.1.9" lemma="locus" pos="NOMcom" msd="Case=Nom|Numb=Sing">locus</w>
+    <w ref="10.1.9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="10.1.9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="10.1.9" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="10.1.9" lemma="scriptor" pos="NOMcom" msd="Case=Nom|Numb=Plur">scriptores</w>
+    <w ref="10.1.9" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="10.1.9" lemma="iambus" pos="NOMcom" msd="Case=Gen|Numb=Plur">iamborum</w>
+    <w ref="10.1.9" lemma="uetus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">veterisque</w>
+    <w ref="10.1.9" lemma="que" pos="CON" msd="MORPH=empty">{veterisque}</w>
+    <w ref="10.1.9" lemma="comoedia" pos="NOMcom" msd="Case=Nom|Numb=Plur">comoediae</w>
+    <w ref="10.1.9" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="10.1.9" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="10.1.9" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">illis</w>
+    <w ref="10.1.9" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="10.1.9" lemma="laudo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">laudantur</w>
+    <w ref="10.1.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1.9" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="10.1.9" lemma="nos" pos="PROper" msd="Case=Dat|Numb=Plur">nobis</w>
+    <w ref="10.1.9" lemma="pondo" pos="NOMcom" msd="Case=Gen|Numb=Plur">p</w>
+    <w ref="10.1.9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="10.1.9" lemma="u1us" pos="ADJcar" msd="Case=Nom|Numb=Sing">v10</w>
+    <w ref="10.1.9" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="10.1.9" lemma="3" pos="ADJcar" msd="MORPH=empty">12</w>
+    <w ref="10.1.9" lemma="pes" pos="NOMcom" msd="Case=Ind|Numb=Plur">p</w>
+    <w ref="10.1.9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="10.1.9" lemma="3" pos="ADJcar" msd="MORPH=empty">8</w>
+    <w ref="10.1.9" lemma="noster" pos="PROpos" msd="Case=Gen|Numb=Plur|Gend=Neut">nostrum</w>
+    <w ref="10.1.9" lemma="opus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">opus</w>
+    <w ref="10.1.9" lemma="intueor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">intueri</w>
+    <w ref="10.1.9" lemma="satis1" pos="ADJqua" msd="Case=Ind|Deg=Pos">sat</w>
+    <w ref="10.1.9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="10.1.9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="10.1.9" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="10.1.9" lemma="uerbum" pos="NOMcom" msd="Case=Nom|Numb=Plur">verba</w>
+    <w ref="10.1.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1.9" lemma="excipio" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">exceptis</w>
+    <w ref="10.1.9" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="10.1.9" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="10.1.9" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">dixi</w>
+    <w ref="10.1.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1.9" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="10.1.9" lemma="alicubi" pos="ADV" msd="Deg=Pos">alicubi</w>
+    <w ref="10.1.9" lemma="bonus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Sup">optima</w>
+    <w ref="10.1.9" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="10.1.9" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="10.1.9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="10.1.9" lemma="humilis" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">humilibus</w>
+    <w ref="10.1.9" lemma="interim" pos="ADV" msd="Deg=Pos">interim</w>
+    <w ref="10.1.9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="10.1.9" lemma="uulgaris" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">vulgaribus</w>
+    <w ref="10.1.9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="10.1.9" lemma="opus2" pos="NOMcom" msd="Case=Ind">opus</w>
+    <w ref="10.1.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1.9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="10.1.9" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="10.1.9" lemma="nitidus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Comp">nitidiore</w>
+    <w ref="10.1.9" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="10.1.9" lemma="pars" pos="NOMcom" msd="Case=Abl|Numb=Sing">parte</w>
+    <w ref="10.1.9" lemma="uideo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">videntur</w>
+    <w ref="10.1.9" lemma="sordidus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">sordida</w>
+    <w ref="10.1.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1.9" lemma="ubi1" pos="ADVrel" msd="MORPH=empty">ubi</w>
+    <w ref="10.1.9" lemma="res" pos="NOMcom" msd="Case=Nom|Numb=Sing">res</w>
+    <w ref="10.1.9" lemma="posco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">poscit</w>
+    <w ref="10.1.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1.9" lemma="proprie" pos="ADV" msd="Deg=Pos">proprie</w>
+    <w ref="10.1.9" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicuntur</w>
+    <w ref="10.1.9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

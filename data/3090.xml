@@ -1,0 +1,77 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">54</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Quintilien</persName> [<persName xml:lang="eng">Quintilian</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/34451872/</idno>
+            <idno type="LC">n80-46563</idno>
+        </author>,
+        <title xml:lang="lat">Institutio Oratoria / Institutiones Oratoriae</title>,
+        <biblScope unit="ref">8.pr.15</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1002.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1002.phi001.perseus-lat2:8.pr.15">
+    <w ref="8.pr.15" lemma="eloquentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">eloquentiam</w>
+    <w ref="8.pr.15" lemma="orator" pos="NOMcom" msd="Case=Gen|Numb=Sing">oratoris</w>
+    <w ref="8.pr.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.pr.15" lemma="ideo" pos="ADV" msd="Deg=Pos">ideoque</w>
+    <w ref="8.pr.15" lemma="que" pos="CON" msd="MORPH=empty">{ideoque}</w>
+    <w ref="8.pr.15" lemma="praecipue" pos="ADV" msd="Deg=Pos">praecipue</w>
+    <w ref="8.pr.15" lemma="circa2" pos="PRE" msd="Deg=Pos">circa</w>
+    <w ref="8.pr.15" lemma="praeceptum" pos="NOMcom" msd="Case=Acc|Numb=Plur">praecepta</w>
+    <w ref="8.pr.15" lemma="pars" pos="NOMcom" msd="Case=Acc|Numb=Plur">partis</w>
+    <w ref="8.pr.15" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">huius</w>
+    <w ref="8.pr.15" lemma="laboro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">laboravit</w>
+    <w ref="8.pr.15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8.pr.15" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="8.pr.15" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="8.pr.15" lemma="merito2" pos="ADV" msd="Deg=Pos">merito</w>
+    <w ref="8.pr.15" lemma="facio" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fecisse</w>
+    <w ref="8.pr.15" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="8.pr.15" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">ipso</w>
+    <w ref="8.pr.15" lemma="res" pos="NOMcom" msd="Case=Gen|Numb=Sing">rei</w>
+    <w ref="8.pr.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.pr.15" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="8.pr.15" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="8.pr.15" lemma="loquor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">loquimur</w>
+    <w ref="8.pr.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.pr.15" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="8.pr.15" lemma="palam1" pos="ADV" msd="Deg=Pos">palam</w>
+    <w ref="8.pr.15" lemma="declaro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">declaratur</w>
+    <w ref="8.pr.15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8.pr.15" lemma="eloquor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">eloqui</w>
+    <w ref="8.pr.15" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="8.pr.15" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="8.pr.15" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="8.pr.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.pr.15" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="8.pr.15" lemma="mens" pos="NOMcom" msd="Case=Abl|Numb=Sing">mente</w>
+    <w ref="8.pr.15" lemma="concipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=2">conceperis</w>
+    <w ref="8.pr.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.pr.15" lemma="promo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">promere</w>
+    <w ref="8.pr.15" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="8.pr.15" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="8.pr.15" lemma="audio" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">audientes</w>
+    <w ref="8.pr.15" lemma="perfero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">perferre</w>
+    <w ref="8.pr.15" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="8.pr.15" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="8.pr.15" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="8.pr.15" lemma="superuacuus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">supervacua</w>
+    <w ref="8.pr.15" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="8.pr.15" lemma="prior" pos="ADJord" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Comp">priora</w>
+    <w ref="8.pr.15" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.pr.15" lemma="similis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">similia</w>
+    <w ref="8.pr.15" lemma="gladius" pos="NOMcom" msd="Case=Abl|Numb=Sing">gladio</w>
+    <w ref="8.pr.15" lemma="condo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">condito</w>
+    <w ref="8.pr.15" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="8.pr.15" lemma="intra2" pos="PRE" msd="MORPH=empty">intra</w>
+    <w ref="8.pr.15" lemma="uagina" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">vaginam</w>
+    <w ref="8.pr.15" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="8.pr.15" lemma="haereo" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">haerenti</w>
+    <w ref="8.pr.15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

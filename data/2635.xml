@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">47</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Poenulus</title>,
+        <biblScope unit="ref">543</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi015.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi015.perseus-lat2:543">
+    <w ref="543" lemma="obsecro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">Obsecro</w>
+    <w ref="543" lemma="hercules" pos="INJ" msd="MORPH=empty">hercle</w>
+    <w ref="543" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="543" lemma="opera" pos="NOMcom" msd="Case=Acc|Numb=Sing">operam</w>
+    <w ref="543" lemma="celox" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">celocem</w>
+    <w ref="543" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="543" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="543" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="543" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="543" lemma="corbita" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">corbitam</w>
+    <w ref="543" lemma="do" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2">date</w>
+    <w ref="543" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

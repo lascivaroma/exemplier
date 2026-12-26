@@ -13,6 +13,11 @@
         <biblScope unit="ref">96-101</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi015.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">162</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi015.perseus-lat2:96-101" type="line">
     <w ref="96" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Fem">earum</w>
     <w ref="96" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">híc</w>

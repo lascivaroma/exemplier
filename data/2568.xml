@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">179</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Casina </title>,
+        <biblScope unit="ref">86</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi006.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi006.perseus-lat2:86">
+    <w ref="86" lemma="ultro" pos="ADV" msd="Deg=Pos">ultro</w>
+    <w ref="86" lemma="eo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">ibit</w>
+    <w ref="86" lemma="nubo" pos="VER" msd="Mood=SupU|Voice=Act" ana="#montero">nuptum</w>
+    <w ref="86" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="86" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="86" lemma="maneo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">manebit</w>
+    <w ref="86" lemma="auspex" pos="NOMcom" msd="Case=Acc|Numb=Plur">auspices</w>
+    <w ref="86" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -13,6 +13,11 @@
         <biblScope unit="ref">6.49.2</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">83, 117</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:6.49.2">
         <w lemma="nec2" pos="CONcoo" msd="MORPH=empty">Nec</w>
         <w lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>

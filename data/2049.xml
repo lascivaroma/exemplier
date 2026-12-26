@@ -13,6 +13,11 @@
         <biblScope unit="ref">19.8</biblScope>
         <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg001.obi-lat1</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">176, 183</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg001.obi-lat1:19.8" type="verse">
     <w ref="19.8" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">habeo</w>
     <w ref="19.8" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Fem">duas</w>

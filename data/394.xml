@@ -13,6 +13,11 @@
         <biblScope unit="ref">11.29.1-11.29.2</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">109, 164</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:11.29.1-11.29.2">
         <w lemma="languidus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos">Languida</w>
         <w lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>

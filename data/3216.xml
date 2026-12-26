@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">80</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">11.94.2-11.94.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:11.94.2-11.94.8">
+    <w ref="11.94.2-11.94.8" lemma="detraho" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">Detrahis</w>
+    <w ref="11.94.2-11.94.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.94.2-11.94.8" lemma="ignosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">ignosco</w>
+    <w ref="11.94.2-11.94.8" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="11.94.2-11.94.8" lemma="uerpes" pos="NOMcom" msd="Case=Voc|Numb=Sing" ana="#montero">verpe</w>
+    <w ref="11.94.2-11.94.8" lemma="poeta" pos="NOMcom" msd="Case=Voc|Numb=Sing">poeta</w>
+    <w ref="11.94.2-11.94.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.94.2-11.94.8" lemma="sapio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">sapis</w>
+    <w ref="11.94.2-11.94.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="11.94.2-11.94.8" lemma="compilo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">Conpilas</w>
+    <w ref="11.94.2-11.94.8" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="11.94.2-11.94.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="11.94.2-11.94.8" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="11.94.2-11.94.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.94.2-11.94.8" lemma="uerpo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2" ana="#montero">verpe</w>
+    <w ref="11.94.2-11.94.8" lemma="poeta" pos="NOMcom" msd="Case=Voc|Numb=Sing">poeta</w>
+    <w ref="11.94.2-11.94.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.94.2-11.94.8" lemma="sapio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">sapis</w>
+    <w ref="11.94.2-11.94.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="11.94.2-11.94.8" lemma="pedico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">Pedicas</w>
+    <w ref="11.94.2-11.94.8" lemma="puer" pos="NOMcom" msd="Case=Acc|Numb=Sing">puerum</w>
+    <w ref="11.94.2-11.94.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.94.2-11.94.8" lemma="uerpo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2" ana="#montero">verpe</w>
+    <w ref="11.94.2-11.94.8" lemma="poeta" pos="NOMcom" msd="Case=Voc|Numb=Sing">poeta</w>
+    <w ref="11.94.2-11.94.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.94.2-11.94.8" lemma="meus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=MascNeut">meum</w>
+    <w ref="11.94.2-11.94.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="11.94.2-11.94.8" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="11.94.2-11.94.8" lemma="credo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">credo</w>
+    <w ref="11.94.2-11.94.8" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="11.94.2-11.94.8" lemma="ius1" pos="NOMcom" msd="Case=Acc|Numb=Plur">iura</w>
+    <w ref="11.94.2-11.94.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.94.2-11.94.8" lemma="uerpes" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">verpe</w>
+    <w ref="11.94.2-11.94.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.94.2-11.94.8" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="11.94.2-11.94.8" lemma="Anchialus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Anchialum</w>
+    <w ref="11.94.2-11.94.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">111</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Celse</persName> [<persName xml:lang="eng">Celsus, Aulus Cornelius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100172872/</idno>
+            <idno type="LC">n50-34315</idno>
+        </author>,
+        <title xml:lang="lat">De Medicina</title>,
+        <biblScope unit="ref">6.18</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0836.phi002.perseus-lat6</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0836.phi002.perseus-lat6:6.18">
+    <w ref="6.18" lemma="aerugo" pos="NOMcom" msd="Case=Nom|Numb=Sing">Aerugo</w>
+    <w ref="6.18" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="6.18" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="6.18" lemma="coquo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">cocto</w>
+    <w ref="6.18" lemma="mel" pos="NOMcom" msd="Case=Abl|Numb=Sing">melle</w>
+    <w ref="6.18" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">eaque</w>
+    <w ref="6.18" lemma="que" pos="CON" msd="MORPH=empty">{eaque}</w>
+    <w ref="6.18" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="6.18" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="6.18" lemma="os1" pos="NOMcom" msd="Case=Gen|Numb=Plur">oris</w>
+    <w ref="6.18" lemma="ulcus" pos="NOMcom" msd="Case=Nom|Numb=Plur">ulcera</w>
+    <w ref="6.18" lemma="supra1" pos="ADV" msd="Deg=Pos">supra</w>
+    <w ref="6.18" lemma="comprehendo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">conprensa</w>
+    <w ref="6.18" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="6.18" lemma="curo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">curant</w>
+    <w ref="6.18" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="6.18" lemma="erasistro" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">Erasistrati</w>
+    <w ref="6.18" lemma="compositio" pos="NOMcom" msd="Case=Nom|Numb=Sing">conpositio</w>
+    <w ref="6.18" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="6.18" lemma="Craton" pos="NOMpro" msd="Case=Gen|Numb=Sing">Cratonis</w>
+    <w ref="6.18" lemma="recte" pos="ADV" msd="Deg=Pos">recte</w>
+    <w ref="6.18" lemma="super2" pos="PRE" msd="MORPH=empty">super</w>
+    <w ref="6.18" lemma="purulentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">purulenta</w>
+    <w ref="6.18" lemma="naturalis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos" ana="#montero">naturalia</w>
+    <w ref="6.18" lemma="impono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">inponitur</w>
+    <w ref="6.18" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

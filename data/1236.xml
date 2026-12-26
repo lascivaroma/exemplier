@@ -13,6 +13,11 @@
         <biblScope unit="ref">401</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi008.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">234</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi008.perseus-lat2:401" type="line">
     <w ref="401" lemma="licet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Licetne</w>
     <w ref="401" lemma="ne2" pos="ADV" msd="MORPH=empty">{Licetne}</w>

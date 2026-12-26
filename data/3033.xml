@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">180</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Metamorphoses</title>,
+        <biblScope unit="ref">1.479</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi006.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi006.perseus-lat2:1.479">
+    <w ref="1.479" lemma="impatiens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">inpatiens</w>
+    <w ref="1.479" lemma="expers" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos" ana="#montero">expersque</w>
+    <w ref="1.479" lemma="que" pos="CON" msd="MORPH=empty">{expersque}</w>
+    <w ref="1.479" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="1.479" lemma="nemus" pos="NOMcom" msd="Case=Acc|Numb=Plur">nemora</w>
+    <w ref="1.479" lemma="auium" pos="NOMcom" msd="Case=Acc|Numb=Plur">avia</w>
+    <w ref="1.479" lemma="lustro2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">lustrat</w>
+    <w ref="1.479" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

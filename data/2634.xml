@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">48</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Poenulus</title>,
+        <biblScope unit="ref">506-507</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi015.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi015.perseus-lat2:506-507">
+    <w ref="506-507" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="506-507" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="506-507" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">hos</w>
+    <w ref="506-507" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">duco</w>
+    <w ref="506-507" lemma="aduocatus" pos="NOMcom" msd="Case=Acc|Numb=Plur|Gend=Masc">advocatos</w>
+    <w ref="506-507" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="506-507" lemma="homo" pos="NOMcom" msd="Case=Acc|Numb=Plur">homines</w>
+    <w ref="506-507" lemma="spissigradus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">spissigradissimos</w>
+    <w ref="506-507" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="506-507" lemma="tardus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Comp">tardiores</w>
+    <w ref="506-507" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="506-507" lemma="corbita" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#montero">corbitae</w>
+    <w ref="506-507" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="506-507" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="506-507" lemma="tranquillum" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">tranquillo</w>
+    <w ref="506-507" lemma="mare" pos="NOMcom" msd="Case=Abl|Numb=Sing">mari</w>
+    <w ref="506-507" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">89</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">1.109.1-1.109.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:1.109.1-1.109.4">
+    <w ref="1.109.1-1.109.4" lemma="Issa" pos="NOMpro" msd="Case=Nom|Numb=Sing">Issa</w>
+    <w ref="1.109.1-1.109.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.109.1-1.109.4" lemma="passer" pos="VER" msd="Numb=Sing" ana="#montero">passere</w>
+    <w ref="1.109.1-1.109.4" lemma="nequam2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">nequior</w>
+    <w ref="1.109.1-1.109.4" lemma="Catullus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Catulli</w>
+    <w ref="1.109.1-1.109.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.109.1-1.109.4" lemma="Issa" pos="NOMpro" msd="Case=Nom|Numb=Sing">Issa</w>
+    <w ref="1.109.1-1.109.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.109.1-1.109.4" lemma="purus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">purior</w>
+    <w ref="1.109.1-1.109.4" lemma="osculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">osculo</w>
+    <w ref="1.109.1-1.109.4" lemma="columba" pos="NOMcom" msd="Case=Gen|Numb=Sing">columbae</w>
+    <w ref="1.109.1-1.109.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.109.1-1.109.4" lemma="Issa" pos="NOMpro" msd="Case=Nom|Numb=Sing">Issa</w>
+    <w ref="1.109.1-1.109.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.109.1-1.109.4" lemma="blandior" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">blandior</w>
+    <w ref="1.109.1-1.109.4" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="1.109.1-1.109.4" lemma="puella" pos="NOMcom" msd="Case=Dat|Numb=Plur">puellis</w>
+    <w ref="1.109.1-1.109.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.109.1-1.109.4" lemma="Issa" pos="NOMpro" msd="Case=Nom|Numb=Sing">Issa</w>
+    <w ref="1.109.1-1.109.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.109.1-1.109.4" lemma="carus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">carior</w>
+    <w ref="1.109.1-1.109.4" lemma="index" pos="NOMcom" msd="Case=Gen|Numb=Sing">Indicis</w>
+    <w ref="1.109.1-1.109.4" lemma="lapillus" pos="NOMcom" msd="Case=Abl|Numb=Plur">lapillis</w>
+    <w ref="1.109.1-1.109.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

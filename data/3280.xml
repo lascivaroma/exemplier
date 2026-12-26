@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">138</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">8767</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-08700.08767.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-08700.08767.manfred-lat1">
+    <w ref="8767" lemma="Floronius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Floronius</w>
+    <w ref="8767" lemma="bino" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">binet</w>
+    <w ref="8767" lemma="hic1" pos="PROdem" msd="Case=Abl|Gend=Fem">hac</w>
+    <w ref="8767" lemma="miles" pos="NOMcom" msd="Case=Nom|Numb=Sing">miles</w>
+    <w ref="8767" lemma="legio" pos="NOMcom" msd="Case=Gen|Numb=Sing">legionis</w>
+    <w ref="8767" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="8767" lemma="hic2" pos="ADV" msd="Case=Nom|Gend=Masc|Deg=Pos">hic</w>
+    <w ref="8767" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="8767" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="8767" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Plur">mulieres</w>
+    <w ref="8767" lemma="scio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">scierunt</w>
+    <w ref="8767" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="8767" lemma="paucus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">paucae</w>
+    <w ref="8767" lemma="et2" pos="CONcoo" msd="Deg=Pos">et</w>
+    <w ref="8767" lemma="sexSus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Deg=Pos">sexS</w>
+    <w ref="8767" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erunt</w>
+  </quote>
+</div>

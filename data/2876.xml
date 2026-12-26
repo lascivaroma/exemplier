@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">39</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Virgile</persName> [<persName xml:lang="eng">Vergil/Virgil</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8194433/</idno>
+            <idno type="LC">n79-14062</idno>
+        </author>,
+        <title xml:lang="lat">Georgica</title>,
+        <biblScope unit="ref">3.135-3.136</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0690.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0690.phi002.perseus-lat2:3.135-3.136">
+    <w ref="3.135-3.136" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">Hoc</w>
+    <w ref="3.135-3.136" lemma="facio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">faciunt</w>
+    <w ref="3.135-3.136" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.135-3.136" lemma="nimius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">nimio</w>
+    <w ref="3.135-3.136" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="3.135-3.136" lemma="luxus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">luxu</w>
+    <w ref="3.135-3.136" lemma="obtusus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">obtunsior</w>
+    <w ref="3.135-3.136" lemma="usus" pos="NOMcom" msd="Case=Nom|Numb=Sing">usus</w>
+    <w ref="3.135-3.136" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="3.135-3.136" lemma="genitalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">genitali</w>
+    <w ref="3.135-3.136" lemma="aruum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">arvo</w>
+    <w ref="3.135-3.136" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="3.135-3.136" lemma="sulcus" pos="NOMcom" msd="Case=Acc|Numb=Plur">sulcos</w>
+    <w ref="3.135-3.136" lemma="oblimo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">oblimet</w>
+    <w ref="3.135-3.136" lemma="iners" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">inertis</w>
+    <w ref="3.135-3.136" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

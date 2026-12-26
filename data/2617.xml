@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">31</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Miles Gloriosus</title>,
+        <biblScope unit="ref">1416-1417b</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi012.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi012.perseus-lat2:1416-1417b">
+        <w ref="1416-1417b" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+        <w ref="1416-1417b" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+        <w ref="1416-1417b" lemma="intestatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">intestatus</w>
+        <w ref="1416-1417b" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+        <w ref="1416-1417b" lemma="abeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">abeo</w>
+        <w ref="1416-1417b" lemma="hinc" pos="ADV" msd="Deg=Pos">hinc</w>
+        <w ref="1416-1417b" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="1416-1417b" lemma="bene" pos="ADV" msd="Deg=Pos">bene</w>
+        <w ref="1416-1417b" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">agitur</w>
+        <w ref="1416-1417b" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+        <w ref="1416-1417b" lemma="noxius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">noxia</w>
+        <w ref="1416-1417b" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+        <w ref="1416-1417b" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">Quid</w>
+        <w ref="1416-1417b" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+        <w ref="1416-1417b" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">id</w>
+        <w ref="1416-1417b" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+        <w ref="1416-1417b" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">faxis</w>
+        <w ref="1416-1417b" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="1416-1417b" lemma="ut4" pos="CONsub" msd="MORPH=empty">Vt</w>
+    <w ref="1416-1417b" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">vivam</w>
+    <w ref="1416-1417b" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="1416-1417b" lemma="intestabilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">intestabilis</w>
+    <w ref="1416-1417b" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

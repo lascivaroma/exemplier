@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">81, 100</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">68.33-68.34</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:68.33-68.34">
+    <w ref="68.33-68.34" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="68.33-68.34" lemma="nemo" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">nemo</w>
+    <w ref="68.33-68.34" lemma="meus" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=MascNeut">meo</w>
+    <w ref="68.33-68.34" lemma="bene" pos="ADV" msd="Deg=Comp">melius</w>
+    <w ref="68.33-68.34" lemma="neruus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">neruum</w>
+    <w ref="68.33-68.34" lemma="tendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3" ana="#montero">tendebat</w>
+    <w ref="68.33-68.34" lemma="Ulixes" pos="NOMpro" msd="Case=Nom|Numb=Sing">Ulixe</w>
+    <w ref="68.33-68.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="68.33-68.34" lemma="siue2" pos="CONsub" msd="MORPH=empty">siue</w>
+    <w ref="68.33-68.34" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Masc">illi</w>
+    <w ref="68.33-68.34" lemma="latus1" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#montero">laterum</w>
+    <w ref="68.33-68.34" lemma="siue2" pos="CONsub" msd="MORPH=empty">siue</w>
+    <w ref="68.33-68.34" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="68.33-68.34" lemma="ars" pos="NOMcom" msd="Case=Gen|Numb=Sing">artis</w>
+    <w ref="68.33-68.34" lemma="opus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">opus</w>
+    <w ref="68.33-68.34" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

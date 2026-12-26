@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">30, 141, 209, 232, 234</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Pseudolus </title>,
+        <biblScope unit="ref">1177-1179b</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi016.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi016.perseus-lat2:1177-1179b">
+    <w ref="1177-1179b" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="1177-1179b" lemma="aio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">ais</w>
+    <w ref="1177-1179b" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="1177-1179b" lemma="tu" pos="PROper" msd="Case=Nom|Numb=Sing">tune</w>
+    <w ref="1177-1179b" lemma="ne2" pos="ADV" msd="MORPH=empty">{tune}</w>
+    <w ref="1177-1179b" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="1177-1179b" lemma="cubito" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">cubitare</w>
+    <w ref="1177-1179b" lemma="soleo" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Ind|Tense=Pres|Voice=SemDep" ana="#montero">solitu</w>
+    <w ref="1177-1179b" lemma="’" pos="PUNC" msd="MORPH=empty">’</w>
+    <w ref="1177-1179b" lemma="si1" pos="CONcoo" msd="Numb=Sing">s</w>
+    <w ref="1177-1179b" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">es</w>
+    <w ref="1177-1179b" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1177-1179b" lemma="cunae" pos="NOMcom" msd="Case=Abl|Numb=Plur">cunis</w>
+    <w ref="1177-1179b" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Sing">puer</w>
+    <w ref="1177-1179b" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="1177-1179b" lemma="scilicet" pos="ADV" msd="Deg=Pos">Scilicet</w>
+    <w ref="1177-1179b" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1177-1179b" lemma="etiam" pos="ADV" msd="Deg=Pos">Etiamne</w>
+    <w ref="1177-1179b" lemma="ne2" pos="ADV" msd="MORPH=empty">{Etiamne}</w>
+    <w ref="1177-1179b" lemma="facio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">facere</w>
+    <w ref="1177-1179b" lemma="soleo" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=SemDep" ana="#montero">solitus</w>
+    <w ref="1177-1179b" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">es</w>
+    <w ref="1177-1179b" lemma="—" pos="PUNC" msd="MORPH=empty">—</w>
+    <w ref="1177-1179b" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">scin</w>
+    <w ref="1177-1179b" lemma="ne2" pos="ADV" msd="MORPH=empty">{scin}</w>
+    <w ref="1177-1179b" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="1177-1179b" lemma="loquor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=1">loquar</w>
+    <w ref="1177-1179b" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+        <w ref="1177-1179b" lemma="scilicet" pos="ADV" msd="Deg=Pos">Scilicet</w>
+        <w ref="1177-1179b" lemma="solitus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#montero">solitum</w>
+        <w ref="1177-1179b" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+        <w ref="1177-1179b" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+        <w ref="1177-1179b" lemma="sanus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">Sanine</w>
+        <w ref="1177-1179b" lemma="ne2" pos="ADV" msd="MORPH=empty">{Sanine}</w>
+        <w ref="1177-1179b" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=2">estis</w>
+        <w ref="1177-1179b" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

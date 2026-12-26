@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">203</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Ars Amatoria</title>,
+        <biblScope unit="ref">2.459</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi004.perseus-lat2:2.459">
+    <w ref="2.459" lemma="osculum" pos="NOMcom" msd="Case=Acc|Numb=Plur">Oscula</w>
+    <w ref="2.459" lemma="do" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">da</w>
+    <w ref="2.459" lemma="fleo" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">flenti</w>
+    <w ref="2.459" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.459" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Veneris</w>
+    <w ref="2.459" lemma="do" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">da</w>
+    <w ref="2.459" lemma="gaudium" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">gaudia</w>
+    <w ref="2.459" lemma="fleo" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">flenti</w>
+    <w ref="2.459" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

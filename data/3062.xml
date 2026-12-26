@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">70</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pétrone</persName> [<persName xml:lang="eng">Petronius Arbiter</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95155909/</idno>
+            <idno type="LC">n79-142770</idno>
+        </author>,
+        <title xml:lang="lat">Satyricon / Satirae</title>,
+        <biblScope unit="ref">60</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0972.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0972.phi001.perseus-lat2:60">
+    <w ref="60" lemma="dum2" pos="CONsub" msd="MORPH=empty">Dum</w>
+    <w ref="60" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="60" lemma="apophoreta2" pos="NOMcom" msd="Case=Acc|Numb=Plur">apophoreta</w>
+    <w ref="60" lemma="iubeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=1">iubemur</w>
+    <w ref="60" lemma="sumo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">sumere</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="respicio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">respiciens</w>
+    <w ref="60" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="60" lemma="mensa" pos="NOMcom" msd="Case=Acc|Numb=Sing">mensam</w>
+    <w ref="60" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="60" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="60" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="60" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="60" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="60" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="60" lemma="illic2" pos="ADV" msd="Deg=Pos">illic</w>
+    <w ref="60" lemma="repositorium" pos="NOMcom" msd="Case=Nom|Numb=Sing">repositorium</w>
+    <w ref="60" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="60" lemma="placenta" pos="NOMcom" msd="Case=Abl|Numb=Plur">placentis</w>
+    <w ref="60" lemma="aliquot" pos="PROind" msd="Case=Ind">aliquot</w>
+    <w ref="60" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="60" lemma="pono" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">positum</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="60" lemma="medius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">medium</w>
+    <w ref="60" lemma="Priapus" pos="NOMpro" msd="Case=Nom|Numb=Sing" ana="#montero">Priapus</w>
+    <w ref="60" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="60" lemma="pistor" pos="NOMcom" msd="Case=Abl|Numb=Sing">pistore</w>
+    <w ref="60" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">factus</w>
+    <w ref="60" lemma="teneo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">tenebat</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="gremium" pos="NOMcom" msd="Case=Abl|Numb=Sing">gremioque</w>
+    <w ref="60" lemma="que" pos="CON" msd="MORPH=empty">{gremioque}</w>
+    <w ref="60" lemma="satis2" pos="ADV" msd="Deg=Pos">satis</w>
+    <w ref="60" lemma="amplus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">amplo</w>
+    <w ref="60" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">omnis</w>
+    <w ref="60" lemma="genus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">generis</w>
+    <w ref="60" lemma="pomum" pos="NOMcom" msd="Case=Acc|Numb=Plur">poma</w>
+    <w ref="60" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="60" lemma="uua" pos="NOMcom" msd="Case=Acc|Numb=Plur">uvas</w>
+    <w ref="60" lemma="sustineo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">sustinebat</w>
+    <w ref="60" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing">more</w>
+    <w ref="60" lemma="uulgatus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">vulgato</w>
+    <w ref="60" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

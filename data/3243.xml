@@ -1,0 +1,61 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">180</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Justin</persName> [<persName xml:lang="eng">Justinus, Marcus Junianus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/24616821/</idno>
+            <idno type="LC">n82-43687</idno>
+        </author>,
+        <title xml:lang="lat">Epitome Historiarum Philippicarum</title>,
+        <biblScope unit="ref">5.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0167.stoa001.digilibLT-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0167.stoa001.digilibLT-lat1:5.2">
+    <w ref="5.2" lemma="itaque" pos="CONcoo" msd="MORPH=empty">Itaque</w>
+    <w ref="5.2" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="5.2" lemma="princeps1" pos="NOMcom" msd="Case=Nom|Numb=Plur">principes</w>
+    <w ref="5.2" lemma="uelut1" pos="ADVrel" msd="MORPH=empty">velut</w>
+    <w ref="5.2" lemma="aemulus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">aemulum</w>
+    <w ref="5.2" lemma="gloria" pos="NOMcom" msd="Case=Gen|Numb=Sing">gloriae</w>
+    <w ref="5.2" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="5.2" lemma="interficio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Adj|Voice=Pass">interficiendum</w>
+    <w ref="5.2" lemma="insidiae" pos="NOMcom" msd="Case=Dat|Numb=Plur">insidiis</w>
+    <w ref="5.2" lemma="mando2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">mandassent</w>
+    <w ref="5.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.2" lemma="cognosco" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass" ana="#montero">cognita</w>
+    <w ref="5.2" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Sing">re</w>
+    <w ref="5.2" lemma="Alcibiades" pos="NOMpro" msd="Case=Nom|Numb=Sing">Alcibiades</w>
+    <w ref="5.2" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="5.2" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="5.2" lemma="Agidus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">Agidis</w>
+    <w ref="5.2" lemma="rex" pos="NOMcom" msd="Case=Gen|Numb=Sing">regis</w>
+    <w ref="5.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.2" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="5.2" lemma="adulterium" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">adulterio</w>
+    <w ref="5.2" lemma="cognosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3" ana="#montero">cognoverat</w>
+    <w ref="5.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.2" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="5.2" lemma="Tisaphernes" pos="NOMpro" msd="Case=Acc|Numb=Sing">Tisaphernen</w>
+    <w ref="5.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.2" lemma="praefectus" pos="NOMcom" msd="Case=Acc|Numb=Sing">praefectum</w>
+    <w ref="5.2" lemma="Dareus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Darii</w>
+    <w ref="5.2" lemma="rex" pos="NOMcom" msd="Case=Gen|Numb=Sing">regis</w>
+    <w ref="5.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.2" lemma="profugio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">profugit</w>
+    <w ref="5.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="5.2" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="5.2" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="5.2" lemma="celeriter" pos="ADV" msd="Deg=Pos">celeriter</w>
+    <w ref="5.2" lemma="officium" pos="NOMcom" msd="Case=Gen|Numb=Sing">officii</w>
+    <w ref="5.2" lemma="comitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">comitate</w>
+    <w ref="5.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="5.2" lemma="obsequor" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Dep">obsequendi</w>
+    <w ref="5.2" lemma="gratia" pos="NOMcom" msd="Case=Abl|Numb=Sing">gratia</w>
+    <w ref="5.2" lemma="insinuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">insinuavit</w>
+    <w ref="5.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">233</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">56.3-56.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:56.3-56.4">
+    <w ref="56.3-56.4" lemma="eheu" pos="INJ" msd="MORPH=empty">eheu</w>
+    <w ref="56.3-56.4" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="56.3-56.4" lemma="miser" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">miserum</w>
+    <w ref="56.3-56.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="56.3-56.4" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="56.3-56.4" lemma="iste" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem" ana="#montero">ista</w>
+    <w ref="56.3-56.4" lemma="lignum" pos="NOMcom" msd="Case=Nom|Numb=Sing">lignum</w>
+    <w ref="56.3-56.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="56.3-56.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="56.3-56.4" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="56.3-56.4" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="56.3-56.4" lemma="terribilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">terribilem</w>
+    <w ref="56.3-56.4" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">facit</w>
+    <w ref="56.3-56.4" lemma="uideo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">uideri</w>
+    <w ref="56.3-56.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

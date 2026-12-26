@@ -1,0 +1,64 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">75</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">25.1-25.7</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:25.1-25.7">
+    <w ref="25.1-25.7" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">Hoc</w>
+    <w ref="25.1-25.7" lemma="sceptrum" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">sceptrum</w>
+    <w ref="25.1-25.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.7" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="25.1-25.7" lemma="ubi3" pos="CONsub" msd="MORPH=empty">ubi</w>
+    <w ref="25.1-25.7" lemma="arbor" pos="NOMcom" msd="Case=Abl|Numb=Sing">arbore</w>
+    <w ref="25.1-25.7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="25.1-25.7" lemma="recido2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">recisum</w>
+    <w ref="25.1-25.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.7" lemma="nullus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">nulla</w>
+    <w ref="25.1-25.7" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="25.1-25.7" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">poterit</w>
+    <w ref="25.1-25.7" lemma="uireo2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">uirere</w>
+    <w ref="25.1-25.7" lemma="frons2" pos="NOMcom" msd="Case=Abl|Numb=Sing">fronde</w>
+    <w ref="25.1-25.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.7" lemma="sceptrum" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">sceptrum</w>
+    <w ref="25.1-25.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.7" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="25.1-25.7" lemma="pathicus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">pathicae</w>
+    <w ref="25.1-25.7" lemma="peto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">petunt</w>
+    <w ref="25.1-25.7" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Plur">puellae</w>
+    <w ref="25.1-25.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.7" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="25.1-25.7" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">quidam</w>
+    <w ref="25.1-25.7" lemma="cupio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">cupiunt</w>
+    <w ref="25.1-25.7" lemma="teneo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">tenere</w>
+    <w ref="25.1-25.7" lemma="rex" pos="NOMcom" msd="Case=Nom|Numb=Plur">reges</w>
+    <w ref="25.1-25.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.7" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="25.1-25.7" lemma="do" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dant</w>
+    <w ref="25.1-25.7" lemma="osculum" pos="NOMcom" msd="Case=Acc|Numb=Plur">oscula</w>
+    <w ref="25.1-25.7" lemma="nobilis2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">nobiles</w>
+    <w ref="25.1-25.7" lemma="cinaedus1" pos="NOMcom" msd="Case=Nom|Numb=Plur">cinaedi</w>
+    <w ref="25.1-25.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.7" lemma="intra2" pos="PRE" msd="MORPH=empty">intra</w>
+    <w ref="25.1-25.7" lemma="uiscus2" pos="NOMcom" msd="Case=Acc|Numb=Plur">uiscera</w>
+    <w ref="25.1-25.7" lemma="fur" pos="NOMcom" msd="Case=Gen|Numb=Sing">furis</w>
+    <w ref="25.1-25.7" lemma="eo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">ibit</w>
+    <w ref="25.1-25.7" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="25.1-25.7" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="25.1-25.7" lemma="pubes1" pos="NOMcom" msd="Case=Acc|Numb=Sing">pubem</w>
+    <w ref="25.1-25.7" lemma="capulus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">capulumque</w>
+    <w ref="25.1-25.7" lemma="que" pos="CON" msd="MORPH=empty">{capulumque}</w>
+    <w ref="25.1-25.7" lemma="coleus" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#montero">coleorum</w>
+    <w ref="25.1-25.7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

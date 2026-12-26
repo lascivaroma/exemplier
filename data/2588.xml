@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">196</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Cistellaria </title>,
+        <biblScope unit="ref">740</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi007.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi007.perseus-lat2:740">
+    <w ref="740" lemma="at2" pos="CONcoo" msd="MORPH=empty">At</w>
+    <w ref="740" lemma="pol" pos="INJ" msd="MORPH=empty">pol</w>
+    <w ref="740" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">illi</w>
+    <w ref="740" lemma="quidam" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=MascNeut">quoidam</w>
+    <w ref="740" lemma="mulier" pos="NOMcom" msd="Case=Dat|Numb=Sing">mulieri</w>
+    <w ref="740" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">nulla</w>
+    <w ref="740" lemma="opera" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">opera</w>
+    <w ref="740" lemma="gratuitus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">gratuita</w>
+    <w ref="740" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="740" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

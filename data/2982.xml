@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">116</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Amores </title>,
+        <biblScope unit="ref">3.9.16</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi001.perseus-lat2:3.9.16">
+    <w ref="3.9.16" lemma="quam2" pos="ADVint" msd="MORPH=empty">Quam</w>
+    <w ref="3.9.16" lemma="iuuenis1" pos="NOMcom" msd="Case=Dat|Numb=Sing">iuveni</w>
+    <w ref="3.9.16" lemma="rumpo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">rupit</w>
+    <w ref="3.9.16" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="3.9.16" lemma="ferus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">ferus</w>
+    <w ref="3.9.16" lemma="inguen" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">inguen</w>
+    <w ref="3.9.16" lemma="aper" pos="NOMcom" msd="Case=Nom|Numb=Sing">aper</w>
+    <w ref="3.9.16" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

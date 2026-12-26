@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">151</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ausone</persName> [<persName xml:lang="eng">Ausonius, Decimus Magnus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/109786483/</idno>
+            <idno type="LC">n80-128611</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrammaton Liber</title>,
+        <biblScope unit="ref">82.1-82.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0045.stoa010.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0045.stoa010.perseus-lat2:82.1-82.2">
+        <w ref="82.1-82.2" lemma="eUNE" pos="INJ" msd="MORPH=empty">EUNE</w>
+        <w ref="82.1-82.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="82.1-82.2" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+        <w ref="82.1-82.2" lemma="affectus1" pos="VER" msd="Numb=Sing|Mood=Par|Tense=Perf|Voice=Pass">adfectus</w>
+        <w ref="82.1-82.2" lemma="uendo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">vendentem</w>
+        <w ref="82.1-82.2" lemma="Phyllis" pos="NOMpro" msd="Case=Acc|Numb=Sing">Phyllida</w>
+        <w ref="82.1-82.2" lemma="odor" pos="NOMcom" msd="Case=Acc|Numb=Plur">odores</w>
+        <w ref="82.1-82.2" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="82.1-82.2" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=2">dicetis</w>
+    <w ref="82.1-82.2" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="82.1-82.2" lemma="medius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">mediam</w>
+    <w ref="82.1-82.2" lemma="lambo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">lambere</w>
+    <w ref="82.1-82.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="82.1-82.2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="82.1-82.2" lemma="moleo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">molere</w>
+    <w ref="82.1-82.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

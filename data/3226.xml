@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">172</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pline le Jeune</persName> [<persName xml:lang="eng">Pliny the Younger</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/10638270/</idno>
+            <idno type="LC">n79-75182</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae </title>,
+        <biblScope unit="ref">4.11.6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1318.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1318.phi001.perseus-lat1:4.11.6">
+    <w ref="4.11.6" lemma="nec2" pos="CONcoo" msd="MORPH=empty">Nec</w>
+    <w ref="4.11.6" lemma="paruus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Comp">minore</w>
+    <w ref="4.11.6" lemma="scelus" pos="NOMcom" msd="Case=Abl|Numb=Sing">scelere</w>
+    <w ref="4.11.6" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="4.11.6" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="4.11.6" lemma="ulciscor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">ulcisci</w>
+    <w ref="4.11.6" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">videbatur</w>
+    <w ref="4.11.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.11.6" lemma="absum1" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">absentem</w>
+    <w ref="4.11.6" lemma="inaudio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">inauditamque</w>
+    <w ref="4.11.6" lemma="que" pos="CON" msd="MORPH=empty">{inauditamque}</w>
+    <w ref="4.11.6" lemma="damno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">damnavit</w>
+    <w ref="4.11.6" lemma="incestum" pos="NOMcom" msd="Case=Gen|Numb=Sing">incesti</w>
+    <w ref="4.11.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.11.6" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="4.11.6" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="4.11.6" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing">fratris</w>
+    <w ref="4.11.6" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="4.11.6" lemma="incestum" pos="NOMcom" msd="Case=Abl|Numb=Sing">incesto</w>
+    <w ref="4.11.6" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="4.11.6" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3" ana="#montero">polluisset</w>
+    <w ref="4.11.6" lemma="solum2" pos="ADV" msd="Deg=Pos">solum</w>
+    <w ref="4.11.6" lemma="uerum4" pos="CONcoo" msd="MORPH=empty">verum</w>
+    <w ref="4.11.6" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="4.11.6" lemma="occido2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">occidisset</w>
+    <w ref="4.11.6" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

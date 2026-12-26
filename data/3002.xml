@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">163</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Ars Amatoria</title>,
+        <biblScope unit="ref">1.677</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi004.perseus-lat2:1.677">
+    <w ref="1.677" lemma="at2" pos="CONcoo" msd="MORPH=empty">At</w>
+    <w ref="1.677" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1.677" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.677" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">posset</w>
+    <w ref="1.677" lemma="cogo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">cogi</w>
+    <w ref="1.677" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.677" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.677" lemma="tango" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass" ana="#montero">tacta</w>
+    <w ref="1.677" lemma="recedo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">recessit</w>
+    <w ref="1.677" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

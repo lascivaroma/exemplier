@@ -13,6 +13,11 @@
         <biblScope unit="ref">2.5.1-2.5.4</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi001.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">133, 201</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi001.perseus-lat2:2.5.1-2.5.4" type="line">
     <w ref="2.5.1" lemma="nondum" pos="ADVneg" msd="MORPH=empty">Nondum</w>
     <w ref="2.5.1" lemma="subigo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">subacta</w>

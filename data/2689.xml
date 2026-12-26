@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">99</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Térence</persName> [<persName xml:lang="eng">Terence</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/5940148947872254950006/</idno>
+            <idno type="LC">n79-66715</idno>
+        </author>,
+        <title xml:lang="lat">Eunuchus </title>,
+        <biblScope unit="ref">311</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi003.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi003.perseus-lat2:311">
+    <w ref="311" lemma="siue2" pos="CONsub" msd="MORPH=empty">Sive</w>
+    <w ref="311" lemma="adeo2" pos="ADV" msd="Deg=Pos">adeo</w>
+    <w ref="311" lemma="dignus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">digna</w>
+    <w ref="311" lemma="res" pos="NOMcom" msd="Case=Nom|Numb=Sing">res</w>
+    <w ref="311" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="311" lemma="ubi3" pos="CONsub" msd="MORPH=empty">ubi</w>
+    <w ref="311" lemma="tu" pos="PROper" msd="Case=Nom|Numb=Sing">tu</w>
+    <w ref="311" lemma="neruus" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">nervos</w>
+    <w ref="311" lemma="intendo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">intendas</w>
+    <w ref="311" lemma="tuus" pos="PROpos" msd="Case=Acc|Numb=Plur|Gend=Masc">tuos</w>
+    <w ref="311" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

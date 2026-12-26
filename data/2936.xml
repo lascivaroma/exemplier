@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">248, 249</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">1.10.11-1.10.15</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:1.10.11-1.10.15">
+    <w ref="1.10.11-1.10.15" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.10.11-1.10.15" lemma="sermo" pos="NOMcom" msd="Case=Abl|Numb=Sing">sermone</w>
+    <w ref="1.10.11-1.10.15" lemma="opus2" pos="NOMcom" msd="Case=Ind">opus</w>
+    <w ref="1.10.11-1.10.15" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.10.11-1.10.15" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="1.10.11-1.10.15" lemma="tristis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">tristi</w>
+    <w ref="1.10.11-1.10.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.10.11-1.10.15" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="1.10.11-1.10.15" lemma="iocosus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">iocoso</w>
+    <w ref="1.10.11-1.10.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.10.11-1.10.15" lemma="defendo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">defendente</w>
+    <w ref="1.10.11-1.10.15" lemma="uicis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vicem</w>
+    <w ref="1.10.11-1.10.15" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="1.10.11-1.10.15" lemma="rhetor" pos="NOMcom" msd="Case=Gen|Numb=Sing">rhetoris</w>
+    <w ref="1.10.11-1.10.15" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="1.10.11-1.10.15" lemma="poeta" pos="NOMcom" msd="Case=Gen|Numb=Sing">poetae</w>
+    <w ref="1.10.11-1.10.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.10.11-1.10.15" lemma="interdum" pos="ADV" msd="Deg=Pos">interdum</w>
+    <w ref="1.10.11-1.10.15" lemma="urbanus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">urbani</w>
+    <w ref="1.10.11-1.10.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.10.11-1.10.15" lemma="parco" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">parcentis</w>
+    <w ref="1.10.11-1.10.15" lemma="uis" pos="NOMcom" msd="Case=Abl|Numb=Plur">viribus</w>
+    <w ref="1.10.11-1.10.15" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="1.10.11-1.10.15" lemma="extenuo" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">extenuantis</w>
+    <w ref="1.10.11-1.10.15" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">eas</w>
+    <w ref="1.10.11-1.10.15" lemma="consulto2" pos="ADV" msd="Deg=Pos">consulto</w>
+    <w ref="1.10.11-1.10.15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.10.11-1.10.15" lemma="ridiculum" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">ridiculum</w>
+    <w ref="1.10.11-1.10.15" lemma="acer2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">acri</w>
+        <w ref="1.10.11-1.10.15" lemma="fortiter" pos="ADV" msd="Deg=Comp">fortius</w>
+        <w ref="1.10.11-1.10.15" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+        <w ref="1.10.11-1.10.15" lemma="bene" pos="ADV" msd="Deg=Comp">melius</w>
+        <w ref="1.10.11-1.10.15" lemma="magnus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">magnas</w>
+        <w ref="1.10.11-1.10.15" lemma="plerumque" pos="ADV" msd="Deg=Pos">plerumque</w>
+        <w ref="1.10.11-1.10.15" lemma="seco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">secat</w>
+        <w ref="1.10.11-1.10.15" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Plur">res</w>
+        <w ref="1.10.11-1.10.15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

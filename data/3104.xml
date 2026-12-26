@@ -1,0 +1,78 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">133</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Valère Maxime</persName> [<persName xml:lang="eng">Valerius Maximus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/25395604/</idno>
+            <idno type="LC">n82-97560</idno>
+        </author>,
+        <title xml:lang="lat">Facta et Dicta Memorabilia</title>,
+        <biblScope unit="ref">2.7.14</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1038.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1038.phi001.perseus-lat1:2.7.14">
+    <w ref="2.7.14" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.7.14" lemma="Lucius" pos="NOMpro" msd="Case=Nom|Numb=Sing">L.</w>
+    <w ref="2.7.14" lemma="Paulus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Paulus</w>
+    <w ref="2.7.14" lemma="Perses" pos="NOMpro" msd="Case=Nom|Numb=Sing">Perse</w>
+    <w ref="2.7.14" lemma="rex" pos="NOMcom" msd="Case=Abl|Numb=Sing">rege</w>
+    <w ref="2.7.14" lemma="supero" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">superato</w>
+    <w ref="2.7.14" lemma="idem" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eiusdem</w>
+    <w ref="2.7.14" lemma="genus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">generis</w>
+    <w ref="2.7.14" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.7.14" lemma="culpa" pos="NOMcom" msd="Case=Gen|Numb=Sing">culpae</w>
+    <w ref="2.7.14" lemma="homo" pos="NOMcom" msd="Case=Acc|Numb=Plur">homines</w>
+    <w ref="2.7.14" lemma="elephantus" pos="NOMcom" msd="Case=Abl|Numb=Plur">elephantis</w>
+    <w ref="2.7.14" lemma="protero" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Adj|Voice=Pass">proterendos</w>
+    <w ref="2.7.14" lemma="substerno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#montero">substrauit</w>
+    <w ref="2.7.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7.14" lemma="utilis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">utilissimo</w>
+    <w ref="2.7.14" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="2.7.14" lemma="exemplum" pos="NOMcom" msd="Case=Abl|Numb=Sing">exemplo</w>
+    <w ref="2.7.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7.14" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="2.7.14" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="2.7.14" lemma="actum" pos="NOMcom" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">acta</w>
+    <w ref="2.7.14" lemma="excellens" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Sup">excellentissimorum</w>
+    <w ref="2.7.14" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Plur">uirorum</w>
+    <w ref="2.7.14" lemma="humiliter" pos="ADV" msd="Deg=Pos">humiliter</w>
+    <w ref="2.7.14" lemma="aestimo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">aestimare</w>
+    <w ref="2.7.14" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="2.7.14" lemma="insolentia" pos="NOMcom" msd="Case=Gen|Numb=Sing">insolentiae</w>
+    <w ref="2.7.14" lemma="reprehensio" pos="NOMcom" msd="Case=Abl|Numb=Sing">reprehensione</w>
+    <w ref="2.7.14" lemma="permitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">permittitur</w>
+    <w ref="2.7.14" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.7.14" lemma="asper" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">aspero</w>
+    <w ref="2.7.14" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="2.7.14" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.7.14" lemma="abscisus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">absciso</w>
+    <w ref="2.7.14" lemma="castigatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">castigationis</w>
+    <w ref="2.7.14" lemma="genus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">genere</w>
+    <w ref="2.7.14" lemma="militaris" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">militaris</w>
+    <w ref="2.7.14" lemma="disciplina" pos="NOMcom" msd="Case=Nom|Numb=Sing">disciplina</w>
+    <w ref="2.7.14" lemma="indigeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">indiget</w>
+    <w ref="2.7.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7.14" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="2.7.14" lemma="uis" pos="NOMcom" msd="Case=Nom|Numb=Plur">uires</w>
+    <w ref="2.7.14" lemma="arma" pos="NOMcom" msd="Case=Abl|Numb=Plur">armis</w>
+    <w ref="2.7.14" lemma="consto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">constant</w>
+    <w ref="2.7.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7.14" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="2.7.14" lemma="ubi3" pos="CONsub" msd="MORPH=empty">ubi</w>
+    <w ref="2.7.14" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="2.7.14" lemma="rectus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">recto</w>
+    <w ref="2.7.14" lemma="tenor" pos="NOMcom" msd="Case=Abl|Numb=Sing">tenore</w>
+    <w ref="2.7.14" lemma="descisco" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">desciuerint</w>
+    <w ref="2.7.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7.14" lemma="opprimo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Fut|Voice=Act">oppressura</w>
+    <w ref="2.7.14" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="2.7.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7.14" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="2.7.14" lemma="opprimo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">opprimantur</w>
+    <w ref="2.7.14" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

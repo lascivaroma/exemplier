@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">154</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tite-Live</persName> [<persName xml:lang="eng">Livy</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/76310470/</idno>
+            <idno type="LC">n79-15690</idno>
+        </author>,
+        <title xml:lang="lat">Ab Urbe Condita / ab Vrbe Condita </title>,
+        <biblScope unit="ref">1.8.22.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0914.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0914.phi001.perseus-lat2:1.8.22.3">
+    <w ref="1.8.22.3" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erant</w>
+    <w ref="1.8.22.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.8.22.3" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1.8.22.3" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="1.8.22.3" lemma="species" pos="NOMcom" msd="Case=Acc|Numb=Sing">speciem</w>
+    <w ref="1.8.22.3" lemma="honoro" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">honorandae</w>
+    <w ref="1.8.22.3" lemma="parens1" pos="NOMcom" msd="Case=Gen|Numb=Sing">parentis</w>
+    <w ref="1.8.22.3" lemma="mereor" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos|Mood=Par|Tense=Perf|Voice=Dep">meritam</w>
+    <w ref="1.8.22.3" lemma="merces" pos="NOMcom" msd="Case=Acc|Numb=Sing">mercedem</w>
+    <w ref="1.8.22.3" lemma="populus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">populo</w>
+    <w ref="1.8.22.3" lemma="solutus" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">solutam</w>
+    <w ref="1.8.22.3" lemma="interpretor" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">interpretarentur</w>
+    <w ref="1.8.22.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.8.22.3" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="1.8.22.3" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="1.8.22.3" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="1.8.22.3" lemma="dico2" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">dicta</w>
+    <w ref="1.8.22.3" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="1.8.22.3" lemma="aedilis" pos="NOMcom" msd="Case=Abl|Numb=Plur">aedilibus</w>
+    <w ref="1.8.22.3" lemma="crimen" pos="NOMcom" msd="Case=Abl|Numb=Sing">crimine</w>
+    <w ref="1.8.22.3" lemma="stupro" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass" ana="#montero">stupratae</w>
+    <w ref="1.8.22.3" lemma="mater" pos="NOMcom" msd="Case=Gen|Numb=Sing">matris</w>
+    <w ref="1.8.22.3" lemma="familia" pos="NOMcom" msd="Case=Gen|Numb=Sing">familiae</w>
+    <w ref="1.8.22.3" lemma="absoluo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">absolvisset</w>
+    <w ref="1.8.22.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

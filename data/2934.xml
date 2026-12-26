@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">201</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">1.5.84-1.5.85</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:1.5.84-1.5.85">
+    <w ref="1.5.84-1.5.85" lemma="intentus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">intentum</w>
+    <w ref="1.5.84-1.5.85" lemma="Uenus" pos="NOMpro" msd="Case=Dat|Numb=Sing" ana="#montero">Veneri</w>
+    <w ref="1.5.84-1.5.85" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="1.5.84-1.5.85" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="1.5.84-1.5.85" lemma="immundus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">inmundo</w>
+    <w ref="1.5.84-1.5.85" lemma="somnium" pos="NOMcom" msd="Case=Nom|Numb=Plur">somnia</w>
+    <w ref="1.5.84-1.5.85" lemma="uideo" pos="VER" msd="Mood=SupUm|Voice=Act">visu</w>
+    <w ref="1.5.84-1.5.85" lemma="nocturnus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">nocturnam</w>
+    <w ref="1.5.84-1.5.85" lemma="uestis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vestem</w>
+    <w ref="1.5.84-1.5.85" lemma="maculo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">maculant</w>
+    <w ref="1.5.84-1.5.85" lemma="uenter" pos="NOMcom" msd="Case=Acc|Numb=Sing">ventremque</w>
+    <w ref="1.5.84-1.5.85" lemma="que" pos="CON" msd="MORPH=empty">{ventremque}</w>
+    <w ref="1.5.84-1.5.85" lemma="supinus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">supinum</w>
+    <w ref="1.5.84-1.5.85" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

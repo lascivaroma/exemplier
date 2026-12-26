@@ -14,6 +14,11 @@
         <idno type="CTS_URN">urn:cts:latinLit:phi0836.phi002.perseus-lat4</idno>
     </bibl>
     <bibl ref="#TLL"><title>TLL</title>, <biblscope>TLL VI.2.1815.42ff</biblscope></bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">35, 109</biblScope>
+    </bibl>
   <quote xml:lang="lat" source="urn:cts:latinLit:phi0836.phi002.perseus-lat4:4.1" type="chapter">
     <w ref="4.1" lemma="potius" pos="ADV" msd="Deg=Comp">potius</w>
     <w ref="4.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>

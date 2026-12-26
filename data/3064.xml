@@ -1,0 +1,69 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">164</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pétrone</persName> [<persName xml:lang="eng">Petronius Arbiter</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95155909/</idno>
+            <idno type="LC">n79-142770</idno>
+        </author>,
+        <title xml:lang="lat">Satyricon / Satirae</title>,
+        <biblScope unit="ref">86</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0972.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0972.phi001.perseus-lat2:86">
+    <w ref="86" lemma="propior" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">Proxima</w>
+    <w ref="86" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="86" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="86" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idem</w>
+    <w ref="86" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">liceret</w>
+    <w ref="86" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="86" lemma="muto2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">mutavi</w>
+    <w ref="86" lemma="optio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">optionem</w>
+    <w ref="86" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="86" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="86" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="86" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">hunc</w>
+    <w ref="86" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="86" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">inquam</w>
+    <w ref="86" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="86" lemma="tracto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=1" ana="#montero">tractavero</w>
+    <w ref="86" lemma="improbus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">improba</w>
+    <w ref="86" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">manu</w>
+    <w ref="86" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="86" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="86" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="86" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="86" lemma="sentio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">senserit</w>
+    <w ref="86" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="86" lemma="gallus" pos="NOMcom" msd="Case=Acc|Numb=Plur">gallos</w>
+    <w ref="86" lemma="gallinaceus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">gallinaceos</w>
+    <w ref="86" lemma="pugnax" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">pugnacissimos</w>
+    <w ref="86" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Masc">duos</w>
+    <w ref="86" lemma="dono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">donabo</w>
+    <w ref="86" lemma="patior" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">patienti</w>
+    <w ref="86" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="86" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="86" lemma="ad2" pos="PRE" msd="MORPH=empty">Ad</w>
+    <w ref="86" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="86" lemma="uotum" pos="NOMcom" msd="Case=Acc|Numb=Sing">votum</w>
+    <w ref="86" lemma="ephebus" pos="NOMcom" msd="Case=Nom|Numb=Sing">ephebus</w>
+    <w ref="86" lemma="ultro" pos="ADV" msd="Deg=Pos">ultro</w>
+    <w ref="86" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="86" lemma="admoueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">admovit</w>
+    <w ref="86" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="86" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="86" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">puto</w>
+    <w ref="86" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="86" lemma="uereor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">vereri</w>
+    <w ref="86" lemma="coepio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">coepit</w>
+    <w ref="86" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="86" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="86" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="86" lemma="obdormisco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">obdormiscerem</w>
+    <w ref="86" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

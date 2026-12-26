@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">170</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Virgile</persName> [<persName xml:lang="eng">Vergil/Virgil</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8194433/</idno>
+            <idno type="LC">n79-14062</idno>
+        </author>,
+        <title xml:lang="lat">Georgica</title>,
+        <biblScope unit="ref">1.104</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0690.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0690.phi002.perseus-lat2:1.104">
+    <w ref="1.104" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="1.104" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">dicam</w>
+    <w ref="1.104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.104" lemma="iacto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Ind|Tense=Pres|Voice=Act">iacto</w>
+    <w ref="1.104" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="1.104" lemma="semen1" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">semine</w>
+    <w ref="1.104" lemma="comminus" pos="ADV" msd="Deg=Pos">comminus</w>
+    <w ref="1.104" lemma="aruum" pos="NOMcom" msd="Case=Acc|Numb=Plur">arva</w>
+  </quote>
+</div>

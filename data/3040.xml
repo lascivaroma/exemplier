@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">126</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Metamorphoses</title>,
+        <biblScope unit="ref">10.327</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi006.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi006.perseus-lat2:10.327">
+    <w ref="10.327" lemma="qui" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quasque</w>
+    <w ref="10.327" lemma="que" pos="CON" msd="MORPH=empty">{quasque}</w>
+    <w ref="10.327" lemma="creo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">creavit</w>
+    <w ref="10.327" lemma="ineo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">init</w>
+    <w ref="10.327" lemma="pecus2" pos="NOMcom" msd="Case=Acc|Numb=Plur">pecudes</w>
+    <w ref="10.327" lemma="caper" pos="NOMcom" msd="Case=Nom|Numb=Sing">caper</w>
+    <w ref="10.327" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.327" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsaque</w>
+    <w ref="10.327" lemma="que" pos="CON" msd="MORPH=empty">{ipsaque}</w>
+    <w ref="10.327" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.327" lemma="quis1" pos="PROint" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+  </quote>
+</div>

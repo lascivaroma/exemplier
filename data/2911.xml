@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">180</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Carmina  / Odae</title>,
+        <biblScope unit="ref">3.14.11</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi001.perseus-lat2:3.14.11">
+    <w ref="3.14.11" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="3.14.11" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="3.14.11" lemma="experior" pos="VER" msd="Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep" ana="#montero">expertae</w>
+    <w ref="3.14.11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.14.11" lemma="male" pos="ADV" msd="Deg=Pos">male</w>
+    <w ref="3.14.11" lemma="nomino" pos="VER" msd="Numb=Plur|Gend=Com|Mood=Ind|Tense=Pres|Voice=Act">nominatis</w>
+  </quote>
+</div>

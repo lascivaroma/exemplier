@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">73, 164</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Properce</persName> [<persName xml:lang="eng">Propertius, Sextus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100907186/</idno>
+            <idno type="LC">n79-42233</idno>
+        </author>,
+        <title xml:lang="lat">Elegiae</title>,
+        <biblScope unit="ref">1.3.15-1.3.16</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0620.phi001.perseus-lat3</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0620.phi001.perseus-lat3:1.3.15-1.3.16">
+    <w ref="1.3.15-1.3.16" lemma="subicio" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">subiecto</w>
+    <w ref="1.3.15-1.3.16" lemma="leuiter" pos="ADV" msd="Deg=Pos">leviter</w>
+    <w ref="1.3.15-1.3.16" lemma="pono" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">positam</w>
+    <w ref="1.3.15-1.3.16" lemma="tento" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">temptare</w>
+    <w ref="1.3.15-1.3.16" lemma="lacertus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">lacerto</w>
+    <w ref="1.3.15-1.3.16" lemma="osculum" pos="NOMcom" msd="Case=Acc|Numb=Plur">osculaque</w>
+    <w ref="1.3.15-1.3.16" lemma="que" pos="CON" msd="MORPH=empty">{osculaque}</w>
+    <w ref="1.3.15-1.3.16" lemma="admoueo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">admota</w>
+    <w ref="1.3.15-1.3.16" lemma="sumo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">sumere</w>
+    <w ref="1.3.15-1.3.16" lemma="tardus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">tarda</w>
+    <w ref="1.3.15-1.3.16" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">manu</w>
+    <w ref="1.3.15-1.3.16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

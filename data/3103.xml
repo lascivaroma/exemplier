@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">154</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Valerius Flaccus</persName> [<persName xml:lang="eng">Valerius Flaccus, Gaius, 1st cent.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100899421/</idno>
+            <idno type="LC">n84-216357</idno>
+        </author>,
+        <title xml:lang="lat">Argonautica</title>,
+        <biblScope unit="ref">8.256</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1035.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1035.phi001.perseus-lat2:8.256">
+    <w ref="8.256" lemma="Hister" pos="NOMpro" msd="Case=Nom|Numb=Sing">Hister</w>
+    <w ref="8.256" lemma="anhelo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">anhelantem</w>
+    <w ref="8.256" lemma="Peuce" pos="NOMpro" msd="Case=Acc|Numb=Sing">Peucen</w>
+    <w ref="8.256" lemma="quis1" pos="PROint" msd="Numb=Sing">quo</w>
+    <w ref="8.256" lemma="premo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3" ana="#montero">presserat</w>
+    <w ref="8.256" lemma="antrum" pos="NOMcom" msd="Case=Abl|Numb=Sing">antro</w>
+    <w ref="8.256" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

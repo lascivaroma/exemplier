@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">189</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Properce</persName> [<persName xml:lang="eng">Propertius, Sextus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100907186/</idno>
+            <idno type="LC">n79-42233</idno>
+        </author>,
+        <title xml:lang="lat">Elegiae</title>,
+        <biblScope unit="ref">2.6.3-2.6.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0620.phi001.perseus-lat3</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0620.phi001.perseus-lat3:2.6.3-2.6.4">
+    <w ref="2.6.3-2.6.4" lemma="turba" pos="NOMcom" msd="Case=Nom|Numb=Sing">turba</w>
+    <w ref="2.6.3-2.6.4" lemma="Menandreus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">Menandreae</w>
+    <w ref="2.6.3-2.6.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">fuerat</w>
+    <w ref="2.6.3-2.6.4" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="2.6.3-2.6.4" lemma="Thais" pos="NOMpro" msd="Case=Gen|Numb=Sing">Thaidos</w>
+    <w ref="2.6.3-2.6.4" lemma="olim" pos="ADV" msd="Deg=Pos">olim</w>
+    <w ref="2.6.3-2.6.4" lemma="tantus" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">tanta</w>
+    <w ref="2.6.3-2.6.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.3-2.6.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.6.3-2.6.4" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="2.6.3-2.6.4" lemma="populus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">populus</w>
+    <w ref="2.6.3-2.6.4" lemma="ludo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#montero">lusit</w>
+    <w ref="2.6.3-2.6.4" lemma="Erichthonius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Erichthonius</w>
+    <w ref="2.6.3-2.6.4" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,77 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">56</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae ad Familiares </title>,
+        <biblScope unit="ref">9.22.3-9.22.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi056.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi056.perseus-lat2:9.22.3-9.22.4">
+    <w ref="9.22.3-9.22.4" lemma="ruta" pos="NOMcom" msd="Case=Acc|Numb=Plur">ruta</w>
+    <w ref="9.22.3-9.22.4" lemma="et1" pos="ADV" msd="MORPH=empty">et</w>
+    <w ref="9.22.3-9.22.4" lemma="menta" pos="NOMcom" msd="Case=Abl|Numb=Sing">menta</w>
+    <w ref="9.22.3-9.22.4" lemma="recte" pos="ADV" msd="Deg=Pos">recte</w>
+    <w ref="9.22.3-9.22.4" lemma="uterque" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascNeut">utrumque</w>
+    <w ref="9.22.3-9.22.4" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="9.22.3-9.22.4" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">volo</w>
+    <w ref="9.22.3-9.22.4" lemma="menta" pos="NOMcom" msd="Case=Acc|Numb=Sing">mentam</w>
+    <w ref="9.22.3-9.22.4" lemma="pusillus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">pusillam</w>
+    <w ref="9.22.3-9.22.4" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="9.22.3-9.22.4" lemma="appello1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">appellare</w>
+    <w ref="9.22.3-9.22.4" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="9.22.3-9.22.4" lemma="rutulus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">rutulam</w>
+    <w ref="9.22.3-9.22.4" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="9.22.3-9.22.4" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="9.22.3-9.22.4" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="9.22.3-9.22.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="9.22.3-9.22.4" lemma="belle" pos="ADV" msd="Deg=Pos">belle</w>
+    <w ref="9.22.3-9.22.4" lemma="tectoriolum" pos="NOMcom" msd="Case=Acc|Numb=Sing">tectoriola</w>
+    <w ref="9.22.3-9.22.4" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="9.22.3-9.22.4" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">dic</w>
+    <w ref="9.22.3-9.22.4" lemma="ergo2" pos="CONcoo" msd="MORPH=empty">ergo</w>
+    <w ref="9.22.3-9.22.4" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="9.22.3-9.22.4" lemma="pauimentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">pavimenta</w>
+    <w ref="9.22.3-9.22.4" lemma="iste" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">isto</w>
+    <w ref="9.22.3-9.22.4" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="9.22.3-9.22.4" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="9.22.3-9.22.4" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="9.22.3-9.22.4" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">potes</w>
+    <w ref="9.22.3-9.22.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="9.22.3-9.22.4" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">Viden</w>
+    <w ref="9.22.3-9.22.4" lemma="ne2" pos="ADV" msd="MORPH=empty">{Viden}</w>
+    <w ref="9.22.3-9.22.4" lemma="igitur" pos="CONcoo" msd="MORPH=empty">igitur</w>
+    <w ref="9.22.3-9.22.4" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="9.22.3-9.22.4" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="9.22.3-9.22.4" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="9.22.3-9.22.4" lemma="ineptiae" pos="NOMcom" msd="Case=Acc|Numb=Plur">ineptias</w>
+    <w ref="9.22.3-9.22.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.22.3-9.22.4" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpitudinem</w>
+    <w ref="9.22.3-9.22.4" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="9.22.3-9.22.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="9.22.3-9.22.4" lemma="uerbum" pos="NOMcom" msd="Case=Abl|Numb=Sing">verbo</w>
+    <w ref="9.22.3-9.22.4" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="9.22.3-9.22.4" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="9.22.3-9.22.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="9.22.3-9.22.4" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Sing">re</w>
+    <w ref="9.22.3-9.22.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.22.3-9.22.4" lemma="itaque" pos="CONcoo" msd="MORPH=empty">itaque</w>
+    <w ref="9.22.3-9.22.4" lemma="nusquam" pos="ADVneg" msd="MORPH=empty">nusquam</w>
+    <w ref="9.22.3-9.22.4" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="9.22.3-9.22.4" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="9.22.3-9.22.4" lemma="igitur" pos="CONcoo" msd="MORPH=empty">igitur</w>
+    <w ref="9.22.3-9.22.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="9.22.3-9.22.4" lemma="uerbum" pos="NOMcom" msd="Case=Abl|Numb=Plur">verbis</w>
+    <w ref="9.22.3-9.22.4" lemma="honestus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">honestis</w>
+    <w ref="9.22.3-9.22.4" lemma="obscenum" pos="NOMcom" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">obscena</w>
+    <w ref="9.22.3-9.22.4" lemma="pono" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">ponimus</w>
+    <w ref="9.22.3-9.22.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

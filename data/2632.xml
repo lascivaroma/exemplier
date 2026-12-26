@@ -1,0 +1,58 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">135</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Poenulus</title>,
+        <biblScope unit="ref">265-268</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi015.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi015.perseus-lat2:265-268">
+    <w ref="265-268" lemma="turba" pos="NOMcom" msd="Case=Nom|Numb=Sing">turba</w>
+    <w ref="265-268" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="265-268" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="265-268" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="265-268" lemma="ara" pos="NOMcom" msd="Case=Acc|Numb=Sing">aram</w>
+    <w ref="265-268" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="265-268" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="265-268" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="265-268" lemma="ibi" pos="ADV" msd="Deg=Pos">ibi</w>
+    <w ref="265-268" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">vis</w>
+    <w ref="265-268" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="265-268" lemma="iste" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">istás</w>
+    <w ref="265-268" lemma="uersor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">versarier</w>
+    <w ref="265-268" lemma="proseda" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">prosedas</w>
+    <w ref="265-268" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="265-268" lemma="pistor" pos="NOMcom" msd="Case=Gen|Numb=Plur">pistorum</w>
+    <w ref="265-268" lemma="amica" pos="NOMcom" msd="Case=Acc|Numb=Plur">amicas</w>
+    <w ref="265-268" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="265-268" lemma="reliquiae" pos="NOMcom" msd="Case=Acc|Numb=Plur">reliquias</w>
+    <w ref="265-268" lemma="alicarius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">alicarias</w>
+    <w ref="265-268" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="265-268" lemma="miser" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">miseras</w>
+    <w ref="265-268" lemma="schoenus" pos="NOMcom" msd="Case=Abl|Numb=Sing">schoeno</w>
+    <w ref="265-268" lemma="delibuo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">delibutas</w>
+    <w ref="265-268" lemma="seruolicola" pos="NOMcom" msd="Case=Acc|Numb=Plur">servolicolas</w>
+    <w ref="265-268" lemma="sordidus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">sordidas</w>
+    <w ref="265-268" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="265-268" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="265-268" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="265-268" lemma="olo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">olant</w>
+    <w ref="265-268" lemma="stabulum" pos="NOMcom" msd="Case=Acc|Numb=Sing">stabulum</w>
+    <w ref="265-268" lemma="status" pos="NOMcom" msd="Case=Acc|Numb=Sing">statumque</w>
+    <w ref="265-268" lemma="que" pos="CON" msd="MORPH=empty">{statumque}</w>
+    <w ref="265-268" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="265-268" lemma="sella" pos="NOMcom" msd="Case=Acc|Numb=Sing">sellam</w>
+    <w ref="265-268" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="265-268" lemma="sessibulum" pos="NOMcom" msd="Case=Acc|Numb=Sing">sessibulum</w>
+    <w ref="265-268" lemma="merum" pos="NOMcom" msd="Case=Acc|Numb=Sing">merum</w>
+    <w ref="265-268" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

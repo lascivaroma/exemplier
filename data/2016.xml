@@ -13,6 +13,11 @@
         <biblScope unit="ref">9.67.3</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">198, 234</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:9.67.3" type="line">
     <w ana="#acte #consequences #metonymie #tired" ref="9.67.3" lemma="fessus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">Fessus</w>
     <w ref="9.67.3" lemma="mille" pos="ADJcar" msd="Case=Ind">mille</w>

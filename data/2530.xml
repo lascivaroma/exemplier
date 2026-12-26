@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Amphitruo </title>,
+        <biblScope unit="ref">490</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi001.perseus-lat2:490">
+    <w ref="490" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="490" lemma="clandestinus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">clandestina</w>
+    <w ref="490" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="490" lemma="celo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">celetur</w>
+    <w ref="490" lemma="consuetio" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">consuetio</w>
+    <w ref="490" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

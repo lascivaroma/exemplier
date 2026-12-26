@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">164</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Menaechmi </title>,
+        <biblScope unit="ref">342</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi010.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi010.perseus-lat2:342">
+    <w ref="342" lemma="postilla" pos="ADV" msd="Deg=Pos">postilla</w>
+    <w ref="342" lemma="extemplo" pos="ADV" msd="Deg=Pos">extemplo</w>
+    <w ref="342" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="342" lemma="applico" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">applicant</w>
+    <w ref="342" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="342" lemma="agglutino" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">agglutinant</w>
+    <w ref="342" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

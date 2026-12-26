@@ -1,0 +1,51 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">115</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tite-Live</persName> [<persName xml:lang="eng">Livy</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/76310470/</idno>
+            <idno type="LC">n79-15690</idno>
+        </author>,
+        <title xml:lang="lat">Ab Urbe Condita / ab Vrbe Condita </title>,
+        <biblScope unit="ref">4.45.39.17</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0914.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0914.phi001.perseus-lat2:4.45.39.17">
+    <w ref="4.45.39.17" lemma="nudo" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">nudasse</w>
+    <w ref="4.45.39.17" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="4.45.39.17" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="4.45.39.17" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicitur</w>
+    <w ref="4.45.39.17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.45.39.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.45.39.17" lemma="quo1" pos="PROrel" msd="MORPH=empty">quo</w>
+    <w ref="4.45.39.17" lemma="quisque2" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Neut">quaeque</w>
+    <w ref="4.45.39.17" lemma="bellum" pos="NOMcom" msd="Case=Abl|Numb=Sing">bello</w>
+    <w ref="4.45.39.17" lemma="uulnus" pos="NOMcom" msd="Case=Nom|Numb=Plur">volnera</w>
+    <w ref="4.45.39.17" lemma="accipio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">accepta</w>
+    <w ref="4.45.39.17" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">essent</w>
+    <w ref="4.45.39.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.45.39.17" lemma="refero" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">rettulisse</w>
+    <w ref="4.45.39.17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="4.45.39.17" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="4.45.39.17" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="4.45.39.17" lemma="ostento" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ostentat</w>
+    <w ref="4.45.39.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.45.39.17" lemma="adaperio" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">adapertis</w>
+    <w ref="4.45.39.17" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="4.45.39.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.45.39.17" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="4.45.39.17" lemma="uelanda" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut">velanda</w>
+    <w ref="4.45.39.17" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erant</w>
+    <w ref="4.45.39.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.45.39.17" lemma="tumor" pos="NOMcom" msd="Case=Nom|Numb=Sing">tumor</w>
+    <w ref="4.45.39.17" lemma="inguen" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#montero">inguinum</w>
+    <w ref="4.45.39.17" lemma="propior" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">proximis</w>
+    <w ref="4.45.39.17" lemma="risus" pos="NOMcom" msd="Case=Acc|Numb=Sing">risum</w>
+    <w ref="4.45.39.17" lemma="moueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">movit</w>
+    <w ref="4.45.39.17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

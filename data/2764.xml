@@ -1,0 +1,50 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">149</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">74.3-74.6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:74.3-74.6">
+    <w ref="74.3-74.6" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="74.3-74.6" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="74.3-74.6" lemma="ipse" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ipsi</w>
+    <w ref="74.3-74.6" lemma="accido1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">accideret</w>
+    <w ref="74.3-74.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74.3-74.6" lemma="patruus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">patrui</w>
+    <w ref="74.3-74.6" lemma="perdepso" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#montero">perdepsuit</w>
+    <w ref="74.3-74.6" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">ipsam</w>
+    <w ref="74.3-74.6" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="74.3-74.6" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="74.3-74.6" lemma="patruus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">patruum</w>
+    <w ref="74.3-74.6" lemma="reddo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">reddidit</w>
+    <w ref="74.3-74.6" lemma="Harpocrates" pos="NOMpro" msd="Case=Acc|Numb=Sing">Harpocratem</w>
+    <w ref="74.3-74.6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="74.3-74.6" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="74.3-74.6" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">voluit</w>
+    <w ref="74.3-74.6" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fecit</w>
+    <w ref="74.3-74.6" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="74.3-74.6" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="74.3-74.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74.3-74.6" lemma="quamuis2" pos="CONsub" msd="MORPH=empty">quamvis</w>
+    <w ref="74.3-74.6" lemma="irrumo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">irrumet</w>
+    <w ref="74.3-74.6" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut">ipsum</w>
+    <w ref="74.3-74.6" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="74.3-74.6" lemma="patruus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">patruum</w>
+    <w ref="74.3-74.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74.3-74.6" lemma="uerbum" pos="NOMcom" msd="Case=Acc|Numb=Sing">verbum</w>
+    <w ref="74.3-74.6" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="74.3-74.6" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">faciet</w>
+    <w ref="74.3-74.6" lemma="patruus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">patruus</w>
+    <w ref="74.3-74.6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

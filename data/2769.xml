@@ -1,0 +1,73 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">144, 151</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">110.8-112.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:110.8-112.2">
+    <w ref="110.8-112.2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="110.8-112.2" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">sese</w>
+    <w ref="110.8-112.2" lemma="totus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">toto</w>
+    <w ref="110.8-112.2" lemma="corpus" pos="NOMcom" msd="Case=Abl|Numb=Sing">corpore</w>
+    <w ref="110.8-112.2" lemma="prostituo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">prostituit</w>
+    <w ref="110.8-112.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="110.8-112.2" lemma="Aufilena" pos="NOMpro" msd="Case=Voc|Numb=Sing">Aufilena</w>
+    <w ref="110.8-112.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="110.8-112.2" lemma="uir" pos="NOMcom" msd="Case=Dat|Numb=Sing">viro</w>
+    <w ref="110.8-112.2" lemma="contentus1" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">contentam</w>
+    <w ref="110.8-112.2" lemma="uiuo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">vivere</w>
+    <w ref="110.8-112.2" lemma="solus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">solo</w>
+    <w ref="110.8-112.2" lemma="nupta" pos="NOMcom" msd="Case=Gen|Numb=Plur">nuptarum</w>
+    <w ref="110.8-112.2" lemma="laus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laus</w>
+    <w ref="110.8-112.2" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="110.8-112.2" lemma="laus" pos="NOMcom" msd="Case=Abl|Numb=Plur">laudibus</w>
+    <w ref="110.8-112.2" lemma="eximius" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">eximiis</w>
+    <w ref="110.8-112.2" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="110.8-112.2" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="110.8-112.2" lemma="quiuis" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">cuivis</w>
+    <w ref="110.8-112.2" lemma="quiuis" pos="PROind" msd="Case=Acc|Numb=Sing">quamvis</w>
+    <w ref="110.8-112.2" lemma="potius" pos="ADV" msd="Deg=Comp">potius</w>
+    <w ref="110.8-112.2" lemma="succumbo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">succumbere</w>
+    <w ref="110.8-112.2" lemma="par2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">par</w>
+    <w ref="110.8-112.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="110.8-112.2" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="110.8-112.2" lemma="mater" pos="NOMcom" msd="Case=Acc|Numb=Sing">matrem</w>
+    <w ref="110.8-112.2" lemma="frater" pos="NOMcom" msd="Case=Acc|Numb=Plur">fratres</w>
+    <w ref="110.8-112.2" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="110.8-112.2" lemma="patruus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">patruo</w>
+    <w ref="110.8-112.2" lemma="pareo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">parere</w>
+    <w ref="110.8-112.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="110.8-112.2" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos" ana="#montero">Multus</w>
+    <w ref="110.8-112.2" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="110.8-112.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="110.8-112.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="110.8-112.2" lemma="Naso" pos="NOMpro" msd="Case=Nom|Numb=Sing">Naso</w>
+    <w ref="110.8-112.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="110.8-112.2" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="110.8-112.2" lemma="tu" pos="PROper" msd="Case=Abl|Numb=Sing">tecum</w>
+    <w ref="110.8-112.2" lemma="cum3" pos="CON" msd="MORPH=empty">{tecum}</w>
+    <w ref="110.8-112.2" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos" ana="#montero">multus</w>
+    <w ref="110.8-112.2" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="110.8-112.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="110.8-112.2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+        <w ref="110.8-112.2" lemma="descendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#montero">descendit</w>
+        <w ref="110.8-112.2" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+        <w ref="110.8-112.2" lemma="Naso" pos="NOMpro" msd="Case=Nom|Numb=Sing">Naso</w>
+        <w ref="110.8-112.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+        <w ref="110.8-112.2" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos" ana="#montero">multus</w>
+        <w ref="110.8-112.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">es</w>
+        <w ref="110.8-112.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+        <w ref="110.8-112.2" lemma="pathicus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">pathicus</w>
+        <w ref="110.8-112.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">232</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Térence</persName> [<persName xml:lang="eng">Terence</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/5940148947872254950006/</idno>
+            <idno type="LC">n79-66715</idno>
+        </author>,
+        <title xml:lang="lat">Eunuchus </title>,
+        <biblScope unit="ref">478</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi003.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi003.perseus-lat2:478">
+    <w ref="478" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">Ego</w>
+    <w ref="478" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">illum</w>
+    <w ref="478" lemma="eunuchus" pos="NOMcom" msd="Case=Acc|Numb=Sing">eunuchum</w>
+    <w ref="478" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="478" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="478" lemma="opus2" pos="NOMcom" msd="Case=Ind">opus</w>
+    <w ref="478" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">siet</w>
+    <w ref="478" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="478" lemma="uel2" pos="CONcoo" msd="Deg=Pos">vel</w>
+    <w ref="478" lemma="sobrius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">sobrius</w>
+    <w ref="478" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

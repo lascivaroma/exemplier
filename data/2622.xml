@@ -1,0 +1,46 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">46</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Mostellaria</title>,
+        <biblScope unit="ref">737-739</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi013.perseus-lat2:737-739">
+    <w ref="737-739" lemma="sed" pos="CONcoo" msd="MORPH=empty">séd</w>
+    <w ref="737-739" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="737-739" lemma="Simo" pos="NOMpro" msd="Case=Nom|Numb=Sing">Simo</w>
+    <w ref="737-739" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="737-739" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="737-739" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="737-739" lemma="uentus" pos="NOMcom" msd="Case=Nom|Numb=Sing">ventus</w>
+    <w ref="737-739" lemma="nauis" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">navem</w>
+    <w ref="737-739" lemma="noster" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=Fem">nostram</w>
+    <w ref="737-739" lemma="desero2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">deseruit</w>
+    <w ref="737-739" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="737-739" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="737-739" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="737-739" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="737-739" lemma="quis1" pos="PROint" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quó</w>
+    <w ref="737-739" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="737-739" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="737-739" lemma="malus3" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">Péssimo</w>
+    <w ref="737-739" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="737-739" lemma="quis" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Fem">Quaéne</w>
+    <w ref="737-739" lemma="ne2" pos="ADV" msd="MORPH=empty">{Quaéne}</w>
+    <w ref="737-739" lemma="subduco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">subdúcta</w>
+    <w ref="737-739" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="737-739" lemma="tuto2" pos="ADV" msd="Deg=Pos">túto</w>
+    <w ref="737-739" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="737-739" lemma="terra" pos="NOMcom" msd="Case=Abl|Numb=Sing">terra</w>
+    <w ref="737-739" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

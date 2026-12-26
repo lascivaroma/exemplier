@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Otho</title>,
+        <biblScope unit="ref">2.1-2.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo018.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo018.perseus-lat2:2.1-2.2">
+    <w ref="2.1-2.2" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="2.1-2.2" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="2.1-2.2" lemma="insinuo" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">insinuatus</w>
+    <w ref="2.1-2.2" lemma="Nero" pos="NOMpro" msd="Case=Dat|Numb=Sing">Neroni</w>
+    <w ref="2.1-2.2" lemma="facile" pos="ADV" msd="Deg=Pos">facile</w>
+    <w ref="2.1-2.2" lemma="superus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Sup">summum</w>
+    <w ref="2.1-2.2" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="2.1-2.2" lemma="amicus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">amicos</w>
+    <w ref="2.1-2.2" lemma="locus" pos="NOMcom" msd="Case=Acc|Numb=Sing">locum</w>
+    <w ref="2.1-2.2" lemma="teneo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">tenuit</w>
+    <w ref="2.1-2.2" lemma="congruo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Par|Tense=Pres|Voice=Act">congruentia</w>
+    <w ref="2.1-2.2" lemma="mos" pos="NOMcom" msd="Case=Gen|Numb=Plur">morum</w>
+    <w ref="2.1-2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1-2.2" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="2.1-2.2" lemma="uero4" pos="CONcoo" msd="MORPH=empty">uero</w>
+    <w ref="2.1-2.2" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">quidam</w>
+    <w ref="2.1-2.2" lemma="trado" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">tradunt</w>
+    <w ref="2.1-2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1-2.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.1-2.2" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">consuetudine</w>
+    <w ref="2.1-2.2" lemma="mutuus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">mutui</w>
+    <w ref="2.1-2.2" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="2.1-2.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

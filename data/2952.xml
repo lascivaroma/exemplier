@@ -1,0 +1,60 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">154</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tite-Live</persName> [<persName xml:lang="eng">Livy</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/76310470/</idno>
+            <idno type="LC">n79-15690</idno>
+        </author>,
+        <title xml:lang="lat">Ab Urbe Condita / ab Vrbe Condita </title>,
+        <biblScope unit="ref">1.10.31.9</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0914.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0914.phi001.perseus-lat2:1.10.31.9">
+    <w ref="1.10.31.9" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="1.10.31.9" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="1.10.31.9" lemma="Quintus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Q.</w>
+    <w ref="1.10.31.9" lemma="Fabius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Fabius</w>
+    <w ref="1.10.31.9" lemma="gurges" pos="NOMcom" msd="Case=Acc|Numb=Plur">Gurges</w>
+    <w ref="1.10.31.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.10.31.9" lemma="consul" pos="NOMcom" msd="Case=Gen|Numb=Sing">consulis</w>
+    <w ref="1.10.31.9" lemma="filius" pos="NOMcom" msd="Case=Nom|Numb=Sing">filius</w>
+    <w ref="1.10.31.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.10.31.9" lemma="aliquot" pos="PROind" msd="Case=Ind">aliquot</w>
+    <w ref="1.10.31.9" lemma="matrona" pos="NOMcom" msd="Case=Acc|Numb=Plur">matronas</w>
+    <w ref="1.10.31.9" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1.10.31.9" lemma="populus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">populum</w>
+    <w ref="1.10.31.9" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#montero">stupri</w>
+    <w ref="1.10.31.9" lemma="damno" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">damnatas</w>
+    <w ref="1.10.31.9" lemma="pecunia" pos="NOMcom" msd="Case=Abl|Numb=Sing">pecunia</w>
+    <w ref="1.10.31.9" lemma="multo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">multavit</w>
+    <w ref="1.10.31.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.10.31.9" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="1.10.31.9" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="1.10.31.9" lemma="multaticius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">multaticio</w>
+    <w ref="1.10.31.9" lemma="aes" pos="NOMcom" msd="Case=Abl|Numb=Sing">aere</w>
+    <w ref="1.10.31.9" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act">Veneris</w>
+    <w ref="1.10.31.9" lemma="aedes" pos="NOMcom" msd="Case=Acc|Numb=Sing">aedem</w>
+    <w ref="1.10.31.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.10.31.9" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1.10.31.9" lemma="prope1" pos="ADV" msd="Deg=Pos">prope</w>
+    <w ref="1.10.31.9" lemma="circunus" pos="NOMcom" msd="Case=Dat|Numb=Sing">circuni</w>
+    <w ref="1.10.31.9" lemma="circum1" pos="ADV" msd="Deg=Pos">Circum</w>
+    <w ref="1.10.31.9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.10.31.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.10.31.9" lemma="facio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">faciendam</w>
+    <w ref="1.10.31.9" lemma="curo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">curavit</w>
+    <w ref="1.10.31.9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.10.31.9" lemma="supersum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Supersunt</w>
+    <w ref="1.10.31.9" lemma="supersum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">supersunt</w>
+    <w ref="1.10.31.9" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="1.10.31.9" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="1.10.31.9" lemma="Samnites" pos="NOMpro" msd="Case=Gen|Numb=Plur">Samnitium</w>
+    <w ref="1.10.31.9" lemma="bellum" pos="NOMcom" msd="Case=Nom|Numb=Plur">bella</w>
+    <w ref="1.10.31.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

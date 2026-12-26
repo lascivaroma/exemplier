@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">231</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">11.15.8-11.15.10</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:11.15.8-11.15.10">
+    <w ref="11.15.8-11.15.10" lemma="nec2" pos="CONcoo" msd="MORPH=empty">Nec</w>
+    <w ref="11.15.8-11.15.10" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="11.15.8-11.15.10" lemma="circuitus" pos="NOMcom" msd="Case=Acc|Numb=Plur">circuitus</w>
+    <w ref="11.15.8-11.15.10" lemma="loquor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">loquatur</w>
+    <w ref="11.15.8-11.15.10" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illam</w>
+    <w ref="11.15.8-11.15.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.15.8-11.15.10" lemma="ex" pos="PRE" msd="MORPH=empty">Ex</w>
+    <w ref="11.15.8-11.15.10" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="11.15.8-11.15.10" lemma="nascor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">nascimur</w>
+    <w ref="11.15.8-11.15.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.15.8-11.15.10" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="11.15.8-11.15.10" lemma="parens1" pos="NOMcom" msd="Case=Acc|Numb=Sing">parentem</w>
+    <w ref="11.15.8-11.15.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.15.8-11.15.10" lemma="quam1" pos="ADVrel" msd="MORPH=empty">Quam</w>
+    <w ref="11.15.8-11.15.10" lemma="sanctus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">sanctus</w>
+    <w ref="11.15.8-11.15.10" lemma="Numa" pos="NOMpro" msd="Case=Nom|Numb=Sing">Numa</w>
+    <w ref="11.15.8-11.15.10" lemma="mentula" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">mentulam</w>
+    <w ref="11.15.8-11.15.10" lemma="uoco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">vocabat</w>
+    <w ref="11.15.8-11.15.10" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

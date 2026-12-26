@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">193</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Asinaria</title>,
+        <biblScope unit="ref">703</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi002.perseus-lat2:703">
+    <w ref="703" lemma="asto" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">asta</w>
+    <w ref="703" lemma="igitur" pos="CONcoo" msd="MORPH=empty">igitur</w>
+    <w ref="703" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="703" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="703" lemma="consuesco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#montero">consuetus</w>
+    <w ref="703" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">es</w>
+    <w ref="703" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Sing">puer</w>
+    <w ref="703" lemma="olim" pos="ADV" msd="Deg=Pos">olim</w>
+    <w ref="703" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="703" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">scin</w>
+    <w ref="703" lemma="ne2" pos="ADV" msd="MORPH=empty">{scin}</w>
+    <w ref="703" lemma="ut2" pos="ADVint" msd="MORPH=empty">ut</w>
+    <w ref="703" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">dicam</w>
+    <w ref="703" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

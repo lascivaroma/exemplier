@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">192</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno>
+            <idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">2.437</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:2.437">
+    <w ref="2.437" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="2.437" lemma="iuuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">iuvat</w>
+    <w ref="2.437" lemma="egredior" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">egrediens</w>
+    <w ref="2.437" lemma="genitalis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">genitalis</w>
+    <w ref="2.437" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="2.437" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing" ana="#montero">Veneris</w>
+    <w ref="2.437" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Plur">res</w>
+    <w ref="2.437" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

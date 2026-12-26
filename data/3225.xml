@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">144, 232</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">14.201.1-14.201.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:14.201.1-14.201.2">
+    <w ref="14.201.1-14.201.2" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="14.201.1-14.201.2" lemma="amo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">amo</w>
+    <w ref="14.201.1-14.201.2" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="14.201.1-14.201.2" lemma="uinco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">vincat</w>
+    <w ref="14.201.1-14.201.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14.201.1-14.201.2" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="14.201.1-14.201.2" lemma="qui1" pos="PROrel" msd="Numb=Sing|Gend=Neut">quod</w>
+    <w ref="14.201.1-14.201.2" lemma="succumbo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">succumbere</w>
+    <w ref="14.201.1-14.201.2" lemma="nosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">novit</w>
+    <w ref="14.201.1-14.201.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="14.201.1-14.201.2" lemma="disco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">didicit</w>
+    <w ref="14.201.1-14.201.2" lemma="bene" pos="ADV" msd="Deg=Comp">melius</w>
+    <w ref="14.201.1-14.201.2" lemma="[Greek]" pos="FOR" msd="MORPH=empty">τὴν</w>
+    <w ref="14.201.1-14.201.2" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ἐπικλινοπάλην</w>
+    <w ref="14.201.1-14.201.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

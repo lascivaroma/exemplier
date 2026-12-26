@@ -1,0 +1,87 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">45</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Rudens </title>,
+        <biblScope unit="ref">351b-358</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi017.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi017.perseus-lat2:351b-358">
+    <w ref="351b-358" lemma="certo2" pos="ADV" msd="Deg=Pos">Certo</w>
+    <w ref="351b-358" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="351b-358" lemma="insum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Inest</w>
+    <w ref="351b-358" lemma="lepor" pos="NOMcom" msd="Case=Nom|Numb=Sing">lepos</w>
+    <w ref="351b-358" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="351b-358" lemma="nuntius1" pos="NOMcom" msd="Case=Abl|Numb=Sing">nuntio</w>
+    <w ref="351b-358" lemma="tuus" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=MascNeut">tuo</w>
+    <w ref="351b-358" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">mágnus</w>
+    <w ref="351b-358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="351b-358" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">mea</w>
+    <w ref="351b-358" lemma="Ampelisca" pos="NOMpro" msd="Case=Voc|Numb=Sing">Ampelisca</w>
+    <w ref="351b-358" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="351b-358" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="351b-358" lemma="istic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">istúc</w>
+    <w ref="351b-358" lemma="periculum" pos="NOMcom" msd="Case=Nom|Numb=Sing">periclum</w>
+    <w ref="351b-358" lemma="perlibet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">perlubet</w>
+    <w ref="351b-358" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="351b-358" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="351b-358" lemma="uos" pos="PROper" msd="Case=Dat|Numb=Plur">vobis</w>
+    <w ref="351b-358" lemma="scio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">scire</w>
+    <w ref="351b-358" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="351b-358" lemma="confringo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">Confracta</w>
+    <w ref="351b-358" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="351b-358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="351b-358" lemma="meus" pos="PROpos" msd="Case=Dat|Numb=Sing|Gend=Masc">mi</w>
+    <w ref="351b-358" lemma="Trachalius" pos="NOMpro" msd="Case=Abl|Numb=Sing">Trachalio</w>
+    <w ref="351b-358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="351b-358" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">hac</w>
+    <w ref="351b-358" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="351b-358" lemma="nauis" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">navis</w>
+    <w ref="351b-358" lemma="nos" pos="PROper" msd="Case=Dat|Numb=Plur">nobis</w>
+    <w ref="351b-358" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="351b-358" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="351b-358" lemma="nauis" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">navis</w>
+    <w ref="351b-358" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="351b-358" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="351b-358" lemma="istic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">istaec</w>
+    <w ref="351b-358" lemma="fabula" pos="ADJqua" msd="Case=Nom|Numb=Sing|Deg=Pos">fabulast</w>
+    <w ref="351b-358" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">{fabulast}</w>
+    <w ref="351b-358" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="351b-358" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="351b-358" lemma="audio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">audivisti</w>
+    <w ref="351b-358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="351b-358" lemma="amo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">amabo</w>
+    <w ref="351b-358" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="351b-358" lemma="quis1" pos="PROint" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="351b-358" lemma="pactum" pos="NOMcom" msd="Case=Abl|Numb=Sing">pacto</w>
+    <w ref="351b-358" lemma="leno1" pos="NOMcom" msd="Case=Nom|Numb=Sing">leno</w>
+    <w ref="351b-358" lemma="clanculum" pos="ADV" msd="Deg=Pos">clanculum</w>
+    <w ref="351b-358" lemma="nos" pos="PROper" msd="Case=Acc|Numb=Plur">nos</w>
+    <w ref="351b-358" lemma="hinc" pos="ADV" msd="Deg=Pos">hinc</w>
+    <w ref="351b-358" lemma="aufero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">auferre</w>
+    <w ref="351b-358" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">voluit</w>
+        <w ref="351b-358" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+        <w ref="351b-358" lemma="Sicilia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Siciliam</w>
+        <w ref="351b-358" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+        <w ref="351b-358" lemma="quisquis1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quidquid</w>
+        <w ref="351b-358" lemma="domus" pos="NOMcom" msd="Case=Loc|Numb=Sing">domi</w>
+        <w ref="351b-358" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+        <w ref="351b-358" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+        <w ref="351b-358" lemma="nauis" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">navem</w>
+        <w ref="351b-358" lemma="impono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">imposivit</w>
+        <w ref="351b-358" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+        <w ref="351b-358" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">ea</w>
+        <w ref="351b-358" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+        <w ref="351b-358" lemma="pereo1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">perierunt</w>
+        <w ref="351b-358" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Neut">omnia</w>
+        <w ref="351b-358" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -13,6 +13,11 @@
         <biblScope unit="ref">4.1056</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">170</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1056">
         <w lemma="iacio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">iacere</w>
         <w lemma="humor" pos="NOMcom" msd="Case=Acc|Numb=Sing">umorem</w>

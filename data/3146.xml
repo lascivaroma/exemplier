@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">158, 186</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Apulée</persName> [<persName xml:lang="eng">Apuleius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/32115433</idno>
+            <idno type="LC">n80-126286</idno>
+        </author>,
+        <title xml:lang="lat">Metamorphoses</title>,
+        <biblScope unit="ref">4.27</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1212.phi002.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1212.phi002.perseus-lat1:4.27">
+    <w ref="4.27" lemma="denique" pos="ADV" msd="Deg=Pos">Denique</w>
+    <w ref="4.27" lemma="fleo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">flere</w>
+    <w ref="4.27" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.27" lemma="uapulo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">vapulare</w>
+    <w ref="4.27" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.27" lemma="nonnumquam" pos="ADV" msd="Deg=Pos">nonnunquam</w>
+    <w ref="4.27" lemma="iugulo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">iugulari</w>
+    <w ref="4.27" lemma="lucrosus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">lucrosum</w>
+    <w ref="4.27" lemma="prosper" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">prosperumque</w>
+    <w ref="4.27" lemma="que" pos="CON" msd="MORPH=empty">{prosperumque}</w>
+    <w ref="4.27" lemma="prouentus" pos="NOMcom" msd="Case=Acc|Numb=Sing">proventum</w>
+    <w ref="4.27" lemma="nuntio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">nuntiant</w>
+    <w ref="4.27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.27" lemma="contra1" pos="ADV" msd="Deg=Pos">contra</w>
+    <w ref="4.27" lemma="rideo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ridere</w>
+    <w ref="4.27" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.27" lemma="mellitus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">mellitis</w>
+    <w ref="4.27" lemma="dulciolus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">dulciolis</w>
+    <w ref="4.27" lemma="uenter" pos="NOMcom" msd="Case=Acc|Numb=Sing">ventrem</w>
+    <w ref="4.27" lemma="sagino" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">saginare</w>
+    <w ref="4.27" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="4.27" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4.27" lemma="uoluptas" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">voluptatem</w>
+    <w ref="4.27" lemma="Uenereus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Veneriam</w>
+    <w ref="4.27" lemma="conuenio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">convenire</w>
+    <w ref="4.27" lemma="tristitia" pos="NOMcom" msd="Case=Dat|Numb=Sing">tristitiae</w>
+    <w ref="4.27" lemma="animus" pos="NOMcom" msd="Case=Gen|Numb=Sing">animi</w>
+    <w ref="4.27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.27" lemma="languor" pos="NOMcom" msd="Case=Dat|Numb=Sing">languori</w>
+    <w ref="4.27" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="4.27" lemma="damnum" pos="NOMcom" msd="Case=Abl|Numb=Plur">damnisque</w>
+    <w ref="4.27" lemma="que" pos="CON" msd="MORPH=empty">{damnisque}</w>
+    <w ref="4.27" lemma="ceterus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">ceteris</w>
+    <w ref="4.27" lemma="anxiatus" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">anxiatum</w>
+    <w ref="4.27" lemma="eo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">iri</w>
+    <w ref="4.27" lemma="praedico1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">praedicant</w>
+    <w ref="4.27" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

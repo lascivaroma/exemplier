@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">160</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Nonius Marcellus</persName> [<persName xml:lang="eng">Nonius Marcellus, 4th cent.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/59182520/</idno>
+            <idno type="LC">n86-113590</idno>
+        </author>,
+        <title xml:lang="lat">De conpendiosa doctrina </title>,
+        <biblScope unit="ref">1.28</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0213a.stoa001.digilibLT-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0213a.stoa001.digilibLT-lat1:1.28">
+    <w ref="1.28" lemma="iUANo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">EVANNETVR</w>
+    <w ref="1.28" lemma="dictum" pos="NOMcom" msd="Case=Nom|Numb=Sing">dictum</w>
+    <w ref="1.28" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.28" lemma="uentilo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">ventiletur</w>
+    <w ref="1.28" lemma="uel2" pos="CONcoo" msd="Deg=Pos">vel</w>
+    <w ref="1.28" lemma="moueo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">moveatur</w>
+    <w ref="1.28" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1.28" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1.28" lemma="uannus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#montero">vannu</w>
+    <w ref="1.28" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.28" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.28" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="1.28" lemma="legumen" pos="NOMcom" msd="Case=Nom|Numb=Plur">legumina</w>
+    <w ref="1.28" lemma="uentilo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">ventilantur</w>
+    <w ref="1.28" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">191</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Bacchides </title>,
+        <biblScope unit="ref">1081</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi004.perseus-lat2:1081">
+    <w ref="1081" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">duxi</w>
+    <w ref="1081" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1081" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1" ana="#montero">hábui</w>
+    <w ref="1081" lemma="scortum" pos="NOMcom" msd="Case=Acc|Numb=Sing">scortum</w>
+    <w ref="1081" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1081" lemma="poto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">pótavi</w>
+    <w ref="1081" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1081" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">dedi</w>
+    <w ref="1081" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1081" lemma="dono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">donavi</w>
+    <w ref="1081" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1081" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="1081" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1081" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">íd</w>
+    <w ref="1081" lemma="raro" pos="ADV" msd="Deg=Pos">raro</w>
+    <w ref="1081" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

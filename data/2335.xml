@@ -13,6 +13,11 @@
         <biblScope unit="ref">7.30.7-7.30.8</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">57</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:7.30.7-7.30.8" type="line">
     <w ref="7.30.7" lemma="quis1" pos="PROint" msd="Case=Abl|Numb=Sing|Gend=Fem">Qua</w>
     <w ref="7.30.7" lemma="ratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">ratione</w>

@@ -1,0 +1,64 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">243</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">1.pr.9-1.pr.12</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:1.pr.9-1.pr.12">
+    <w ref="1.pr.9-1.pr.12" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">facit</w>
+    <w ref="1.pr.9-1.pr.12" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="1.pr.9-1.pr.12" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.pr.9-1.pr.12" lemma="alienus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">alieno</w>
+    <w ref="1.pr.9-1.pr.12" lemma="liber1" pos="NOMcom" msd="Case=Abl|Numb=Sing">libro</w>
+    <w ref="1.pr.9-1.pr.12" lemma="ingeniosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">ingeniosus</w>
+    <w ref="1.pr.9-1.pr.12" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.pr.9-1.pr.12" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.pr.9-1.pr.12" lemma="lasciuus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">Lascivam</w>
+    <w ref="1.pr.9-1.pr.12" lemma="uer" pos="NOMcom" msd="Case=Acc|Numb=Sing">ver</w>
+    <w ref="1.pr.9-1.pr.12" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="1.pr.9-1.pr.12" lemma="bos" pos="NOMcom" msd="Case=Acc|Numb=Plur">borum</w>
+    <w ref="1.pr.9-1.pr.12" lemma="ueritas" pos="NOMcom" msd="Case=Acc|Numb=Sing">veritatem</w>
+    <w ref="1.pr.9-1.pr.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.9-1.pr.12" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="1.pr.9-1.pr.12" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.pr.9-1.pr.12" lemma="epigramma" pos="NOMcom" msd="Case=Nom|Numb=Sing">epigrammaton</w>
+    <w ref="1.pr.9-1.pr.12" lemma="lingua" pos="NOMcom" msd="Case=Acc|Numb=Sing">linguam</w>
+    <w ref="1.pr.9-1.pr.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.9-1.pr.12" lemma="excus" pos="NOMcom" msd="Case=Abl|Numb=Sing">excu</w>
+    <w ref="1.pr.9-1.pr.12" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="1.pr.9-1.pr.12" lemma="sares" pos="NOMcom" msd="Case=Acc|Numb=Sing|Gend=MascFem">sarem</w>
+    <w ref="1.pr.9-1.pr.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.9-1.pr.12" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1.pr.9-1.pr.12" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Neut">meum</w>
+    <w ref="1.pr.9-1.pr.12" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="1.pr.9-1.pr.12" lemma="exemplum" pos="NOMcom" msd="Case=Nom|Numb=Sing">exemplum</w>
+    <w ref="1.pr.9-1.pr.12" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1.pr.9-1.pr.12" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="1.pr.9-1.pr.12" lemma="scribo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">scribit</w>
+    <w ref="1.pr.9-1.pr.12" lemma="Catullus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Catullus</w>
+    <w ref="1.pr.9-1.pr.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.9-1.pr.12" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="1.pr.9-1.pr.12" lemma="Marsus" pos="NOMpro" msd="Case=Nom|Numb=Sing|Deg=Pos">Marsus</w>
+    <w ref="1.pr.9-1.pr.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.9-1.pr.12" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="1.pr.9-1.pr.12" lemma="Pedo" pos="NOMpro" msd="Case=Nom|Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">Pedo</w>
+    <w ref="1.pr.9-1.pr.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.9-1.pr.12" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="1.pr.9-1.pr.12" lemma="Gaetulicus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Gaetulicus</w>
+    <w ref="1.pr.9-1.pr.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.9-1.pr.12" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="1.pr.9-1.pr.12" lemma="quicumque1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">quicumque</w>
+    <w ref="1.pr.9-1.pr.12" lemma="perlego2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">perlegi</w>
+    <w ref="1.pr.9-1.pr.12" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+  </quote>
+</div>

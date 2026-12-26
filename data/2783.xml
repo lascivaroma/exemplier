@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">111</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Natura Deorum / De Deorum Natura</title>,
+        <biblScope unit="ref">3.56</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi050.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi050.perseus-lat2:3.56">
+    <w ref="3.56" lemma="Mercurius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Mercurius</w>
+    <w ref="3.56" lemma="unus" pos="ADJcar" msd="Case=Nom|Numb=Sing|Gend=Masc">unus</w>
+    <w ref="3.56" lemma="caelum1" pos="NOMcom" msd="Case=Abl|Numb=Sing">Caelo</w>
+    <w ref="3.56" lemma="pater" pos="NOMcom" msd="Case=Abl|Numb=Sing">patre</w>
+    <w ref="3.56" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">Die</w>
+    <w ref="3.56" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="3.56" lemma="nascor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">natus</w>
+    <w ref="3.56" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.56" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="3.56" lemma="obsceniter" pos="ADV" msd="Deg=Comp">obscenius</w>
+    <w ref="3.56" lemma="excito1" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">excitata</w>
+    <w ref="3.56" lemma="natura" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">natura</w>
+    <w ref="3.56" lemma="trado" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">traditur</w>
+    <w ref="3.56" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="3.56" lemma="aspectus" pos="NOMcom" msd="Case=Abl|Numb=Sing">aspectu</w>
+    <w ref="3.56" lemma="Proserpina" pos="NOMpro" msd="Case=Gen|Numb=Sing">Proserpinae</w>
+    <w ref="3.56" lemma="commoueo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">commotus</w>
+    <w ref="3.56" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="3.56" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.56" lemma="alter" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">alter</w>
+    <w ref="3.56" lemma="Ualens" pos="NOMpro" msd="Case=Gen|Numb=Sing">Valentis</w>
+    <w ref="3.56" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="3.56" lemma="Phoronis" pos="NOMpro" msd="Case=Gen|Numb=Sing">Phoronidis</w>
+    <w ref="3.56" lemma="filius" pos="NOMcom" msd="Case=Nom|Numb=Sing">filius</w>
+    <w ref="3.56" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="3.56" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="3.56" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="3.56" lemma="terra" pos="NOMcom" msd="Case=Abl|Numb=Plur">terris</w>
+    <w ref="3.56" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">habetur</w>
+    <w ref="3.56" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idem</w>
+    <w ref="3.56" lemma="Trophonius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Trophonius</w>
+    <w ref="3.56" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.56" lemma="tertius" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">tertius</w>
+  </quote>
+</div>

@@ -13,6 +13,11 @@
         <biblScope unit="ref">9.40-9.44</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">229</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:9.40-9.44" type="line">
     <w ref="9.40" lemma="pono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">ponatur</w>
     <w ref="9.40" lemma="ealculus" pos="NOMpro" msd="Case=Nom|Numb=Sing">ealculus</w>

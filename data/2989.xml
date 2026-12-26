@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">180</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae (Heroides)</title>,
+        <biblScope unit="ref">6.131-6.134</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi002.perseus-lat2:6.131-6.134">
+    <w ref="6.131-6.134" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">Hanc</w>
+    <w ref="6.131-6.134" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="6.131-6.134" lemma="o" pos="INJ" msd="MORPH=empty">o</w>
+    <w ref="6.131-6.134" lemma="demens" pos="ADJqua" msd="Case=Voc|Numb=Sing|Gend=Com|Deg=Pos">demens</w>
+    <w ref="6.131-6.134" lemma="Colchus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">Colchisque</w>
+    <w ref="6.131-6.134" lemma="que" pos="CON" msd="MORPH=empty">{Colchisque}</w>
+    <w ref="6.131-6.134" lemma="aufero" pos="VER" msd="Case=Voc|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">ablate</w>
+    <w ref="6.131-6.134" lemma="uenenum" pos="NOMcom" msd="Case=Abl|Numb=Plur">venenis</w>
+    <w ref="6.131-6.134" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.131-6.134" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=2">Diceris</w>
+    <w ref="6.131-6.134" lemma="Hypsipyle" pos="NOMpro" msd="Case=Gen|Numb=Sing">Hypsipyles</w>
+    <w ref="6.131-6.134" lemma="praepono" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">praeposuisse</w>
+    <w ref="6.131-6.134" lemma="torus" pos="NOMcom" msd="Case=Dat|Numb=Sing">toro</w>
+    <w ref="6.131-6.134" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="6.131-6.134" lemma="turpiter" pos="ADV" msd="Deg=Pos">Turpiter</w>
+    <w ref="6.131-6.134" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="6.131-6.134" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="6.131-6.134" lemma="cognosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#montero">cognovit</w>
+    <w ref="6.131-6.134" lemma="adulter2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">adultera</w>
+    <w ref="6.131-6.134" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Sing">virgo</w>
+    <w ref="6.131-6.134" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="6.131-6.134" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">Me</w>
+    <w ref="6.131-6.134" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="6.131-6.134" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">teque</w>
+    <w ref="6.131-6.134" lemma="que" pos="CON" msd="MORPH=empty">{teque}</w>
+    <w ref="6.131-6.134" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="6.131-6.134" lemma="taeda" pos="NOMcom" msd="Case=Nom|Numb=Sing">taeda</w>
+    <w ref="6.131-6.134" lemma="pudicus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">pudica</w>
+    <w ref="6.131-6.134" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dedit</w>
+    <w ref="6.131-6.134" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

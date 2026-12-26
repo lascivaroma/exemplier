@@ -1,0 +1,64 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">125, 185</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno>
+            <idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">4.1052-4.1057</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1052-4.1057">
+    <w ref="4.1052-4.1057" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="4.1052-4.1057" lemma="igitur" pos="CONcoo" msd="MORPH=empty">igitur</w>
+    <w ref="4.1052-4.1057" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Veneris</w>
+    <w ref="4.1052-4.1057" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="4.1052-4.1057" lemma="telum" pos="NOMcom" msd="Case=Abl|Numb=Plur">telis</w>
+    <w ref="4.1052-4.1057" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">accipit</w>
+    <w ref="4.1052-4.1057" lemma="ictus" pos="NOMcom" msd="Case=Acc|Numb=Plur">ictus</w>
+    <w ref="4.1052-4.1057" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.1052-4.1057" lemma="siue2" pos="CONsub" msd="MORPH=empty">sive</w>
+    <w ref="4.1052-4.1057" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Sing">puer</w>
+    <w ref="4.1052-4.1057" lemma="membrum" pos="NOMcom" msd="Case=Abl|Numb=Plur">membris</w>
+    <w ref="4.1052-4.1057" lemma="muliebris" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">muliebribus</w>
+    <w ref="4.1052-4.1057" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">hunc</w>
+    <w ref="4.1052-4.1057" lemma="iaculor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">iaculatur</w>
+    <w ref="4.1052-4.1057" lemma="seu2" pos="CONsub" msd="MORPH=empty">seu</w>
+    <w ref="4.1052-4.1057" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="4.1052-4.1057" lemma="totus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">toto</w>
+    <w ref="4.1052-4.1057" lemma="iacto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">iactans</w>
+    <w ref="4.1052-4.1057" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="4.1052-4.1057" lemma="corpus" pos="NOMcom" msd="Case=Abl|Numb=Sing">corpore</w>
+    <w ref="4.1052-4.1057" lemma="amor" pos="NOMcom" msd="Case=Acc|Numb=Sing">amorem</w>
+    <w ref="4.1052-4.1057" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.1052-4.1057" lemma="unde1" pos="ADVrel" msd="MORPH=empty">unde</w>
+    <w ref="4.1052-4.1057" lemma="ferio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">feritur</w>
+    <w ref="4.1052-4.1057" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.1052-4.1057" lemma="eo3" pos="ADV" msd="Deg=Pos">eo</w>
+    <w ref="4.1052-4.1057" lemma="tendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">tendit</w>
+    <w ref="4.1052-4.1057" lemma="gestio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">gestitque</w>
+    <w ref="4.1052-4.1057" lemma="que" pos="CON" msd="MORPH=empty">{gestitque}</w>
+    <w ref="4.1052-4.1057" lemma="coeo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">coire</w>
+    <w ref="4.1052-4.1057" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.1052-4.1057" lemma="iacio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">iacere</w>
+    <w ref="4.1052-4.1057" lemma="humor" pos="NOMcom" msd="Case=Acc|Numb=Sing">umorem</w>
+    <w ref="4.1052-4.1057" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4.1052-4.1057" lemma="corpus" pos="NOMcom" msd="Case=Acc|Numb=Sing">corpus</w>
+    <w ref="4.1052-4.1057" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="4.1052-4.1057" lemma="corpus" pos="NOMcom" msd="Case=Abl|Numb=Sing">corpore</w>
+    <w ref="4.1052-4.1057" lemma="duco" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">ductum</w>
+    <w ref="4.1052-4.1057" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="4.1052-4.1057" lemma="namque" pos="CONcoo" msd="MORPH=empty">namque</w>
+    <w ref="4.1052-4.1057" lemma="uoluptas" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">voluptatem</w>
+    <w ref="4.1052-4.1057" lemma="praesagio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">praesagit</w>
+    <w ref="4.1052-4.1057" lemma="mutus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">muta</w>
+    <w ref="4.1052-4.1057" lemma="cupido" pos="NOMcom" msd="Case=Nom|Numb=Sing">cupido</w>
+    <w ref="4.1052-4.1057" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

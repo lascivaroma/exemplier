@@ -1,0 +1,87 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">235</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Quintilien</persName> [<persName xml:lang="eng">Quintilian</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/34451872/</idno>
+            <idno type="LC">n80-46563</idno>
+        </author>,
+        <title xml:lang="lat">Institutio Oratoria / Institutiones Oratoriae</title>,
+        <biblScope unit="ref">6.3.48</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1002.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1002.phi001.perseus-lat2:6.3.48">
+    <w ref="6.3.48" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="6.3.48" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="6.3.48" lemma="excludo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Adj|Voice=Pass">excludenda</w>
+    <w ref="6.3.48" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sint</w>
+    <w ref="6.3.48" lemma="omnino" pos="ADV" msd="Deg=Pos">omnino</w>
+    <w ref="6.3.48" lemma="uerbum" pos="NOMcom" msd="Case=Nom|Numb=Plur">verba</w>
+    <w ref="6.3.48" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Masc">duos</w>
+    <w ref="6.3.48" lemma="sensus" pos="NOMcom" msd="Case=Gen|Numb=Plur">sensus</w>
+    <w ref="6.3.48" lemma="significo" pos="NOMcom" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Pres|Voice=Act">significantia</w>
+    <w ref="6.3.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.3.48" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="6.3.48" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="6.3.48" lemma="raro" pos="ADV" msd="Deg=Pos">raro</w>
+    <w ref="6.3.48" lemma="belle" pos="ADV" msd="Deg=Pos">belle</w>
+    <w ref="6.3.48" lemma="respondeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">respondeant</w>
+    <w ref="6.3.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.3.48" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="6.3.48" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="6.3.48" lemma="prorsus2" pos="ADV" msd="Deg=Pos">prorsus</w>
+    <w ref="6.3.48" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Plur">rebus</w>
+    <w ref="6.3.48" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">ipsis</w>
+    <w ref="6.3.48" lemma="pes" pos="NOMcom" msd="Case=Gen|Numb=Plur">p</w>
+    <w ref="6.3.48" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="6.3.48" lemma="u4" pos="NOMcom" msd="MORPH=empty">v4</w>
+    <w ref="6.3.48" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="6.3.48" lemma="3" pos="ADJcar" msd="MORPH=empty">6</w>
+    <w ref="6.3.48" lemma="pes" pos="NOMcom" msd="Case=Acc|Numb=Plur">p</w>
+    <w ref="6.3.48" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="6.3.48" lemma="3" pos="ADJcar" msd="MORPH=empty">464</w>
+    <w ref="6.3.48" lemma="adiuuo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">adiuvantur</w>
+    <w ref="6.3.48" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="6.3.48" lemma="quare1" pos="ADVrel" msd="MORPH=empty">quare</w>
+    <w ref="6.3.48" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="6.3.48" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">hoc</w>
+    <w ref="6.3.48" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="6.3.48" lemma="paene" pos="ADV" msd="Deg=Pos">paene</w>
+    <w ref="6.3.48" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6.3.48" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">ipsum</w>
+    <w ref="6.3.48" lemma="scurrilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">scurrile</w>
+    <w ref="6.3.48" lemma="Cicero" pos="NOMpro" msd="Case=Gen|Numb=Sing">Ciceronis</w>
+    <w ref="6.3.48" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="6.3.48" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="6.3.48" lemma="idem" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eundem</w>
+    <w ref="6.3.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.3.48" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="6.3.48" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="6.3.48" lemma="supra1" pos="ADV" msd="Deg=Pos">supra</w>
+    <w ref="6.3.48" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">dixi</w>
+    <w ref="6.3.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.3.48" lemma="Isauricus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Isauricum</w>
+    <w ref="6.3.48" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="6.3.48" lemma="miror" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">miror</w>
+    <w ref="6.3.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.3.48" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="6.3.48" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="6.3.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.3.48" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="6.3.48" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Sing">pater</w>
+    <w ref="6.3.48" lemma="tuus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Masc">tuus</w>
+    <w ref="6.3.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.3.48" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="6.3.48" lemma="constans" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Sup">constantissimus</w>
+    <w ref="6.3.48" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.3.48" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="6.3.48" lemma="nos" pos="PROper" msd="Case=Dat|Numb=Plur">nobis</w>
+    <w ref="6.3.48" lemma="uarius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">varium</w>
+    <w ref="6.3.48" lemma="relinquo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">reliquit</w>
+    <w ref="6.3.48" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

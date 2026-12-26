@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">213</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Properce</persName> [<persName xml:lang="eng">Propertius, Sextus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100907186/</idno>
+            <idno type="LC">n79-42233</idno>
+        </author>,
+        <title xml:lang="lat">Elegiae</title>,
+        <biblScope unit="ref">3.8.32</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0620.phi001.perseus-lat3</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0620.phi001.perseus-lat3:3.8.32">
+    <w ref="3.8.32" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="3.8.32" lemma="Helene" pos="NOMpro" msd="Case=Gen|Numb=Sing">Helenae</w>
+    <w ref="3.8.32" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="3.8.32" lemma="gremium" pos="NOMcom" msd="Case=Abl|Numb=Sing">gremio</w>
+    <w ref="3.8.32" lemma="magnus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Sup">maxima</w>
+    <w ref="3.8.32" lemma="bellum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">bella</w>
+    <w ref="3.8.32" lemma="gero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">gerit</w>
+    <w ref="3.8.32" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">191</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Térence</persName> [<persName xml:lang="eng">Terence</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/5940148947872254950006/</idno>
+            <idno type="LC">n79-66715</idno>
+        </author>,
+        <title xml:lang="lat">Andria </title>,
+        <biblScope unit="ref">273</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi001.perseus-lat2:273">
+    <w ref="273" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Fem">Quam</w>
+    <w ref="273" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="273" lemma="animus" pos="NOMcom" msd="Case=Abl|Numb=Sing">animo</w>
+    <w ref="273" lemma="egregie" pos="ADV" msd="Deg=Pos">egregie</w>
+    <w ref="273" lemma="carus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">caram</w>
+    <w ref="273" lemma="pro1" pos="PRE" msd="MORPH=empty" ana="#montero">pro</w>
+    <w ref="273" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="273" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=1">habuerim</w>
+    <w ref="273" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

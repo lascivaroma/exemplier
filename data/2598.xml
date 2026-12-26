@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">62</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Menaechmi </title>,
+        <biblScope unit="ref">286</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi010.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi010.perseus-lat2:286">
+    <w ref="286" lemma="peniculum" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">Peniculum</w>
+    <w ref="286" lemma="ecce" pos="INJ" msd="MORPH=empty">éccum</w>
+    <w ref="286" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="286" lemma="uidulus" pos="NOMcom" msd="Case=Abl|Numb=Sing">vidulo</w>
+    <w ref="286" lemma="saluus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">salvom</w>
+    <w ref="286" lemma="fero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">fero</w>
+    <w ref="286" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

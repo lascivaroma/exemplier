@@ -13,6 +13,11 @@
         <biblScope unit="ref">11.87.1-11.87.2</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">180</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:11.87.1-11.87.2" type="line">
     <w ref="11.87.1" lemma="diues" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">Dives</w>
     <w ref="11.87.1" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=2">eras</w>

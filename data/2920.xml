@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">136, 202</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Epodi </title>,
+        <biblScope unit="ref">16.30-16.32</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi003.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi003.perseus-lat2:16.30-16.32">
+    <w ref="16.30-16.32" lemma="nouus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">novaque</w>
+    <w ref="16.30-16.32" lemma="que" pos="CON" msd="MORPH=empty">{novaque}</w>
+    <w ref="16.30-16.32" lemma="monstrum" pos="NOMcom" msd="Case=Acc|Numb=Plur">monstra</w>
+    <w ref="16.30-16.32" lemma="iungo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#montero">iunxerit</w>
+    <w ref="16.30-16.32" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="16.30-16.32" lemma="mirus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">mirus</w>
+    <w ref="16.30-16.32" lemma="amor" pos="NOMcom" msd="Case=Nom|Numb=Sing">amor</w>
+    <w ref="16.30-16.32" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.30-16.32" lemma="iuuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">iuvet</w>
+    <w ref="16.30-16.32" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="16.30-16.32" lemma="tigris" pos="NOMcom" msd="Case=Nom|Numb=Sing">tigris</w>
+    <w ref="16.30-16.32" lemma="subsideo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">subsidere</w>
+    <w ref="16.30-16.32" lemma="ceruus" pos="NOMcom" msd="Case=Dat|Numb=Plur">cervis</w>
+    <w ref="16.30-16.32" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.30-16.32" lemma="adultero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">adulteretur</w>
+    <w ref="16.30-16.32" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="16.30-16.32" lemma="columba" pos="NOMcom" msd="Case=Nom|Numb=Sing">columba</w>
+    <w ref="16.30-16.32" lemma="miluus" pos="NOMcom" msd="Case=Abl|Numb=Sing">miluo</w>
+    <w ref="16.30-16.32" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

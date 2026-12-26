@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">96, 97</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Properce</persName> [<persName xml:lang="eng">Propertius, Sextus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100907186/</idno>
+            <idno type="LC">n79-42233</idno>
+        </author>,
+        <title xml:lang="lat">Elegiae</title>,
+        <biblScope unit="ref">2.16.27-2.16.28</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0620.phi001.perseus-lat3</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0620.phi001.perseus-lat3:2.16.27-2.16.28">
+    <w ref="2.16.27-2.16.28" lemma="barbarus1" pos="NOMcom" msd="Case=Nom|Numb=Sing|Deg=Pos">barbarus</w>
+    <w ref="2.16.27-2.16.28" lemma="excludo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">exclusis</w>
+    <w ref="2.16.27-2.16.28" lemma="agito" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">agitat</w>
+    <w ref="2.16.27-2.16.28" lemma="uestigium" pos="NOMcom" msd="Case=Acc|Numb=Plur">vestigia</w>
+    <w ref="2.16.27-2.16.28" lemma="lumbus" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#montero">lumbis</w>
+    <w ref="2.16.27-2.16.28" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.16.27-2.16.28" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.16.27-2.16.28" lemma="subito" pos="ADV" msd="Deg=Pos">subito</w>
+    <w ref="2.16.27-2.16.28" lemma="felix" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">felix</w>
+    <w ref="2.16.27-2.16.28" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="2.16.27-2.16.28" lemma="meus" pos="PROpos" msd="Case=Acc|Numb=Plur|Gend=Neut">mea</w>
+    <w ref="2.16.27-2.16.28" lemma="regnum" pos="NOMcom" msd="Case=Acc|Numb=Plur">regna</w>
+    <w ref="2.16.27-2.16.28" lemma="teneo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">tenet</w>
+    <w ref="2.16.27-2.16.28" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+  </quote>
+</div>

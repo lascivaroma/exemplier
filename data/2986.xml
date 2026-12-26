@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">173</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae (Heroides)</title>,
+        <biblScope unit="ref">2.115</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi002.perseus-lat2:2.115">
+    <w ref="2.115" lemma="quis1" pos="PROint" msd="Case=Dat|Numb=Sing|Gend=Com">Cui</w>
+    <w ref="2.115" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">mea</w>
+    <w ref="2.115" lemma="uirginitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">virginitas</w>
+    <w ref="2.115" lemma="auis" pos="NOMcom" msd="Case=Dat|Numb=Plur">avibus</w>
+    <w ref="2.115" lemma="libo" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass" ana="#montero">libata</w>
+    <w ref="2.115" lemma="sinister" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">sinistris</w>
+  </quote>
+</div>

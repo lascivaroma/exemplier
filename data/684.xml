@@ -13,6 +13,11 @@
         <biblScope unit="ref">1.9</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0836.phi002.perseus-lat5</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">109</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0836.phi002.perseus-lat5:1.9" type="chapter">
     <w ref="1.9" lemma="frigus" pos="NOMcom" msd="Case=Nom|Numb=Sing">Frigus</w>
     <w ref="1.9" lemma="inimicus1" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Neut">inimicum</w>

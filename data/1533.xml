@@ -14,6 +14,11 @@
         <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
     </bibl>
     <bibl ref="#TLL"><title>TLL</title>, <biblscope>VII.1.15.38ff</biblscope></bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">146</biblScope>
+    </bibl>
   <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:11.104.8" type="line">
     <w ref="11.104.8" lemma="at2" pos="CONcoo" msd="MORPH=empty">At</w>
     <w ref="11.104.8" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>

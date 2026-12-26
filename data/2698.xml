@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Térence</persName> [<persName xml:lang="eng">Terence</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/5940148947872254950006/</idno>
+            <idno type="LC">n79-66715</idno>
+        </author>,
+        <title xml:lang="lat">Phormio </title>,
+        <biblScope unit="ref">161</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi004.perseus-lat2:161">
+    <w ref="161" lemma="dum2" pos="CONsub" msd="MORPH=empty">Dum</w>
+    <w ref="161" lemma="exspecto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">exspecto</w>
+    <w ref="161" lemma="quam2" pos="ADVint" msd="MORPH=empty">quam</w>
+    <w ref="161" lemma="mox" pos="ADV" msd="Deg=Pos">mox</w>
+    <w ref="161" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">veniat</w>
+    <w ref="161" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="161" lemma="adimo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">adimat</w>
+    <w ref="161" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="161" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="161" lemma="consuetudo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">consuetudinem</w>
+    <w ref="161" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

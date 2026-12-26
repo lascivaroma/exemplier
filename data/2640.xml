@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">188</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Pseudolus </title>,
+        <biblScope unit="ref">65</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi016.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi016.perseus-lat2:65">
+    <w ref="65" lemma="iocus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">iocus</w>
+    <w ref="65" lemma="ludus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#montero">lúdus</w>
+    <w ref="65" lemma="sermo" pos="NOMcom" msd="Case=Nom|Numb=Sing">sermo</w>
+    <w ref="65" lemma="suauisauiatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">suavisaviatio</w>
+  </quote>
+</div>

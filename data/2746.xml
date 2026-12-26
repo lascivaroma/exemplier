@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">long_poems.63.17</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:long_poems.63.17">
+    <w ref="long_poems.63.17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="long_poems.63.17" lemma="corpus" pos="NOMcom" msd="Case=Acc|Numb=Sing">corpus</w>
+    <w ref="long_poems.63.17" lemma="euiro" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=2" ana="#montero">evirastis</w>
+    <w ref="long_poems.63.17" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Veneris</w>
+    <w ref="long_poems.63.17" lemma="nimius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">nimio</w>
+    <w ref="long_poems.63.17" lemma="odium" pos="NOMcom" msd="Case=Abl|Numb=Sing">odio</w>
+    <w ref="long_poems.63.17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

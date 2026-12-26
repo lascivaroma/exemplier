@@ -1,0 +1,54 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">142, 143</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Remedia Amoris </title>,
+        <biblScope unit="ref">725-728</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi005.perseus-lat2:725-728">
+    <w ref="725-728" lemma="et1" pos="ADV" msd="Deg=Pos">Et</w>
+    <w ref="725-728" lemma="locus" pos="NOMcom" msd="Case=Nom|Numb=Plur">loca</w>
+    <w ref="725-728" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="725-728" lemma="noceo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">nocent</w>
+    <w ref="725-728" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="725-728" lemma="fugio" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Fut|Voice=Act|Person=2">fugito</w>
+    <w ref="725-728" lemma="locus" pos="NOMcom" msd="Case=Acc|Numb=Plur">loca</w>
+    <w ref="725-728" lemma="conscius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">conscia</w>
+    <w ref="725-728" lemma="uester" pos="PROpos" msd="Case=Gen|Numb=Sing|Gend=MascNeut">vestri</w>
+    <w ref="725-728" lemma="concubitus" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#montero">Concubitus</w>
+    <w ref="725-728" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="725-728" lemma="causa" pos="NOMcom" msd="Case=Acc|Numb=Plur">causas</w>
+    <w ref="725-728" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">illa</w>
+    <w ref="725-728" lemma="dolor" pos="NOMcom" msd="Case=Gen|Numb=Sing">doloris</w>
+    <w ref="725-728" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habent</w>
+    <w ref="725-728" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="725-728" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="725-728" lemma="hic2" pos="ADV" msd="Deg=Pos">Hic</w>
+    <w ref="725-728" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="725-728" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="725-728" lemma="hic2" pos="ADV" msd="Deg=Pos">hic</w>
+    <w ref="725-728" lemma="cubo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">cubuit</w>
+    <w ref="725-728" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="725-728" lemma="thalamus" pos="NOMcom" msd="Case=Abl|Numb=Sing">thalamo</w>
+    <w ref="725-728" lemma="dormio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">dormivimus</w>
+    <w ref="725-728" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">illo</w>
+    <w ref="725-728" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="725-728" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">Hic</w>
+    <w ref="725-728" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="725-728" lemma="lasciuus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">lasciva</w>
+    <w ref="725-728" lemma="gaudium" pos="NOMcom" msd="Case=Acc|Numb=Plur">gaudia</w>
+    <w ref="725-728" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="725-728" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dedit</w>
+    <w ref="725-728" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="725-728" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+  </quote>
+</div>

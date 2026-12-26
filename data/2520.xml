@@ -1,0 +1,92 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">49</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Caton</persName> [<persName xml:lang="eng">Cato, Marcus Porcius, 234-149 B.C.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/99852885/</idno>
+            <idno type="LC">n50-47791</idno>
+        </author>,
+        <title xml:lang="lat">de Agri Cultura / de Re Rustica</title>,
+        <biblScope unit="ref">13</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0022.phi001.thayer-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0022.phi001.thayer-lat1:13">
+    <w ref="13" lemma="dolium" pos="NOMcom" msd="Case=Acc|Numb=Plur">Dolia</w>
+    <w ref="13" lemma="olearius2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">olearia</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="operculum" pos="NOMcom" msd="Case=Acc|Numb=Plur">opercula</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="labrum2" pos="NOMcom" msd="Case=Acc|Numb=Plur">labra</w>
+    <w ref="13" lemma="olearius2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">olearia</w>
+    <w ref="13" lemma="tertius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">XIIII</w>
+    <w ref="13" lemma="decimus" pos="UNK" msd="MORPH=empty">{XIIII}</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="concha" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#montero">concas</w>
+    <w ref="13" lemma="magnus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Comp">maioris</w>
+    <w ref="13" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="13" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="13" lemma="paruus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Comp">minoris</w>
+    <w ref="13" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="trulla" pos="NOMcom" msd="Case=Acc|Numb=Plur">trullas</w>
+    <w ref="13" lemma="aeneus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">aheneas</w>
+    <w ref="13" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tris</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="amphora" pos="NOMcom" msd="Case=Acc|Numb=Plur">amphoras</w>
+    <w ref="13" lemma="olearius2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">olearias</w>
+    <w ref="13" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="urceus" pos="NOMcom" msd="Case=Acc|Numb=Sing">urceum</w>
+    <w ref="13" lemma="aquarius2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">aquarium</w>
+    <w ref="13" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="urna" pos="NOMcom" msd="Case=Acc|Numb=Sing">urnam</w>
+    <w ref="13" lemma="quinquagenarius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">quinquagenariam</w>
+    <w ref="13" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="sextarius" pos="NOMcom" msd="Case=Acc|Numb=Sing">sextarium</w>
+    <w ref="13" lemma="olearius2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">olearium</w>
+    <w ref="13" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="labellum2" pos="NOMcom" msd="Case=Acc|Numb=Sing">labellum</w>
+    <w ref="13" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="infundibulum" pos="NOMcom" msd="Case=Acc|Numb=Plur">infidibula</w>
+    <w ref="13" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="spongia" pos="NOMcom" msd="Case=Acc|Numb=Plur">spongeas</w>
+    <w ref="13" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="urceus" pos="NOMcom" msd="Case=Acc|Numb=Plur">urceos</w>
+    <w ref="13" lemma="fictilis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">fictiles</w>
+    <w ref="13" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="urnalis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">urnales</w>
+    <w ref="13" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="trulla" pos="NOMcom" msd="Case=Acc|Numb=Plur">trullas</w>
+    <w ref="13" lemma="ligneus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">ligneas</w>
+    <w ref="13" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="clauis" pos="NOMcom" msd="Case=Acc|Numb=Plur">claves</w>
+    <w ref="13" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="13" lemma="claustrum" pos="NOMcom" msd="Case=Abl|Numb=Plur">clostris</w>
+    <w ref="13" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="13" lemma="cella" pos="NOMcom" msd="Case=Acc|Numb=Plur">cellas</w>
+    <w ref="13" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="trutina" pos="NOMcom" msd="Case=Acc|Numb=Sing">trutinam</w>
+    <w ref="13" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="centumpondium" pos="NOMcom" msd="Case=Acc|Numb=Sing">centumpondium</w>
+    <w ref="13" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="13" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="13" lemma="pondus" pos="NOMcom" msd="Case=Acc|Numb=Plur">pondera</w>
+    <w ref="13" lemma="ceterus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">cetera</w>
+    <w ref="13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

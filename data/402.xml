@@ -13,6 +13,11 @@
         <biblScope unit="ref">7.11.2</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:phi0845.phi002.perseus-lat3</idno>
     </bibl>
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">109, 110</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:phi0845.phi002.perseus-lat3:7.11.2">
         <w lemma="cum3" pos="CONsub" msd="MORPH=empty">Cum</w>
         <w ana="#male #testicules" lemma="uirilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">virilem</w>

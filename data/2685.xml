@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Térence</persName> [<persName xml:lang="eng">Terence</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/5940148947872254950006/</idno>
+            <idno type="LC">n79-66715</idno>
+        </author>,
+        <title xml:lang="lat">Andria </title>,
+        <biblScope unit="ref">439</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0134.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0134.phi001.perseus-lat2:439">
+    <w ref="439" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">Huiusce</w>
+    <w ref="439" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="439" lemma="consuetudo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#montero">consuetudinem</w>
+    <w ref="439" lemma="hospita" pos="NOMcom" msd="Case=Gen|Numb=Sing">hospitae</w>
+    <w ref="439" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

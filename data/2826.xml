@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">200</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno>
+            <idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">4.1276</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1276">
+    <w ref="4.1276" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.1276" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="4.1276" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="4.1276" lemma="uir" pos="NOMcom" msd="Case=Dat|Numb=Plur">viris</w>
+    <w ref="4.1276" lemma="Uenus" pos="NOMpro" msd="Case=Nom|Numb=Sing" ana="#montero">Venus</w>
+    <w ref="4.1276" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="4.1276" lemma="concinnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">concinnior</w>
+    <w ref="4.1276" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="4.1276" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

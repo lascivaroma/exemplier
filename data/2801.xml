@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#montero">
+        <author>E. Montero Cartelle</author>,
+        <title xml:lang="spa">El latín erótico</title>,
+        <biblScope unit="page">169, 206</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno>
+            <idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">4.1035-4.1036</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1035-4.1036">
+    <w ref="4.1035-4.1036" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="4.1035-4.1036" lemma="quasi1" pos="ADVrel" msd="MORPH=empty">quasi</w>
+    <w ref="4.1035-4.1036" lemma="transigo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">transactis</w>
+    <w ref="4.1035-4.1036" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="4.1035-4.1036" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="4.1035-4.1036" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Plur">rebus</w>
+    <w ref="4.1035-4.1036" lemma="profundo2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#montero">profundant</w>
+    <w ref="4.1035-4.1036" lemma="flumen" pos="NOMcom" msd="Case=Gen|Numb=Sing">fluminis</w>
+    <w ref="4.1035-4.1036" lemma="ingens" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">ingentis</w>
+    <w ref="4.1035-4.1036" lemma="fluctus" pos="NOMcom" msd="Case=Acc|Numb=Plur">fluctus</w>
+    <w ref="4.1035-4.1036" lemma="uestis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vestemque</w>
+    <w ref="4.1035-4.1036" lemma="que" pos="CON" msd="MORPH=empty">{vestemque}</w>
+    <w ref="4.1035-4.1036" lemma="cruento" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cruentent</w>
+    <w ref="4.1035-4.1036" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>
