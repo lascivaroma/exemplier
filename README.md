@@ -32,7 +32,8 @@ out. The extraction was made by a language model and has not been proofread by a
 
 `site/centuries.json` gives the century of each author, used for the statistics.
 
-Tests: `python -m pytest site/tests` and `node --test site/tests/*.test.mjs`.
+Tests: `python -m pytest site/tests` (build and data) and `node --test site/tests/*.test.mjs`
+(scripts, and the built site in headless Chrome or Chromium, skipped if neither is installed).
 
 Excerpt pages are named after their XML file (`data/12.xml` is `excerpts/12.html`):
 do not renumber the files, or shared links will break.
