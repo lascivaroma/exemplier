@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">36</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">III, 6</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:III, 6">
+    <w ref="III, 6" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="III, 6" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="III, 6" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="III, 6" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="III, 6" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">uxorem</w>
+    <w ref="III, 6" lemma="extraneus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">extraneam</w>
+    <w ref="III, 6" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">duxerit</w>
+    <w ref="III, 6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 6" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 6" lemma="conscientia" pos="NOMcom" msd="Case=Abl|Numb=Sing">conscientia</w>
+    <w ref="III, 6" lemma="populus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">populi</w>
+    <w ref="III, 6" lemma="depono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">deponatur</w>
+    <w ref="III, 6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

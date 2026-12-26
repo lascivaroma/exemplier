@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">86</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">[20] §5, W p.584</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:[20] §5, W p.584">
+    <w ref="[20] §5, W p.584" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="[20] §5, W p.584" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="[20] §5, W p.584" lemma="proneptis" pos="NOMcom" msd="Case=Acc|Numb=Sing">proneptam</w>
+    <w ref="[20] §5, W p.584" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="[20] §5, W p.584" lemma="abneptus" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">abneptam</w>
+    <w ref="[20] §5, W p.584" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">duxerit</w>
+    <w ref="[20] §5, W p.584" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="[20] §5, W p.584" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">conjugio</w>
+    <w ref="[20] §5, W p.584" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[20] §5, W p.584" lemma="anathema" pos="NOMcom" msd="Case=Nom|Numb=Sing">anathema</w>
+    <w ref="[20] §5, W p.584" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="[20] §5, W p.584" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

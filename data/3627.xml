@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">77</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">I, viii §11, W p.193</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:I, viii §11, W p.193">
+    <w ref="I, viii §11, W p.193" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="I, viii §11, W p.193" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut" ana="#voisenet">ipsum</w>
+    <w ref="I, viii §11, W p.193" lemma="coinquino" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">coinquinat</w>
+    <w ref="I, viii §11, W p.193" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, viii §11, W p.193" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="I, viii §11, W p.193" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="I, viii §11, W p.193" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="I, viii §11, W p.193" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, viii §11, W p.193" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="I, viii §11, W p.193" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Sing">puer</w>
+    <w ref="I, viii §11, W p.193" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="I, viii §11, W p.193" lemma="10" pos="ADJcar" msd="MORPH=empty">X</w>
+    <w ref="I, viii §11, W p.193" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Sing">dies</w>
+    <w ref="I, viii §11, W p.193" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="I, viii §11, W p.193" lemma="uapulo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">vapuletur</w>
+    <w ref="I, viii §11, W p.193" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="I, viii §11, W p.193" lemma="si2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">Si</w>
+    <w ref="I, viii §11, W p.193" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="I, viii §11, W p.193" lemma="homo" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">homine</w>
+    <w ref="I, viii §11, W p.193" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, viii §11, W p.193" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="I, viii §11, W p.193" lemma="aLma" pos="NOMpro" msd="Case=Acc|Numb=Plur">XLmas</w>
+    <w ref="I, viii §11, W p.193" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="I, viii §11, W p.193" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,65 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">88</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Raban Maur</persName> [<persName xml:lang="eng">Rabanus Maurus</persName>]
+        </author>,
+        <title xml:lang="lat">Liber poenitentium</title>,
+        <biblScope unit="ref">cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:rabanus-maurus-liber-poenitentium.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:rabanus-maurus-liber-poenitentium.lat1:cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B">
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="fidelis2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">fidelis</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">fuerit</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">moechatus</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="finis" pos="NOMcom" msd="Case=Abl|Numb=Sing">fine</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="mors" pos="NOMcom" msd="Case=Gen|Numb=Sing">mortis</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="conuenio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Adj|Voice=Pass">conveniendus</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="quod1" pos="CONcoo" msd="MORPH=empty">Quod</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="promitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">promiserit</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="cesso" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Fut|Voice=Act">cessaturum</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="do" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">detur</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="communio1" pos="NOMcom" msd="Case=Dat|Numb=Sing">communio</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="resuscito" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">resuscitatus</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="rursus" pos="ADV" msd="Deg=Pos">rursus</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">moechatus</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="placeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">placuit</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="ultra1" pos="ADV" msd="Deg=Comp">ulterius</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="ludo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ludere</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="communio1" pos="NOMcom" msd="Case=Abl|Numb=Sing">communione</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="pax" pos="NOMcom" msd="Case=Gen|Numb=Sing">pacis</w>
+    <w ref="cap. 4 (conc. Eliberritanum c.42), PL 112, 1407B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

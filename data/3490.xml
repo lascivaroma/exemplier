@@ -1,0 +1,67 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">43</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Egberti</title>,
+        <biblScope unit="ref">IV?, c. 13</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-egberti.lat1:IV?, c. 13">
+    <w ref="IV?, c. 13" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV?, c. 13" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="IV?, c. 13" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="IV?, c. 13" lemma="fraus" pos="NOMcom" msd="Case=Acc|Numb=Sing">fraudem</w>
+    <w ref="IV?, c. 13" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing">mulierem</w>
+    <w ref="IV?, c. 13" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="IV?, c. 13" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Sing">puellam</w>
+    <w ref="IV?, c. 13" lemma="inuitus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">invitam</w>
+    <w ref="IV?, c. 13" lemma="capio2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">ceperit</w>
+    <w ref="IV?, c. 13" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="IV?, c. 13" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="IV?, c. 13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV?, c. 13" lemma="excommunio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">excommunicetur</w>
+    <w ref="IV?, c. 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV?, c. 13" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV?, c. 13" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="IV?, c. 13" lemma="uersutium" pos="NOMcom" msd="Case=Dat|Numb=Plur">versutiis</w>
+    <w ref="IV?, c. 13" lemma="suus" pos="PROpos.ref" msd="Case=Dat|Numb=Plur|Gend=Com">suis</w>
+    <w ref="IV?, c. 13" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">alius</w>
+    <w ref="IV?, c. 13" lemma="homo" pos="NOMcom" msd="Case=Gen|Numb=Sing">hominis</w>
+    <w ref="IV?, c. 13" lemma="pedisequa" pos="NOMcom" msd="Case=Gen|Numb=Plur">pedisequam</w>
+    <w ref="IV?, c. 13" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="IV?, c. 13" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="IV?, c. 13" lemma="fornicatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">fornicationis</w>
+    <w ref="IV?, c. 13" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="IV?, c. 13" lemma="allicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">allexerit</w>
+    <w ref="IV?, c. 13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV?, c. 13" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV?, c. 13" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="IV?, c. 13" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">ea</w>
+    <w ref="IV?, c. 13" lemma="inuitus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">invita</w>
+    <w ref="IV?, c. 13" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">coeat</w>
+    <w ref="IV?, c. 13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV?, c. 13" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="IV?, c. 13" lemma="ordino" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">ordinatus</w>
+    <w ref="IV?, c. 13" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="IV?, c. 13" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="IV?, c. 13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV?, c. 13" lemma="perdo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">perdat</w>
+    <w ref="IV?, c. 13" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Sing">ordinem</w>
+    <w ref="IV?, c. 13" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="IV?, c. 13" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="IV?, c. 13" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="IV?, c. 13" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="IV?, c. 13" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="IV?, c. 13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV?, c. 13" lemma="excommunico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=3">excommunicetur</w>
+    <w ref="IV?, c. 13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

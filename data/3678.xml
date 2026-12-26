@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">91</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Raban Maur</persName> [<persName xml:lang="eng">Rabanus Maurus</persName>]
+        </author>,
+        <title xml:lang="lat">Liber poenitentium</title>,
+        <biblScope unit="ref">cap. 4 (Elvira c.30), PL 112, 1407A-B</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:rabanus-maurus-liber-poenitentium.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:rabanus-maurus-liber-poenitentium.lat1:cap. 4 (Elvira c.30), PL 112, 1407A-B">
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="moechus" pos="NOMcom" msd="Case=Abl|Numb=Plur">moechis</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="Subdiaci" pos="NOMpro" msd="Case=Acc|Numb=Plur">Subdiaconos</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="ordino" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">ordinari</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="debeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">debere</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="adolescentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">adolescentia</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">fuerint</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep" ana="#voisenet">moechati</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="subreptio" pos="NOMcom" msd="Case=Acc|Numb=Sing">subreptionem</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="altus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Comp">altiorem</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="gradus" pos="NOMcom" msd="Case=Acc|Numb=Sing">gradum</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="promoueo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">promovebantur</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="praeteritus" pos="NOMcom" msd="Case=Abl|Numb=Sing|Gend=MascNeut">praeterito</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="ordino" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">ordinati</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="amoueo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">amoveantur</w>
+    <w ref="cap. 4 (Elvira c.30), PL 112, 1407A-B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

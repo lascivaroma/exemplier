@@ -1,0 +1,90 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">111</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Gregorii III</title>,
+        <biblScope unit="ref">25</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-gregorii-iii.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-gregorii-iii.lat1:25">
+    <w ref="25" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">Vir</w>
+    <w ref="25" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="25" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">mulierem</w>
+    <w ref="25" lemma="menstruus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">menstruo</w>
+    <w ref="25" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">tempore</w>
+    <w ref="25" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="25" lemma="accedo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">accedat</w>
+    <w ref="25" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="25" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">Quod</w>
+    <w ref="25" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="25" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fecerit</w>
+    <w ref="25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="25" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Sing">dies</w>
+    <w ref="25" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="25" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="25" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Plur">Mulieres</w>
+    <w ref="25" lemma="menstruus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">menstruo</w>
+    <w ref="25" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="25" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="25" lemma="ecclesia" pos="NOMcom" msd="Case=Acc|Numb=Sing">ecclesiam</w>
+    <w ref="25" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="25" lemma="intro1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">intrent</w>
+    <w ref="25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25" lemma="quod1" pos="CONcoo" msd="MORPH=empty">quod</w>
+    <w ref="25" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="25" lemma="praesumo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">praesumpserint</w>
+    <w ref="25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="25" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="25" lemma="hebdomada" pos="NOMcom" msd="Case=Acc|Numb=Plur">hebdomadas</w>
+    <w ref="25" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25" lemma="nonnullus" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">nonnulli</w>
+    <w ref="25" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Plur">patres</w>
+    <w ref="25" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="25" lemma="definio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">definierunt</w>
+    <w ref="25" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="25" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="25" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="25" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="25" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing">consuetudine</w>
+    <w ref="25" lemma="menstruus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">menstrua</w>
+    <w ref="25" lemma="patior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">patitur</w>
+    <w ref="25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25" lemma="prohibeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">prohiberi</w>
+    <w ref="25" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="25" lemma="ecclesia" pos="NOMcom" msd="Case=Acc|Numb=Sing">ecclesiam</w>
+    <w ref="25" lemma="intro1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">intrare</w>
+    <w ref="25" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="25" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debet</w>
+    <w ref="25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="25" lemma="natura" pos="NOMcom" msd="Case=Gen|Numb=Sing">naturae</w>
+    <w ref="25" lemma="superfluitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">superfluitas</w>
+    <w ref="25" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="25" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="25" lemma="culpa" pos="NOMcom" msd="Case=Abl|Numb=Sing">culpa</w>
+    <w ref="25" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="25" lemma="ualeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">valet</w>
+    <w ref="25" lemma="reputo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">reputari</w>
+    <w ref="25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="25" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="25" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="25" lemma="inuitus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">invita</w>
+    <w ref="25" lemma="patior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">patitur</w>
+    <w ref="25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25" lemma="iustus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">justum</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">35, 44</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Concilium Ancyranum</title>,
+        <biblScope unit="ref">c. 19</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:concilium-ancyranum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:concilium-ancyranum.lat1:c. 19">
+    <w ref="c. 19" lemma="quotquot1" pos="PROrel" msd="Case=Ind">Quotquot</w>
+    <w ref="c. 19" lemma="uirginitas" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginitatem</w>
+    <w ref="c. 19" lemma="polliceor" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep" ana="#voisenet">pollicitam</w>
+    <w ref="c. 19" lemma="praeuaricor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep" ana="#voisenet">praevaricatae</w>
+    <w ref="c. 19" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sunt</w>
+    <w ref="c. 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 19" lemma="professio" pos="NOMcom" msd="Case=Abl|Numb=Sing">professione</w>
+    <w ref="c. 19" lemma="contemptus1" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Fem">contempta</w>
+    <w ref="c. 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 19" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="c. 19" lemma="bigamus" pos="NOMcom" msd="Case=Acc|Numb=Plur">bigamos</w>
+    <w ref="c. 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 19" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="c. 19" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="c. 19" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="c. 19" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="c. 19" lemma="secundus1" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">secundas</w>
+    <w ref="c. 19" lemma="nuptiae" pos="NOMcom" msd="Case=Acc|Numb=Plur">nuptias</w>
+    <w ref="c. 19" lemma="transeo1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">transierunt</w>
+    <w ref="c. 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 19" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">haberi</w>
+    <w ref="c. 19" lemma="debeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">debebunt</w>
+    <w ref="c. 19" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

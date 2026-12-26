@@ -1,0 +1,72 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">18, 36, 98</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Columbani</title>,
+        <biblScope unit="ref">B, 8 [XX]</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-columbani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-columbani.lat1:B, 8 [XX]">
+    <w ref="B, 8 [XX]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 8 [XX]" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing">filium</w>
+    <w ref="B, 8 [XX]" lemma="iterum" pos="ADV" msd="Deg=Pos">iterum</w>
+    <w ref="B, 8 [XX]" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="B, 8 [XX]" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="B, 8 [XX]" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">genuerit</w>
+    <w ref="B, 8 [XX]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 8 [XX]" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sciat</w>
+    <w ref="B, 8 [XX]" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="B, 8 [XX]" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">adulterium</w>
+    <w ref="B, 8 [XX]" lemma="perpetro" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act" ana="#voisenet">perpetrasse</w>
+    <w ref="B, 8 [XX]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 8 [XX]" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="B, 8 [XX]" lemma="parum2" pos="ADV" msd="Deg=Comp">minus</w>
+    <w ref="B, 8 [XX]" lemma="pecco" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">peccasse</w>
+    <w ref="B, 8 [XX]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 8 [XX]" lemma="quasi2" pos="CONsub" msd="MORPH=empty">quasi</w>
+    <w ref="B, 8 [XX]" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="B, 8 [XX]" lemma="iuuentus" pos="NOMcom" msd="Case=Abl|Numb=Sing">juventute</w>
+    <w ref="B, 8 [XX]" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="B, 8 [XX]" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clericus</w>
+    <w ref="B, 8 [XX]" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">fuisset</w>
+    <w ref="B, 8 [XX]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 8 [XX]" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="B, 8 [XX]" lemma="puella" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">puella</w>
+    <w ref="B, 8 [XX]" lemma="alienus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">aliena</w>
+    <w ref="B, 8 [XX]" lemma="pecco" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act" ana="#voisenet">peccasse</w>
+    <w ref="B, 8 [XX]" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="B, 8 [XX]" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="B, 8 [XX]" lemma="uotum" pos="NOMcom" msd="Case=Acc|Numb=Sing">votum</w>
+    <w ref="B, 8 [XX]" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="B, 8 [XX]" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">peccavit</w>
+    <w ref="B, 8 [XX]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 8 [XX]" lemma="postquam" pos="CONsub" msd="MORPH=empty">postquam</w>
+    <w ref="B, 8 [XX]" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="B, 8 [XX]" lemma="dominus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Domino</w>
+    <w ref="B, 8 [XX]" lemma="consecro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">consecravit</w>
+    <w ref="B, 8 [XX]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 8 [XX]" lemma="uotum" pos="NOMcom" msd="Case=Acc|Numb=Sing">votum</w>
+    <w ref="B, 8 [XX]" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="B, 8 [XX]" lemma="irritus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">irritum</w>
+    <w ref="B, 8 [XX]" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fecit</w>
+    <w ref="B, 8 [XX]" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="B, 8 [XX]" lemma="idcirco" pos="ADV" msd="Deg=Pos">idcirco</w>
+    <w ref="B, 8 [XX]" lemma="similiter" pos="ADV" msd="Deg=Pos">similiter</w>
+    <w ref="B, 8 [XX]" lemma="septem" pos="ADJcar" msd="Case=Ind">Septem</w>
+    <w ref="B, 8 [XX]" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="B, 8 [XX]" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="B, 8 [XX]" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="B, 8 [XX]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 8 [XX]" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="B, 8 [XX]" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="B, 8 [XX]" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

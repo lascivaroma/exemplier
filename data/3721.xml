@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Romains</title>,
+        <biblScope unit="ref">Rom 1,26-27</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0031.tlg006.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0031.tlg006.obi-lat1:Rom 1,26-27">
+    <w ref="Rom 1,26-27" lemma="deus" pos="NOMcom" msd="Case=Nom|Numb=Sing">Deus</w>
+    <w ref="Rom 1,26-27" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="Rom 1,26-27" lemma="passio" pos="NOMcom" msd="Case=Acc|Numb=Plur">passiones</w>
+    <w ref="Rom 1,26-27" lemma="ignominia" pos="NOMcom" msd="Case=Gen|Numb=Sing">ignominiae</w>
+    <w ref="Rom 1,26-27" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="Rom 1,26-27" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="Rom 1,26-27" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Plur">feminae</w>
+    <w ref="Rom 1,26-27" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Masc">eorum</w>
+    <w ref="Rom 1,26-27" lemma="immuto2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">immutaverunt</w>
+    <w ref="Rom 1,26-27" lemma="naturalis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Masc|Deg=Pos" ana="#voisenet">naturalem</w>
+    <w ref="Rom 1,26-27" lemma="usus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">usum</w>
+    <w ref="Rom 1,26-27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Rom 1,26-27" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="Rom 1,26-27" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="Rom 1,26-27" lemma="usus" pos="NOMcom" msd="Case=Acc|Numb=Sing">usum</w>
+    <w ref="Rom 1,26-27" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="Rom 1,26-27" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="Rom 1,26-27" lemma="contra2" pos="PRE" msd="MORPH=empty">contra</w>
+    <w ref="Rom 1,26-27" lemma="natura" pos="NOMcom" msd="Case=Acc|Numb=Sing">naturam</w>
+    <w ref="Rom 1,26-27" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="Rom 1,26-27" lemma="similiter" pos="ADV" msd="Deg=Pos">Similiter</w>
+    <w ref="Rom 1,26-27" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="Rom 1,26-27" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="Rom 1,26-27" lemma="masculus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">masculi</w>
+    <w ref="Rom 1,26-27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Rom 1,26-27" lemma="relinquo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">relicto</w>
+    <w ref="Rom 1,26-27" lemma="naturalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos" ana="#voisenet">naturali</w>
+    <w ref="Rom 1,26-27" lemma="usus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">usu</w>
+    <w ref="Rom 1,26-27" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">feminae</w>
+    <w ref="Rom 1,26-27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Rom 1,26-27" lemma="exardesco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">exarserunt</w>
+    <w ref="Rom 1,26-27" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="Rom 1,26-27" lemma="desiderium" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">desideriis</w>
+    <w ref="Rom 1,26-27" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com" ana="#voisenet">suis</w>
+    <w ref="Rom 1,26-27" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="Rom 1,26-27" lemma="inuicem" pos="ADV" msd="Deg=Pos" ana="#voisenet">invicem</w>
+    <w ref="Rom 1,26-27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Rom 1,26-27" lemma="masculus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos" ana="#voisenet">masculi</w>
+    <w ref="Rom 1,26-27" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="Rom 1,26-27" lemma="masculus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos" ana="#voisenet">masculos</w>
+    <w ref="Rom 1,26-27" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">turpitudinem</w>
+    <w ref="Rom 1,26-27" lemma="operor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep" ana="#voisenet">operantes</w>
+    <w ref="Rom 1,26-27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

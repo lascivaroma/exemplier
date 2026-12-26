@@ -1,0 +1,92 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">109, 110</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Corinthiens (1)</title>,
+        <biblScope unit="ref">1 Cor 6,16</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0031.tlg007.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0031.tlg007.obi-lat1:1 Cor 6,16">
+    <w ref="1 Cor 6,16" lemma="adhaereo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">adhaeret</w>
+    <w ref="1 Cor 6,16" lemma="meretrix" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#voisenet">meretrici</w>
+    <w ref="1 Cor 6,16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 6,16" lemma="unus" pos="ADJcar" msd="Case=Nom|Numb=Sing|Gend=Neut">unum</w>
+    <w ref="1 Cor 6,16" lemma="corpus" pos="NOMcom" msd="Case=Nom|Numb=Sing">corpus</w>
+    <w ref="1 Cor 6,16" lemma="efficio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">efficitur</w>
+    <w ref="1 Cor 6,16" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="1 Cor 6,16" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">Erunt</w>
+    <w ref="1 Cor 6,16" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1 Cor 6,16" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="1 Cor 6,16" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="1 Cor 6,16" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="1 Cor 6,16" lemma="duo" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=Masc" ana="#voisenet">duo</w>
+    <w ref="1 Cor 6,16" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="1 Cor 6,16" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">carne</w>
+    <w ref="1 Cor 6,16" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">una</w>
+    <w ref="1 Cor 6,16" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1 Cor 6,16" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="1 Cor 6,16" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="1 Cor 6,16" lemma="adhaereo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">adhaeret</w>
+    <w ref="1 Cor 6,16" lemma="dominus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Domino</w>
+    <w ref="1 Cor 6,16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 6,16" lemma="unus" pos="ADJcar" msd="Case=Nom|Numb=Sing|Gend=Masc">unus</w>
+    <w ref="1 Cor 6,16" lemma="spiritus" pos="NOMcom" msd="Case=Nom|Numb=Sing">spiritus</w>
+    <w ref="1 Cor 6,16" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1 Cor 6,16" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1 Cor 6,16" lemma="fugio" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2">Fugite</w>
+    <w ref="1 Cor 6,16" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="1 Cor 6,16" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1 Cor 6,16" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">Omne</w>
+    <w ref="1 Cor 6,16" lemma="peccatum" pos="NOMcom" msd="Case=Acc|Numb=Sing">peccatum</w>
+    <w ref="1 Cor 6,16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 6,16" lemma="quicumque1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quodcumque</w>
+    <w ref="1 Cor 6,16" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fecerit</w>
+    <w ref="1 Cor 6,16" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="1 Cor 6,16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 6,16" lemma="extra2" pos="PRE" msd="MORPH=empty">extra</w>
+    <w ref="1 Cor 6,16" lemma="corpus" pos="NOMcom" msd="Case=Acc|Numb=Sing">corpus</w>
+    <w ref="1 Cor 6,16" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1 Cor 6,16" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1 Cor 6,16" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="1 Cor 6,16" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="1 Cor 6,16" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">fornicatur</w>
+    <w ref="1 Cor 6,16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 6,16" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="1 Cor 6,16" lemma="corpus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">corpus</w>
+    <w ref="1 Cor 6,16" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Neut" ana="#voisenet">suum</w>
+    <w ref="1 Cor 6,16" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">peccat</w>
+    <w ref="1 Cor 6,16" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1 Cor 6,16" lemma="an" pos="ADVint" msd="MORPH=empty">An</w>
+    <w ref="1 Cor 6,16" lemma="nescio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=2">nescitis</w>
+    <w ref="1 Cor 6,16" lemma="quoniam" pos="CONsub" msd="MORPH=empty">quoniam</w>
+    <w ref="1 Cor 6,16" lemma="membrum" pos="NOMcom" msd="Case=Nom|Numb=Plur">membra</w>
+    <w ref="1 Cor 6,16" lemma="uester" pos="PROpos" msd="Case=Nom|Numb=Plur|Gend=Neut">vestra</w>
+    <w ref="1 Cor 6,16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 6,16" lemma="templum" pos="NOMcom" msd="Case=Nom|Numb=Sing">templum</w>
+    <w ref="1 Cor 6,16" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="1 Cor 6,16" lemma="spiritus" pos="NOMcom" msd="Case=Nom|Numb=Sing">Spiritus</w>
+    <w ref="1 Cor 6,16" lemma="sanctus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">sancti</w>
+    <w ref="1 Cor 6,16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 6,16" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="1 Cor 6,16" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1 Cor 6,16" lemma="uos" pos="PROper" msd="Case=Abl|Numb=Plur">vobis</w>
+    <w ref="1 Cor 6,16" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1 Cor 6,16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 6,16" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="1 Cor 6,16" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=2">habetis</w>
+    <w ref="1 Cor 6,16" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1 Cor 6,16" lemma="deus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Deo</w>
+    <w ref="1 Cor 6,16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1 Cor 6,16" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1 Cor 6,16" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

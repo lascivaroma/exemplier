@@ -1,0 +1,89 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">77</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Egberti</title>,
+        <biblScope unit="ref">II c.6 (Halitg. IV.7), W p.324</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-egberti.lat1:II c.6 (Halitg. IV.7), W p.324">
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">Homo</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="bestia" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">bestiis</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">polluit</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">vir</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut" ana="#voisenet">alio</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">re</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="irrationalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos" ana="#voisenet">irrationali</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="intelligo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">intelligere</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possit</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Plur">res</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="turpis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">turpes</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="scelestus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">scelestas</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="committo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">committere</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineat</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="confiteor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">confiteatur</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="coniux" pos="NOMcom" msd="Case=Acc|Numb=Sing">conjugem</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">habeat</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="res" pos="NOMcom" msd="Case=Nom|Numb=Plur">res</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=MascFem">tales</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="committo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">committat</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineat</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="quamdiu1" pos="ADVrel" msd="MORPH=empty">quamdiu</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="uoueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">vovit</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="audeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=SemDep|Person=3">audeat</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="corpus" pos="NOMcom" msd="Case=Acc|Numb=Sing">corpus</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="dominus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Domini</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">accipere</w>
+    <w ref="II c.6 (Halitg. IV.7), W p.324" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

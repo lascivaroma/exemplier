@@ -1,0 +1,53 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">44</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Romanum</title>,
+        <biblScope unit="ref">§20, W p. 375</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-romanum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-romanum.lat1:§20, W p. 375">
+    <w ref="§20, W p. 375" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="§20, W p. 375" lemma="quilibet" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">cujuslibet</w>
+    <w ref="§20, W p. 375" lemma="homo" pos="NOMcom" msd="Case=Gen|Numb=Sing">hominis</w>
+    <w ref="§20, W p. 375" lemma="mortuus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">mortua</w>
+    <w ref="§20, W p. 375" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="§20, W p. 375" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="§20, W p. 375" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§20, W p. 375" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="§20, W p. 375" lemma="potestas" pos="NOMcom" msd="Case=Acc|Numb=Sing">potestatem</w>
+    <w ref="§20, W p. 375" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">accipere</w>
+    <w ref="§20, W p. 375" lemma="alter" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">alteram</w>
+    <w ref="§20, W p. 375" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§20, W p. 375" lemma="similiter" pos="ADV" msd="Deg=Pos">similiter</w>
+    <w ref="§20, W p. 375" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="§20, W p. 375" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="§20, W p. 375" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="§20, W p. 375" lemma="si2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">Si</w>
+    <w ref="§20, W p. 375" lemma="tertius" pos="ADJord" msd="Deg=Pos" ana="#voisenet">tertium</w>
+    <w ref="§20, W p. 375" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">acceperit</w>
+    <w ref="§20, W p. 375" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§20, W p. 375" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="§20, W p. 375" lemma="hebdomada" pos="NOMcom" msd="Case=Acc|Numb=Plur">hebdomadas</w>
+    <w ref="§20, W p. 375" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="§20, W p. 375" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§20, W p. 375" lemma="si2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">si</w>
+    <w ref="§20, W p. 375" lemma="quartus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">quartum</w>
+    <w ref="§20, W p. 375" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="§20, W p. 375" lemma="quintus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">quintum</w>
+    <w ref="§20, W p. 375" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">acceperit</w>
+    <w ref="§20, W p. 375" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§20, W p. 375" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="§20, W p. 375" lemma="hebdomada" pos="NOMcom" msd="Case=Acc|Numb=Plur">hebdomadas</w>
+    <w ref="§20, W p. 375" lemma="21" pos="ADJcar" msd="MORPH=empty">XXI</w>
+    <w ref="§20, W p. 375" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

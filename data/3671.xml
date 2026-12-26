@@ -1,0 +1,76 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">89, 90</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">21</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:21">
+    <w ref="21" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="21" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="21" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">genuerit</w>
+    <w ref="21" lemma="ut1" pos="ADVrel" msd="MORPH=empty" ana="#voisenet">ut</w>
+    <w ref="21" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1" ana="#voisenet">diximus</w>
+    <w ref="21" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">filium</w>
+    <w ref="21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="21" lemma="manifestus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos">manifestum</w>
+    <w ref="21" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fit</w>
+    <w ref="21" lemma="peccatum" pos="NOMcom" msd="Case=Acc|Numb=Sing">peccatum</w>
+    <w ref="21" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="21" lemma="6" pos="ADJcar" msd="MORPH=empty">VI</w>
+    <w ref="21" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="21" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="21" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="21" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="21" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="21" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="21" lemma="iudicatum" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Neut">judicatum</w>
+    <w ref="21" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="21" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="21" lemma="clericus" pos="NOMcom" msd="Case=Abl|Numb=Sing">clerico</w>
+    <w ref="21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="21" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="21" lemma="septimus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Neut|Deg=Pos">septimo</w>
+    <w ref="21" lemma="iungo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">jungatur</w>
+    <w ref="21" lemma="altarium" pos="NOMcom" msd="Case=Abl|Numb=Sing">altario</w>
+    <w ref="21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="21" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="21" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">dicimus</w>
+    <w ref="21" lemma="possum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">posse</w>
+    <w ref="21" lemma="renouo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">renovari</w>
+    <w ref="21" lemma="corona" pos="NOMcom" msd="Case=Acc|Numb=Sing">coronam</w>
+    <w ref="21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="21" lemma="induo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">induere</w>
+    <w ref="21" lemma="uestimentum" pos="NOMcom" msd="Case=Acc|Numb=Sing">vestimentum</w>
+    <w ref="21" lemma="albus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">album</w>
+    <w ref="21" lemma="debeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">debere</w>
+    <w ref="21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="21" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="21" lemma="nuncupo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">nuncupari</w>
+    <w ref="21" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="21" lemma="ita" pos="ADV" msd="Deg=Pos">Ita</w>
+    <w ref="21" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos" ana="#voisenet">clericus</w>
+    <w ref="21" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc" ana="#voisenet">qui</w>
+    <w ref="21" lemma="cado" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">ceciderit</w>
+    <w ref="21" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eodem</w>
+    <w ref="21" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="21" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="21" lemma="septimus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">septimo</w>
+    <w ref="21" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="21" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="21" lemma="labor1" pos="NOMcom" msd="Case=Acc|Numb=Sing">laborem</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

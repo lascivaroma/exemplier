@@ -1,0 +1,78 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">79, 96</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">35</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:35">
+    <w ref="35" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
+    <w ref="35" lemma="laix" pos="NOMcom" msd="Case=Abl|Numb=Plur">laicis</w>
+    <w ref="35" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="35" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="35" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="35" lemma="malus3" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">malis</w>
+    <w ref="35" lemma="actus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">actibus</w>
+    <w ref="35" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="35" lemma="conuerto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">conversus</w>
+    <w ref="35" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="35" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="35" lemma="dominus" pos="NOMcom" msd="Case=Acc|Numb=Sing">Dominum</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">omne</w>
+    <w ref="35" lemma="malum3" pos="NOMcom" msd="Case=Acc|Numb=Sing">malum</w>
+    <w ref="35" lemma="antea" pos="ADV" msd="Deg=Pos">antea</w>
+    <w ref="35" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">egerit</w>
+    <w ref="35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="35" lemma="eo1" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">i</w>
+    <w ref="35" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="35" lemma="ex" pos="PRE" msd="Deg=Sup|Mood=Par|Tense=Pres|Voice=Dep">e</w>
+    <w ref="35" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="35" lemma="fornicor" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act" ana="#voisenet">fornicando</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="sanguis" pos="NOMcom" msd="Case=Acc|Numb=Sing">sanguinem</w>
+    <w ref="35" lemma="effundo2" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">effundendo</w>
+    <w ref="35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="35" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="35" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="35" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="inhermus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">inhermis</w>
+    <w ref="35" lemma="exsisto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">existat</w>
+    <w ref="35" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="35" lemma="uirga" pos="NOMcom" msd="Case=Acc|Numb=Sing">virgam</w>
+    <w ref="35" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="35" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="35" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">manu</w>
+    <w ref="35" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="35" lemma="maneo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">maneat</w>
+    <w ref="35" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="35" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">uxore</w>
+    <w ref="35" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">sua</w>
+    <w ref="35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="35" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="35" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="35" lemma="primus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">primo</w>
+    <w ref="35" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="35" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="35" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="35" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="35" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="35" lemma="mensura" pos="NOMcom" msd="Case=Acc|Numb=Sing">mensuram</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

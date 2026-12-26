@@ -1,0 +1,60 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">69</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Bedae</title>,
+        <biblScope unit="ref">IV §12, W p.225</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-bedae.lat1:IV §12, W p.225">
+    <w ref="IV §12, W p.225" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="IV §12, W p.225" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="IV §12, W p.225" lemma="occido2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">occidit</w>
+    <w ref="IV §12, W p.225" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing">filium</w>
+    <w ref="IV §12, W p.225" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="IV §12, W p.225" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="IV §12, W p.225" lemma="uterus" pos="NOMcom" msd="Case=Abl|Numb=Sing">utero</w>
+    <w ref="IV §12, W p.225" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="IV §12, W p.225" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="IV §12, W p.225" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="IV §12, W p.225" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV §12, W p.225" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="IV §12, W p.225" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="IV §12, W p.225" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="IV §12, W p.225" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV §12, W p.225" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV §12, W p.225" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="IV §12, W p.225" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="IV §12, W p.225" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="IV §12, W p.225" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="IV §12, W p.225" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV §12, W p.225" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="IV §12, W p.225" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="IV §12, W p.225" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV §12, W p.225" lemma="sed" pos="CONcoo" msd="MORPH=empty">Sed</w>
+    <w ref="IV §12, W p.225" lemma="disto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">distat</w>
+    <w ref="IV §12, W p.225" lemma="multum2" pos="ADV" msd="Numb=Sing|Deg=Pos">multum</w>
+    <w ref="IV §12, W p.225" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV §12, W p.225" lemma="utrum" pos="ADVint" msd="MORPH=empty">utrum</w>
+    <w ref="IV §12, W p.225" lemma="pauperculus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">paupercula</w>
+    <w ref="IV §12, W p.225" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="IV §12, W p.225" lemma="difficultas" pos="NOMcom" msd="Case=Abl|Numb=Sing">difficultate</w>
+    <w ref="IV §12, W p.225" lemma="nutrio" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Act">nutriendi</w>
+    <w ref="IV §12, W p.225" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="IV §12, W p.225" lemma="fornicarius" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicaria</w>
+    <w ref="IV §12, W p.225" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">causa</w>
+    <w ref="IV §12, W p.225" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut" ana="#voisenet">sui</w>
+    <w ref="IV §12, W p.225" lemma="scelus" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">sceleris</w>
+    <w ref="IV §12, W p.225" lemma="celo" pos="VER" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Mood=Adj|Voice=Pass" ana="#voisenet">celandi</w>
+    <w ref="IV §12, W p.225" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">faciat</w>
+    <w ref="IV §12, W p.225" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

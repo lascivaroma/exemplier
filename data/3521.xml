@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">45</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">I, ix, 10</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:I, ix, 10">
+    <w ref="I, ix, 10" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I, ix, 10" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="I, ix, 10" lemma="uiduus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Deg=Pos" ana="#voisenet">viduam</w>
+    <w ref="I, ix, 10" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">acceperit</w>
+    <w ref="I, ix, 10" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="I, ix, 10" lemma="baptismum" pos="NOMcom" msd="Case=Acc|Numb=Sing">baptismum</w>
+    <w ref="I, ix, 10" lemma="uel1" pos="ADV" msd="MORPH=empty">vel</w>
+    <w ref="I, ix, 10" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="I, ix, 10" lemma="baptismum" pos="NOMcom" msd="Case=Acc|Numb=Sing">baptismum</w>
+    <w ref="I, ix, 10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, ix, 10" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="I, ix, 10" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="I, ix, 10" lemma="ordino" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">ordinari</w>
+    <w ref="I, ix, 10" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="I, ix, 10" lemma="bigax" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">bigami</w>
+    <w ref="I, ix, 10" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,95 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">91</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Merseburgense a</title>,
+        <biblScope unit="ref">8</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-merseburgense-a.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-merseburgense-a.lat1:8">
+    <w ref="8" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="8" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="8" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="8" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="8" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">uxore</w>
+    <w ref="8" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com" ana="#voisenet">alterius</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="8" lemma="sponsa" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">sponsam</w>
+    <w ref="8" lemma="uel2" pos="CONcoo" msd="Deg=Pos" ana="#voisenet">vel</w>
+    <w ref="8" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginem</w>
+    <w ref="8" lemma="corrumpo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">corruperit</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="8" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clericus</w>
+    <w ref="8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="5" pos="ADJord" msd="MORPH=empty">V</w>
+    <w ref="8" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8" lemma="poen" pos="NOMcom" msd="Case=Nom|Numb=Sing">poen</w>
+    <w ref="8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="8" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="8" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="8" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="8" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="8" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="8" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="8" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="8" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="8" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="8" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="8" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="8" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="8" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="8" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8" lemma="poen" pos="NOMcom" msd="Case=Nom|Numb=Sing">poen</w>
+    <w ref="8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="8" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="8" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="8" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="8" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="subdiaconus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">subdiaconus</w>
+    <w ref="8" lemma="6" pos="ADJcar" msd="MORPH=empty">VI</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="8" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="8" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="8" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="8" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">41, 82</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Hubertense</title>,
+        <biblScope unit="ref">51</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-hubertense.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-hubertense.lat1:51">
+    <w ref="51" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="51" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="51" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="51" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="51" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Sing">sororem</w>
+    <w ref="51" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="51" lemma="sacer" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">sacro</w>
+    <w ref="51" lemma="fons" pos="NOMcom" msd="Case=Abl|Numb=Sing">fonte</w>
+    <w ref="51" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="51" lemma="chrisma" pos="NOMcom" msd="Case=Abl|Numb=Sing">chrismate</w>
+    <w ref="51" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="51" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">conjugio</w>
+    <w ref="51" lemma="socio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">sociaverit</w>
+    <w ref="51" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="51" lemma="diuido" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">dividantur</w>
+    <w ref="51" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="51" lemma="ago" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">agant</w>
+    <w ref="51" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="51" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="51" lemma="5" pos="ADJcar" msd="MORPH=empty">V</w>
+    <w ref="51" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="51" lemma="si2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">Si</w>
+    <w ref="51" lemma="uero4" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">vero</w>
+    <w ref="51" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="51" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="51" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="51" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="51" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="51" lemma="unusquisque" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">unusquisque</w>
+    <w ref="51" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="51" lemma="exsilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">exsilio</w>
+    <w ref="51" lemma="proficiscor" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">proficiscant</w>
+    <w ref="51" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="51" lemma="eleemosyna" pos="NOMcom" msd="Case=Nom|Numb=Sing">elemosyna</w>
+    <w ref="51" lemma="trado" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">tradentur</w>
+    <w ref="51" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="51" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">ipsis</w>
+    <w ref="51" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

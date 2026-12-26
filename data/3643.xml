@@ -1,0 +1,58 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">81</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Halitgaire de Cambrai</persName> [<persName xml:lang="eng">Halitgar of Cambrai</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Romanum</title>,
+        <biblScope unit="ref">PL 105, 698</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:halitgarius-poenitentiale-romanum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:halitgarius-poenitentiale-romanum.lat1:PL 105, 698">
+    <w ref="PL 105, 698" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="PL 105, 698" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="PL 105, 698" lemma="de" pos="PRE" msd="MORPH=empty" ana="#voisenet">de</w>
+    <w ref="PL 105, 698" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com" ana="#voisenet">alterius</w>
+    <w ref="PL 105, 698" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">uxore</w>
+    <w ref="PL 105, 698" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">filium</w>
+    <w ref="PL 105, 698" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">genuerit</w>
+    <w ref="PL 105, 698" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 105, 698" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="PL 105, 698" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="PL 105, 698" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">adulterium</w>
+    <w ref="PL 105, 698" lemma="committo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">commiserit</w>
+    <w ref="PL 105, 698" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 105, 698" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="PL 105, 698" lemma="torus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">torum</w>
+    <w ref="PL 105, 698" lemma="propior" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">proximi</w>
+    <w ref="PL 105, 698" lemma="uiolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">violaverit</w>
+    <w ref="PL 105, 698" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 105, 698" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="PL 105, 698" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="PL 105, 698" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="PL 105, 698" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="PL 105, 698" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">Abstineat</w>
+    <w ref="PL 105, 698" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="PL 105, 698" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="PL 105, 698" lemma="lautus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Comp">lautioribus</w>
+    <w ref="PL 105, 698" lemma="cibus" pos="NOMcom" msd="Case=Abl|Numb=Plur">cibis</w>
+    <w ref="PL 105, 698" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="PL 105, 698" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="PL 105, 698" lemma="proprius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">propria</w>
+    <w ref="PL 105, 698" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="PL 105, 698" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="PL 105, 698" lemma="do" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">dans</w>
+    <w ref="PL 105, 698" lemma="insuper1" pos="ADV" msd="Deg=Pos">insuper</w>
+    <w ref="PL 105, 698" lemma="pretium" pos="NOMcom" msd="Case=Acc|Numb=Sing">pretium</w>
+    <w ref="PL 105, 698" lemma="pudicitia" pos="NOMcom" msd="Case=Gen|Numb=Sing">pudicitiae</w>
+    <w ref="PL 105, 698" lemma="maritus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">marito</w>
+    <w ref="PL 105, 698" lemma="uxor" pos="NOMcom" msd="Case=Gen|Numb=Sing">uxoris</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

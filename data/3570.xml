@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">53, 105</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Theodori</title>,
+        <biblScope unit="ref">I, 2, 2</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-theodori.lat1:I, 2, 2">
+    <w ref="I, 2, 2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="I, 2, 2" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="I, 2, 2" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="I, 2, 2" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">masculo</w>
+    <w ref="I, 2, 2" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="I, 2, 2" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="I, 2, 2" lemma="pecodus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">pecode</w>
+    <w ref="I, 2, 2" lemma="fornico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">fornicat</w>
+    <w ref="I, 2, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I, 2, 2" lemma="10" pos="ADJcar" msd="MORPH=empty">X</w>
+    <w ref="I, 2, 2" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="I, 2, 2" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="I, 2, 2" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">poeniteret</w>
+    <w ref="I, 2, 2" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">judicavit</w>
+    <w ref="I, 2, 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

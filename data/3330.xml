@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">23, 89</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Columbani</title>,
+        <biblScope unit="ref">B, 11 [XXIII]</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-columbani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-columbani.lat1:B, 11 [XXIII]">
+    <w ref="B, 11 [XXIII]" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="B, 11 [XXIII]" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="B, 11 [XXIII]" lemma="concupisco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">concupiscit</w>
+    <w ref="B, 11 [XXIII]" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">mulierem</w>
+    <w ref="B, 11 [XXIII]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 11 [XXIII]" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="B, 11 [XXIII]" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="B, 11 [XXIII]" lemma="facio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">facere</w>
+    <w ref="B, 11 [XXIII]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 11 [XXIII]" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="B, 11 [XXIII]" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="B, 11 [XXIII]" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="B, 11 [XXIII]" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">suscipit</w>
+    <w ref="B, 11 [XXIII]" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="B, 11 [XXIII]" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="B, 11 [XXIII]" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="B, 11 [XXIII]" lemma="dimidium" pos="NOMcom" msd="Case=Nom|Numb=Sing">dimidium</w>
+    <w ref="B, 11 [XXIII]" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Sing">anni</w>
+    <w ref="B, 11 [XXIII]" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="B, 11 [XXIII]" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="B, 11 [XXIII]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 11 [XXIII]" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="B, 11 [XXIII]" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="B, 11 [XXIII]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 11 [XXIII]" lemma="totus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">toto</w>
+    <w ref="B, 11 [XXIII]" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="B, 11 [XXIII]" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineat</w>
+    <w ref="B, 11 [XXIII]" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="B, 11 [XXIII]" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="B, 11 [XXIII]" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="B, 11 [XXIII]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 11 [XXIII]" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Plur">carnibus</w>
+    <w ref="B, 11 [XXIII]" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="B, 11 [XXIII]" lemma="communio1" pos="NOMcom" msd="Case=Abl|Numb=Sing">communione</w>
+    <w ref="B, 11 [XXIII]" lemma="altare" pos="NOMcom" msd="Case=Gen|Numb=Sing">altaris</w>
+    <w ref="B, 11 [XXIII]" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

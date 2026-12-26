@@ -13,6 +13,12 @@
         <biblScope unit="ref">16</biblScope>
         <idno type="CTS_URN">urn:cts:latinLit:stoa0275.stoa025.opp-lat1</idno>
     </bibl>
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">109</biblScope>
+    </bibl>
     <quote xml:lang="lat" source="urn:cts:latinLit:stoa0275.stoa025.opp-lat1:16" type="chapter">
     <w ref="16" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
     <w ref="16" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>

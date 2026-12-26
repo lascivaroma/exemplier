@@ -1,0 +1,58 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">81</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Exode</title>,
+        <biblScope unit="ref">22,16-17</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg002.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg002.obi-lat1:22,16-17">
+    <w ref="22,16-17" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="22,16-17" lemma="seduco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">seduxerit</w>
+    <w ref="22,16-17" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Masc" ana="#voisenet">quis</w>
+    <w ref="22,16-17" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginem</w>
+    <w ref="22,16-17" lemma="necdum1" pos="ADVneg" msd="MORPH=empty">necdum</w>
+    <w ref="22,16-17" lemma="desponso" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">desponsatam</w>
+    <w ref="22,16-17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="22,16-17" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormieritque</w>
+    <w ref="22,16-17" lemma="que" pos="CON" msd="MORPH=empty" ana="#voisenet">{dormieritque}</w>
+    <w ref="22,16-17" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="22,16-17" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">ea</w>
+    <w ref="22,16-17" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="22,16-17" lemma="doto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">dotabit</w>
+    <w ref="22,16-17" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="22,16-17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="22,16-17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="22,16-17" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">habebit</w>
+    <w ref="22,16-17" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="22,16-17" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="22,16-17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="22,16-17" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="22,16-17" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Sing">pater</w>
+    <w ref="22,16-17" lemma="uirgo" pos="NOMcom" msd="Case=Gen|Numb=Sing">virginis</w>
+    <w ref="22,16-17" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+    <w ref="22,16-17" lemma="nolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">noluerit</w>
+    <w ref="22,16-17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="22,16-17" lemma="reddo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">reddet</w>
+    <w ref="22,16-17" lemma="pecunia" pos="NOMcom" msd="Case=Acc|Numb=Sing">pecuniam</w>
+    <w ref="22,16-17" lemma="iuxta2" pos="PRE" msd="MORPH=empty">juxta</w>
+    <w ref="22,16-17" lemma="modus" pos="NOMcom" msd="Case=Acc|Numb=Sing">modum</w>
+    <w ref="22,16-17" lemma="dos" pos="NOMcom" msd="Case=Gen|Numb=Sing">dotis</w>
+    <w ref="22,16-17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="22,16-17" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="22,16-17" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Plur">virgines</w>
+    <w ref="22,16-17" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">accipere</w>
+    <w ref="22,16-17" lemma="consuesco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">consuerunt</w>
+    <w ref="22,16-17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

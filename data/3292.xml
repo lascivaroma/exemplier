@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">16, 36, 50, 67, 77</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">II, 11</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:II, 11">
+    <w ref="II, 11" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">Pueri</w>
+    <w ref="II, 11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 11" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="II, 11" lemma="fornicor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3" ana="#voisenet">fornicantur</w>
+    <w ref="II, 11" lemma="inter" pos="PRE" msd="MORPH=empty" ana="#voisenet">inter</w>
+    <w ref="II, 11" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="II, 11" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc" ana="#voisenet">ipsos</w>
+    <w ref="II, 11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 11" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">judicavit</w>
+    <w ref="II, 11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 11" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="II, 11" lemma="uapulo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">vapulentur</w>
+    <w ref="II, 11" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="II, 11" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">Pueri</w>
+    <w ref="II, 11" lemma="solus" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">soli</w>
+    <w ref="II, 11" lemma="sermocinor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">sermocinantes</w>
+    <w ref="II, 11" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II, 11" lemma="transgredior" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep">transgredientes</w>
+    <w ref="II, 11" lemma="statuo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">statuta</w>
+    <w ref="II, 11" lemma="senior" pos="NOMcom" msd="Case=Gen|Numb=Plur">seniorum</w>
+    <w ref="II, 11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 11" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="II, 11" lemma="superpositio" pos="NOMcom" msd="Case=Abl|Numb=Plur">superpositionibus</w>
+    <w ref="II, 11" lemma="emendo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">emendent</w>
+    <w ref="II, 11" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

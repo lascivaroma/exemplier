@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">74</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">§16, W p.111</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:§16, W p.111">
+    <w ref="§16, W p.111" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="§16, W p.111" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="§16, W p.111" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clericus</w>
+    <w ref="§16, W p.111" lemma="concupisco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">concupiscit</w>
+    <w ref="§16, W p.111" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginem</w>
+    <w ref="§16, W p.111" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="§16, W p.111" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">feminam</w>
+    <w ref="§16, W p.111" lemma="aliquis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">aliquam</w>
+    <w ref="§16, W p.111" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="§16, W p.111" lemma="animus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">animo</w>
+    <w ref="§16, W p.111" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut" ana="#voisenet">suo</w>
+    <w ref="§16, W p.111" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§16, W p.111" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="§16, W p.111" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="§16, W p.111" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dixit</w>
+    <w ref="§16, W p.111" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="§16, W p.111" lemma="labia" pos="NOMcom" msd="Case=Acc|Numb=Sing">labia</w>
+    <w ref="§16, W p.111" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§16, W p.111" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="§16, W p.111" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="§16, W p.111" lemma="concupisco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">concupivit</w>
+    <w ref="§16, W p.111" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="§16, W p.111" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debet</w>
+    <w ref="§16, W p.111" lemma="penio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">penitere</w>
+    <w ref="§16, W p.111" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="§16, W p.111" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="§16, W p.111" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="§16, W p.111" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="§16, W p.111" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="§16, W p.111" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="§16, W p.111" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="§16, W p.111" lemma="mensura" pos="NOMcom" msd="Case=Acc|Numb=Sing">mensuram</w>
+    <w ref="§16, W p.111" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

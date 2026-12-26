@@ -1,0 +1,76 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">113</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Bedae</title>,
+        <biblScope unit="ref">II, 3</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-bedae.lat1:II, 3">
+    <w ref="II, 3" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="II, 3" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="II, 3" lemma="mater" pos="NOMcom" msd="Case=Acc|Numb=Sing">matrem</w>
+    <w ref="II, 3" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="II, 3" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="II, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 3" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Fem">duas</w>
+    <w ref="II, 3" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Plur">sorores</w>
+    <w ref="II, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 3" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="II, 3" lemma="pater" pos="NOMcom" msd="Case=Gen|Numb=Sing">patris</w>
+    <w ref="II, 3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II, 3" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing">fratris</w>
+    <w ref="II, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 3" lemma="patruelis1" pos="NOMcom" msd="Case=Gen|Numb=Sing">patruelis</w>
+    <w ref="II, 3" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="II, 3" lemma="auunculus" pos="NOMcom" msd="Case=Gen|Numb=Sing">avunculi</w>
+    <w ref="II, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 3" lemma="uxor" pos="NOMcom" msd="Case=Gen|Numb=Sing">uxoris</w>
+    <w ref="II, 3" lemma="nepta" pos="NOMcom" msd="Case=Acc|Numb=Sing">neptam</w>
+    <w ref="II, 3" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="II, 3" lemma="consobrina" pos="NOMcom" msd="Case=Acc|Numb=Sing">consobrinam</w>
+    <w ref="II, 3" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="II, 3" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II, 3" lemma="proprius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">propria</w>
+    <w ref="II, 3" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="II, 3" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II, 3" lemma="secundus2" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">secunda</w>
+    <w ref="II, 3" lemma="generatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">generatione</w>
+    <w ref="II, 3" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="II, 3" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II, 3" lemma="tercius" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Neut|Deg=Pos">tercia</w>
+    <w ref="II, 3" lemma="coniunctus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos" ana="#voisenet">conjuncti</w>
+    <w ref="II, 3" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sunt</w>
+    <w ref="II, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 3" lemma="iste" pos="PROdem" msd="Case=Dat|Numb=Plur|Gend=Com">istis</w>
+    <w ref="II, 3" lemma="uolo3" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">volumus</w>
+    <w ref="II, 3" lemma="iudico" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">judicare</w>
+    <w ref="II, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 3" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="II, 3" lemma="separo2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">separentur</w>
+    <w ref="II, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II, 3" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="II, 3" lemma="nouellus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">novellam</w>
+    <w ref="II, 3" lemma="plantatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">plantationem</w>
+    <w ref="II, 3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II, 3" lemma="humanitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">humanitatem</w>
+    <w ref="II, 3" lemma="ecclesia" pos="NOMcom" msd="Case=Gen|Numb=Sing">ecclesiae</w>
+    <w ref="II, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 3" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="II, 3" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="II, 3" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="II, 3" lemma="ago" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">agant</w>
+    <w ref="II, 3" lemma="penitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">penitentiam</w>
+    <w ref="II, 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

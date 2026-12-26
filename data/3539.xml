@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">48</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Bedae</title>,
+        <biblScope unit="ref">IX</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-bedae.lat1:IX">
+    <w ref="IX" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="IX" lemma="qualiscumque2" pos="PROint" msd="Case=Abl|Numb=Sing|Gend=Fem">qualicunque</w>
+    <w ref="IX" lemma="molimen" pos="NOMcom" msd="Case=Abl|Numb=Sing">molimine</w>
+    <w ref="IX" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="IX" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="IX" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="IX" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem" ana="#voisenet">ipsa</w>
+    <w ref="IX" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="IX" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="IX" lemma="alter" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem" ana="#voisenet">altera</w>
+    <w ref="IX" lemma="fornico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="IX" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="IX" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="IX" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="IX" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

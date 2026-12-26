@@ -1,0 +1,82 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">40, 88</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">V [20], 24</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:V [20], 24">
+    <w ref="V [20], 24" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="V [20], 24" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Sing">pater</w>
+    <w ref="V [20], 24" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V [20], 24" lemma="filius" pos="NOMcom" msd="Case=Nom|Numb=Sing">filius</w>
+    <w ref="V [20], 24" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="V [20], 24" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">una</w>
+    <w ref="V [20], 24" lemma="feemina" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">faemina</w>
+    <w ref="V [20], 24" lemma="scienter" pos="ADV" msd="Deg=Pos" ana="#voisenet">scienter</w>
+    <w ref="V [20], 24" lemma="pecco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">peccaverint</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="primitus" pos="ADV" msd="Deg=Pos">primitus</w>
+    <w ref="V [20], 24" lemma="anathematizo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">anathematizentur</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="V [20], 24" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="V [20], 24" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="V [20], 24" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="V [20], 24" lemma="numquam" pos="ADVneg" msd="MORPH=empty">nunquam</w>
+    <w ref="V [20], 24" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="V [20], 24" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="V [20], 24" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="V [20], 24" lemma="coniungo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">conjungant</w>
+    <w ref="V [20], 24" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="V [20], 24" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="V [20], 24" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="V [20], 24" lemma="ignoranter" pos="ADV" msd="Deg=Pos">ignoranter</w>
+    <w ref="V [20], 24" lemma="taliter" pos="ADV" msd="Deg=Pos">taliter</w>
+    <w ref="V [20], 24" lemma="pecco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">peccaverint</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="V [20], 24" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="V [20], 24" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="V [20], 24" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">illum</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="V [20], 24" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="V [20], 24" lemma="primitus" pos="ADV" msd="Deg=Pos">primitus</w>
+    <w ref="V [20], 24" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">peccaverat</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="celo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">celat</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="V [20], 24" lemma="libere" pos="ADV" msd="Deg=Comp">liberius</w>
+    <w ref="V [20], 24" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="V [20], 24" lemma="sequens" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">sequenti</w>
+    <w ref="V [20], 24" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possit</w>
+    <w ref="V [20], 24" lemma="pecco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">peccare</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="12" pos="ADJcar" msd="MORPH=empty">XII</w>
+    <w ref="V [20], 24" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="V [20], 24" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V [20], 24" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="V [20], 24" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="V [20], 24" lemma="abiicio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">abjiciatur</w>
+    <w ref="V [20], 24" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="V [20], 24" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="V [20], 24" lemma="mors" pos="NOMcom" msd="Case=Acc|Numb=Sing">mortem</w>
+    <w ref="V [20], 24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

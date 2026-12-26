@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">35</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Egberti</title>,
+        <biblScope unit="ref">V, 1</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-egberti.lat1:V, 1">
+    <w ref="V, 1" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="V, 1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="V, 1" lemma="cano" pos="NOMcom" msd="Case=Abl|Numb=Sing">canone</w>
+    <w ref="V, 1" lemma="apostulus" pos="NOMcom" msd="Case=Gen|Numb=Plur">apostulorum</w>
+    <w ref="V, 1" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">judicatur</w>
+    <w ref="V, 1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="V, 1" lemma="ut1" pos="ADVrel" msd="MORPH=empty">Ut</w>
+    <w ref="V, 1" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopus</w>
+    <w ref="V, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 1" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="V, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 1" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="V, 1" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="V, 1" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="V, 1" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="V, 1" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">fornicatione</w>
+    <w ref="V, 1" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="V, 1" lemma="periurium" pos="NOMcom" msd="Case=Abl|Numb=Sing">perjurio</w>
+    <w ref="V, 1" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="V, 1" lemma="furtum" pos="NOMcom" msd="Case=Abl|Numb=Sing">furtu</w>
+    <w ref="V, 1" lemma="capio2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">captus</w>
+    <w ref="V, 1" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="V, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 1" lemma="depono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">deponatur</w>
+    <w ref="V, 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

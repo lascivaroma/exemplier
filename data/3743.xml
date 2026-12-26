@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">114</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Hubertense</title>,
+        <biblScope unit="ref">47</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-hubertense.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-hubertense.lat1:47">
+    <w ref="47" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="47" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="47" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="47" lemma="balicus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Deg=Pos" ana="#voisenet">balnco</w>
+    <w ref="47" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="47" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">mulieribus</w>
+    <w ref="47" lemma="sc" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">sc</w>
+    <w ref="47" lemma="lauo2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">lavare</w>
+    <w ref="47" lemma="praesuio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">praesuinserit</w>
+    <w ref="47" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="47" lemma="emendatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">emendatione</w>
+    <w ref="47" lemma="polliceor" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep">pollicita</w>
+    <w ref="47" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="47" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="47" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="47" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="47" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="47" lemma="ultra1" pos="ADV" msd="Deg=Comp">ulterius</w>
+    <w ref="47" lemma="3" pos="ADJcar" msd="MORPH=empty">11011</w>
+    <w ref="47" lemma="praesumo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">praesumat</w>
+    <w ref="47" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

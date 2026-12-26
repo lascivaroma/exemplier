@@ -1,0 +1,54 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">21</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">II [17], 3</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:II [17], 3">
+    <w ref="II [17], 3" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="II [17], 3" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="II [17], 3" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II [17], 3" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="II [17], 3" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="II [17], 3" lemma="pascha" pos="NOMcom" msd="Case=Ind">pascha</w>
+    <w ref="II [17], 3" lemma="cognosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">cognoscit</w>
+    <w ref="II [17], 3" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">mulierem</w>
+    <w ref="II [17], 3" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">suam</w>
+    <w ref="II [17], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II [17], 3" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="II [17], 3" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vult</w>
+    <w ref="II [17], 3" lemma="abstineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">abstinere</w>
+    <w ref="II [17], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 3" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="II [17], 3" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="II [17], 3" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="II [17], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 3" lemma="uel1" pos="ADV" msd="MORPH=empty">vel</w>
+    <w ref="II [17], 3" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="II [17], 3" lemma="pretium" pos="NOMcom" msd="Case=Acc|Numb=Sing">pretium</w>
+    <w ref="II [17], 3" lemma="reddo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">reddat</w>
+    <w ref="II [17], 3" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="II [17], 3" lemma="aecclesia" pos="NOMcom" msd="Case=Acc|Numb=Plur">aecclesias</w>
+    <w ref="II [17], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 3" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="II [17], 3" lemma="pauper" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">pauperibus</w>
+    <w ref="II [17], 3" lemma="diuido" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">dividat</w>
+    <w ref="II [17], 3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II [17], 3" lemma="uel2" pos="CONcoo" msd="Deg=Pos">vel</w>
+    <w ref="II [17], 3" lemma="26" pos="ADJcar" msd="MORPH=empty">XXVI</w>
+    <w ref="II [17], 3" lemma="solidus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">solidos</w>
+    <w ref="II [17], 3" lemma="reddo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">reddat</w>
+    <w ref="II [17], 3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

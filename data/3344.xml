@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">25</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ambrosiaster</persName> [<persName xml:lang="eng">Ambrosiaster</persName>]
+        </author>,
+        <title xml:lang="lat">In epistolam ad Corinthios primam</title>,
+        <biblScope unit="ref">PL 17, 214 (on 1 Cor 6)</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:ambrosiaster-in-epistolam-ad-corinthios-primam.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:ambrosiaster-in-epistolam-ad-corinthios-primam.lat1:PL 17, 214 (on 1 Cor 6)">
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="corpus" pos="NOMcom" msd="Case=Nom|Numb=Sing">Corpus</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="fornicatio" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#voisenet">fornicationi</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="dominus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Domino</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="nunc" pos="ADV" msd="Deg=Pos">Nunc</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="redeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">redit</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="superus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Comp">superiorem</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="sensus" pos="NOMcom" msd="Case=Acc|Numb=Sing">sensum</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="dominus" pos="NOMcom" msd="Case=Nom|Numb=Sing">Dominus</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="corpus" pos="NOMcom" msd="Case=Dat|Numb=Sing">corpori</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="dominus" pos="NOMcom" msd="Case=Nom|Numb=Sing">Dominus</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="corpus" pos="NOMcom" msd="Case=Dat|Numb=Sing">corpori</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="subaudo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">Subauditur</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="immortalitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">immortalitatem</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="resuscito" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">resuscitato</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="praesto1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">praestabit</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="corpus" pos="NOMcom" msd="Case=Nom|Numb=Sing">corpus</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Deo</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="dico1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">dicatum</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="donum" pos="NOMcom" msd="Case=Dat|Numb=Sing">dono</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="spiritalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">spiritali</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="remuneror" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">remunerabitur</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="merito2" pos="ADV" msd="Case=Abl|Deg=Pos">merito</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="dux" pos="NOMcom" msd="Case=Gen|Numb=Sing">ducis</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="animus" pos="NOMcom" msd="Case=Gen|Numb=Sing">animi</w>
+    <w ref="PL 17, 214 (on 1 Cor 6)" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

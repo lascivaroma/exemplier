@@ -37,3 +37,10 @@ Tests: `python -m pytest site/tests` (build and data) and `node --test site/test
 
 Excerpt pages are named after their XML file (`data/12.xml` is `excerpts/12.html`):
 do not renumber the files, or shared links will break.
+
+## Voisenet
+
+Excerpts from 3283 on come from the passages cited in J. Voisenet, *Les délits sexuels et leur répression dans les
+pénitentiels du Haut Moyen-Age* (mémoire de maîtrise, Toulouse, 1978), and carry `<bibl ref="#voisenet">`. The
+marked words (`ana="#voisenet"`) word the sexual act. Texts were corrected from digitised editions and identified
+automatically. The `urn:cts:penitential:…` URNs are local identifiers, not registered CTS URNs.

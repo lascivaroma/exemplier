@@ -1,0 +1,65 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">IV [19], 23</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:IV [19], 23">
+    <w ref="IV [19], 23" lemma="rio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">rit</w>
+    <w ref="IV [19], 23" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="IV [19], 23" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="IV [19], 23" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="IV [19], 23" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 23" lemma="despicio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">despiciens</w>
+    <w ref="IV [19], 23" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="IV [19], 23" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 23" lemma="nolo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">nolens</w>
+    <w ref="IV [19], 23" lemma="reuertor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">reverti</w>
+    <w ref="IV [19], 23" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV [19], 23" lemma="reconcilio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">reconciliari</w>
+    <w ref="IV [19], 23" lemma="uir" pos="NOMcom" msd="Case=Dat|Numb=Sing">viro</w>
+    <w ref="IV [19], 23" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 23" lemma="post1" pos="ADV" msd="Deg=Pos">post</w>
+    <w ref="IV [19], 23" lemma="5" pos="ADJcar" msd="MORPH=empty">V</w>
+    <w ref="IV [19], 23" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="IV [19], 23" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 23" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="IV [19], 23" lemma="consensus" pos="NOMcom" msd="Case=Abl|Numb=Sing">consensu</w>
+    <w ref="IV [19], 23" lemma="aepiscopus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">aepiscopi</w>
+    <w ref="IV [19], 23" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 23" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="IV [19], 23" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">aliam</w>
+    <w ref="IV [19], 23" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">accipiat</w>
+    <w ref="IV [19], 23" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="IV [19], 23" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV [19], 23" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV [19], 23" lemma="continens3" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">continens</w>
+    <w ref="IV [19], 23" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="IV [19], 23" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="IV [19], 23" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">poterit</w>
+    <w ref="IV [19], 23" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 23" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="IV [19], 23" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="IV [19], 23" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="IV [19], 23" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 23" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="IV [19], 23" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 23" lemma="iuxta2" pos="PRE" msd="MORPH=empty">juxta</w>
+    <w ref="IV [19], 23" lemma="sententia" pos="NOMcom" msd="Case=Acc|Numb=Sing">sententiam</w>
+    <w ref="IV [19], 23" lemma="dominus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Domini</w>
+    <w ref="IV [19], 23" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 23" lemma="moechus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">moechus</w>
+    <w ref="IV [19], 23" lemma="comprobo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3" ana="#voisenet">comprobatur</w>
+    <w ref="IV [19], 23" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

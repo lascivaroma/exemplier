@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">69</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Concilium Ancyranum</title>,
+        <biblScope unit="ref">c.16, as quoted in Cummean III §21, W p.473</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:concilium-ancyranum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:concilium-ancyranum.lat1:c.16, as quoted in Cummean III §21, W p.473">
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="quodsi" pos="ADVrel" msd="MORPH=empty">Quodsi</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="aliquis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">aliqui</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Plur">uxores</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habentes</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="post1" pos="ADV" msd="Deg=Pos">post</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="50" pos="ADJcar" msd="MORPH=empty">L</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="etatus" pos="ADV" msd="Case=Dat|Numb=Plur">etatis</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="suus" pos="PROpos.ref" msd="Case=Nom|Numb=Plur|Gend=Fem">suae</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut" ana="#voisenet">hoc</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="prolabor2" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep" ana="#voisenet">prolapsi</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sunt</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="exitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">exitum</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="uita" pos="NOMcom" msd="Case=Gen|Numb=Sing">vitae</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="tantum2" pos="ADV" msd="Case=Acc|Gend=MascNeut|Deg=Pos">tantum</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="mereor" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">mereantur</w>
+    <w ref="c.16, as quoted in Cummean III §21, W p.473" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

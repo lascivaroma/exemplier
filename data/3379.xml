@@ -1,0 +1,76 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">29, 39, 40, 41</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vigilanum</title>,
+        <biblScope unit="ref">XLVIII</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uigilanum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uigilanum.lat1:XLVIII">
+    <w ref="XLVIII" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="XLVIII" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="XLVIII" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="XLVIII" lemma="animal" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">animalibus</w>
+    <w ref="XLVIII" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="XLVIII" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="XLVIII" lemma="sodomiticus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">sodomitico</w>
+    <w ref="XLVIII" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">more</w>
+    <w ref="XLVIII" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="XLVIII" lemma="conmatriptum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">conmatre</w>
+    <w ref="XLVIII" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">sua</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="XLVIII" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="XLVIII" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Sing">sorore</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="XLVIII" lemma="preuigna" pos="NOMcom" msd="Case=Abl|Numb=Sing">previgna</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="XLVIII" lemma="nouerca" pos="NOMcom" msd="Case=Abl|Numb=Sing">noverca</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="XLVIII" lemma="consubrina" pos="NOMcom" msd="Case=Abl|Numb=Sing">consubrina</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="XLVIII" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="XLVIII" lemma="abunculus" pos="NOMcom" msd="Case=Gen|Numb=Sing">abunculi</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="XLVIII" lemma="gentilis1" pos="NOMcom" msd="Case=Nom|Numb=Sing|Deg=Pos">gentile</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="XLVIII" lemma="Iudaea" pos="NOMcom" msd="Case=Abl|Numb=Sing">judaea</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="XLVIII" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">mulier</w>
+    <w ref="XLVIII" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="XLVIII" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">jumento</w>
+    <w ref="XLVIII" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="XLVIII" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="XLVIII" lemma="relinquo" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">relicta</w>
+    <w ref="XLVIII" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing">fratris</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="XLVIII" lemma="penis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pene</w>
+    <w ref="XLVIII" lemma="prius" pos="ADJadv.ord" msd="Deg=Comp">prius</w>
+    <w ref="XLVIII" lemma="soror" pos="NOMcom" msd="Case=Nom|Numb=Sing">soror</w>
+    <w ref="XLVIII" lemma="exsisto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">extiterat</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="fornico" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">fornicaberit</w>
+    <w ref="XLVIII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XLVIII" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="XLVIII" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="XLVIII" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="XLVIII" lemma="penio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">penit</w>
+    <w ref="XLVIII" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

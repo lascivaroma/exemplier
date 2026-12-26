@@ -1,0 +1,69 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">32</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Raban Maur</persName> [<persName xml:lang="eng">Rabanus Maurus</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale ad Otgarium</title>,
+        <biblScope unit="ref">PL 112, 1407</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:rabanus-maurus-poenitentiale-ad-otgarium.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:rabanus-maurus-poenitentiale-ad-otgarium.lat1:PL 112, 1407">
+    <w ref="PL 112, 1407" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="PL 112, 1407" lemma="adulter1" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">adulteros</w>
+    <w ref="PL 112, 1407" lemma="maritus1" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">maritos</w>
+    <w ref="PL 112, 1407" lemma="relinquo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">reliquerunt</w>
+    <w ref="PL 112, 1407" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1407" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="PL 112, 1407" lemma="alius" pos="PROind" msd="Case=Dat|Numb=Plur|Gend=Com" ana="#voisenet">aliis</w>
+    <w ref="PL 112, 1407" lemma="nubo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">nubunt</w>
+    <w ref="PL 112, 1407" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1407" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut">scriptum</w>
+    <w ref="PL 112, 1407" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="PL 112, 1407" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="PL 112, 1407" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">Femina</w>
+    <w ref="PL 112, 1407" lemma="fidelis2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">fidelis</w>
+    <w ref="PL 112, 1407" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="PL 112, 1407" lemma="adulter2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">adulterum</w>
+    <w ref="PL 112, 1407" lemma="maritus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">maritum</w>
+    <w ref="PL 112, 1407" lemma="relinquo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">reliquerit</w>
+    <w ref="PL 112, 1407" lemma="fidelis2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">fidelem</w>
+    <w ref="PL 112, 1407" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1407" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="PL 112, 1407" lemma="alter" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascNeut">alterum</w>
+    <w ref="PL 112, 1407" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ducit</w>
+    <w ref="PL 112, 1407" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1407" lemma="prohibeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">prohibeatur</w>
+    <w ref="PL 112, 1407" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="PL 112, 1407" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">ducat</w>
+    <w ref="PL 112, 1407" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="PL 112, 1407" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="PL 112, 1407" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">duxerit</w>
+    <w ref="PL 112, 1407" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1407" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="PL 112, 1407" lemma="prius" pos="ADJadv.ord" msd="Deg=Comp">prius</w>
+    <w ref="PL 112, 1407" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">accipiat</w>
+    <w ref="PL 112, 1407" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="PL 112, 1407" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1407" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="PL 112, 1407" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="PL 112, 1407" lemma="relinquo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">reliquit</w>
+    <w ref="PL 112, 1407" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="PL 112, 1407" lemma="saeculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">saeculo</w>
+    <w ref="PL 112, 1407" lemma="exeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">exierit</w>
+    <w ref="PL 112, 1407" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="PL 112, 1407" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="PL 112, 1407" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="PL 112, 1407" lemma="necessitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">necessitas</w>
+    <w ref="PL 112, 1407" lemma="infirmitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">infirmitatis</w>
+    <w ref="PL 112, 1407" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+    <w ref="PL 112, 1407" lemma="compello2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">compulerit</w>
+    <w ref="PL 112, 1407" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

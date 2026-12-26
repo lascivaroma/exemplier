@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">35</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Egberti</title>,
+        <biblScope unit="ref">V, 14</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-egberti.lat1:V, 14">
+    <w ref="V, 14" lemma="si2" pos="CONsub" msd="MORPH=empty" ana="#voisenet">Si</w>
+    <w ref="V, 14" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="V, 14" lemma="sanctamonialis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos" ana="#voisenet">sanctamoniali</w>
+    <w ref="V, 14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 14" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="V, 14" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="V, 14" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="V, 14" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

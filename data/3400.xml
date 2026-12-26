@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">32, 71, 79</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">45</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:45">
+    <w ref="45" lemma="sic" pos="ADV" msd="Deg=Pos">Sic</w>
+    <w ref="45" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="45" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="45" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="45" lemma="dimitto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">dimissa</w>
+    <w ref="45" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="45" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="45" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="45" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="45" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="45" lemma="oportet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">oportet</w>
+    <w ref="45" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut" ana="#voisenet">alio</w>
+    <w ref="45" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">viro</w>
+    <w ref="45" lemma="copulor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass" ana="#voisenet">copulari</w>
+    <w ref="45" lemma="quamdiu1" pos="ADVrel" msd="MORPH=empty">quamdiu</w>
+    <w ref="45" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="45" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="45" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="45" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="45" lemma="corpus" pos="NOMcom" msd="Case=Abl|Numb=Sing">corpore</w>
+    <w ref="45" lemma="prior" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">prior</w>
+    <w ref="45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="45" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

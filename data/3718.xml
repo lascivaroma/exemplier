@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">107</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Grégoire de Tours</persName> [<persName xml:lang="eng">Gregory of Tours</persName>]
+        </author>,
+        <title xml:lang="lat">Historia Francorum</title>,
+        <biblScope unit="ref">V, 21</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:gregorius-turonensis-historia-francorum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:gregorius-turonensis-historia-francorum.lat1:V, 21">
+    <w ref="V, 21" lemma="Salonius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Salonius</w>
+    <w ref="V, 21" lemma="Ebredunensis" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascFem|Deg=Pos">Ebredunensis</w>
+    <w ref="V, 21" lemma="urbs" pos="NOMcom" msd="Case=Gen|Numb=Sing">urbis</w>
+    <w ref="V, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 21" lemma="sagittarius" pos="NOMcom" msd="Case=Nom|Numb=Sing">Sagittariusque</w>
+    <w ref="V, 21" lemma="que" pos="CON" msd="MORPH=empty">{Sagittariusque}</w>
+    <w ref="V, 21" lemma="uapigensis" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">Vapigensis</w>
+    <w ref="V, 21" lemma="Ecclesia" pos="NOMpro" msd="Case=Gen|Numb=Sing">Ecclesiae</w>
+    <w ref="V, 21" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Plur">sacerdotes</w>
+    <w ref="V, 21" lemma="statuo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">statuuntur</w>
+    <w ref="V, 21" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="V, 21" lemma="sed" pos="CONcoo" msd="MORPH=empty">Sed</w>
+    <w ref="V, 21" lemma="assumo" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">assumto</w>
+    <w ref="V, 21" lemma="episcopatus" pos="NOMcom" msd="Case=Abl|Numb=Sing">episcopatu</w>
+    <w ref="V, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 21" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="V, 21" lemma="proprium" pos="NOMcom" msd="Case=Acc|Numb=Sing|Deg=Pos">proprium</w>
+    <w ref="V, 21" lemma="refero" pos="VER" msd="Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">relati</w>
+    <w ref="V, 21" lemma="arbitrium" pos="NOMcom" msd="Case=Acc|Numb=Sing">arbitrium</w>
+    <w ref="V, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 21" lemma="coepio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">coeperunt</w>
+    <w ref="V, 21" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="V, 21" lemma="peruasio" pos="NOMcom" msd="Case=Abl|Numb=Plur">pervasionibus</w>
+    <w ref="V, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 21" lemma="caedes" pos="NOMcom" msd="Case=Abl|Numb=Plur">caedibus</w>
+    <w ref="V, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 21" lemma="homicidium" pos="NOMcom" msd="Case=Abl|Numb=Plur">homicidiis</w>
+    <w ref="V, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 21" lemma="adulterium" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">adulteriis</w>
+    <w ref="V, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 21" lemma="diuersus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">diversisque</w>
+    <w ref="V, 21" lemma="que" pos="CON" msd="MORPH=empty">{diversisque}</w>
+    <w ref="V, 21" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="V, 21" lemma="scelus" pos="NOMcom" msd="Case=Abl|Numb=Plur">sceleribus</w>
+    <w ref="V, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="V, 21" lemma="insanus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">insano</w>
+    <w ref="V, 21" lemma="furor1" pos="NOMcom" msd="Case=Abl|Numb=Sing">furore</w>
+    <w ref="V, 21" lemma="grassor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">grassari</w>
+    <w ref="V, 21" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="V, 21" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="V, 21" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="V, 21" lemma="quidam" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quodam</w>
+    <w ref="V, 21" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="V, 21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

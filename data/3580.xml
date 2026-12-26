@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">53</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vigilanum</title>,
+        <biblScope unit="ref">c. 90</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uigilanum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uigilanum.lat1:c. 90">
+    <w ref="c. 90" lemma="animal" pos="NOMcom" msd="Case=Nom|Numb=Plur">Animalia</w>
+    <w ref="c. 90" lemma="coitus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">coitu</w>
+    <w ref="c. 90" lemma="homo" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#voisenet">hominum</w>
+    <w ref="c. 90" lemma="polluo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">polluta</w>
+    <w ref="c. 90" lemma="occido2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">occidantur</w>
+    <w ref="c. 90" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c. 90" lemma="caro1" pos="NOMcom" msd="Case=Nom|Numb=Plur">carnes</w>
+    <w ref="c. 90" lemma="canis" pos="NOMcom" msd="Case=Abl|Numb=Plur">canibus</w>
+    <w ref="c. 90" lemma="proicio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">proiciantur</w>
+    <w ref="c. 90" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

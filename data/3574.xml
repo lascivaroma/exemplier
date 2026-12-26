@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">53</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Augustin</persName> [<persName xml:lang="eng">Augustine</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66806872/</idno>
+        </author>,
+        <title xml:lang="lat">Quaestiones in Heptateuchum</title>,
+        <biblScope unit="ref">Quaestiones in Leviticum, q. 74</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:augustinus-quaestiones-in-heptateuchum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:augustinus-quaestiones-in-heptateuchum.lat1:Quaestiones in Leviticum, q. 74">
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="pecus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">pecora</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="inde" pos="ADV" msd="Deg=Pos">inde</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="credo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">credendum</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="iussum" pos="NOMcom" msd="Case=Acc|Numb=Plur">jussa</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="interficio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">interfici</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="talis" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Com">tali</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="flagitium" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">flagitio</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="contamino" pos="VER" msd="Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">contaminata</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="indignus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">indignam</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="refrico" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">refricant</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="factum" pos="NOMcom" msd="Case=Gen|Numb=Sing">facti</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="memoria" pos="NOMcom" msd="Case=Acc|Numb=Sing">memoriam</w>
+    <w ref="Quaestiones in Leviticum, q. 74" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

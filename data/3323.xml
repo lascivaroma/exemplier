@@ -1,0 +1,51 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">22</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">41</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:41">
+    <w ref="41" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="41" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="41" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">habuerit</w>
+    <w ref="41" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="41" lemma="sterilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">sterilem</w>
+    <w ref="41" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="41" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="41" lemma="dimitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">dimittat</w>
+    <w ref="41" lemma="2" pos="ADJcar" msd="MORPH=empty">2</w>
+    <w ref="41" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="41" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="41" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="41" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="41" lemma="sterilitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">sterilitatem</w>
+    <w ref="41" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="41" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="41" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="41" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="41" lemma="debeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debent</w>
+    <w ref="41" lemma="maneo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">manere</w>
+    <w ref="41" lemma="ambo2" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=MascNeut">ambo</w>
+    <w ref="41" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="41" lemma="continentia" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">continentia</w>
+    <w ref="41" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="41" lemma="beatus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">beati</w>
+    <w ref="41" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="41" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="41" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="41" lemma="perseuero" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">perseveraverint</w>
+    <w ref="41" lemma="3" pos="ADJcar" msd="MORPH=empty">3</w>
+    <w ref="41" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="41" lemma="castus2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">casti</w>
+    <w ref="41" lemma="corpus" pos="NOMcom" msd="Case=Abl|Numb=Sing">corpore</w>
+  </quote>
+</div>

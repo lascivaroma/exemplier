@@ -1,0 +1,81 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">14, 98</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Egberti</title>,
+        <biblScope unit="ref">IV, 17</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-egberti.lat1:IV, 17">
+    <w ref="IV, 17" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV, 17" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="IV, 17" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">aliqua</w>
+    <w ref="IV, 17" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="IV, 17" lemma="societas" pos="NOMcom" msd="Case=Abl|Numb=Sing">societate</w>
+    <w ref="IV, 17" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="IV, 17" lemma="ordino" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com">ordinatis</w>
+    <w ref="IV, 17" lemma="habito" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">habitet</w>
+    <w ref="IV, 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV, 17" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="IV, 17" lemma="idem" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">eidem</w>
+    <w ref="IV, 17" lemma="ordo" pos="NOMcom" msd="Case=Dat|Numb=Sing">ordini</w>
+    <w ref="IV, 17" lemma="destino" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">destinet</w>
+    <w ref="IV, 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV, 17" lemma="interim" pos="ADV" msd="Deg=Pos">interim</w>
+    <w ref="IV, 17" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="IV, 17" lemma="diabolus" pos="NOMcom" msd="Case=Gen|Numb=Sing">diaboli</w>
+    <w ref="IV, 17" lemma="tentatio" pos="NOMcom" msd="Case=Acc|Numb=Plur">tentationes</w>
+    <w ref="IV, 17" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="IV, 17" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="IV, 17" lemma="conuerto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">convertat</w>
+    <w ref="IV, 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 17" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="IV, 17" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erit</w>
+    <w ref="IV, 17" lemma="insons" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">insons</w>
+    <w ref="IV, 17" lemma="coram2" pos="PRE" msd="MORPH=empty">coram</w>
+    <w ref="IV, 17" lemma="deus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Deo</w>
+    <w ref="IV, 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 17" lemma="etiamsi" pos="CONsub" msd="MORPH=empty">etiamsi</w>
+    <w ref="IV, 17" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="IV, 17" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="IV, 17" lemma="ordino" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">ordinata</w>
+    <w ref="IV, 17" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="IV, 17" lemma="quoniam" pos="CONsub" msd="MORPH=empty">quoniam</w>
+    <w ref="IV, 17" lemma="antea" pos="ADV" msd="Deg=Pos">antea</w>
+    <w ref="IV, 17" lemma="statuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">statuerat</w>
+    <w ref="IV, 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 17" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="IV, 17" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="IV, 17" lemma="sponsa" pos="NOMcom" msd="Case=Nom|Numb=Sing">sponsa</w>
+    <w ref="IV, 17" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">fieret</w>
+    <w ref="IV, 17" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="IV, 17" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="IV, 17" lemma="ualde" pos="ADV" msd="Deg=Pos">valde</w>
+    <w ref="IV, 17" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erit</w>
+    <w ref="IV, 17" lemma="necessarius2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">necessarium</w>
+    <w ref="IV, 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 17" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="IV, 17" lemma="delictum" pos="NOMcom" msd="Case=Acc|Numb=Plur">delicta</w>
+    <w ref="IV, 17" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Neut">sua</w>
+    <w ref="IV, 17" lemma="confiteor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">confiteatur</w>
+    <w ref="IV, 17" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV, 17" lemma="emendo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">emendet</w>
+    <w ref="IV, 17" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 17" lemma="prout" pos="ADVrel" msd="MORPH=empty">prout</w>
+    <w ref="IV, 17" lemma="confessarius" pos="NOMcom" msd="Case=Nom|Numb=Sing">confessarius</w>
+    <w ref="IV, 17" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="IV, 17" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="IV, 17" lemma="praescribo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">praescripserit</w>
+    <w ref="IV, 17" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,50 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">40</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Raban Maur</persName> [<persName xml:lang="eng">Rabanus Maurus</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale ad Otgarium</title>,
+        <biblScope unit="ref">PL 112, 1405</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:rabanus-maurus-poenitentiale-ad-otgarium.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:rabanus-maurus-poenitentiale-ad-otgarium.lat1:PL 112, 1405">
+    <w ref="PL 112, 1405" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="PL 112, 1405" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="PL 112, 1405" lemma="duo" pos="ADJcar" msd="Case=Dat|Numb=Plur|Gend=MascNeut" ana="#voisenet">duobus</w>
+    <w ref="PL 112, 1405" lemma="frater" pos="NOMcom" msd="Case=Dat|Numb=Plur" ana="#voisenet">fratribus</w>
+    <w ref="PL 112, 1405" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">nupserit</w>
+    <w ref="PL 112, 1405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1405" lemma="abiicio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">abjiciatur</w>
+    <w ref="PL 112, 1405" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="PL 112, 1405" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="PL 112, 1405" lemma="mors" pos="NOMcom" msd="Case=Acc|Numb=Sing">mortem</w>
+    <w ref="PL 112, 1405" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="PL 112, 1405" lemma="uerumtamen" pos="ADV" msd="Deg=Pos">Verumtamen</w>
+    <w ref="PL 112, 1405" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="PL 112, 1405" lemma="exitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">exitu</w>
+    <w ref="PL 112, 1405" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="PL 112, 1405" lemma="misericordia" pos="NOMcom" msd="Case=Acc|Numb=Sing">misericordiam</w>
+    <w ref="PL 112, 1405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1405" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="PL 112, 1405" lemma="promitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">promiserit</w>
+    <w ref="PL 112, 1405" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="PL 112, 1405" lemma="factum" pos="NOMcom" msd="Case=Acc|Numb=Plur">facta</w>
+    <w ref="PL 112, 1405" lemma="incolumis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">incolumis</w>
+    <w ref="PL 112, 1405" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">hujus</w>
+    <w ref="PL 112, 1405" lemma="coniunctio" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">conjunctionis</w>
+    <w ref="PL 112, 1405" lemma="uinculum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">vincula</w>
+    <w ref="PL 112, 1405" lemma="dissoluo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">dissolvat</w>
+    <w ref="PL 112, 1405" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 112, 1405" lemma="fructus" pos="NOMcom" msd="Case=Acc|Numb=Sing">fructum</w>
+    <w ref="PL 112, 1405" lemma="poenitentia" pos="NOMcom" msd="Case=Gen|Numb=Sing">poenitentiae</w>
+    <w ref="PL 112, 1405" lemma="consequor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">consequatur</w>
+    <w ref="PL 112, 1405" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

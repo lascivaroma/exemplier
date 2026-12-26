@@ -1,0 +1,69 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">28, 29, 30, 109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">IV [19], 1</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:IV [19], 1">
+    <w ref="IV [19], 1" lemma="Apostolus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Apostolus</w>
+    <w ref="IV [19], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 1" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="IV [19], 1" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">alia</w>
+    <w ref="IV [19], 1" lemma="uitium" pos="NOMcom" msd="Case=Acc|Numb=Plur">vitia</w>
+    <w ref="IV [19], 1" lemma="enumero1" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">enumerando</w>
+    <w ref="IV [19], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 1" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicit</w>
+    <w ref="IV [19], 1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="IV [19], 1" lemma="neque" pos="CONcoo" msd="MORPH=empty">Neque</w>
+    <w ref="IV [19], 1" lemma="adulter1" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#voisenet">adulteri</w>
+    <w ref="IV [19], 1" lemma="regnum" pos="NOMcom" msd="Case=Acc|Numb=Sing">regnum</w>
+    <w ref="IV [19], 1" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="IV [19], 1" lemma="possideo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">possidebunt</w>
+    <w ref="IV [19], 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV [19], 1" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV [19], 1" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="IV [19], 1" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="IV [19], 1" lemma="proprius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">propriam</w>
+    <w ref="IV [19], 1" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="IV [19], 1" lemma="dimitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dimiserit</w>
+    <w ref="IV [19], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 1" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxoremque</w>
+    <w ref="IV [19], 1" lemma="que" pos="CON" msd="MORPH=empty" ana="#voisenet">{uxoremque}</w>
+    <w ref="IV [19], 1" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com" ana="#voisenet">alterius</w>
+    <w ref="IV [19], 1" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">duxerit</w>
+    <w ref="IV [19], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 1" lemma="8" pos="ADJcar" msd="MORPH=empty">VIII</w>
+    <w ref="IV [19], 1" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="IV [19], 1" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="IV [19], 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV [19], 1" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV [19], 1" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="IV [19], 1" lemma="uaco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">vacans</w>
+    <w ref="IV [19], 1" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">uxorem</w>
+    <w ref="IV [19], 1" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com" ana="#voisenet">alterius</w>
+    <w ref="IV [19], 1" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">polluit</w>
+    <w ref="IV [19], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 1" lemma="5" pos="ADJcar" msd="MORPH=empty">V</w>
+    <w ref="IV [19], 1" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="IV [19], 1" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="IV [19], 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV [19], 1" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV [19], 1" lemma="uxoro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">uxoratus</w>
+    <w ref="IV [19], 1" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginem</w>
+    <w ref="IV [19], 1" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">polluit</w>
+    <w ref="IV [19], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 1" lemma="similiter" pos="ADV" msd="Deg=Pos">similiter</w>
+    <w ref="IV [19], 1" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="IV [19], 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

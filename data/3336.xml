@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">24</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Ordo poenitentiae (Poenitentiale Sangermanense)</title>,
+        <biblScope unit="ref">p. 351</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:ordo-poenitentiae-poenitentiale-sangermanense.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:ordo-poenitentiae-poenitentiale-sangermanense.lat1:p. 351">
+    <w ref="p. 351" lemma="coinquo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2" ana="#voisenet">coinquinasti</w>
+    <w ref="p. 351" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing" ana="#voisenet">te</w>
+    <w ref="p. 351" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="p. 351" lemma="membrum" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">membris</w>
+    <w ref="p. 351" lemma="tuus" pos="PROpos" msd="Case=Abl|Numb=Plur|Gend=Com" ana="#voisenet">tuis</w>
+    <w ref="p. 351" lemma="malus3" pos="ADJqua" msd="Case=Abl|Numb=Plur" ana="#voisenet">malis</w>
+    <w ref="p. 351" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="p. 351" lemma="coinquo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">coinquinasti</w>
+    <w ref="p. 351" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="p. 351" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="p. 351" lemma="concupiscentia" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">concupiscentia</w>
+    <w ref="p. 351" lemma="oculus" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#voisenet">oculorum</w>
+    <w ref="p. 351" lemma="fantasmo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">fantasmatum</w>
+    <w ref="p. 351" lemma="tango" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act" ana="#voisenet">tangendo</w>
+    <w ref="p. 351" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="p. 351" lemma="malus3" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">mala</w>
+    <w ref="p. 351" lemma="delectatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">delectatione</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

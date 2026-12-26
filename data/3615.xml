@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">71</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">[16] §12, W p.574</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:[16] §12, W p.574">
+    <w ref="[16] §12, W p.574" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="[16] §12, W p.574" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="[16] §12, W p.574" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="[16] §12, W p.574" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="[16] §12, W p.574" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="[16] §12, W p.574" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="[16] §12, W p.574" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">jumento</w>
+    <w ref="[16] §12, W p.574" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="[16] §12, W p.574" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[16] §12, W p.574" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="[16] §12, W p.574" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="[16] §12, W p.574" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="[16] §12, W p.574" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="[16] §12, W p.574" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="[16] §12, W p.574" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="[16] §12, W p.574" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="[16] §12, W p.574" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="[16] §12, W p.574" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[16] §12, W p.574" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="[16] §12, W p.574" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="[16] §12, W p.574" lemma="pono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">poenit</w>
+    <w ref="[16] §12, W p.574" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">91</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Canones apostolorum (apud Reginonem I, 86)</title>,
+        <biblScope unit="ref">c. 25</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:canones-apostolorum-apud-reginonem-i.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:canones-apostolorum-apud-reginonem-i.lat1:c. 25">
+    <w ref="c. 25" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">Presbyter</w>
+    <w ref="c. 25" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="c. 25" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="c. 25" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="c. 25" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="c. 25" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">fornicatione</w>
+    <w ref="c. 25" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="c. 25" lemma="periurium" pos="NOMcom" msd="Case=Abl|Numb=Sing">perjurio</w>
+    <w ref="c. 25" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="c. 25" lemma="furtum" pos="NOMcom" msd="Case=Abl|Numb=Sing">furto</w>
+    <w ref="c. 25" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="c. 25" lemma="homicidium" pos="NOMcom" msd="Case=Abl|Numb=Sing">homicidio</w>
+    <w ref="c. 25" lemma="capio2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">captus</w>
+    <w ref="c. 25" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="c. 25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 25" lemma="depono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">deponatur</w>
+    <w ref="c. 25" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

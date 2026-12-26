@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">111</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Dacheriana</title>,
+        <biblScope unit="ref">171</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:dacheriana.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:dacheriana.lat1:171">
+    <w ref="171" lemma="Basilius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Basilius</w>
+    <w ref="171" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">judicavit</w>
+    <w ref="171" lemma="puer" pos="NOMcom" msd="Case=Dat|Numb=Plur" ana="#voisenet">pueris</w>
+    <w ref="171" lemma="licentia" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">licentiam</w>
+    <w ref="171" lemma="nubo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">nubere</w>
+    <w ref="171" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="171" lemma="16" pos="ADJcar" msd="MORPH=empty">XVI</w>
+    <w ref="171" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="171" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="171" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="171" lemma="abstineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">abstinere</w>
+    <w ref="171" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="171" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">potuerint</w>
+    <w ref="171" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="171" lemma="quamuis2" pos="CONsub" msd="MORPH=empty">quamvis</w>
+    <w ref="171" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Plur">monachi</w>
+    <w ref="171" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">fuissent</w>
+    <w ref="171" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

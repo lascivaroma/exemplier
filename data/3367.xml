@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">28</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Concilium Eliberitanum</title>,
+        <biblScope unit="ref">c. 15</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:concilium-eliberitanum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:concilium-eliberitanum.lat1:c. 15">
+    <w ref="c. 15" lemma="propter2" pos="PRE" msd="MORPH=empty">Propter</w>
+    <w ref="c. 15" lemma="copia" pos="NOMcom" msd="Case=Acc|Numb=Sing">copiam</w>
+    <w ref="c. 15" lemma="puella" pos="NOMcom" msd="Case=Gen|Numb=Plur">puellarum</w>
+    <w ref="c. 15" lemma="gentilis1" pos="NOMcom" msd="Case=Abl|Numb=Plur">gentilibus</w>
+    <w ref="c. 15" lemma="parum2" pos="ADV" msd="Deg=Sup">minime</w>
+    <w ref="c. 15" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="c. 15" lemma="matrimonium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">matrimonium</w>
+    <w ref="c. 15" lemma="do" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Adj|Voice=Pass" ana="#voisenet">dandae</w>
+    <w ref="c. 15" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sunt</w>
+    <w ref="c. 15" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#voisenet">virgines</w>
+    <w ref="c. 15" lemma="christianus1" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos" ana="#voisenet">Christianae</w>
+    <w ref="c. 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. 15" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="c. 15" lemma="aetas" pos="NOMcom" msd="Case=Nom|Numb=Sing">aetas</w>
+    <w ref="c. 15" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="c. 15" lemma="flos" pos="NOMcom" msd="Case=Abl|Numb=Sing">flore</w>
+    <w ref="c. 15" lemma="tumeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">tumens</w>
+    <w ref="c. 15" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="c. 15" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">adulterium</w>
+    <w ref="c. 15" lemma="anima" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">animae</w>
+    <w ref="c. 15" lemma="resoluo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3" ana="#voisenet">resolvatur</w>
+    <w ref="c. 15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">114</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Egberti</title>,
+        <biblScope unit="ref">IX, 2</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-egberti.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-egberti.lat1:IX, 2">
+    <w ref="IX, 2" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Sing">Sacerdos</w>
+    <w ref="IX, 2" lemma="per" pos="PRE" msd="MORPH=empty" ana="#voisenet">per</w>
+    <w ref="IX, 2" lemma="turpiloquium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">turpiloquium</w>
+    <w ref="IX, 2" lemma="seu1" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">seu</w>
+    <w ref="IX, 2" lemma="aspectus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">aspectu</w>
+    <w ref="IX, 2" lemma="coinquino" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">coinquinatus</w>
+    <w ref="IX, 2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="IX, 2" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="IX, 2" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">voluit</w>
+    <w ref="IX, 2" lemma="fornicor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fornicare</w>
+    <w ref="IX, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX, 2" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="IX, 2" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="IX, 2" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="IX, 2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX, 2" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="IX, 2" lemma="qualis2" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">quale</w>
+    <w ref="IX, 2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="IX, 2" lemma="delictum" pos="NOMcom" msd="Case=Nom|Numb=Sing">delictum</w>
+    <w ref="IX, 2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

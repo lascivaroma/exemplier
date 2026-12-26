@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">15</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">II, 15</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:II, 15">
+    <w ref="II, 15" lemma="paruus2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Sup">Minimi</w>
+    <w ref="II, 15" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="II, 15" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">fornicationem</w>
+    <w ref="II, 15" lemma="imitor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep" ana="#voisenet">imitantes</w>
+    <w ref="II, 15" lemma="et2" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">et</w>
+    <w ref="II, 15" lemma="irrito" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#voisenet">inritantes</w>
+    <w ref="II, 15" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="II, 15" lemma="inuicem" pos="ADV" msd="Deg=Pos" ana="#voisenet">invicem</w>
+    <w ref="II, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 15" lemma="sed" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">sed</w>
+    <w ref="II, 15" lemma="coinquino" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">coinquinati</w>
+    <w ref="II, 15" lemma="non" pos="ADVneg" msd="MORPH=empty" ana="#voisenet">non</w>
+    <w ref="II, 15" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sunt</w>
+    <w ref="II, 15" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="II, 15" lemma="aetas" pos="NOMcom" msd="Case=Gen|Numb=Sing">aetatis</w>
+    <w ref="II, 15" lemma="maturitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">maturitatem</w>
+    <w ref="II, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 15" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="II, 15" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="II, 15" lemma="peniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteant</w>
+    <w ref="II, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 15" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="II, 15" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="II, 15" lemma="frequenter" pos="ADV" msd="Deg=Pos">frequenter</w>
+    <w ref="II, 15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II, 15" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="II, 15" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="II, 15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

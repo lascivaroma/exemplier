@@ -181,7 +181,7 @@ test("every entry of the menu leads to a page with a title", { skip }, async () 
     await open(`${language}index.html`);
     await onPage(`${language}index.html`);
     const links = await evaluate("[...document.querySelectorAll('.navbar .nav-link:not(.language)')].map((a) => a.pathname.slice(1))");
-    assert.equal(links.length, 6);
+    assert.equal(links.length, 7);
     for (const path of links) {
       await open(path);
       await onPage(path);
@@ -190,8 +190,8 @@ test("every entry of the menu leads to a page with a title", { skip }, async () 
   }
 });
 
-test("an Adams page and a Montero heading list their excerpts", { skip }, async () => {
-  for (const section of ["adams", "montero"]) {
+test("Adams and Voisenet pages and a Montero heading list their excerpts", { skip }, async () => {
+  for (const section of ["adams", "montero", "voisenet"]) {
     await open(`${section}/index.html`);
     await onPage(`${section}/index.html`);
     const path = await evaluate(`[...document.querySelectorAll('main a')].map((a) => a.pathname.slice(1))

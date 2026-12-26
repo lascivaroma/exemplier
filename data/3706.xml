@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">97</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Dacheriana</title>,
+        <biblScope unit="ref">105</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:dacheriana.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:dacheriana.lat1:105">
+    <w ref="105" lemma="maritus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">Maritus</w>
+    <w ref="105" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="105" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="105" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut">ipsum</w>
+    <w ref="105" lemma="seruus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">servum</w>
+    <w ref="105" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fecerit</w>
+    <w ref="105" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="105" lemma="furtum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">furto</w>
+    <w ref="105" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="105" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="105" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">fornicatione</w>
+    <w ref="105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="105" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="105" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="105" lemma="potestas" pos="NOMcom" msd="Case=Acc|Numb=Sing">potestatem</w>
+    <w ref="105" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">accipere</w>
+    <w ref="105" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virum</w>
+    <w ref="105" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

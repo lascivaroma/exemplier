@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">39</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Boniface</persName> [<persName xml:lang="eng">Boniface</persName>]
+        </author>,
+        <title xml:lang="lat">Epistolae (Roman synod of 745)</title>,
+        <biblScope unit="ref"></biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:bonifatius-epistolae-roman-synod-of.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:bonifatius-epistolae-roman-synod-of.lat1">
+    <w ref="" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="" lemma="Christianus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Christiano</w>
+    <w ref="" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">voluerit</w>
+    <w ref="" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="" lemma="uiduus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">viduam</w>
+    <w ref="" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">fratris</w>
+    <w ref="" lemma="defunctus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">defuncti</w>
+    <w ref="" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">accipiat</w>
+    <w ref="" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">uxorem</w>
+    <w ref="" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

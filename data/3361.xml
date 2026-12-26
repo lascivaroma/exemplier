@@ -1,0 +1,87 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">27, 28, 30, 71, 81, 92</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Hubertense</title>,
+        <biblScope unit="ref">IX</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-hubertense.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-hubertense.lat1:IX">
+    <w ref="IX" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IX" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="IX" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">adulterium</w>
+    <w ref="IX" lemma="committo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">commiserit</w>
+    <w ref="IX" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="IX" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="IX" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="IX" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">uxore</w>
+    <w ref="IX" lemma="alienus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">aliena</w>
+    <w ref="IX" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="IX" lemma="sponsatum" pos="VER" msd="Case=Nom|Numb=Sing|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">sponsata</w>
+    <w ref="IX" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="IX" lemma="uirginitas" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginitatem</w>
+    <w ref="IX" lemma="rumpo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">ruperit</w>
+    <w ref="IX" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="IX" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="IX" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="IX" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="IX" lemma="certe" pos="ADV" msd="Deg=Pos">certe</w>
+    <w ref="IX" lemma="exsilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">exilio</w>
+    <w ref="IX" lemma="destino" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">destinetur</w>
+    <w ref="IX" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IX" lemma="eleemosyna" pos="NOMcom" msd="Case=Acc|Numb=Plur">eleemosynas</w>
+    <w ref="IX" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Comp">plures</w>
+    <w ref="IX" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">faciat</w>
+    <w ref="IX" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IX" lemma="quodsi" pos="CONsub" msd="MORPH=empty">Quodsi</w>
+    <w ref="IX" lemma="bene" pos="ADV" msd="Deg=Pos">bene</w>
+    <w ref="IX" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">egerit</w>
+    <w ref="IX" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX" lemma="transigo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">transactis</w>
+    <w ref="IX" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="IX" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="IX" lemma="percipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">percipiat</w>
+    <w ref="IX" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="IX" lemma="sacer" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">sacrum</w>
+    <w ref="IX" lemma="uiaticum" pos="NOMcom" msd="Case=Acc|Numb=Sing">viaticum</w>
+    <w ref="IX" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Plur|Gend=Com">illis</w>
+    <w ref="IX" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="IX" lemma="iubeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">jubent</w>
+    <w ref="IX" lemma="percipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">percipere</w>
+    <w ref="IX" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IX" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="IX" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="IX" lemma="consentio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">consenserit</w>
+    <w ref="IX" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="IX" lemma="locus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">locum</w>
+    <w ref="IX" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fecerit</w>
+    <w ref="IX" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="IX" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut" ana="#voisenet">hoc</w>
+    <w ref="IX" lemma="malum1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">malum</w>
+    <w ref="IX" lemma="ago" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Adj|Voice=Pass" ana="#voisenet">agendum</w>
+    <w ref="IX" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX" lemma="5" pos="ADJcar" msd="MORPH=empty">V</w>
+    <w ref="IX" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="IX" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="IX" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IX" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="IX" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="IX" lemma="sponsa" pos="NOMcom" msd="Case=Abl|Numb=Sing">sponsa</w>
+    <w ref="IX" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IX" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="IX" lemma="uoluntarie" pos="ADV" msd="MORPH=empty">voluntarie</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

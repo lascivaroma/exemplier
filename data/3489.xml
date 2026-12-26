@@ -1,0 +1,79 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">43, 80</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Deuteronomium</title>,
+        <biblScope unit="ref">Dt 22, 28-29</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg005.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg005.obi-lat1:Dt 22, 28-29">
+    <w ref="Dt 22, 28-29" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="Dt 22, 28-29" lemma="inuenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">invenerit</w>
+    <w ref="Dt 22, 28-29" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="Dt 22, 28-29" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Sing">puellam</w>
+    <w ref="Dt 22, 28-29" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="Dt 22, 28-29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 22, 28-29" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="Dt 22, 28-29" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="Dt 22, 28-29" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="Dt 22, 28-29" lemma="sponsus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">sponsum</w>
+    <w ref="Dt 22, 28-29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 22, 28-29" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="Dt 22, 28-29" lemma="apprehendo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">apprehendens</w>
+    <w ref="Dt 22, 28-29" lemma="concubo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">concubuerit</w>
+    <w ref="Dt 22, 28-29" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="Dt 22, 28-29" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">ea</w>
+    <w ref="Dt 22, 28-29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 22, 28-29" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="Dt 22, 28-29" lemma="res" pos="NOMcom" msd="Case=Nom|Numb=Sing">res</w>
+    <w ref="Dt 22, 28-29" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="Dt 22, 28-29" lemma="iudicium" pos="NOMcom" msd="Case=Acc|Numb=Sing">judicium</w>
+    <w ref="Dt 22, 28-29" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">venerit</w>
+    <w ref="Dt 22, 28-29" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="Dt 22, 28-29" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">dabit</w>
+    <w ref="Dt 22, 28-29" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="Dt 22, 28-29" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">dormivit</w>
+    <w ref="Dt 22, 28-29" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="Dt 22, 28-29" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">ea</w>
+    <w ref="Dt 22, 28-29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 22, 28-29" lemma="pater" pos="NOMcom" msd="Case=Dat|Numb=Sing">patri</w>
+    <w ref="Dt 22, 28-29" lemma="puella" pos="NOMcom" msd="Case=Gen|Numb=Sing">puellae</w>
+    <w ref="Dt 22, 28-29" lemma="quinquaginta" pos="ADJcar" msd="Case=Ind">quinquaginta</w>
+    <w ref="Dt 22, 28-29" lemma="siclus" pos="NOMcom" msd="Case=Acc|Numb=Plur">siclos</w>
+    <w ref="Dt 22, 28-29" lemma="argentum" pos="NOMcom" msd="Case=Gen|Numb=Sing">argenti</w>
+    <w ref="Dt 22, 28-29" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="Dt 22, 28-29" lemma="hom" pos="INJ" msd="Mood=Par|Tense=Fut|Voice=Act">h</w>
+    <w ref="Dt 22, 28-29" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="Dt 22, 28-29" lemma="argenteus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">argenteos</w>
+    <w ref="Dt 22, 28-29" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="Dt 22, 28-29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 22, 28-29" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="Dt 22, 28-29" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">habebit</w>
+    <w ref="Dt 22, 28-29" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="Dt 22, 28-29" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="Dt 22, 28-29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Dt 22, 28-29" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="Dt 22, 28-29" lemma="humilio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">humiliavit</w>
+    <w ref="Dt 22, 28-29" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="Dt 22, 28-29" lemma="hom" pos="INJ" msd="Mood=Par|Tense=Fut|Voice=Act" ana="#voisenet">h</w>
+    <w ref="Dt 22, 28-29" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="Dt 22, 28-29" lemma="affligo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">afflixit</w>
+    <w ref="Dt 22, 28-29" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="Dt 22, 28-29" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">illam</w>
+    <w ref="Dt 22, 28-29" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="Dt 22, 28-29" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="Dt 22, 28-29" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">poterit</w>
+    <w ref="Dt 22, 28-29" lemma="dimitto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dimittere</w>
+    <w ref="Dt 22, 28-29" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="Dt 22, 28-29" lemma="cunctus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">cunctis</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

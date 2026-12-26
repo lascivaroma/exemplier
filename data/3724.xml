@@ -1,0 +1,50 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">109</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">I [16], 1</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:I [16], 1">
+    <w ref="I [16], 1" lemma="Apostolus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Apostolus</w>
+    <w ref="I [16], 1" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicit</w>
+    <w ref="I [16], 1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="I [16], 1" lemma="neque" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">Neque</w>
+    <w ref="I [16], 1" lemma="fornicarius" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#voisenet">fornicarii</w>
+    <w ref="I [16], 1" lemma="regnum" pos="NOMcom" msd="Case=Acc|Numb=Sing">regnum</w>
+    <w ref="I [16], 1" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="I [16], 1" lemma="possideo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">possidebunt</w>
+    <w ref="I [16], 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="I [16], 1" lemma="adolesco1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">Adolescens</w>
+    <w ref="I [16], 1" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="I [16], 1" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="I [16], 1" lemma="uirgo" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">virgine</w>
+    <w ref="I [16], 1" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">peccaverit</w>
+    <w ref="I [16], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 1" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="I [16], 1" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="I [16], 1" lemma="pono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">poenit</w>
+    <w ref="I [16], 1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="I [16], 1" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="I [16], 1" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=Fem">una</w>
+    <w ref="I [16], 1" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="I [16], 1" lemma="uicis" pos="NOMcom" msd="Case=Abl|Numb=Sing">vice</w>
+    <w ref="I [16], 1" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="I [16], 1" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="I [16], 1" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">peccat</w>
+    <w ref="I [16], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 1" lemma="aliquis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">aliquid</w>
+    <w ref="I [16], 1" lemma="leuigo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">levigetur</w>
+    <w ref="I [16], 1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="I [16], 1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -52,7 +52,7 @@ AUTO_FACETS = {
 }
 WORDS = {"sex_worker": "sex worker", "excitement": "excitement only", "no_act": "no act",
          "unspecified": "unspecified intercourse",
-         "medical": "medical or technical", "both": "mutual or self"}
+         "medical": "medical or technical", "cross_dressing": "cross-dressing", "both": "mutual or self"}
 MONTERO = ROOT_DIR / "montero" / "index.json"
 ANNOTATIONS = ROOT_DIR / "annotations" / "machine.jsonl"
 
@@ -127,6 +127,7 @@ def parse_excerpt(path):
         "ref": scope_of(source),
         "urn": clean(source.findtext("idno[@type='CTS_URN']")),
         "adamsPage": int(adams[0]) if adams else None,
+        "voisenetPages": [int(n) for b in others if b["ref"] == "voisenet" for n in b["scope"].split(", ") if n.isdigit()],
         "tags": root.get("ana", "").replace("#", "").split(),
         "bibls": others,
         "bibliography": [b["ref"] for b in others],
@@ -282,6 +283,34 @@ def adams_outline(excerpts, lang="en"):
     return outline["note"], chapters, pages
 
 
+def voisenet_outline(excerpts):
+    """The plan of voisenet.json, each section with the typed pages that have excerpts.
+    An excerpt cited on several pages is listed on each of them."""
+    outline = json.loads((SITE_DIR / "voisenet.json").read_text(encoding="utf-8"))
+    pages = {}
+    for e in excerpts:
+        for number in e["voisenetPages"]:
+            pages.setdefault(number, []).append(e)
+    left = {
+        number: {"number": number, "count": len(items),
+                 "acts": [a for a, _ in Counter(a for e in items for a in e["auto"].get("act", [])).most_common(3)]}
+        for number, items in sorted(pages.items())
+    }
+    chapters = []
+    for chapter in outline["chapters"]:
+        sections = [dict(s, pages=[left.pop(n) for n in list(left) if s["from"] <= n <= s["to"]])
+                    for s in chapter["sections"]]
+        rest = [left.pop(n) for n in list(left) if chapter["from"] <= n <= chapter["to"]]
+        if rest:
+            sections.insert(0, {"title": "", "pages": rest})
+        sections = [s for s in sections if s["pages"]]
+        if sections:
+            chapters.append(dict(chapter, sections=sections))
+    if left:
+        chapters.append({"title": "…", "sections": [{"title": "", "pages": list(left.values())}]})
+    return chapters, pages
+
+
 def set_centuries(excerpts):
     """Century of each author (negative: BC), from centuries.json; None if unknown."""
     centuries = json.loads((SITE_DIR / "centuries.json").read_text(encoding="utf-8"))
@@ -345,7 +374,8 @@ def set_montero(excerpts):
             e["montero"].append({"page": entry["page"], "section": section["slug"],
                                  "lineage": [*section["parents"], section["slug"]], "words": entry["words"]})
         e["source"] = [name for name, cited in
-                       (("adams", e["adamsPage"] is not None), ("montero", bool(e["montero"]))) if cited]
+                       (("adams", e["adamsPage"] is not None), ("montero", bool(e["montero"])),
+                        ("voisenet", "voisenet" in e["bibliography"])) if cited]
         e["section"] = list(dict.fromkeys(s for m in e["montero"] for s in m["lineage"]))
         e["term"] = sorted({w for m in e["montero"] for w in m["words"]})
         e["monteroPages"] = sorted({m["page"] for m in e["montero"]})
@@ -494,7 +524,7 @@ def render_language(env, out, lang, excerpts):
     section_of = {s["slug"]: s for s in sections}
     prefix = LANGUAGES[lang]
     base = out / prefix
-    for folder in ("excerpts", "indexes", "adams", "tll", "montero"):
+    for folder in ("excerpts", "indexes", "adams", "tll", "montero", "voisenet"):
         (base / folder).mkdir(parents=True, exist_ok=True)
 
     def t(key):
@@ -522,8 +552,9 @@ def render_language(env, out, lang, excerpts):
 
     render("index.html", "index.html", total=len(excerpts))
     # Excerpts not taken from Montero Cartelle's quotations are those of the thesis.
-    thesis = sum(1 for e in excerpts if "adams" in e["bibliography"] or not e["montero"])
-    render(f"about_{lang}.html", "about.html", total=len(excerpts), thesis=thesis)
+    thesis = sum(1 for e in excerpts if "adams" in e["bibliography"] or not {"montero", "voisenet"} & set(e["bibliography"]))
+    voisenet = sum(1 for e in excerpts if "voisenet" in e["bibliography"] and e["source"] == ["voisenet"])
+    render(f"about_{lang}.html", "about.html", total=len(excerpts), thesis=thesis, voisenet=voisenet)
     render("search.html", "search.html", config={
         "lang": lang,
         "assets": "../" * prefix.count("/"),
@@ -568,6 +599,21 @@ def render_language(env, out, lang, excerpts):
             e=excerpt, words=display_tokens(excerpt["tokens"]), auto_facets=list(AUTO_FACETS),
             previous=excerpts[i - 1] if i else None,
             following=excerpts[i + 1] if i + 1 < len(excerpts) else None,
+        )
+
+    chapters, by_page = voisenet_outline(excerpts)
+    render("voisenet_index.html", "voisenet/index.html", chapters=chapters)
+    numbers = sorted(by_page)
+    for i, number in enumerate(numbers):
+        chapter, section = next(
+            (c, s) for c in chapters for s in c["sections"]
+            if any(p["number"] == number for p in s["pages"]))
+        render(
+            "voisenet_page.html", f"voisenet/{number}.html",
+            number=number, chapter=chapter["title"], section=section["title"],
+            previous=numbers[i - 1] if i else None,
+            following=numbers[i + 1] if i + 1 < len(numbers) else None,
+            excerpts=[(e, display_tokens(e["tokens"])) for e in by_page[number]],
         )
 
     note, chapters, by_page = adams_outline(excerpts, lang)

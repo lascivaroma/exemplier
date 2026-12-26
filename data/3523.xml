@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">46</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Lévitique</title>,
+        <biblScope unit="ref">6,10</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg003.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg003.obi-lat1:6,10">
+    <w ref="6,10" lemma="neque" pos="ADVneg" msd="MORPH=empty">neque</w>
+    <w ref="6,10" lemma="mollis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos" ana="#voisenet">molles</w>
+    <w ref="6,10" lemma="neque" pos="ADVneg" msd="MORPH=empty">neque</w>
+    <w ref="6,10" lemma="masculus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Masc|Deg=Pos" ana="#voisenet">masculorum</w>
+    <w ref="6,10" lemma="concubitor" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#voisenet">concubitores</w>
+    <w ref="6,10" lemma="neque" pos="ADVneg" msd="MORPH=empty">neque</w>
+    <w ref="6,10" lemma="fur" pos="NOMcom" msd="Case=Nom|Numb=Plur">fures</w>
+    <w ref="6,10" lemma="neque" pos="ADVneg" msd="MORPH=empty">neque</w>
+    <w ref="6,10" lemma="auarus2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">avari</w>
+    <w ref="6,10" lemma="neque" pos="ADVneg" msd="MORPH=empty">neque</w>
+    <w ref="6,10" lemma="ebriosus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">ebriosi</w>
+    <w ref="6,10" lemma="neque" pos="ADVneg" msd="MORPH=empty">neque</w>
+    <w ref="6,10" lemma="maledicus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">maledici</w>
+    <w ref="6,10" lemma="neque" pos="ADVneg" msd="MORPH=empty">neque</w>
+    <w ref="6,10" lemma="rapax" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">rapaces</w>
+    <w ref="6,10" lemma="regnum" pos="NOMcom" msd="Case=Acc|Numb=Sing">regnum</w>
+    <w ref="6,10" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="6,10" lemma="possideo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">possidebunt</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

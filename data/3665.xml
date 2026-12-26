@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">87</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Concilium Ancyranum</title>,
+        <biblScope unit="ref"></biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:concilium-ancyranum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:concilium-ancyranum.lat1">
+    <w ref="" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="" lemma="concilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">concilio</w>
+    <w ref="" lemma="Ancyranus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">Ancyrano</w>
+    <w ref="" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="" lemma="capio2" pos="VER" msd="Numb=Sing">cap</w>
+    <w ref="" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="" lemma="3" pos="ADJcar" msd="MORPH=empty">9</w>
+    <w ref="" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="" lemma="uirginitas" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">virginitatem</w>
+    <w ref="" lemma="profiteor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep" ana="#voisenet">professae</w>
+    <w ref="" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sunt</w>
+    <w ref="" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="" lemma="sub" pos="PRE" msd="MORPH=empty" ana="#voisenet">sub</w>
+    <w ref="" lemma="soror" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">sororis</w>
+    <w ref="" lemma="habitus1" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">habitu</w>
+    <w ref="" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com" ana="#voisenet">aliquibus</w>
+    <w ref="" lemma="commoror1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3" ana="#voisenet">commorantur</w>
+    <w ref="" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="" lemma="quotquot1" pos="PROrel" msd="Case=Ind">Quotquot</w>
+    <w ref="" lemma="uirginitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginitatem</w>
+    <w ref="" lemma="promitto" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">promittentes</w>
+    <w ref="" lemma="irritus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">irritam</w>
+    <w ref="" lemma="facio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">faciunt</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

@@ -1,0 +1,81 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">17, 27, 28, 43, 79</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">IV [19], 7</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:IV [19], 7">
+    <w ref="IV [19], 7" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV [19], 7" lemma="uxoro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">uxoratus</w>
+    <w ref="IV [19], 7" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="IV [19], 7" lemma="ancilla" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">ancilla</w>
+    <w ref="IV [19], 7" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">sua</w>
+    <w ref="IV [19], 7" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">dormierit</w>
+    <w ref="IV [19], 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 7" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="IV [19], 7" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="IV [19], 7" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="IV [19], 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 7" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV [19], 7" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="IV [19], 7" lemma="secundus2" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">secundo</w>
+    <w ref="IV [19], 7" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="IV [19], 7" lemma="3" pos="ADJord" msd="MORPH=empty">III</w>
+    <w ref="IV [19], 7" lemma="quadragesimus" pos="ADJord" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">quadragesimas</w>
+    <w ref="IV [19], 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 7" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="IV [19], 7" lemma="legitimus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">legitimis</w>
+    <w ref="IV [19], 7" lemma="feriae" pos="NOMcom" msd="Case=Abl|Numb=Plur">feriis</w>
+    <w ref="IV [19], 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 7" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="IV [19], 7" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="IV [19], 7" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="IV [19], 7" lemma="mensis" pos="NOMcom" msd="Case=Abl|Numb=Plur">mensibus</w>
+    <w ref="IV [19], 7" lemma="primus" pos="ADJord" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Sup">primis</w>
+    <w ref="IV [19], 7" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="IV [19], 7" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="IV [19], 7" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="IV [19], 7" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="IV [19], 7" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineat</w>
+    <w ref="IV [19], 7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV [19], 7" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">Illa</w>
+    <w ref="IV [19], 7" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="IV [19], 7" lemma="inuitus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">invita</w>
+    <w ref="IV [19], 7" lemma="patior" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep" ana="#voisenet">passa</w>
+    <w ref="IV [19], 7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">est</w>
+    <w ref="IV [19], 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 7" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="IV [19], 7" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Sing">dies</w>
+    <w ref="IV [19], 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 7" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="IV [19], 7" lemma="consentiens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com">consentiens</w>
+    <w ref="IV [19], 7" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="IV [19], 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 7" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="IV [19], 7" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="IV [19], 7" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="IV [19], 7" lemma="legitimus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">legitimas</w>
+    <w ref="IV [19], 7" lemma="feriae" pos="NOMcom" msd="Case=Acc|Numb=Plur">ferias</w>
+    <w ref="IV [19], 7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="IV [19], 7" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV [19], 7" lemma="uxoro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">uxoratus</w>
+    <w ref="IV [19], 7" lemma="intro1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">intrat</w>
+    <w ref="IV [19], 7" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="IV [19], 7" lemma="ancilla" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">ancillam</w>
+    <w ref="IV [19], 7" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">suam</w>
+    <w ref="IV [19], 7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV [19], 7" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eamque</w>
+    <w ref="IV [19], 7" lemma="que" pos="CON" msd="MORPH=empty">{eamque}</w>
+    <w ref="IV [19], 7" lemma="concubina" pos="NOMcom" msd="Case=Acc|Numb=Sing">concubinam</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

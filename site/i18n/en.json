@@ -61,6 +61,10 @@
     "review_disputed": "Disputed at that check.",
     "indexes_title": "List of browsable facets",
     "indexes_auto_note": "Made by a language model and not reviewed by a person.",
+    "voisenet_title": "Voisenet, page by page",
+    "voisenet_intro": "The passages in the order of J. Voisenet's thesis on sexual offences in the penitentials.",
+    "voisenet_browse": "Browse them with filters.",
+    "voisenet_note": "Page numbers are those of the typescript; headings follow its plan. Sources were identified automatically, so a passage may not be the one meant.",
     "adams_title": "Adams, page by page",
     "adams_intro": "The excerpts in the order of J. N. Adams, The Latin Sexual Vocabulary, to be read alongside the book.",
     "page_word": "Page",
@@ -162,6 +166,13 @@
       "help": "Between the participants"
     },
     "author": {
+      "Raban Maur": "Rabanus Maurus",
+      "Halitgaire de Cambrai": "Halitgar of Cambrai",
+      "Grégoire de Tours": "Gregory of Tours",
+      "Hincmar de Reims": "Hincmar of Reims",
+      "Zacharie (pape)": "Pope Zachary",
+      "Jonas d'Orléans": "Jonas of Orléans",
+      "Burchard de Worms": "Burchard of Worms",
       "label": "Author",
       "help": "Author of the text"
     },
@@ -418,6 +429,8 @@
       "manual": "Manual",
       "excitement only": "Excitement only",
       "unspecified intercourse": "Intercourse, type unstated",
+      "castration": "Castration, self-mutilation",
+      "cross-dressing": "Cross-dressing",
       "other": "Other",
       "no act": "No act (anatomy, description)"
     },
@@ -470,7 +483,8 @@
       "adams": "Adams, The Latin Sexual Vocabulary",
       "TLL": "Thesaurus linguae Latinae",
       "ErnoutVenus": "Ernout, “Venus”",
-      "montero": "Montero Cartelle, El latín erótico"
+      "montero": "Montero Cartelle, El latín erótico",
+      "voisenet": "Voisenet, Les délits sexuels… dans les pénitentiels"
     },
     "author": {
       "Ambroise": "Ambrose",
@@ -547,7 +561,8 @@
     },
     "source": {
       "adams": "Adams",
-      "montero": "Montero Cartelle"
+      "montero": "Montero Cartelle",
+      "voisenet": "Voisenet"
     }
   },
   "grammar": {

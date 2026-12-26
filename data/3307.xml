@@ -1,0 +1,79 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">20, 21, 22</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Bedae</title>,
+        <biblScope unit="ref">III, 37</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-bedae.lat1:III, 37">
+    <w ref="III, 37" lemma="uxoro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">Uxoratus</w>
+    <w ref="III, 37" lemma="contineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">contineat</w>
+    <w ref="III, 37" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing" ana="#voisenet">se</w>
+    <w ref="III, 37" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="III, 37" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="III, 37" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="III, 37" lemma="natalis1" pos="NOMcom" msd="Case=Acc|Numb=Sing|Gend=Neut">natale</w>
+    <w ref="III, 37" lemma="dominus" pos="NOMcom" msd="Case=Gen|Numb=Sing">domini</w>
+    <w ref="III, 37" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="III, 37" lemma="pascha" pos="NOMcom" msd="Case=Ind">pascha</w>
+    <w ref="III, 37" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 37" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Com">omni</w>
+    <w ref="III, 37" lemma="dominicus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">dominica</w>
+    <w ref="III, 37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 37" lemma="4" pos="ADJcar" msd="MORPH=empty">IV</w>
+    <w ref="III, 37" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 37" lemma="6" pos="ADJcar" msd="MORPH=empty">VI</w>
+    <w ref="III, 37" lemma="feriae" pos="NOMcom" msd="Case=Nom|Numb=Plur">feria</w>
+    <w ref="III, 37" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="III, 37" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="III, 37" lemma="conceptio" pos="NOMcom" msd="Case=Abl|Numb=Sing">conceptione</w>
+    <w ref="III, 37" lemma="manifesto2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">manifestata</w>
+    <w ref="III, 37" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="III, 37" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="III, 37" lemma="nata" pos="NOMcom" msd="Case=Acc|Numb=Sing">natam</w>
+    <w ref="III, 37" lemma="suboles" pos="NOMcom" msd="Case=Acc|Numb=Sing">sobolem</w>
+    <w ref="III, 37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 37" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="III, 37" lemma="filius" pos="NOMcom" msd="Case=Nom|Numb=Sing">filius</w>
+    <w ref="III, 37" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="III, 37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 37" lemma="30" pos="ADJcar" msd="MORPH=empty">XXX</w>
+    <w ref="III, 37" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="III, 37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 37" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="III, 37" lemma="filia" pos="NOMcom" msd="Case=Nom|Numb=Sing">filia</w>
+    <w ref="III, 37" lemma="cL" pos="CONcoo" msd="Numb=Sing">XL.</w>
+    <w ref="III, 37" lemma="sed" pos="CONcoo" msd="MORPH=empty">Sed</w>
+    <w ref="III, 37" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="III, 37" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="III, 37" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="III, 37" lemma="menstruus" pos="NOMcom" msd="Case=Gen|Numb=Sing|Gend=MascNeut">menstrui</w>
+    <w ref="III, 37" lemma="sanguis" pos="NOMcom" msd="Case=Gen|Numb=Sing">sanguinis</w>
+    <w ref="III, 37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 37" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="III, 37" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc" ana="#voisenet">qui</w>
+    <w ref="III, 37" lemma="tunc" pos="ADV" msd="Deg=Pos" ana="#voisenet">tunc</w>
+    <w ref="III, 37" lemma="misceo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">miscerit</w>
+    <w ref="III, 37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 37" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="III, 37" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="III, 37" lemma="primus" pos="ADJord" msd="Gend=MascNeut|Deg=Sup">primo</w>
+    <w ref="III, 37" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="III, 37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 37" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="III, 37" lemma="dominicus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">dominico</w>
+    <w ref="III, 37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 37" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="III, 37" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="III, 37" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

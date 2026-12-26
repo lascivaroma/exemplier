@@ -1,0 +1,54 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">42</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Merseburgense a</title>,
+        <biblScope unit="ref">137</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-merseburgense-a.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-merseburgense-a.lat1:137">
+    <w ref="137" lemma="sacerdos" pos="NOMcom" msd="Case=Dat|Numb=Plur">Sacerdotibus</w>
+    <w ref="137" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="137" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="137" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">habere</w>
+    <w ref="137" lemma="sui" pos="PROref" msd="Case=Abl|Numb=Sing" ana="#voisenet">secum</w>
+    <w ref="137" lemma="cum3" pos="CON" msd="MORPH=empty" ana="#voisenet">{secum}</w>
+    <w ref="137" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">feminas</w>
+    <w ref="137" lemma="extra2" pos="PRE" msd="MORPH=empty">extra</w>
+    <w ref="137" lemma="mater" pos="NOMcom" msd="Case=Acc|Numb=Sing">matrem</w>
+    <w ref="137" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="137" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Sing">sororem</w>
+    <w ref="137" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="137" lemma="auia" pos="NOMcom" msd="Case=Acc|Numb=Sing">aviam</w>
+    <w ref="137" lemma="*" pos="PUNC" msd="MORPH=empty">*</w>
+    <w ref="137" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="137" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="137" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="137" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="137" lemma="*" pos="PUNC" msd="MORPH=empty">*</w>
+    <w ref="137" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="137" lemma="amita" pos="NOMcom" msd="Case=Acc|Numb=Sing">amitam</w>
+    <w ref="137" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="137" lemma="Nihil" pos="CONcoo" msd="Numb=Sing">Nie</w>
+    <w ref="137" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="137" lemma="hl" pos="PROdem" msd="Case=Nom|Numb=Plur">Hl</w>
+    <w ref="137" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="137" lemma="2" pos="ADJcar" msd="MORPH=empty">2</w>
+    <w ref="137" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="137" lemma="ceo" pos="ADJadv.ord" msd="Case=Acc|Numb=Plur|Gend=&lt;PAD&gt;|Deg=Sup|Mood=Par|Tense=Pres|Voice=Act|Person=1">c</w>
+    <w ref="137" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="137" lemma="pono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Poenit</w>
+    <w ref="137" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="137" lemma="merseburgens" pos="ADV" msd="Deg=Pos">Merseburgense</w>
+    <w ref="137" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="137" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="137" lemma="3" pos="ADJcar" msd="MORPH=empty">405</w>
+  </quote>
+</div>

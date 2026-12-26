@@ -1,0 +1,92 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">31</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Hincmar de Reims</persName> [<persName xml:lang="eng">Hincmar of Reims</persName>]
+        </author>,
+        <title xml:lang="lat">De divortio Lotharii</title>,
+        <biblScope unit="ref">PL 125, c. 657</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:hincmarus-de-diuortio-lotharii.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:hincmarus-de-diuortio-lotharii.lat1:PL 125, c. 657">
+    <w ref="PL 125, c. 657" lemma="quandiu" pos="ADVrel" msd="MORPH=empty">Quandiu</w>
+    <w ref="PL 125, c. 657" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vivit</w>
+    <w ref="PL 125, c. 657" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="licet3" pos="CONsub" msd="MORPH=empty">licet</w>
+    <w ref="PL 125, c. 657" lemma="adulter1" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">adulter</w>
+    <w ref="PL 125, c. 657" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sit</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="licet3" pos="CONsub" msd="MORPH=empty">licet</w>
+    <w ref="PL 125, c. 657" lemma="sodomitus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">sodomita</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="licet3" pos="CONsub" msd="Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="PL 125, c. 657" lemma="flagitium" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">flagitiis</w>
+    <w ref="PL 125, c. 657" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com" ana="#voisenet">omnibus</w>
+    <w ref="PL 125, c. 657" lemma="cooperio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">coopertus</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="PL 125, c. 657" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="PL 125, c. 657" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="PL 125, c. 657" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="PL 125, c. 657" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="PL 125, c. 657" lemma="scelus" pos="NOMcom" msd="Case=Acc|Numb=Plur">scelera</w>
+    <w ref="PL 125, c. 657" lemma="derelinquo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">derelictus</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="maritus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">maritus</w>
+    <w ref="PL 125, c. 657" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="PL 125, c. 657" lemma="reputo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">reputatur</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="PL 125, c. 657" lemma="alter" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascNeut">alterum</w>
+    <w ref="PL 125, c. 657" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="PL 125, c. 657" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">accipere</w>
+    <w ref="PL 125, c. 657" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="PL 125, c. 657" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="PL 125, c. 657" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="PL 125, c. 657" lemma="nec2" pos="CONcoo" msd="MORPH=empty">Nec</w>
+    <w ref="PL 125, c. 657" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="PL 125, c. 657" lemma="Apostolus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Apostolus</w>
+    <w ref="PL 125, c. 657" lemma="proprius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">propria</w>
+    <w ref="PL 125, c. 657" lemma="auctoritas" pos="NOMcom" msd="Case=Abl|Numb=Sing">auctoritate</w>
+    <w ref="PL 125, c. 657" lemma="decerno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">decernit</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="PL 125, c. 657" lemma="Christus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Christo</w>
+    <w ref="PL 125, c. 657" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="PL 125, c. 657" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Sing">se</w>
+    <w ref="PL 125, c. 657" lemma="loquor" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">loquente</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="PL 125, c. 657" lemma="aio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ait</w>
+    <w ref="PL 125, c. 657" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="PL 125, c. 657" lemma="Euangelium" pos="NOMpro" msd="Case=Abl|Numb=Sing">Evangelio</w>
+    <w ref="PL 125, c. 657" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="PL 125, c. 657" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="PL 125, c. 657" lemma="dimitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dimittit</w>
+    <w ref="PL 125, c. 657" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="PL 125, c. 657" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="excipio" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">excepta</w>
+    <w ref="PL 125, c. 657" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="PL 125, c. 657" lemma="fornicatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">fornicationis</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">facit</w>
+    <w ref="PL 125, c. 657" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="PL 125, c. 657" lemma="maechor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass" ana="#voisenet">maechari</w>
+    <w ref="PL 125, c. 657" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="PL 125, c. 657" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="PL 125, c. 657" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="PL 125, c. 657" lemma="dimitto" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">dimissam</w>
+    <w ref="PL 125, c. 657" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">acceperit</w>
+    <w ref="PL 125, c. 657" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="PL 125, c. 657" lemma="adulter1" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">adulter</w>
+    <w ref="PL 125, c. 657" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">est</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">85</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Halitgaire de Cambrai</persName> [<persName xml:lang="eng">Halitgar of Cambrai</persName>]
+        </author>,
+        <title xml:lang="lat">De vitiis et virtutibus</title>,
+        <biblScope unit="ref">IV, 22 (PL 105, 684-685)</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:halitgarius-de-uitiis-et-uirtutibus.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:halitgarius-de-uitiis-et-uirtutibus.lat1:IV, 22 (PL 105, 684-685)">
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="monacha" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">monacham</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">quam</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">Dei</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="ancilla" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">ancillam</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="appello1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">appellant</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">conjugio</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">duxerit</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="anathema" pos="NOMcom" msd="Case=Nom|Numb=Sing">anathema</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="IV, 22 (PL 105, 684-685)" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

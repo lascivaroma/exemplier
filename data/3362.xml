@@ -1,0 +1,61 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">27, 68, 73, 80</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">III, 27</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:III, 27">
+    <w ref="III, 27" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="III, 27" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="III, 27" lemma="fornico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="III, 27" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="III, 27" lemma="uidua" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">vidua</w>
+    <w ref="III, 27" lemma="aut" pos="CONcoo" msd="MORPH=empty" ana="#voisenet">aut</w>
+    <w ref="III, 27" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">puella</w>
+    <w ref="III, 27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 27" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="III, 27" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="III, 27" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="III, 27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 27" lemma="reddo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">reddito</w>
+    <w ref="III, 27" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="III, 27" lemma="humiliatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">humiliationis</w>
+    <w ref="III, 27" lemma="pretium" pos="NOMcom" msd="Case=Abl|Numb=Sing">pretio</w>
+    <w ref="III, 27" lemma="parens1" pos="NOMcom" msd="Case=Dat|Numb=Plur">parentibus</w>
+    <w ref="III, 27" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="III, 27" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="III, 27" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="III, 27" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="III, 27" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="III, 27" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="III, 27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 27" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="III, 27" lemma="uoluntas" pos="NOMcom" msd="Case=Nom|Numb=Sing">voluntas</w>
+    <w ref="III, 27" lemma="parens1" pos="NOMcom" msd="Case=Gen|Numb=Plur">parentum</w>
+    <w ref="III, 27" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=MascNeut">eorum</w>
+    <w ref="III, 27" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="III, 27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 27" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="III, 27" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="III, 27" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="III, 27" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="III, 27" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="III, 27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 27" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="III, 27" lemma="5" pos="ADJcar" msd="Deg=Pos">V</w>
+    <w ref="III, 27" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="III, 27" lemma="peniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteant</w>
+    <w ref="III, 27" lemma="ambo2" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=MascNeut">ambo</w>
+    <w ref="III, 27" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

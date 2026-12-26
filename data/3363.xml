@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">27, 83</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">III, 32</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:III, 32">
+    <w ref="III, 32" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="III, 32" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="III, 32" lemma="intro1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">intrat</w>
+    <w ref="III, 32" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="III, 32" lemma="ancilla" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">ancillam</w>
+    <w ref="III, 32" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">suam</w>
+    <w ref="III, 32" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 32" lemma="uenundo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">venundet</w>
+    <w ref="III, 32" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="III, 32" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 32" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="III, 32" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="III, 32" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="III, 32" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="III, 32" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="III, 32" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">genuerit</w>
+    <w ref="III, 32" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">filium</w>
+    <w ref="III, 32" lemma="ex" pos="PRE" msd="MORPH=empty" ana="#voisenet">ex</w>
+    <w ref="III, 32" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">ea</w>
+    <w ref="III, 32" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III, 32" lemma="libero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">liberet</w>
+    <w ref="III, 32" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="III, 32" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

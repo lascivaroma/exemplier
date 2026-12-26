@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">46</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">II, title</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:II, title">
+    <w ref="II, title" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
+    <w ref="II, title" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">fornicatione</w>
+    <w ref="II, title" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II, title" lemma="reliquus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Neut|Deg=Pos">reliqua</w>
+    <w ref="II, title" lemma="ingenium" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">ingenia</w>
+    <w ref="II, title" lemma="luxorior" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Dep" ana="#voisenet">luxoriandi</w>
+    <w ref="II, title" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="II, title" lemma="immundus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos" ana="#voisenet">inmundas</w>
+    <w ref="II, title" lemma="pollutio" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">pollutiones</w>
+    <w ref="II, title" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II, title" lemma="ludus" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">ludis</w>
+    <w ref="II, title" lemma="puerilis" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos" ana="#voisenet">puerilibus</w>
+    <w ref="II, title" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

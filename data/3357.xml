@@ -1,0 +1,46 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">27</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Capitula Dacheriana</title>,
+        <biblScope unit="ref">84</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:capitula-dacheriana.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:capitula-dacheriana.lat1:84">
+    <w ref="84" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="84" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="84" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="84" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="84" lemma="uirgo" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">virgine</w>
+    <w ref="84" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="84" lemma="1" pos="ADJord" msd="MORPH=empty">I</w>
+    <w ref="84" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="84" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="84" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="84" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="84" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="84" lemma="maritatum" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#voisenet">maritata</w>
+    <w ref="84" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="84" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="84" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="84" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="84" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="84" lemma="integer" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">integrum</w>
+    <w ref="84" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="84" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Masc">duos</w>
+    <w ref="84" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Masc">alios</w>
+    <w ref="84" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="84" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="84" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="84" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

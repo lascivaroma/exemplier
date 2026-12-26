@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">36</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">18, 5</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:18, 5">
+    <w ref="18, 5" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="18, 5" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="18, 5" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clericus</w>
+    <w ref="18, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18, 5" lemma="uel2" pos="CONcoo" msd="Deg=Pos">vel</w>
+    <w ref="18, 5" lemma="superus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Comp">superioris</w>
+    <w ref="18, 5" lemma="gradus" pos="NOMcom" msd="Case=Nom|Numb=Sing">gradus</w>
+    <w ref="18, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18, 5" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="18, 5" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="18, 5" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">habuit</w>
+    <w ref="18, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18, 5" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="18, 5" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="18, 5" lemma="conuersio" pos="NOMcom" msd="Case=Acc|Numb=Sing">conversionem</w>
+    <w ref="18, 5" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="18, 5" lemma="honor" pos="NOMcom" msd="Case=Acc|Numb=Sing">honorem</w>
+    <w ref="18, 5" lemma="clerico" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">clericatus</w>
+    <w ref="18, 5" lemma="iterum" pos="ADV" msd="Deg=Pos" ana="#voisenet">iterum</w>
+    <w ref="18, 5" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">eam</w>
+    <w ref="18, 5" lemma="cognosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">cognovit</w>
+    <w ref="18, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18, 5" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sciat</w>
+    <w ref="18, 5" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="18, 5" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">adulterium</w>
+    <w ref="18, 5" lemma="committo" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act" ana="#voisenet">commisisse</w>
+    <w ref="18, 5" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="18, 5" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="18, 5" lemma="superus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Com|Deg=Comp">superiori</w>
+    <w ref="18, 5" lemma="sententia" pos="NOMcom" msd="Case=Abl|Numb=Sing">sententia</w>
+    <w ref="18, 5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18, 5" lemma="unusquisque" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">unusquisque</w>
+    <w ref="18, 5" lemma="iuxta2" pos="PRE" msd="MORPH=empty">juxta</w>
+    <w ref="18, 5" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Sing">ordinem</w>
+    <w ref="18, 5" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="18, 5" lemma="pono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">poenit</w>
+    <w ref="18, 5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+    <note>Identification probable, mais non certaine, du passage visé par Voisenet.</note>
+</div>

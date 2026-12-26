@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">110</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vulgate</persName> [<persName xml:lang="eng">Vulgate</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/208174761/</idno>
+        </author>,
+        <title xml:lang="lat">Génèse</title>,
+        <biblScope unit="ref">Gen 2,24</biblScope>
+        <idno type="CTS_URN">urn:cts:greekLit:tlg0527.tlg001.obi-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:greekLit:tlg0527.tlg001.obi-lat1:Gen 2,24">
+    <w ref="Gen 2,24" lemma="quamobrem1" pos="ADVrel" msd="MORPH=empty">Quamobrem</w>
+    <w ref="Gen 2,24" lemma="relinquo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">relinquet</w>
+    <w ref="Gen 2,24" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="Gen 2,24" lemma="pater" pos="NOMcom" msd="Case=Acc|Numb=Sing">patrem</w>
+    <w ref="Gen 2,24" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Masc">suum</w>
+    <w ref="Gen 2,24" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="Gen 2,24" lemma="mater" pos="NOMcom" msd="Case=Acc|Numb=Sing">matrem</w>
+    <w ref="Gen 2,24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Gen 2,24" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="Gen 2,24" lemma="adhaereo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3" ana="#voisenet">adhaerebit</w>
+    <w ref="Gen 2,24" lemma="uxor" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#voisenet">uxori</w>
+    <w ref="Gen 2,24" lemma="suus" pos="PROpos.ref" msd="Case=Dat|Numb=Sing|Gend=Fem" ana="#voisenet">suae</w>
+    <w ref="Gen 2,24" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="Gen 2,24" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="Gen 2,24" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erunt</w>
+    <w ref="Gen 2,24" lemma="duo" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=Masc" ana="#voisenet">duo</w>
+    <w ref="Gen 2,24" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="Gen 2,24" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">carne</w>
+    <w ref="Gen 2,24" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">una</w>
+    <w ref="Gen 2,24" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">114</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Dacheriana</title>,
+        <biblScope unit="ref">68</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:dacheriana.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:dacheriana.lat1:68">
+    <w ref="68" lemma="Markus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Markus</w>
+    <w ref="68" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="68" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debet</w>
+    <w ref="68" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">uxorem</w>
+    <w ref="68" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">suam</w>
+    <w ref="68" lemma="nudus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos" ana="#voisenet">nudam</w>
+    <w ref="68" lemma="uideo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">videre</w>
+    <w ref="68" lemma="3" pos="ADJcar" msd="MORPH=empty">3</w>
+    <w ref="68" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="68" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="68" lemma="caisus" pos="ADJord" msd="Case=Acc|Numb=Sing">C.</w>
+    <w ref="68" lemma="3" pos="ADJcar" msd="MORPH=empty">69</w>
+    <w ref="68" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="68" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="68" lemma="th" pos="PROper" msd="Case=Acc|Numb=Sing">Th</w>
+    <w ref="68" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="68" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="68" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="68" lemma="3" pos="ADJcar" msd="MORPH=empty">14</w>
+    <w ref="68" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="68" lemma="§" pos="PUNC" msd="MORPH=empty">§</w>
+    <w ref="68" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="68" lemma="3" pos="ADJcar" msd="MORPH=empty">14</w>
+    <w ref="68" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="68" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+  </quote>
+</div>

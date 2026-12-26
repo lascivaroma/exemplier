@@ -1,0 +1,92 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">18, 36</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Zacharie (pape)</persName> [<persName xml:lang="eng">Pope Zachary</persName>]
+        </author>,
+        <title xml:lang="lat">Epistola VIII ad Pipinum</title>,
+        <biblScope unit="ref">c. XI (PL 89, 934)</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:zacharias-papa-epistola-uiii-ad-pipinum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:zacharias-papa-epistola-uiii-ad-pipinum.lat1:c. XI (PL 89, 934)">
+    <w ref="c. XI (PL 89, 934)" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">Qui</w>
+    <w ref="c. XI (PL 89, 934)" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing">clerici</w>
+    <w ref="c. XI (PL 89, 934)" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="c. XI (PL 89, 934)" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="c. XI (PL 89, 934)" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Plur">uxoribus</w>
+    <w ref="c. XI (PL 89, 934)" lemma="abstineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">abstinere</w>
+    <w ref="c. XI (PL 89, 934)" lemma="debeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">debeant</w>
+    <w ref="c. XI (PL 89, 934)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XI (PL 89, 934)" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="c. XI (PL 89, 934)" lemma="concilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">concilio</w>
+    <w ref="c. XI (PL 89, 934)" lemma="Africanus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">Africano</w>
+    <w ref="c. XI (PL 89, 934)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XI (PL 89, 934)" lemma="capitulum" pos="NOMcom" msd="Case=Abl|Numb=Sing">capitulo</w>
+    <w ref="c. XI (PL 89, 934)" lemma="3" pos="ADJcar" msd="MORPH=empty">37</w>
+    <w ref="c. XI (PL 89, 934)" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="c. XI (PL 89, 934)" lemma="contineo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">continetur</w>
+    <w ref="c. XI (PL 89, 934)" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="c. XI (PL 89, 934)" lemma="praeterea" pos="ADV" msd="Deg=Pos">Praeterea</w>
+    <w ref="c. XI (PL 89, 934)" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="c. XI (PL 89, 934)" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="c. XI (PL 89, 934)" lemma="quidam" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">quorumdam</w>
+    <w ref="c. XI (PL 89, 934)" lemma="clericus" pos="NOMcom" msd="Case=Gen|Numb=Plur">clericorum</w>
+    <w ref="c. XI (PL 89, 934)" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="c. XI (PL 89, 934)" lemma="quamuis2" pos="CONsub" msd="MORPH=empty">quamvis</w>
+    <w ref="c. XI (PL 89, 934)" lemma="erga" pos="PRE" msd="MORPH=empty">erga</w>
+    <w ref="c. XI (PL 89, 934)" lemma="proprius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">proprias</w>
+    <w ref="c. XI (PL 89, 934)" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Plur">uxores</w>
+    <w ref="c. XI (PL 89, 934)" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="c. XI (PL 89, 934)" lemma="incontinentia" pos="NOMcom" msd="Case=Nom|Numb=Sing">incontinentia</w>
+    <w ref="c. XI (PL 89, 934)" lemma="refero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">referretur</w>
+    <w ref="c. XI (PL 89, 934)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XI (PL 89, 934)" lemma="placeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">placuit</w>
+    <w ref="c. XI (PL 89, 934)" lemma="episcopus" pos="NOMcom" msd="Case=Acc|Numb=Plur">episcopos</w>
+    <w ref="c. XI (PL 89, 934)" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="c. XI (PL 89, 934)" lemma="presbyter" pos="NOMcom" msd="Case=Acc|Numb=Plur">presbyteros</w>
+    <w ref="c. XI (PL 89, 934)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XI (PL 89, 934)" lemma="seu1" pos="CONcoo" msd="MORPH=empty">seu</w>
+    <w ref="c. XI (PL 89, 934)" lemma="diaconus" pos="NOMcom" msd="Case=Acc|Numb=Plur">diaconos</w>
+    <w ref="c. XI (PL 89, 934)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XI (PL 89, 934)" lemma="secundum2" pos="PRE" msd="Deg=Pos">secundum</w>
+    <w ref="c. XI (PL 89, 934)" lemma="proprius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">propria</w>
+    <w ref="c. XI (PL 89, 934)" lemma="statuo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">statuta</w>
+    <w ref="c. XI (PL 89, 934)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XI (PL 89, 934)" lemma="etiam" pos="ADV" msd="Deg=Pos" ana="#voisenet">etiam</w>
+    <w ref="c. XI (PL 89, 934)" lemma="ab" pos="PRE" msd="MORPH=empty" ana="#voisenet">ab</w>
+    <w ref="c. XI (PL 89, 934)" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">uxoribus</w>
+    <w ref="c. XI (PL 89, 934)" lemma="contineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">continere</w>
+    <w ref="c. XI (PL 89, 934)" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="c. XI (PL 89, 934)" lemma="qui1" pos="PROrel" msd="Gend=Neut">quod</w>
+    <w ref="c. XI (PL 89, 934)" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="c. XI (PL 89, 934)" lemma="facio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fecerint</w>
+    <w ref="c. XI (PL 89, 934)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XI (PL 89, 934)" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="c. XI (PL 89, 934)" lemma="ecclesiasticus" pos="NOMcom" msd="Case=Abl|Numb=Sing|Gend=MascNeut">ecclesiastico</w>
+    <w ref="c. XI (PL 89, 934)" lemma="officium" pos="NOMcom" msd="Case=Abl|Numb=Sing">officio</w>
+    <w ref="c. XI (PL 89, 934)" lemma="remoueo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">removeantur</w>
+    <w ref="c. XI (PL 89, 934)" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c. XI (PL 89, 934)" lemma="caeter" pos="NOMcom" msd="Case=Acc|Numb=Plur">Caeteros</w>
+    <w ref="c. XI (PL 89, 934)" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="c. XI (PL 89, 934)" lemma="clericus" pos="NOMcom" msd="Case=Acc|Numb=Plur">clericos</w>
+    <w ref="c. XI (PL 89, 934)" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="c. XI (PL 89, 934)" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">id</w>
+    <w ref="c. XI (PL 89, 934)" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="c. XI (PL 89, 934)" lemma="cogo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">cogi</w>
+    <w ref="c. XI (PL 89, 934)" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c. XI (PL 89, 934)" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="c. XI (PL 89, 934)" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="c. XI (PL 89, 934)" lemma="unusquisque" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">uniuscujusque</w>
+    <w ref="c. XI (PL 89, 934)" lemma="ecclesia" pos="NOMcom" msd="Case=Gen|Numb=Sing">Ecclesiae</w>
+    <w ref="c. XI (PL 89, 934)" lemma="consuetudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">consuetudinem</w>
+    <w ref="c. XI (PL 89, 934)" lemma="obseruo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">observari</w>
+    <w ref="c. XI (PL 89, 934)" lemma="debeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">debere</w>
+    <w ref="c. XI (PL 89, 934)" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

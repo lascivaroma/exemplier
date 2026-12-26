@@ -1,0 +1,77 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">18, 36, 90</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vinniani</title>,
+        <biblScope unit="ref">27</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uinniani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uinniani.lat1:27">
+    <w ref="27" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="27" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="27" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="27" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clericus</w>
+    <w ref="27" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="27" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="27" lemma="aliquis" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alicujus</w>
+    <w ref="27" lemma="gradus" pos="NOMcom" msd="Case=Nom|Numb=Sing">gradus</w>
+    <w ref="27" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="27" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="27" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="27" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="27" lemma="filius" pos="NOMcom" msd="Case=Abl|Numb=Plur">filiis</w>
+    <w ref="27" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="27" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Plur">filiabus</w>
+    <w ref="27" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="27" lemma="cleuentella" pos="NOMcom" msd="Case=Nom|Numb=Sing">cleventella</w>
+    <w ref="27" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="27" lemma="proprius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">propria</w>
+    <w ref="27" lemma="habito" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">habitet</w>
+    <w ref="27" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="27" lemma="redeo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">redeat</w>
+    <w ref="27" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="27" lemma="carnalis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos" ana="#voisenet">carnale</w>
+    <w ref="27" lemma="desiderium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">desiderium</w>
+    <w ref="27" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="27" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">genuerit</w>
+    <w ref="27" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing">filium</w>
+    <w ref="27" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="27" lemma="cleuentella" pos="NOMcom" msd="Case=Abl|Numb=Sing">cleventella</w>
+    <w ref="27" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="27" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="27" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">dicat</w>
+    <w ref="27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="27" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sciat</w>
+    <w ref="27" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="27" lemma="ruina" pos="NOMcom" msd="Case=Abl|Numb=Sing">ruina</w>
+    <w ref="27" lemma="magnus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Sup">maxima</w>
+    <w ref="27" lemma="cado" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">cecidisse</w>
+    <w ref="27" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="27" lemma="parum2" pos="ADJqua" msd="Deg=Comp">minus</w>
+    <w ref="27" lemma="peccatum" pos="NOMcom" msd="Case=Acc|Numb=Sing">peccatum</w>
+    <w ref="27" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="27" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="27" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="27" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Masc">clericus</w>
+    <w ref="27" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="27" lemma="iuuentus" pos="NOMcom" msd="Case=Abl|Numb=Sing">juventute</w>
+    <w ref="27" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="27" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="27" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="27" lemma="puella" pos="NOMcom" msd="Case=Abl|Numb=Sing">puella</w>
+    <w ref="27" lemma="alienus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">aliena</w>
+    <w ref="27" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">peccasset</w>
+    <w ref="27" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="27" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="27" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="27" lemma="uotum" pos="NOMcom" msd="Case=Acc|Numb=Sing">votum</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

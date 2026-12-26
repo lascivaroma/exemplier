@@ -1,0 +1,71 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">77</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Bedae</title>,
+        <biblScope unit="ref">XI, W p.264</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-bedae.lat1:XI, W p.264">
+    <w ref="XI, W p.264" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="XI, W p.264" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="XI, W p.264" lemma="somnium" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">somniis</w>
+    <w ref="XI, W p.264" lemma="uoluntas" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">voluntate</w>
+    <w ref="XI, W p.264" lemma="polluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">pollutus</w>
+    <w ref="XI, W p.264" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">est</w>
+    <w ref="XI, W p.264" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XI, W p.264" lemma="surgo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">surgat</w>
+    <w ref="XI, W p.264" lemma="canto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cantetque</w>
+    <w ref="XI, W p.264" lemma="que" pos="CON" msd="MORPH=empty">{cantetque}</w>
+    <w ref="XI, W p.264" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="XI, W p.264" lemma="psalmus" pos="NOMcom" msd="Case=Acc|Numb=Plur">psalmos</w>
+    <w ref="XI, W p.264" lemma="penitentialis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">penitentiales</w>
+    <w ref="XI, W p.264" lemma="unusquisque" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Masc">unumquemque</w>
+    <w ref="XI, W p.264" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="XI, W p.264" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="XI, W p.264" lemma="uirtus" pos="NOMcom" msd="Case=Acc|Numb=Sing">virtutem</w>
+    <w ref="XI, W p.264" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="XI, W p.264" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="XI, W p.264" lemma="mane1" pos="NOMcom" msd="Case=Acc|Deg=Pos">mane</w>
+    <w ref="XI, W p.264" lemma="30" pos="ADJcar" msd="MORPH=empty">XXX</w>
+    <w ref="XI, W p.264" lemma="psalmus" pos="NOMcom" msd="Case=Acc|Numb=Plur">psalmos</w>
+    <w ref="XI, W p.264" lemma="canto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cantet</w>
+    <w ref="XI, W p.264" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="XI, W p.264" lemma="uolo3" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">Volens</w>
+    <w ref="XI, W p.264" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="XI, W p.264" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="XI, W p.264" lemma="somnus" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">somnis</w>
+    <w ref="XI, W p.264" lemma="pecco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#voisenet">peccare</w>
+    <w ref="XI, W p.264" lemma="siue2" pos="CONsub" msd="MORPH=empty">sive</w>
+    <w ref="XI, W p.264" lemma="polluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">pollutus</w>
+    <w ref="XI, W p.264" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="XI, W p.264" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="XI, W p.264" lemma="uoluntas" pos="NOMcom" msd="Case=Abl|Numb=Sing">voluntate</w>
+    <w ref="XI, W p.264" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XI, W p.264" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="XI, W p.264" lemma="psalmus" pos="NOMcom" msd="Case=Acc|Numb=Plur">psalmos</w>
+    <w ref="XI, W p.264" lemma="canto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cantet</w>
+    <w ref="XI, W p.264" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="XI, W p.264" lemma="pecco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">peccare</w>
+    <w ref="XI, W p.264" lemma="1" pos="ADJcar" msd="MORPH=empty">1</w>
+    <w ref="XI, W p.264" lemma="1" pos="ADJcar" msd="MORPH=empty">1</w>
+    <w ref="XI, W p.264" lemma="|" pos="PUNC" msd="MORPH=empty">|</w>
+    <w ref="XI, W p.264" lemma="iole" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">ioll</w>
+    <w ref="XI, W p.264" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="XI, W p.264" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="XI, W p.264" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="XI, W p.264" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="XI, W p.264" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="XI, W p.264" lemma="item" pos="ADV" msd="Deg=Pos">item</w>
+    <w ref="XI, W p.264" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="XI, W p.264" lemma="misereor" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Dep|Person=2">Miserere</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

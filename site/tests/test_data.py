@@ -50,7 +50,8 @@ def test_montero_index_matches_the_bibliographies(excerpts, montero):
     indexed = {int(i) for i in montero["excerpts"]}
     cited = {i for i, e in excerpts.items() if "montero" in e["bibliography"]}
     assert indexed == cited
-    assert {i for i in excerpts if i >= FIRST_MONTERO_ONLY} <= cited
+    assert not [i for i, e in excerpts.items()
+                if i >= FIRST_MONTERO_ONLY and not {"montero", "voisenet"} & set(e["bibliography"])]
     for entries in montero["excerpts"].values():
         for entry in entries:
             assert isinstance(entry["words"], list) and 0 <= entry["section"] < len(montero["headings"])

@@ -1,0 +1,70 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">87, 89</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Raban Maur</persName> [<persName xml:lang="eng">Rabanus Maurus</persName>]
+        </author>,
+        <title xml:lang="lat">Liber poenitentium</title>,
+        <biblScope unit="ref">c.6, PL 112, 1408</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:rabanus-liber-poenitentium.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:rabanus-liber-poenitentium.lat1:c.6, PL 112, 1408">
+    <w ref="c.6, PL 112, 1408" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="c.6, PL 112, 1408" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="c.6, PL 112, 1408" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com" ana="#voisenet">masculis</w>
+    <w ref="c.6, PL 112, 1408" lemma="polluo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3" ana="#voisenet">polluuntur</w>
+    <w ref="c.6, PL 112, 1408" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.6, PL 112, 1408" lemma="scribo" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Neut">scriptum</w>
+    <w ref="c.6, PL 112, 1408" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="c.6, PL 112, 1408" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="c.6, PL 112, 1408" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
+    <w ref="c.6, PL 112, 1408" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">illis</w>
+    <w ref="c.6, PL 112, 1408" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="c.6, PL 112, 1408" lemma="irrationabiliter" pos="ADV" msd="Deg=Pos">irrationabiliter</w>
+    <w ref="c.6, PL 112, 1408" lemma="uersor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">versati</w>
+    <w ref="c.6, PL 112, 1408" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="c.6, PL 112, 1408" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.6, PL 112, 1408" lemma="siue2" pos="CONsub" msd="MORPH=empty">sive</w>
+    <w ref="c.6, PL 112, 1408" lemma="uersor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">versantur</w>
+    <w ref="c.6, PL 112, 1408" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.6, PL 112, 1408" lemma="quotquot1" pos="PROrel" msd="Case=Ind">quotquot</w>
+    <w ref="c.6, PL 112, 1408" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="c.6, PL 112, 1408" lemma="uicesimus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">vicesimum</w>
+    <w ref="c.6, PL 112, 1408" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="c.6, PL 112, 1408" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">tale</w>
+    <w ref="c.6, PL 112, 1408" lemma="crimen" pos="NOMcom" msd="Case=Acc|Numb=Sing">crimen</w>
+    <w ref="c.6, PL 112, 1408" lemma="committo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">commiserint</w>
+    <w ref="c.6, PL 112, 1408" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.6, PL 112, 1408" lemma="quindecim" pos="ADJcar" msd="Case=Ind">quindecim</w>
+    <w ref="c.6, PL 112, 1408" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="c.6, PL 112, 1408" lemma="exactus2" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">exactis</w>
+    <w ref="c.6, PL 112, 1408" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="c.6, PL 112, 1408" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="c.6, PL 112, 1408" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.6, PL 112, 1408" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="c.6, PL 112, 1408" lemma="mereor" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">mereantur</w>
+    <w ref="c.6, PL 112, 1408" lemma="oratio" pos="NOMcom" msd="Case=Gen|Numb=Plur">orationum</w>
+    <w ref="c.6, PL 112, 1408" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.6, PL 112, 1408" lemma="deinde" pos="ADV" msd="Deg=Pos">Deinde</w>
+    <w ref="c.6, PL 112, 1408" lemma="quinquennium" pos="NOMcom" msd="Case=Abl|Numb=Sing">quinquennio</w>
+    <w ref="c.6, PL 112, 1408" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="c.6, PL 112, 1408" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">hac</w>
+    <w ref="c.6, PL 112, 1408" lemma="communio1" pos="NOMcom" msd="Case=Abl|Numb=Sing">communione</w>
+    <w ref="c.6, PL 112, 1408" lemma="duro" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">durantes</w>
+    <w ref="c.6, PL 112, 1408" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="c.6, PL 112, 1408" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="c.6, PL 112, 1408" lemma="demum" pos="ADV" msd="Deg=Pos">demum</w>
+    <w ref="c.6, PL 112, 1408" lemma="oblatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">oblationis</w>
+    <w ref="c.6, PL 112, 1408" lemma="sacramentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">sacramenta</w>
+    <w ref="c.6, PL 112, 1408" lemma="contingo1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">contingant</w>
+    <w ref="c.6, PL 112, 1408" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="c.6, PL 112, 1408" lemma="discutio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">Discutiatur</w>
+    <w ref="c.6, PL 112, 1408" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

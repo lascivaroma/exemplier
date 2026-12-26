@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">54</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Raban Maur</persName> [<persName xml:lang="eng">Rabanus Maurus</persName>]
+        </author>,
+        <title xml:lang="lat">Liber poenitentium</title>,
+        <biblScope unit="ref">VI, PL 112, 1408C-D</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:rabanus-maurus-liber-poenitentium.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:rabanus-maurus-liber-poenitentium.lat1:VI, PL 112, 1408C-D">
+    <w ref="VI, PL 112, 1408C-D" lemma="quotquot1" pos="PROrel" msd="Case=Ind">Quotquot</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="perago" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">peracta</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="uiginti" pos="ADJcar" msd="Case=Ind">viginti</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="aetas" pos="NOMcom" msd="Case=Abl|Numb=Sing">aetate</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Plur">uxores</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habentes</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut" ana="#voisenet">hoc</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="peccatum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">peccato</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="prolabor2" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep" ana="#voisenet">prolapsi</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">sunt</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="uiginti" pos="ADJcar" msd="Case=Ind">viginti</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="quinque" pos="ADJcar" msd="Case=Ind">quinque</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="poenitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitudinem</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="gero" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">gerentes</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="suscipio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">suscipiantur</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="oratio" pos="NOMcom" msd="Case=Gen|Numb=Plur">orationum</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="quis1" pos="PROint" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="quinquennium" pos="NOMcom" msd="Case=Abl|Numb=Sing">quinquennio</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="perduro" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">perdurantes</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="demum" pos="ADV" msd="Deg=Pos">demum</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="oblatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">oblationis</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="sacramentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">sacramenta</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="percipio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">percipiant</w>
+    <w ref="VI, PL 112, 1408C-D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">89, 93, 98</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Columbani B</title>,
+        <biblScope unit="ref">2</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-columbani-b.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-columbani-b.lat1:2">
+    <w ref="2" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="2" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2" lemma="ruina" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">ruina</w>
+    <w ref="2" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup" ana="#voisenet">maxima</w>
+    <w ref="2" lemma="cado" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">ceciderit</w>
+    <w ref="2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing">filium</w>
+    <w ref="2" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">genuerit</w>
+    <w ref="2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="2" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="2" lemma="peregrinus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">peregrinus</w>
+    <w ref="2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="2" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="2" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="2" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="2" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="2" lemma="sacerdos" pos="NOMcom" msd="Case=Gen|Numb=Sing">sacerdotis</w>
+    <w ref="2" lemma="iudicium" pos="NOMcom" msd="Case=Abl|Numb=Sing">judicio</w>
+    <w ref="2" lemma="iungo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">jungatur</w>
+    <w ref="2" lemma="altarium" pos="NOMcom" msd="Case=Dat|Numb=Sing">altario</w>
+    <w ref="2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">27</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Vigilanum</title>,
+        <biblScope unit="ref">LXII</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-uigilanum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-uigilanum.lat1:LXII">
+    <w ref="LXII" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="LXII" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="LXII" lemma="intro1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">intrat</w>
+    <w ref="LXII" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="LXII" lemma="ancilla" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">ancillam</w>
+    <w ref="LXII" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem" ana="#voisenet">suam</w>
+    <w ref="LXII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="LXII" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="LXII" lemma="uenundo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">venundet</w>
+    <w ref="LXII" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="LXII" lemma="1" pos="ADJcar" msd="MORPH=empty">I</w>
+    <w ref="LXII" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="LXII" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="LXII" lemma="penio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">penit</w>
+    <w ref="LXII" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="LXII" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="LXII" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">genuerit</w>
+    <w ref="LXII" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">filium</w>
+    <w ref="LXII" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="LXII" lemma="libero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">liberet</w>
+    <w ref="LXII" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="LXII" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

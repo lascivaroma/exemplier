@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">107</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Grégoire de Tours</persName> [<persName xml:lang="eng">Gregory of Tours</persName>]
+        </author>,
+        <title xml:lang="lat">Historia Francorum</title>,
+        <biblScope unit="ref">VIII, 19</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:gregorius-turonensis-historia-francorum.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:gregorius-turonensis-historia-francorum.lat1:VIII, 19">
+    <w ref="VIII, 19" lemma="Dagulfus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Dagulfus</w>
+    <w ref="VIII, 19" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="VIII, 19" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="VIII, 19" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=MascNeut">uno</w>
+    <w ref="VIII, 19" lemma="clericum" pos="NOMcom" msd="Case=Abl|Numb=Sing">clerico</w>
+    <w ref="VIII, 19" lemma="uenio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">veniens</w>
+    <w ref="VIII, 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VIII, 19" lemma="domus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">domum</w>
+    <w ref="VIII, 19" lemma="meretrix" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#voisenet">meretricis</w>
+    <w ref="VIII, 19" lemma="ingredior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3" ana="#voisenet">ingreditur</w>
+    <w ref="VIII, 19" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VIII, 19" lemma="postquam" pos="CONsub" msd="MORPH=empty">Postquam</w>
+    <w ref="VIII, 19" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="VIII, 19" lemma="diu" pos="ADV" msd="Deg=Sup">diutissime</w>
+    <w ref="VIII, 19" lemma="bibo2" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">bibentes</w>
+    <w ref="VIII, 19" lemma="inebrio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">inebriati</w>
+    <w ref="VIII, 19" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="VIII, 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VIII, 19" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="VIII, 19" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=MascNeut" ana="#voisenet">uno</w>
+    <w ref="VIII, 19" lemma="stratum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">strato</w>
+    <w ref="VIII, 19" lemma="loco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3" ana="#voisenet">locantur</w>
+    <w ref="VIII, 19" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="VIII, 19" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">Quibus</w>
+    <w ref="VIII, 19" lemma="dormio" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">dormientibus</w>
+    <w ref="VIII, 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VIII, 19" lemma="aduenio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">adveniens</w>
+    <w ref="VIII, 19" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="VIII, 19" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="VIII, 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VIII, 19" lemma="accendo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">accenso</w>
+    <w ref="VIII, 19" lemma="stramen" pos="NOMcom" msd="Case=Abl|Numb=Sing">stramine</w>
+    <w ref="VIII, 19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="VIII, 19" lemma="eleuo1" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">elevata</w>
+    <w ref="VIII, 19" lemma="bipennis1" pos="NOMcom" msd="Case=Abl|Numb=Sing">bipenne</w>
+    <w ref="VIII, 19" lemma="uterque" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascNeut">utrumque</w>
+    <w ref="VIII, 19" lemma="perimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">peremit</w>
+    <w ref="VIII, 19" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,53 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">24, 67</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Bedae</title>,
+        <biblScope unit="ref">III §32, W p.223</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-bedae.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-bedae.lat1:III §32, W p.223">
+    <w ref="III §32, W p.223" lemma="paruulus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">Parvulus</w>
+    <w ref="III §32, W p.223" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="III §32, W p.223" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Comp">majore</w>
+    <w ref="III §32, W p.223" lemma="puer" pos="NOMcom" msd="Case=Abl|Numb=Sing">puero</w>
+    <w ref="III §32, W p.223" lemma="opprimo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">oppressus</w>
+    <w ref="III §32, W p.223" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III §32, W p.223" lemma="septimanus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">septimanam</w>
+    <w ref="III §32, W p.223" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III §32, W p.223" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="III §32, W p.223" lemma="consentio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">consentit</w>
+    <w ref="III §32, W p.223" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III §32, W p.223" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="III §32, W p.223" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="III §32, W p.223" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="III §32, W p.223" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="III §32, W p.223" lemma="complexus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">conplexu</w>
+    <w ref="III §32, W p.223" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">feminam</w>
+    <w ref="III §32, W p.223" lemma="illecebrose" pos="ADV" msd="Deg=Pos" ana="#voisenet">illecebrose</w>
+    <w ref="III §32, W p.223" lemma="polluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">pollutus</w>
+    <w ref="III §32, W p.223" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">est</w>
+    <w ref="III §32, W p.223" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III §32, W p.223" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="III §32, W p.223" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="III §32, W p.223" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="III §32, W p.223" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="III §32, W p.223" lemma="contactus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">contactu</w>
+    <w ref="III §32, W p.223" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com" ana="#voisenet">ejus</w>
+    <w ref="III §32, W p.223" lemma="inuerecundus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#voisenet">inverecundo</w>
+    <w ref="III §32, W p.223" lemma="ad2" pos="PRE" msd="MORPH=empty" ana="#voisenet">ad</w>
+    <w ref="III §32, W p.223" lemma="caro1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">carnem</w>
+    <w ref="III §32, W p.223" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="III §32, W p.223" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="III §32, W p.223" lemma="mensis" pos="NOMcom" msd="Case=Acc|Numb=Plur">menses</w>
+    <w ref="III §32, W p.223" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

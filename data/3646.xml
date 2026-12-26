@@ -1,0 +1,86 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">81, 88, 89</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Hubertense</title>,
+        <biblScope unit="ref">14</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-hubertense.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-hubertense.lat1:14">
+    <w ref="14" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="14" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="14" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="14" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="14" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Deo</w>
+    <w ref="14" lemma="uoueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">voverit</w>
+    <w ref="14" lemma="deseruio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">deservire</w>
+    <w ref="14" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="14" lemma="muto2" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">mutato</w>
+    <w ref="14" lemma="habitus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">habitu</w>
+    <w ref="14" lemma="secularis" pos="VER" msd="Deg=Pos|Mood=Inf|Tense=Pres|Voice=Dep">seculari</w>
+    <w ref="14" lemma="maritus1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#voisenet">maritum</w>
+    <w ref="14" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">duxerit</w>
+    <w ref="14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14" lemma="communio1" pos="NOMcom" msd="Case=Abl|Numb=Sing">communione</w>
+    <w ref="14" lemma="priuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">privetur</w>
+    <w ref="14" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="14" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="14" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="14" lemma="separo2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">separetur</w>
+    <w ref="14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">agat</w>
+    <w ref="14" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="14" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="14" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="14" lemma="ultra1" pos="ADV" msd="Deg=Pos">ultra</w>
+    <w ref="14" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="14" lemma="socio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">societur</w>
+    <w ref="14" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="14" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="14" lemma="uero4" pos="CONcoo" msd="Deg=Pos">vero</w>
+    <w ref="14" lemma="consecro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">consecrata</w>
+    <w ref="14" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14" lemma="similiter" pos="ADV" msd="Deg=Pos">similiter</w>
+    <w ref="14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="14" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="14" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="14" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="14" lemma="uoueo" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2">Vovete</w>
+    <w ref="14" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="14" lemma="reddo" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Pres|Voice=Act|Person=2">reddite</w>
+    <w ref="14" lemma="dominus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Domino</w>
+    <w ref="14" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Deo</w>
+    <w ref="14" lemma="uester" pos="PROpos" msd="Case=Dat|Numb=Sing|Gend=Masc">vestro</w>
+    <w ref="14" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="14" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="14" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="14" lemma="cum3" pos="CONsub" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="14" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com" ana="#voisenet">eisdem</w>
+    <w ref="14" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="14" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poenitet</w>
+    <w ref="14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="14" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="14" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="14" lemma="desponso" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">desponsata</w>
+    <w ref="14" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="14" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="14" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="14" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fornicaverit</w>
+    <w ref="14" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,77 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">41, 92, 95</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Merseburgense c</title>,
+        <biblScope unit="ref">4</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-merseburgense-c.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-merseburgense-c.lat1:4">
+    <w ref="4" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="4" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="4" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut" ana="#voisenet">quod</w>
+    <w ref="4" lemma="absum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">absit</w>
+    <w ref="4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="4" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">matre</w>
+    <w ref="4" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem" ana="#voisenet">sua</w>
+    <w ref="4" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="4" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="4" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Sing">sorore</w>
+    <w ref="4" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="4" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="4" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="4" lemma="commatriptum" pos="NOMcom" msd="Case=Abl|Numb=Sing">commatre</w>
+    <w ref="4" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="4" lemma="fontaneus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">fontanea</w>
+    <w ref="4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4" lemma="12" pos="ADJcar" msd="MORPH=empty">XII</w>
+    <w ref="4" lemma="ann" pos="ADVint" msd="MORPH=empty">ann</w>
+    <w ref="4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="4" lemma="poen" pos="NOMcom" msd="Case=Nom|Numb=Sing">poen</w>
+    <w ref="4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4" lemma="exsilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">exilio</w>
+    <w ref="4" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="4" lemma="diuersum" pos="NOMcom" msd="Case=Acc|Numb=Plur">diversa</w>
+    <w ref="4" lemma="regio" pos="NOMcom" msd="Case=Gen|Numb=Sing">regionis</w>
+    <w ref="4" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">agat</w>
+    <w ref="4" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4" lemma="insuper1" pos="ADV" msd="Deg=Pos">insuper</w>
+    <w ref="4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4" lemma="monasterium" pos="NOMcom" msd="Case=Abl|Numb=Sing">monasterio</w>
+    <w ref="4" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="4" lemma="consocio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">consociare</w>
+    <w ref="4" lemma="praecipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">praecipiat</w>
+    <w ref="4" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="4" lemma="ago" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">agendam</w>
+    <w ref="4" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="4" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="4" lemma="oratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">oratione</w>
+    <w ref="4" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4" lemma="uigilia" pos="NOMcom" msd="Case=Abl|Numb=Plur">vigiliis</w>
+    <w ref="4" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4" lemma="eleemosyna" pos="NOMcom" msd="Case=Acc|Numb=Plur">elemosynas</w>
+    <w ref="4" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">multas</w>
+    <w ref="4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="4" lemma="secularis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">secularis</w>
+    <w ref="4" lemma="actus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">actibus</w>
+    <w ref="4" lemma="ago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">agere</w>
+    <w ref="4" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="4" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">debeat</w>
+    <w ref="4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">77</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Cummeani</title>,
+        <biblScope unit="ref">II §19, W p.470</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-cummeani.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-cummeani.lat1:II §19, W p.470">
+    <w ref="II §19, W p.470" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="II §19, W p.470" lemma="in" pos="PRE" msd="MORPH=empty" ana="#voisenet">in</w>
+    <w ref="II §19, W p.470" lemma="somnus" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#voisenet">somnis</w>
+    <w ref="II §19, W p.470" lemma="uoluntas" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">voluntate</w>
+    <w ref="II §19, W p.470" lemma="polluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass" ana="#voisenet">pollutus</w>
+    <w ref="II §19, W p.470" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">est</w>
+    <w ref="II §19, W p.470" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II §19, W p.470" lemma="surgo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">surgat</w>
+    <w ref="II §19, W p.470" lemma="cano" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">canatque</w>
+    <w ref="II §19, W p.470" lemma="que" pos="CON" msd="MORPH=empty">{canatque}</w>
+    <w ref="II §19, W p.470" lemma="genuflecto" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">genuflectendo</w>
+    <w ref="II §19, W p.470" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="II §19, W p.470" lemma="psalmus" pos="NOMcom" msd="Case=Acc|Numb=Plur">psalmos</w>
+    <w ref="II §19, W p.470" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II §19, W p.470" lemma="crastinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">crastino</w>
+    <w ref="II §19, W p.470" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II §19, W p.470" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="II §19, W p.470" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="II §19, W p.470" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="II §19, W p.470" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="II §19, W p.470" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="II §19, W p.470" lemma="30" pos="ADJcar" msd="MORPH=empty">XXX</w>
+    <w ref="II §19, W p.470" lemma="psalmus" pos="NOMcom" msd="Case=Acc|Numb=Plur">psalmos</w>
+    <w ref="II §19, W p.470" lemma="flecto" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">flectendo</w>
+    <w ref="II §19, W p.470" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="II §19, W p.470" lemma="finis" pos="NOMcom" msd="Case=Abl|Numb=Sing">fine</w>
+    <w ref="II §19, W p.470" lemma="unusquisque" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Masc">unumquemque</w>
+    <w ref="II §19, W p.470" lemma="cano" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">canat</w>
+    <w ref="II §19, W p.470" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

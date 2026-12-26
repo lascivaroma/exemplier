@@ -1,0 +1,97 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">35, 71</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">[18] §3, W p.578</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:[18] §3, W p.578">
+    <w ref="[18] §3, W p.578" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="[18] §3, W p.578" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="[18] §3, W p.578" lemma="absum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">absit</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="aepiscopus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Masc|Deg=Pos">aepiscopi</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="presbitero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">presbiteri</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="diaconus" pos="NOMcom" msd="Case=Dat|Numb=Sing">diaconi</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Plur">monachi</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="subdiacus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Deg=Pos">subdiaconi</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="[18] §3, W p.578" lemma="reliquus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">reliqui</w>
+    <w ref="[18] §3, W p.578" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing">clerici</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="[18] §3, W p.578" lemma="talis" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">talibus</w>
+    <w ref="[18] §3, W p.578" lemma="persona" pos="NOMcom" msd="Case=Abl|Numb=Plur">personis</w>
+    <w ref="[18] §3, W p.578" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#voisenet">filios</w>
+    <w ref="[18] §3, W p.578" lemma="procreo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#voisenet">procreant</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="[18] §3, W p.578" lemma="augeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">augenda</w>
+    <w ref="[18] §3, W p.578" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="[18] §3, W p.578" lemma="poenitentia" pos="NOMcom" msd="Case=Nom|Numb=Sing">poenitentia</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="[18] §3, W p.578" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="clericum" pos="NOMcom" msd="Case=Gen|Numb=Sing">clerici</w>
+    <w ref="[18] §3, W p.578" lemma="6" pos="ADJcar" msd="MORPH=empty">VI</w>
+    <w ref="[18] §3, W p.578" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="[18] §3, W p.578" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="[18] §3, W p.578" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="[18] §3, W p.578" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="[18] §3, W p.578" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="[18] §3, W p.578" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="subdiacus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Masc|Deg=Pos">subdiaconi</w>
+    <w ref="[18] §3, W p.578" lemma="8" pos="ADJcar" msd="MORPH=empty">VIII</w>
+    <w ref="[18] §3, W p.578" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="tertius" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">IIII</w>
+    <w ref="[18] §3, W p.578" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="[18] §3, W p.578" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="[18] §3, W p.578" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="[18] §3, W p.578" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="diaconus" pos="NOMcom" msd="Case=Dat|Numb=Sing">diaconi</w>
+    <w ref="[18] §3, W p.578" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="[18] §3, W p.578" lemma="monachus" pos="NOMcom" msd="Case=Gen|Numb=Sing">monachi</w>
+    <w ref="[18] §3, W p.578" lemma="10" pos="ADJcar" msd="MORPH=empty">X</w>
+    <w ref="[18] §3, W p.578" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="5" pos="ADJcar" msd="MORPH=empty">V</w>
+    <w ref="[18] §3, W p.578" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="[18] §3, W p.578" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="[18] §3, W p.578" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="[18] §3, W p.578" lemma="aqua" pos="NOMcom" msd="Case=Nom|Numb=Sing">aqua</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="presbiteo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">presbiteri</w>
+    <w ref="[18] §3, W p.578" lemma="12" pos="ADJcar" msd="MORPH=empty">XII</w>
+    <w ref="[18] §3, W p.578" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="[18] §3, W p.578" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="[18] §3, W p.578" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="[18] §3, W p.578" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="[18] §3, W p.578" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="[18] §3, W p.578" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="[18] §3, W p.578" lemma="aepiscopus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">aepiscopi</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>

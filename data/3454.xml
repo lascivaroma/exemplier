@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#voisenet">
+        <author>J. Voisenet</author>,
+        <title xml:lang="fr">Les délits sexuels et leur répression dans les pénitentiels du Haut Moyen-Age</title>
+        (mémoire de maîtrise, Toulouse, 1978),
+        <biblScope unit="page">38</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Anonyme</persName> [<persName xml:lang="eng">Anonymous</persName>]
+        </author>,
+        <title xml:lang="lat">Poenitentiale Pseudo-Theodori</title>,
+        <biblScope unit="ref">20, 14</biblScope>
+        <idno type="CTS_URN">urn:cts:penitential:poenitentiale-pseudo-theodori.lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:penitential:poenitentiale-pseudo-theodori.lat1:20, 14">
+    <w ref="20, 14" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="20, 14" lemma="cum2" pos="PRE" msd="MORPH=empty" ana="#voisenet">cum</w>
+    <w ref="20, 14" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">filia</w>
+    <w ref="20, 14" lemma="uel2" pos="CONcoo" msd="Deg=Pos" ana="#voisenet">vel</w>
+    <w ref="20, 14" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#voisenet">sorore</w>
+    <w ref="20, 14" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3" ana="#voisenet">fornicaverit</w>
+    <w ref="20, 14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="20, 14" lemma="similiter" pos="ADV" msd="Deg=Pos">similiter</w>
+    <w ref="20, 14" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="20, 14" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+    <note>Texte issu d'une édition numérisée, corrigé automatiquement : à vérifier sur l'édition.</note>
+</div>
