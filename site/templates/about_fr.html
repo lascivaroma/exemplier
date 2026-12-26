@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}À propos – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <article class="col-md-9">
+    <h2>À propos</h2>
+    <p>La base des discours sexuels latins réunit {{ total }} extraits de la littérature et des inscriptions latines où la
+      sexualité est évoquée (dans un propos sur la reproduction ou la médecine, par exemple) ou mobilisée (comme insulte, par
+      exemple). Chaque extrait est identifié par une URN CTS et chaque mot porte un lemme, une partie du discours et sa
+      morphologie.</p>
+
+    <h3 class="h5 mt-4">D'où viennent les données</h3>
+    <dl>
+      <dt><span class="tag src-thesis">Annotations de la thèse</span></dt>
+      <dd>{{ thesis }} extraits réunis par Thibault Clérice pour sa thèse de doctorat, chacun avec une analyse manuelle du sens
+        d'un mot ou d'un groupe de mots. Le corpus est décrit à la fin du premier chapitre.</dd>
+      <dt><span class="tag src-adams">Adams</span></dt>
+      <dd>Le corpus est parti de J. N. Adams, <i>The Latin Sexual Vocabulary</i>. La <a href="{{ root }}adams/index.html">vue Adams</a>
+        suit le livre page par page et peut se lire à côté de lui. Le texte d'Adams n'est pas reproduit.</dd>
+      <dt><span class="tag src-montero">Montero Cartelle</span></dt>
+      <dd>{{ total - thesis }} autres passages cités par E. Montero Cartelle dans <i>El latín erótico</i>, recherchés dans leurs
+        textes sources, et le <a href="{{ root }}montero/index.html">classement</a> du livre. Sa prose n'est pas reproduite.
+        Les citations ont été lues sur une numérisation par un modèle de langue et n'ont pas été relues par un humain : il
+        faut s'attendre à des erreurs et à des manques.</dd>
+      <dt><span class="tag src-auto">Annotations automatiques</span></dt>
+      <dd>Participants, âge, acte, cadre, ton et consentement ont été proposés par un modèle de langue et contrôlés par une
+        seconde passe de modèle, sans relecture humaine. Ils ne font pas partie de la thèse et ne doivent pas être cités comme
+        des résultats.</dd>
+    </dl>
+
+    <h3 class="h5 mt-4">Ce que les chiffres ne disent pas</h3>
+    <p>Il s'agit d'un choix de passages commentés par des savants, et non d'un échantillon de la littérature latine. Une
+      fréquence ou une évolution dans les statistiques décrit ce choix. Les dates sont celles des auteurs, par siècle.</p>
+
+    <h3 class="h5 mt-4" id="bibliography">Bibliographie</h3>
+    {% include "bibliography.html" %}
+
+    <h3 class="h5 mt-4">Citer la base</h3>
+    <p>Clérice, Thibault. <i>Lasciva Roma, Exemplier</i>. <a href="https://github.com/lascivaroma/exemplier">github.com/lascivaroma/exemplier</a>.
+      ORCID <a href="https://orcid.org/0000-0003-1852-9204">0000-0003-1852-9204</a>. Données sous licence
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    <p class="small text-muted">Les textes latins proviennent des éditions indiquées pour chaque extrait. Photographies :
+      <a href="{{ assets }}static/SOURCES.md">crédits des images</a>.</p>
+  </article>
+</div>
+{% endblock %}

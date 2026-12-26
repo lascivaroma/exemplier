@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}About – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <article class="col-md-9">
+    <h2>About</h2>
+    <p>The Database of Latin Sexual Discourses gathers {{ total }} excerpts of Latin literature and inscriptions in which
+      sexuality is discussed (reproduction or medicine, for example) or used (as an insult, for example). Each excerpt is
+      identified by a CTS URN, and every word carries a lemma, a part of speech and its morphology.</p>
+
+    <h3 class="h5 mt-4">Where the data comes from</h3>
+    <dl>
+      <dt><span class="tag src-thesis">Thesis annotations</span></dt>
+      <dd>{{ thesis }} excerpts built by Thibault Clérice for his doctoral thesis, each with a manual analysis of the sense of a
+        word or group of words. The corpus is described at the end of its first chapter.</dd>
+      <dt><span class="tag src-adams">Adams</span></dt>
+      <dd>The corpus started from J. N. Adams, <i>The Latin Sexual Vocabulary</i>. The <a href="{{ root }}adams/index.html">Adams view</a>
+        follows the book page by page and can be read beside it. Adams' text is not reproduced.</dd>
+      <dt><span class="tag src-montero">Montero Cartelle</span></dt>
+      <dd>{{ total - thesis }} further passages quoted or cited by E. Montero Cartelle in <i>El latín erótico</i>, looked up in their
+        source texts, and the <a href="{{ root }}montero/index.html">classification</a> of the book. His prose is not reproduced.
+        The citations were read from a scan by a language model and have not been proofread by a person: expect errors and gaps.</dd>
+      <dt><span class="tag src-auto">Automatic annotations</span></dt>
+      <dd>Participants, age, act, setting, tone and consent were proposed by a language model and checked by a second model pass,
+        not by a person. They are not part of the thesis and should not be quoted as findings.</dd>
+    </dl>
+
+    <h3 class="h5 mt-4">What the figures do not say</h3>
+    <p>This is a selection of passages that scholars have discussed, not a sample of Latin literature. A frequency or a
+      change over time in the statistics describes this selection. Dates are those of the authors, by century.</p>
+
+    <h3 class="h5 mt-4" id="bibliography">Bibliography</h3>
+    {% include "bibliography.html" %}
+
+    <h3 class="h5 mt-4">How to cite</h3>
+    <p>Clérice, Thibault. <i>Lasciva Roma, Exemplier</i>. <a href="https://github.com/lascivaroma/exemplier">github.com/lascivaroma/exemplier</a>.
+      ORCID <a href="https://orcid.org/0000-0003-1852-9204">0000-0003-1852-9204</a>. Data under
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    <p class="small text-muted">The Latin texts come from the editions named in each excerpt. Photographs:
+      <a href="{{ assets }}static/SOURCES.md">image credits</a>.</p>
+  </article>
+</div>
+{% endblock %}

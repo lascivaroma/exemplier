@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block header %}
+<header style="background-image: url('{{ assets }}static/banner.jpg')">
+  <div class="header-inside">
+    <div class="container welcome">
+      <h1>{{ t('welcome') }}</h1>
+      <form method="get" action="search.html">
+        <div class="input-group mb-3">
+          <input name="q" type="search" class="form-control" placeholder="{{ t('search_placeholder') }}" aria-label="{{ t('search_placeholder') }}">
+          <button class="btn btn-lg btn-primary" type="submit">{{ t('search_button') }}</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</header>
+{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <h2>{{ t('about_title') }}</h2>
+    <p>{{ t('about_before') }} {{ total }} {{ t('about_after') }} <i>The Latin Sexual Vocabulary</i>.</p>
+  </div>
+</div>
+{% endblock %}

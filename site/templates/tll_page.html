@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "macros.html" import card %}
+{% block title %}TLL {{ reference.volume }}, {{ reference.column }}, {{ reference.line }} – Lasciva Roma{% endblock %}
+{% macro nav() %}
+<nav class="d-flex justify-content-between mb-3" aria-label="TLL">
+  <span>{% if previous %}<a href="{{ previous.slug }}.html" rel="prev">← {{ previous.volume }}, {{ previous.column }}, {{ previous.line }}</a>{% endif %}</span>
+  <span>{% if following %}<a href="{{ following.slug }}.html" rel="next">{{ following.volume }}, {{ following.column }}, {{ following.line }} →</a>{% endif %}</span>
+</nav>
+{% endmacro %}
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-9">
+    <p class="small"><a href="index.html">{{ t("tll_title") }}</a> › {{ reference.volume }}</p>
+    <h2>TLL {{ reference.volume }}, {{ reference.column }}, {{ reference.line }} <small class="text-muted">{{ excerpts|length }} {{ t("excerpt_many") if excerpts|length > 1 else t("excerpt_one") }}</small></h2>
+    <p lang="la">{{ reference.headwords|join(", ") }}</p>
+    {{ nav() }}
+    {% include "lemma_switch.html" %}
+    {% for e, words in excerpts %}{{ card(root, e, words, t, label) }}{% endfor %}
+    {{ nav() }}
+  </div>
+</div>
+{% endblock %}

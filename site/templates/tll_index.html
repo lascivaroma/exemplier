@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}{{ t('tll_title') }} – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-9">
+    <h2>{{ t('tll_title') }}</h2>
+    <p>{{ t('tll_intro') }}</p>
+    <table class="table table-sm">
+      <thead><tr><th>{{ t('tll_reference') }}</th><th>{{ t('tll_words') }}</th><th class="text-end">{{ t('tll_count') }}</th></tr></thead>
+      <tbody>
+        {% for r in references %}
+        <tr>
+          <td><a href="{{ r.slug }}.html">TLL {{ r.volume }}, {{ r.column }}, {{ r.line }}</a></td>
+          <td lang="la">{{ r.headwords|join(", ") }}</td>
+          <td class="text-end">{{ r.excerpts|length }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

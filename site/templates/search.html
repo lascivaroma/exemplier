@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}{{ t('browse_title') }} – Lasciva Roma{% endblock %}
+{% block body %}
+<noscript><style>.skeleton, #results, #status { display: none; }</style></noscript>
+<noscript><p class="alert alert-warning">{{ t('needs_js') }} <a href="adams/index.html">{{ t('needs_js_link') }}</a>.</p></noscript>
+<div class="row">
+  <div class="col-md-4 col-lg-3">
+    <button type="button" class="btn btn-outline-secondary w-100 mb-2 d-md-none" id="toggle-filters" aria-controls="facets" aria-expanded="false">{{ t('filters') }}</button>
+    <div id="facets" class="d-none d-md-block">
+      {% for i in range(7) %}<div class="skeleton skeleton-facet" aria-hidden="true"></div>{% endfor %}
+    </div>
+  </div>
+  <div class="col-md-8 col-lg-9">
+    <form id="search-form" method="get" action="search.html" role="search">
+      <div class="input-group mb-2">
+        <input name="q" type="search" class="form-control" placeholder="{{ t('search_placeholder') }}" aria-label="{{ t('search_placeholder') }}">
+        <button class="btn btn-primary" type="submit">{{ t('search_button') }}</button>
+      </div>
+    </form>
+    <p class="small text-muted">{{ t('help_all') }} <code>"exact phrase"</code>, <code>this OR that</code>, <code>-excluded</code>, <code>prefix*</code>, <code>lemma:futuo</code>, <code>author:ovid</code>.</p>
+    <div id="chips"></div>
+    <p class="legend"><span class="tag src-thesis">{{ t('group_thesis') }}</span> <span class="tag src-adams">Adams</span> <span class="tag src-montero">Montero Cartelle</span> <span class="tag src-auto">{{ t('group_auto') }}</span></p>
+    <progress id="progress" class="w-100" max="1" hidden></progress>
+    <p id="status" aria-live="polite"><span class="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>{{ t('loading') }}</p>
+    <details class="stats-panel" id="stats"><summary>{{ t('stat_title') }}</summary><div id="stats-body"></div></details>
+    {% include "lemma_switch.html" %}
+    <hr>
+    <div id="results" aria-busy="true">
+      {% for i in range(3) %}
+      <div class="card" aria-hidden="true"><div class="card-header"><span class="skeleton skeleton-line w-50"></span></div>
+        <div class="card-body"><span class="skeleton skeleton-line"></span><span class="skeleton skeleton-line w-75"></span><span class="skeleton skeleton-line w-25"></span></div></div>
+      {% endfor %}
+    </div>
+    <nav aria-label="Pagination"><ul class="pagination justify-content-center flex-wrap" id="pagination"></ul></nav>
+  </div>
+</div>
+<script type="application/json" id="config">{{ config|tojson }}</script>
+<script src="{{ assets }}static/stats.js"></script>
+<script src="{{ assets }}static/search.js"></script>
+<script>
+  // Keep the search when changing language.
+  document.querySelectorAll("a.language").forEach(function (a) {
+    a.addEventListener("click", function () { a.href = a.href.split("?")[0] + location.search; });
+  });
+</script>
+{% endblock %}

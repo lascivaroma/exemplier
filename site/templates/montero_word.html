@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% from "macros.html" import card %}
+{% block title %}{{ word }} – Montero Cartelle – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-9">
+    <p class="small"><a href="index.html">{{ t('montero_title') }}</a></p>
+    <h2 class="src-heading src-montero"><span lang="la">{{ word }}</span> <small class="text-muted">{{ excerpts|length }} {{ t('excerpts') }}</small></h2>
+    <p>{% for s in sections %}<a href="{{ s.slug }}.html">{{ s.title }}</a>{{ " · " if not loop.last }}{% endfor %}</p>
+    <p><a href="../{{ search_url(term=word) }}">{{ t('montero_browse') }}</a></p>
+    {% include "lemma_switch.html" %}
+    {% for e, words in excerpts %}{{ card(root, e, words, t, label) }}{% endfor %}
+  </div>
+</div>
+{% endblock %}

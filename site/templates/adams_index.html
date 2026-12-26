@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}{{ t('adams_title') }} – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-9">
+    <h2 class="src-heading src-adams">{{ t('adams_title') }}</h2>
+    <p>{{ t('adams_intro') }}</p>
+    <p class="small text-muted">{{ note }}</p>
+    {% for chapter in chapters %}
+    <h3 class="h4 mt-4">{{ chapter.title }}</h3>
+    {% for section in chapter.sections %}
+    {% if section.title %}<h4 class="h6 mt-3">{{ section.title }} <span class="text-muted">pp. {{ section.from }}–{{ section.to }}</span></h4>{% endif %}
+    <ul class="list-unstyled keywords">
+      {% for page in section.pages %}
+      <li><a href="{{ page.number }}.html">p. {{ page.number }}</a> <span class="text-muted small">{{ page.count }} · {% for tag in page.tags %}{{ label("tags", tag) }}{{ ", " if not loop.last }}{% endfor %}</span></li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

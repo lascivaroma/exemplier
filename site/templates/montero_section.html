@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "macros.html" import card %}
+{% block title %}{{ section.title }} – Montero Cartelle – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-9">
+    <p class="small"><a href="index.html">{{ t('montero_title') }}</a>{% for p in parents %} › <a href="{{ p.slug }}.html">{{ p.title }}</a>{% endfor %}</p>
+    <h2 class="src-heading src-montero">{{ section.title }} <small class="text-muted">{{ section.count }} {{ t('excerpts') }}</small></h2>
+    <p class="text-muted"><span lang="es">{{ section.es }}</span> · p. {{ section.page }}</p>
+    {% if children %}<ul>{% for c in children %}<li><a href="{{ c.slug }}.html">{{ c.title }}</a> <span class="text-muted small">{{ c.count }}</span></li>{% endfor %}</ul>{% endif %}
+    {% if word_slugs %}<p>{{ t('montero_words') }} : <span lang="la">{% for w, slug in word_slugs %}<a href="word-{{ slug }}.html">{{ w }}</a>{{ ", " if not loop.last }}{% endfor %}</span></p>{% endif %}
+    {% if excerpts %}{% include "lemma_switch.html" %}{% endif %}
+    {% for e, words in excerpts %}{{ card(root, e, words, t, label) }}{% endfor %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,28 @@
+{% macro tag_buttons(root, tags, label) %}
+{% for tag in tags %}<a href="{{ root }}{{ search_url(tags=tag) }}" class="tag src-thesis">{{ label("tags", tag) }}</a> {% endfor %}
+{% endmacro %}
+{% macro text(words) %}
+{% for w in words %}{{ w.space }}{% if w.pos == "PUNC" or not w.lemma %}{{ w.form }}{% else %}<span class="w{% if w.analysed %} analysed{% endif %}" data-l="{{ w.lemma }}" data-p="{{ w.pos }}" data-m="{{ w.msd }}">{{ w.form }}</span>{% endif %}{% endfor %}
+{% endmacro %}
+{% macro card(root, e, words, t, label) %}
+<div class="card">
+  <div class="card-header card-head">
+    <span>{{ label("author", e.author) }}, <i>{{ e.title }}</i>, {{ e.ref }}</span>
+    <span>
+      {% if e.adamsPage %}<a href="{{ root }}adams/{{ e.adamsPage }}.html" class="tag src-adams">Adams, p. {{ e.adamsPage }}</a>{% endif %}
+      {% if e.montero %}<a href="{{ root }}montero/{{ e.montero[0].section }}.html" class="tag src-montero">Montero Cartelle, p. {{ e.monteroPages|join(", ") }}</a>{% endif %}
+    </span>
+  </div>
+  <div class="card-body">
+    <p lang="la">{{ text(words) }}</p>
+    <p><a href="{{ root }}excerpts/{{ e.id }}.html" class="btn btn-outline-dark btn-sm rounded-pill px-3">{{ t("more") }}</a></p>
+    <div>{{ tag_buttons(root, e.tags, label) }}</div>
+  </div>
+</div>
+{% endmacro %}
+{% macro adams_nav(previous, following) %}
+<nav class="d-flex justify-content-between mb-3" aria-label="Adams pages">
+  <span>{% if previous %}<a href="{{ previous }}.html" rel="prev">← p. {{ previous }}</a>{% endif %}</span>
+  <span>{% if following %}<a href="{{ following }}.html" rel="next">p. {{ following }} →</a>{% endif %}</span>
+</nav>
+{% endmacro %}

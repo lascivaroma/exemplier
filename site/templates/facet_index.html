@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{{ facet_label(facet) }} – Lasciva Roma{% endblock %}
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <h2>{{ facet_label(facet) }}</h2>
+    <input type="search" class="form-control mb-3" id="find" placeholder="{{ t('find_value') }}" aria-label="{{ t('find_value') }}" hidden>
+    <ul class="list-unstyled keywords">
+      {% for value, text, count in values %}
+      <li><a href="{{ root }}{{ search_url(**{facet: value}) }}">{{ text }}</a> <span class="text-muted small">{{ count }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+<script src="{{ assets }}static/filter.js"></script>
+{% endblock %}
