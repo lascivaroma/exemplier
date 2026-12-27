@@ -139,3 +139,37 @@ h2.src-heading { border-left: 5px solid var(--c); padding-left: .6rem; }
 .dict-entry .aut { font-variant: small-caps; }
 .dict-entry .etym { color: #5c636a; }
 .dict-entry .overline { text-decoration: overline; }
+
+/* Excerpt page: three zones that do not look alike. The Latin is a serif "page", the bibliography a ruled list,
+   the metadata a tinted side column. */
+.excerpt-head { margin-bottom: 1.25rem; }
+.excerpt-head h1 { margin-bottom: .25rem; }
+.excerpt-ids { font-size: .8rem; color: #6c757d; margin: 0; }
+.zone-title { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #495057; margin: 0; }
+.excerpt-text { background: #282d32; color: #fff; border-radius: .5rem; padding: 1rem 1.5rem 1.5rem; margin-bottom: 2rem; }
+.excerpt-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem;
+  border-bottom: 1px solid #495057; padding-bottom: .5rem; margin-bottom: 1rem; }
+.excerpt-toolbar > :not(.zone-title) { margin: 0; font-size: .85rem; }
+.excerpt-text .zone-title, .excerpt-text .text-muted { color: #ced4da !important; }
+.excerpt-text blockquote { font-family: "EB Garamond", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  font-size: 1.6rem; line-height: 1.7; max-width: 42em; margin: 0; }
+.excerpt-text .analysed { color: #9ed8ff; }
+.excerpt-text .w.same-lemma { background: #3f5f85; }
+.excerpt-text.excerpt-text .w::after { color: #ced4da; }
+.excerpt-note { font-size: .9rem; border-top: 1px dashed #6c757d; padding-top: .5rem; margin: 1rem 0 0; }
+.bibl-list { list-style: none; padding: 0; margin: .5rem 0 0; border-top: 2px solid #212529; }
+.bibl-list > li { padding: .75rem 0; border-bottom: 1px solid #dee2e6; }
+.bibl-list .tag { margin-bottom: .25rem; }
+.bibl-ref { font-size: 1.05rem; }
+.bibl-links { font-size: .85rem; margin-top: .15rem; }
+.bibl-places { list-style: none; font-size: .85rem; margin: .5rem 0 0; padding-left: .75rem; border-left: 3px solid var(--montero-bg); }
+.metadata { background: #f1f3f5; border-radius: .5rem; padding: 1rem 1.25rem; }
+.metadata-group { font-family: inherit; font-size: .95rem; font-weight: 600; margin: 1rem 0 .4rem; }
+.metadata-list { display: grid; grid-template-columns: max-content 1fr; gap: .1rem .75rem; margin-bottom: .5rem; }
+.metadata-list dt { font-size: .85rem; font-weight: 400; color: #5c636a; padding-top: .2rem; }
+.metadata-list dd { margin: 0; }
+.work-list { list-style: none; padding: 0; border-top: 2px solid #212529; }
+.work-list > li { display: grid; grid-template-columns: 3.5rem 1fr auto; gap: .25rem 1rem; align-items: center; padding: .75rem 0;
+  border-bottom: 1px solid #dee2e6; }
+.work-year { font-size: 1.2rem; color: #6c757d; font-variant-numeric: tabular-nums; align-self: start; }
+@media (max-width: 40em) { .work-links { grid-column: 2; } }
