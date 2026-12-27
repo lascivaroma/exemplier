@@ -55,6 +55,81 @@
     </div>
   </section>
   {% endif %}
+  <p><button type="button" class="btn btn-sm btn-outline-secondary" id="correct-open">{{ t("correct_open") }}</button></p>
+  <p class="alert alert-warning" id="correct-error" hidden>{{ t("correct_error") }}</p>
+  <section class="card mb-3" id="correct" data-source="{{ assets }}xml/{{ e.id }}.xml" data-id="{{ e.id }}"
+    {% if e.annotation %}data-annotation='{{ {"participants": e.annotation.participants, "acts": e.annotation.acts, "setting": e.annotation.setting, "tone": e.annotation.tone, "consent": e.annotation.consent}|tojson }}'{% endif %}
+    {% if e.corrected %}data-corrected{% endif %}
+    data-field-kind="{{ t("correct_kind") }}" data-field-sex="{{ t("correct_sex") }}" data-field-age="{{ facet_label("age") }}" data-field-role="{{ facet_label("role") }}" data-field-status="{{ facet_label("status") }}"
+    data-label-participants="{{ t("correct_participants") }}" data-label-acts="{{ facet_label("act") }}" data-label-setting="{{ facet_label("setting") }}" data-label-tone="{{ facet_label("tone") }}" data-label-consent="{{ facet_label("consent") }}" hidden>
+    <div class="card-header">{{ t("correct_open") }}</div>
+    <div class="card-body">
+      <p class="small text-muted">{{ t("correct_intro") }}</p>
+      <form>
+        <label class="form-label">{{ t("correct_ref") }} <input class="form-control form-control-sm" name="ref"></label>
+        <label class="form-label d-block">{{ t("correct_text") }}
+          <textarea class="form-control" name="text" rows="4" lang="la" spellcheck="false"></textarea></label>
+        <p class="form-label mb-1">{{ t("correct_highlight") }}</p>
+        <p id="correct-chips" lang="la"></p>
+        <fieldset class="mb-3"><legend class="fs-6 mb-1">{{ t("tags") }}</legend>
+          <div id="correct-tags" class="mb-1"></div>
+          <input class="form-control form-control-sm w-auto d-inline-block" id="correct-tag" list="correct-tag-list" placeholder="{{ t("correct_add_tag") }}" aria-label="{{ t("correct_add_tag") }}" autocomplete="off">
+          <datalist id="correct-tag-list"></datalist>
+        </fieldset>
+        {% if e.annotation %}
+        <fieldset class="mb-3" id="correct-auto"><legend class="fs-6 mb-1">{{ t("auto_title") }}</legend>
+          <p class="mb-1 fw-semibold small">{{ t("correct_participants") }}</p>
+          <div id="correct-people"></div>
+          <button type="button" class="btn btn-sm btn-link px-0" id="correct-add-person">+ {{ t("correct_add_participant") }}</button>
+          <p class="mb-1 fw-semibold small">{{ facet_label("act") }}</p>
+          <div id="correct-acts" class="mb-2"></div>
+          {% for field in ("setting", "tone", "consent") %}
+          <label class="me-3 small">{{ facet_label(field) }} <select class="form-select form-select-sm" data-field="{{ field }}"></select></label>
+          {% endfor %}
+        </fieldset>
+        {% endif %}
+        <details class="mb-3"><summary class="small">{{ t("correct_advanced") }}</summary>
+        <div class="table-responsive">
+          <table class="table table-sm align-middle">
+            <thead><tr><th>{{ t("correct_form") }}</th><th>{{ t("correct_lemma") }}</th><th>{{ t("correct_pos") }}</th><th>{{ t("correct_msd") }}</th><th>{{ t("correct_analysed") }}</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        </details>
+        <template><tr>
+          <td><input class="form-control form-control-sm" name="form" lang="la" aria-label="{{ t("correct_form") }}"></td>
+          <td><input class="form-control form-control-sm" name="lemma" lang="la" aria-label="{{ t("correct_lemma") }}"></td>
+          <td><select class="form-select form-select-sm w-auto" name="pos" aria-label="{{ t("correct_pos") }}"></select></td>
+          <td><input type="hidden" name="msd"><div class="features d-flex flex-wrap gap-1"></div></td>
+          <td class="text-center"><input class="form-check-input" type="checkbox" name="analysed" aria-label="{{ t("correct_analysed") }}"></td>
+          <td class="text-nowrap"><button type="button" class="btn btn-sm btn-link insert" title="{{ t("correct_insert") }}">+</button><button type="button" class="btn btn-sm btn-link text-danger remove" title="{{ t("correct_remove") }}">×</button></td>
+        </tr></template>
+        <button type="submit" class="btn btn-sm btn-dark">{{ t("correct_prepare") }}</button>
+      </form>
+      <div id="correct-result" class="mt-3" hidden>
+        <p id="correct-nothing" class="alert alert-secondary">{{ t("correct_nothing") }}</p>
+        <div id="correct-annotation" class="alert alert-light border" hidden>
+          <p class="mb-1">{{ t("correct_changes") }}</p>
+          <ul id="correct-auto-summary" class="small"></ul>
+          <a class="btn btn-sm btn-dark" id="correct-send" target="_blank" rel="noopener">{{ t("correct_send") }}</a>
+          <p class="small mb-0 mt-1">{{ t("correct_send_note") }}</p>
+          {% if e.corrected %}<p class="small mt-2 mb-1">{{ t("correct_again") }} <a href="https://github.com/lascivaroma/exemplier/edit/main/annotations/corrections/{{ e.id }}.json" target="_blank" rel="noopener">{{ t("correct_github") }}</a></p>
+          <textarea id="correct-json" class="form-control font-monospace small" rows="4" readonly aria-label="JSON"></textarea>{% endif %}
+        </div>
+        <div id="correct-ready">
+          <p class="mb-1">{{ t("correct_changes") }}</p>
+          <ul id="correct-summary" class="small" lang="la"></ul>
+          <ol>
+            <li><button type="button" class="btn btn-sm btn-outline-dark" id="correct-copy">{{ t("correct_copy") }}</button> <span id="correct-copied" class="text-success" role="status" hidden>{{ t("correct_copied") }}</span></li>
+            <li><a href="https://github.com/lascivaroma/exemplier/edit/main/data/{{ e.id }}.xml" target="_blank" rel="noopener">{{ t("correct_github") }}</a> {{ t("correct_paste") }}</li>
+          </ol>
+          <details><summary class="small">{{ t("correct_file") }}</summary><textarea id="correct-output" class="form-control font-monospace small" rows="10" readonly aria-label="XML"></textarea></details>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="{{ root }}vocabulary.js" defer></script>
+  <script src="{{ assets }}static/correct.js" defer></script>
   <nav class="d-flex justify-content-between">
     <span>{% if previous %}<a href="{{ previous.id }}.html" rel="prev">← {{ t("prev_excerpt") }}</a>{% endif %}</span>
     <span>{% if following %}<a href="{{ following.id }}.html" rel="next">{{ t("next_excerpt") }} →</a>{% endif %}</span>

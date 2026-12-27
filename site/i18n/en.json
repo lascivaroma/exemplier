@@ -1,6 +1,37 @@
 {
   "ui": {
     "html_lang": "en",
+    "correct_pos": "Part of speech",
+    "correct_kind": "Being",
+    "correct_sex": "Sex",
+    "correct_add_tag": "Add a tag…",
+    "correct_participants": "Who is involved",
+    "correct_add_participant": "Add a participant",
+    "correct_send": "Propose these annotation changes on GitHub",
+    "correct_send_note": "One click there on “Propose changes” opens the pull request: nothing to copy.",
+    "correct_again": "This excerpt already has a correction: paste the text below over it.",
+    "review_human": "Corrected by a reader.",
+    "correct_text": "The passage",
+    "correct_highlight": "Click a word to highlight it or remove the highlight",
+    "correct_advanced": "Grammatical analysis (optional)",
+    "correct_changes": "Your changes:",
+    "correct_file": "Show the file",
+    "correct_open": "Correct this passage",
+    "correct_error": "The passage could not be loaded.",
+    "correct_intro": "Fix the text or the reference. Nothing is sent from this page: you then propose the change on GitHub (a free account is needed).",
+    "correct_ref": "Reference",
+    "correct_form": "Word",
+    "correct_lemma": "Lemma",
+    "correct_msd": "Morphology",
+    "correct_analysed": "Analysed",
+    "correct_insert": "Add a word after this one",
+    "correct_remove": "Remove this word",
+    "correct_prepare": "Prepare the correction",
+    "correct_nothing": "Nothing has been changed.",
+    "correct_copy": "Copy the corrected file",
+    "correct_copied": "Copied.",
+    "correct_github": "Open the file on GitHub",
+    "correct_paste": ", select all, paste, then “Propose changes”.",
     "language_name": "English",
     "browse": "Browse",
     "adams_nav": "Adams' pages",
@@ -201,6 +232,7 @@
       "help": "Word the passage is cited for"
     }
   },
+  "choices": {"person": "Person", "animal": "Animal", "deity": "Deity", "unknown": "Unknown", "male": "Male", "female": "Female", "agent": "Active", "recipient": "Receptive", "both": "Mutual or solitary", "unclear": "Unclear", "none": "No role", "other": "Other", "excitement": "Excitement only", "unspecified": "Intercourse, type unstated", "not_applicable": "Not applicable"},
   "values": {
     "tags": {
       "abstracts": "Abstract nouns",
@@ -571,6 +603,8 @@
     }
   },
   "grammar": {
+    "punctuation": "punctuation",
+    "features": {"Mood": "mood", "Tense": "tense", "Voice": "voice", "Person": "person", "Numb": "number", "Case": "case", "Gend": "gender", "Deg": "degree"},
     "pos": {
       "NOMcom": "common noun",
       "NOMpro": "proper noun",

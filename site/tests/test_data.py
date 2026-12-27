@@ -46,6 +46,16 @@ def test_annotations_are_complete_and_valid(excerpts):
     assert not bad
 
 
+def test_corrections_are_valid(excerpts):
+    assert {k: set(v) for k, v in build.CHOICES.items() if k != "act"} == {**tools.PARTICIPANT, **{k: v for k, v in tools.SINGLE.items() if k != "confidence"}}
+    assert set(build.CHOICES["act"]) == tools.ACTS
+    annotations = build.load_annotations(ROOT / "annotations" / "machine.jsonl")
+    corrected = build.apply_corrections(annotations, ROOT / "annotations" / "corrections")
+    for number in corrected:
+        record = {k: v for k, v in annotations[number].items() if k not in ("model", "date", "review")}
+        assert not tools.problems(record, excerpts[number]), number
+
+
 def test_montero_index_matches_the_bibliographies(excerpts, montero):
     indexed = {int(i) for i in montero["excerpts"]}
     cited = {i for i, e in excerpts.items() if "montero" in e["bibliography"]}

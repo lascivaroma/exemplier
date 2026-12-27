@@ -153,6 +153,49 @@ def load_annotations(path):
     return {r["id"]: r for r in records}
 
 
+# The values a reader can choose when correcting an annotation (the same as annotations/tools.py)
+CHOICES = {
+    "kind": ["person", "animal", "deity", "unknown"],
+    "sex": ["male", "female", "unknown"],
+    "age": ["puer", "iuvenis", "adultus", "senex", "unknown"],
+    "role": ["agent", "recipient", "both", "unclear", "none"],
+    "status": ["free", "slave", "sex_worker", "spouse", "unknown"],
+    "act": ["oral", "vaginal", "anal", "manual", "excitement", "unspecified", "other", "no_act", "castration",
+            "cross_dressing"],
+    "setting": ["marriage", "adultery", "prostitution", "medicine", "religion", "other", "unknown"],
+    "tone": ["invective", "humour", "erotic", "medical", "technical", "moralising", "narrative"],
+    "consent": ["mutual", "coerced", "violent", "undeterminable", "not_applicable"],
+}
+EDITABLE = ("participants", "acts", "setting", "tone", "consent")
+
+
+def apply_corrections(annotations, directory):
+    """Fields corrected by readers, one file per excerpt, laid over the automatic annotations."""
+    corrected = set()
+    for path in sorted(Path(directory).glob("*.json")):
+        record = json.loads(path.read_text(encoding="utf-8"))
+        number = int(path.stem)
+        if number in annotations:
+            annotations[number] = {**annotations[number], **{k: record[k] for k in EDITABLE if k in record},
+                                   "review": "human"}
+        corrected.add(number)
+    return corrected
+
+
+def vocabulary(translations, excerpts):
+    """Tags and annotation values with their names, for the correction form."""
+    def name(facet, value):
+        shown = WORDS.get(value, value)
+        return translations["values"].get(facet, {}).get(shown) or translations["choices"].get(value) or shown.replace("_", " ")
+
+    tags = sorted({t for e in excerpts for t in e["tags"]})
+    out = {"tags": {t: label(translations, "tags", t) for t in tags}}
+    for field, values in CHOICES.items():
+        out[field] = {v: translations["choices"].get(v) if v in ("unknown", "other") or field in ("kind", "sex", "role")
+                      else name(field, v) for v in values}
+    return out
+
+
 def participant_label(participant):
     kind, sex = participant["kind"], participant["sex"]
     if kind == "unknown":
@@ -552,6 +595,9 @@ def render_language(env, out, lang, excerpts):
     (base / "grammar.js").write_text(
         "window.GRAMMAR = " + json.dumps(translations["grammar"], ensure_ascii=False) + ";\n", encoding="utf-8")
 
+    (base / "vocabulary.js").write_text(
+        "window.VOCABULARY = " + json.dumps(vocabulary(translations, excerpts), ensure_ascii=False) + ";\n", encoding="utf-8")
+
     render("index.html", "index.html", total=len(excerpts))
     # Excerpts not taken from Montero Cartelle's quotations are those of the thesis.
     # Each excerpt is counted once, with the first of these that brought it in: thesis, Montero Cartelle,
@@ -658,8 +704,10 @@ def build(data_dir, out_dir, annotations_file=ANNOTATIONS):
     out = Path(out_dir)
     excerpts = load_corpus(data_dir)
     annotations = load_annotations(annotations_file)
+    corrected = apply_corrections(annotations, ROOT_DIR / "annotations" / "corrections")
     for e in excerpts:
         e["annotation"] = annotations.get(e["id"])
+        e["corrected"] = e["id"] in corrected
         e["auto"] = auto_facets(e["annotation"]) if e["annotation"] else {}
 
     env = Environment(
@@ -674,6 +722,7 @@ def build(data_dir, out_dir, annotations_file=ANNOTATIONS):
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(SITE_DIR / "static", out / "static")
+    shutil.copytree(data_dir, out / "xml", ignore=shutil.ignore_patterns(".*"))  # the sources, for corrections
     for lang in LANGUAGES:
         render_language(env, out, lang, excerpts)
 

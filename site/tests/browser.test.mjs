@@ -3,7 +3,7 @@
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { spawn, spawnSync } from "node:child_process";
-import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { createServer } from "node:http";
 import { tmpdir } from "node:os";
 import { dirname, extname, join, normalize } from "node:path";
@@ -231,6 +231,98 @@ test("on a phone the filters fold away and nothing overflows", { skip }, async (
     assert.ok(await evaluate("document.documentElement.scrollWidth <= 376"), `${path} overflows`);
   }
   await send("Emulation.clearDeviceMetricsOverride");
+});
+
+test("a correction changes only what was edited", { skip }, async () => {
+  await open("excerpts/100.html");
+  await onPage("excerpts/100.html");
+  await evaluate("document.querySelector('#correct-open').click()");
+  await until("!document.querySelector('#correct').hidden", "the form");
+  const submit = "document.querySelector('#correct form').requestSubmit()";
+  await evaluate(submit);
+  assert.equal(await evaluate("document.querySelector('#correct-nothing').hidden"), false);
+  const words = await evaluate("document.querySelectorAll('#correct tbody tr').length");
+  await evaluate("document.querySelector('#correct tbody input[name=form]').value = 'Correctum'");
+  await evaluate(submit);
+  const before = readFileSync(join(ROOT, "data", "100.xml"), "utf-8").trimEnd().split("\n");
+  const after = (await evaluate("document.querySelector('#correct-output').value")).trimEnd().split("\n");
+  assert.equal(after.length, before.length);
+  assert.equal(after.filter((line, i) => line !== before[i]).length, 1);
+  assert.ok(after.some((line) => line.includes(">Correctum</w>")));
+  // one word added, one removed
+  await evaluate("document.querySelector('#correct tbody tr .insert').click()");
+  await evaluate("document.querySelectorAll('#correct tbody tr')[1].querySelector('input[name=form]').value = 'nouum'");
+  await evaluate("document.querySelector('#correct tbody tr:last-child .remove').click()");
+  await evaluate(submit);
+  const file = await evaluate("document.querySelector('#correct-output').value");
+  assert.equal(file.match(/<w /g).length, words);
+  assert.match(file, />Correctum<\/w>\s*<w [^>]*>nouum<\/w>/);
+});
+
+test("correcting the sentence as plain text keeps the other words as they were", { skip }, async () => {
+  await open("excerpts/100.html");
+  await onPage("excerpts/100.html");
+  await evaluate("document.querySelector('#correct-open').click()");
+  await until("!document.querySelector('#correct').hidden", "the form");
+  const type = (change) => evaluate(`(() => { const t = document.querySelector('#correct textarea[name=text]');
+    t.value = ${change}; t.dispatchEvent(new Event('input')); document.querySelector('#correct form').requestSubmit(); })()`);
+  const sentence = await evaluate("document.querySelector('#correct textarea[name=text]').value");
+  await type(JSON.stringify(sentence));
+  assert.equal(await evaluate("document.querySelector('#correct-nothing').hidden"), false);
+  await type(JSON.stringify(sentence + " nouum uerbum"));
+  const added = await evaluate("[...document.querySelectorAll('#correct-summary li')].map((li) => li.textContent)");
+  assert.deepEqual(added, ["+ nouum", "+ uerbum"]);
+  await type(JSON.stringify(sentence.replace(/^\S+/, "Aliud")));
+  assert.equal(await evaluate("document.querySelectorAll('#correct-summary li').length"), 1);
+  await evaluate("document.querySelector('#correct-chips button').click()");
+  await evaluate("document.querySelector('#correct form').requestSubmit()");
+  assert.equal(await evaluate("document.querySelectorAll('#correct-summary li').length"), 2);
+});
+
+test("tags are edited by name, and annotation changes need no copying", { skip }, async () => {
+  await open("excerpts/100.html");
+  await onPage("excerpts/100.html");
+  await evaluate("document.querySelector('#correct-open').click()");
+  await until("!document.querySelector('#correct').hidden", "the form");
+  await evaluate(`(() => { const i = document.querySelector('#correct-tag'); i.value = 'metaphore'; i.dispatchEvent(new Event('change'));
+    const s = document.querySelector('#correct [data-field=tone]'); s.value = s.value === 'humour' ? 'erotic' : 'humour';
+    document.querySelector('#correct form').requestSubmit(); })()`);
+  assert.match(await evaluate("document.querySelector('#correct-output').value"), /<div [^>]*ana="[^"]*#metaphore/);
+  const url = new URL(await evaluate("document.querySelector('#correct-send').href"));
+  assert.equal(url.pathname, "/lascivaroma/exemplier/new/main");
+  assert.equal(url.searchParams.get("filename"), "annotations/corrections/100.json");
+  assert.deepEqual(Object.keys(JSON.parse(url.searchParams.get("value"))), ["id", "tone"]);
+});
+
+test("hidden enclitic halves stay out of the text box and in the file", { skip }, async () => {
+  const id = readdirSync(join(ROOT, "data")).find((n) => /<w [^>]*>\{/.test(readFileSync(join(ROOT, "data", n), "utf-8"))).slice(0, -4);
+  await open(`excerpts/${id}.html`);
+  await onPage(`excerpts/${id}.html`);
+  await evaluate("document.querySelector('#correct-open').click()");
+  await until("!document.querySelector('#correct').hidden", "the form");
+  const sentence = await evaluate("document.querySelector('#correct textarea[name=text]').value");
+  assert.ok(!sentence.includes("{"));
+  await evaluate(`(() => { const t = document.querySelector('#correct textarea[name=text]');
+    t.value += ' nouum'; t.dispatchEvent(new Event('input')); document.querySelector('#correct form').requestSubmit(); })()`);
+  assert.deepEqual(await evaluate("[...document.querySelectorAll('#correct-summary li')].map((li) => li.textContent)"), ["+ nouum"]);
+  assert.match(await evaluate("document.querySelector('#correct-output').value"), />\{/);
+});
+
+test("grammar is chosen by name and only the chosen feature changes", { skip }, async () => {
+  await open("excerpts/100.html");
+  await onPage("excerpts/100.html");
+  await evaluate("document.querySelector('#correct-open').click()");
+  await until("!document.querySelector('#correct').hidden", "the form");
+  const before = await evaluate(`(() => { const row = [...document.querySelectorAll('#correct tbody tr')]
+      .find((r) => r.querySelector('[data-feature=Numb]')?.value === 'Sing');
+    const old = row.querySelector('[name=msd]').value, menu = row.querySelector('[data-feature=Numb]');
+    menu.value = 'Plur'; menu.dispatchEvent(new Event('change', { bubbles: true }));
+    document.querySelector('#correct form').requestSubmit();
+    return [old, row.querySelector('[name=msd]').value, menu.selectedOptions[0].text,
+            row.querySelector('[name=pos]').selectedOptions[0].text]; })()`);
+  assert.equal(before[1], before[0].replace("Numb=Sing", "Numb=Plur"));
+  assert.equal(before[2], "plural");
+  assert.doesNotMatch(before[3], /^[A-Z]{3}/);
 });
 
 test("if the data cannot be fetched, the page says so", { skip }, async () => {
