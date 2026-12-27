@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pline l'Ancien</persName> [<persName xml:lang="eng">Pliny the Elder</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219162/</idno><idno type="LC">n79-42075</idno>
+        </author>,
+        <title xml:lang="lat">Naturalis Historia / Historia Naturalis</title>,
+        <biblScope unit="ref">7.53</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0978.phi001.perseus-lat2</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>14</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0978.phi001.perseus-lat2:7.53">
+    <w ref="7.53" lemma="Cornelius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Cornelius</w>
+    <w ref="7.53" lemma="Gallus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Gallus</w>
+    <w ref="7.53" lemma="praetorius1" pos="NOMcom" msd="Case=Nom|Numb=Sing">praetorius</w>
+    <w ref="7.53" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="7.53" lemma="Titus" pos="NOMpro" msd="Case=Nom|Numb=Sing">T.</w>
+    <w ref="7.53" lemma="Hetereius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Hetereius</w>
+    <w ref="7.53" lemma="eques" pos="NOMcom" msd="Case=Nom|Numb=Sing">eques</w>
+    <w ref="7.53" lemma="Romanus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">Romanus</w>
+    <w ref="7.53" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="7.53" lemma="Uenus" pos="NOMpro" msd="Case=Abl|Numb=Plur" ana="#ErnoutVenus">venere</w>
+    <w ref="7.53" lemma="obeo1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">obiere</w>
+    <w ref="7.53" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

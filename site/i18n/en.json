@@ -1,10 +1,14 @@
 {
   "ui": {
     "html_lang": "en",
+    "edition": "Edition",
+    "edition_unknown": "not recorded",
     "scholarship": "Scholarship",
     "scholarship_intro": "The studies whose passages are collected here, in order of publication.",
     "cited_only_here": "cited by no other study here",
     "read_work": "Follow the book",
+    "commentary": "Commentary",
+    "online": "Publication online",
     "browse_passages": "Browse the passages",
     "shared_passages": "Passages in common",
     "reference_works": "Reference works",
@@ -527,6 +531,8 @@
       "adams": "Adams, The Latin Sexual Vocabulary",
       "TLL": "Thesaurus linguae Latinae",
       "ErnoutVenus": "Ernout, “Venus, venia, Cupido”",
+      "levinrichardson": "Levin-Richardson, “Facilis hic futuit”",
+      "clerice": "Clérice, “Détection d’isotopies” (thesis)",
       "montero": "Montero Cartelle, El latín erótico",
       "voisenet": "Voisenet, Les délits sexuels… dans les pénitentiels",
       "adams1983": "Adams, “Words for ‘prostitute’ in Latin”",
@@ -611,7 +617,9 @@
       "voisenet": "Voisenet",
       "adams1983": "Adams 1983",
       "richlin": "Richlin",
-      "ernout": "Ernout"
+      "ernout": "Ernout",
+      "levinrichardson": "Levin-Richardson",
+      "clerice": "Clérice"
     }
   },
   "grammar": {

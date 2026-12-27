@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno><idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">4.1278-4.1279</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>18</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1278-4.1279">
+    <w ref="4.1278-4.1279" lemma="nec2" pos="CONcoo" msd="MORPH=empty">Nec</w>
+    <w ref="4.1278-4.1279" lemma="diuinitus" pos="ADV" msd="Deg=Pos">divinitus</w>
+    <w ref="4.1278-4.1279" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="4.1278-4.1279" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="4.1278-4.1279" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#ErnoutVenus">Venerisque</w>
+    <w ref="4.1278-4.1279" lemma="que" pos="CON" msd="MORPH=empty">{Venerisque}</w>
+    <w ref="4.1278-4.1279" lemma="sagitta" pos="NOMcom" msd="Case=Abl|Numb=Plur">sagittis</w>
+    <w ref="4.1278-4.1279" lemma="deterior" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">deteriore</w>
+    <w ref="4.1278-4.1279" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fit</w>
+    <w ref="4.1278-4.1279" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="4.1278-4.1279" lemma="forma" pos="NOMcom" msd="Case=Nom|Numb=Sing">forma</w>
+    <w ref="4.1278-4.1279" lemma="muliercula" pos="NOMcom" msd="Case=Nom|Numb=Sing">muliercula</w>
+    <w ref="4.1278-4.1279" lemma="amo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">ametur</w>
+    <w ref="4.1278-4.1279" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

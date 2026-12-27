@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Virgile</persName> [<persName xml:lang="eng">Vergil/Virgil</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8194433/</idno><idno type="LC">n79-14062</idno>
+        </author>,
+        <title xml:lang="lat">Georgica</title>,
+        <biblScope unit="ref">4.516</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0690.phi002.perseus-lat2</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>18</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0690.phi002.perseus-lat2:4.516">
+    <w ref="4.516" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">Nulla</w>
+    <w ref="4.516" lemma="Uenus" pos="NOMpro" msd="Case=Nom|Numb=Sing" ana="#ErnoutVenus">Venus</w>
+    <w ref="4.516" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.516" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="4.516" lemma="ullus" pos="PROind" msd="Case=Dat|Numb=Plur|Gend=Masc">ulli</w>
+    <w ref="4.516" lemma="animus" pos="NOMcom" msd="Case=Acc|Numb=Sing">animum</w>
+    <w ref="4.516" lemma="flecto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">flexere</w>
+    <w ref="4.516" lemma="hymenaeus" pos="NOMcom" msd="Case=Nom|Numb=Plur">hymenaei</w>
+    <w ref="4.516" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

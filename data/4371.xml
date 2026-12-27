@@ -1,0 +1,64 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vitruve</persName> [<persName xml:lang="eng">Vitruvius</persName>]
+            
+        </author>,
+        <title xml:lang="lat">De architectura</title>,
+        <biblScope unit="ref">1.7.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1056.phi001.perseus-lat1</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>23</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1056.phi001.perseus-lat1:1.7.1">
+    <w ref="1.7.1" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">Id</w>
+    <w ref="1.7.1" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="1.7.1" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="1.7.1" lemma="Etruscus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">Etruscis</w>
+    <w ref="1.7.1" lemma="haruspex" pos="NOMcom" msd="Case=Abl|Numb=Plur">haruspicibus</w>
+    <w ref="1.7.1" lemma="disciplina" pos="NOMcom" msd="Case=Gen|Numb=Plur">disciplinarum</w>
+    <w ref="1.7.1" lemma="scriptura" pos="NOMcom" msd="Case=Abl|Numb=Plur">scripturis</w>
+    <w ref="1.7.1" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="1.7.1" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.7.1" lemma="dedico1" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">dedicatum</w>
+    <w ref="1.7.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.7.1" lemma="extra2" pos="PRE" msd="MORPH=empty">extra</w>
+    <w ref="1.7.1" lemma="murus" pos="NOMcom" msd="Case=Acc|Numb=Sing">murum</w>
+    <w ref="1.7.1" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#ErnoutVenus">Veneris</w>
+    <w ref="1.7.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.7.1" lemma="Uulcanus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Volcani</w>
+    <w ref="1.7.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.7.1" lemma="Mars" pos="NOMpro" msd="Case=Gen|Numb=Sing">Martis</w>
+    <w ref="1.7.1" lemma="fanum" pos="NOMcom" msd="Case=Acc|Numb=Plur">fana</w>
+    <w ref="1.7.1" lemma="ideo" pos="ADV" msd="Deg=Pos">ideo</w>
+    <w ref="1.7.1" lemma="colloco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">conlocari</w>
+    <w ref="1.7.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.7.1" lemma="ut4" pos="CONsub" msd="MORPH=empty">uti</w>
+    <w ref="1.7.1" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.7.1" lemma="insuesco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">insuescat</w>
+    <w ref="1.7.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.7.1" lemma="urbs" pos="NOMcom" msd="Case=Abl|Numb=Sing">urbe</w>
+    <w ref="1.7.1" lemma="adolescens1" pos="NOMcom" msd="Case=Abl|Numb=Plur">adulescentibus</w>
+    <w ref="1.7.1" lemma="seu2" pos="CONsub" msd="MORPH=empty">seu</w>
+    <w ref="1.7.1" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Plur">matribus</w>
+    <w ref="1.7.1" lemma="familia" pos="NOMcom" msd="Case=Gen|Numb=Plur">familiarum</w>
+    <w ref="1.7.1" lemma="Uenereus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos" ana="#ErnoutVenus">veneria</w>
+    <w ref="1.7.1" lemma="libido" pos="NOMcom" msd="Case=Nom|Numb=Sing">libido</w>
+    <w ref="1.7.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.7.1" lemma="Uulcanus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Volcanique</w>
+    <w ref="1.7.1" lemma="que" pos="CON" msd="MORPH=empty">{Volcanique}</w>
+    <w ref="1.7.1" lemma="uis" pos="NOMcom" msd="Case=Abl|Numb=Sing">vi</w>
+    <w ref="1.7.1" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="1.7.1" lemma="moenia" pos="NOMcom" msd="Case=Abl|Numb=Plur">moenibus</w>
+    <w ref="1.7.1" lemma="religio" pos="NOMcom" msd="Case=Abl|Numb=Plur">religionibus</w>
+    <w ref="1.7.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.7.1" lemma="sacrificium" pos="NOMcom" msd="Case=Abl|Numb=Plur">sacrificiis</w>
+    <w ref="1.7.1" lemma="euoco" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">evocata</w>
+    <w ref="1.7.1" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="1.7.1" lemma="timor" pos="NOMcom" msd="Case=Abl|Numb=Sing">timore</w>
+    <w ref="1.7.1" lemma="incendium" pos="NOMcom" msd="Case=Gen|Numb=Plur">incendiorum</w>
+    <w ref="1.7.1" lemma="aedificium" pos="NOMcom" msd="Case=Nom|Numb=Plur">aedificia</w>
+    <w ref="1.7.1" lemma="uideo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">videantur</w>
+    <w ref="1.7.1" lemma="libero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">liberari</w>
+    <w ref="1.7.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

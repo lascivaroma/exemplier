@@ -1,0 +1,22 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno><idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">4.1113</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>17</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1113">
+    <w ref="4.1113" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="4.1113" lemma="adeo2" pos="ADV" msd="Deg=Pos">adeo</w>
+    <w ref="4.1113" lemma="cupide" pos="ADV" msd="Deg=Pos">cupide</w>
+    <w ref="4.1113" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4.1113" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#ErnoutVenus">Veneris</w>
+    <w ref="4.1113" lemma="compages" pos="NOMcom" msd="Case=Abl|Numb=Plur">compagibus</w>
+    <w ref="4.1113" lemma="haereo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">haerent</w>
+    <w ref="4.1113" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

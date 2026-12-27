@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno><idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Bacchides </title>,
+        <biblScope unit="ref">217</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi004.perseus-lat2</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>19</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi004.perseus-lat2:217">
+    <w ref="217" lemma="ni2" pos="CONsub" msd="MORPH=empty">ni</w>
+    <w ref="217" lemma="nanciscor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">nanctus</w>
+    <w ref="217" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing" ana="#ErnoutVenus">Venerem</w>
+    <w ref="217" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">essem</w>
+    <w ref="217" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="217" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="217" lemma="Iuno" pos="NOMpro" msd="Case=Acc|Numb=Sing">Iunonem</w>
+    <w ref="217" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">dicerem</w>
+    <w ref="217" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

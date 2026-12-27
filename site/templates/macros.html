@@ -15,6 +15,7 @@
   </div>
   <div class="card-body">
     <p lang="la">{{ text(words) }}</p>
+    <p class="excerpt-edition">{{ t("edition") }}: {{ e.edition or t("edition_unknown") }}</p>
     <p><a href="{{ root }}excerpts/{{ e.id }}.html" class="btn btn-outline-dark btn-sm rounded-pill px-3">{{ t("more") }}</a></p>
     <div>{{ tag_buttons(root, e.tags, label) }}</div>
   </div>

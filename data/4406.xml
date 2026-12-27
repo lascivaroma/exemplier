@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#clerice"><author>T. Clérice</author>, <title xml:lang="fra">Détection d’isotopies par apprentissage profond : l’exemple de la sexualité en latin classique et tardif</title> (thèse, Université Lyon 3, 2022), <biblScope unit="chapter">ch. 4, « Attention et faux positifs »</biblScope></bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Caelius Aurelianus</persName> [<persName xml:lang="eng">Caelius Aurelianus (Aurelianus, Caelius)</persName>]
+        </author>,
+        <title xml:lang="lat">De salutaribus praeceptis</title>,
+        <biblScope unit="ref">28</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0041a.stoa003.digilibLT-lat1</idno>
+    </bibl>
+    <commentary ref="#clerice" xml:lang="fr">
+        <translation>[Nous reconnaissons l'homme] à travers l'âpreté de la gorge, le fracas de la voix, à son bruit rauque mais aussi au gonflement des seins et de ses organes génitaux, et lorsque nous avons vu son corps soudainement épuisé étendu en longueur.</translation>
+        <p>Il s'agit encore de faux positifs « vrais positifs », donc des données d'entraînement mal classées et non répertoriées par J. N. Adams et le LLT, de données présentant des problèmes de lemmatisation qui ont empêché le recensement, ou enfin de données qui étaient absentes du corpus au moment de la compilation du catalogue d'exemples.</p>
+        <p>Ces quatre extraits de trois auteurs différents sont tous tardifs et proposent tous une analyse des corps, qu'il s'agisse de discours médicalisant chez Caelius Aurelianus et Vindicianus Afer, ou d'interprétation du rôle de chaque partie du corps dans une exégèse chez Eucher. Les mots qui y retiennent l'attention sont majoritairement connus du corpus d'Adams du lexique médical de la sexualité (<i>vulva, genitalia, genitalium, seminis</i>). Pour <i>corruptus</i>, précédé de <i>seminis</i> (fr. semence), on se trouve face à deux tropes classiques de l'expression de la sexualité en latin: d'une part, la corruption (notamment des moeurs en latin tardif; d'autre part, d'un sperme ou d'une relation sexuelle corrompue par les règles. Particularité du premier extrait de Vindicianus, d'après le commentaire de Louise Cilliers sur une recension différente (Cilliers, <i>The Journal of Medieval Latin</i> 15, 2005, p. 236), l'alternance <i>collum</i>/<i>ceruix</i> servirait à éviter une répétition et désignerait <i>in extenso</i> le vagin (<i>cuius collum</i>: le cou de la matrice), là où <i>vulva</i> désignerait l'utérus et non ce que l'on appelle aujourd'hui la vulve.</p>
+    </commentary>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0041a.stoa003.digilibLT-lat1:28">
+    <w ref="28" lemma="quomodo2" pos="ADVint" msd="MORPH=empty">Quomodo</w>
+    <w ref="28" lemma="intelligo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">intellegimus</w>
+    <w ref="28" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="28" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="28" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="28" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="28" lemma="asperitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">asperitate</w>
+    <w ref="28" lemma="faux" pos="NOMcom" msd="Case=Gen|Numb=Plur">faucium</w>
+    <w ref="28" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="28" lemma="obtunsio" pos="NOMcom" msd="Case=Abl|Numb=Sing">obtunsione</w>
+    <w ref="28" lemma="uox" pos="NOMcom" msd="Case=Gen|Numb=Sing">vocis</w>
+    <w ref="28" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="28" lemma="raucus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">rauco</w>
+    <w ref="28" lemma="sonitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">sonitu</w>
+    <w ref="28" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="28" lemma="inflatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">inflatione</w>
+    <w ref="28" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="28" lemma="papilla" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#clerice">papillarum</w>
+    <w ref="28" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="28" lemma="genitalis" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos" ana="#clerice">genitalium</w>
+    <w ref="28" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="28" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="28" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="28" lemma="repente" pos="ADV" msd="Deg=Pos">repente</w>
+    <w ref="28" lemma="macero" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">maceratum</w>
+    <w ref="28" lemma="corpus" pos="NOMcom" msd="Case=Acc|Numb=Sing">corpus</w>
+    <w ref="28" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="28" lemma="longitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">longitudinem</w>
+    <w ref="28" lemma="uideo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=1">viderimus</w>
+    <w ref="28" lemma="porrigo2" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">porrectum</w>
+    <w ref="28" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

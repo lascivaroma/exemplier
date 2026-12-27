@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno><idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">4.1127-4.1128</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>17</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1127-4.1128">
+    <w ref="4.1127-4.1128" lemma="aurum" pos="NOMcom" msd="Case=Abl|Numb=Sing">auro</w>
+    <w ref="4.1127-4.1128" lemma="includo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">includuntur</w>
+    <w ref="4.1127-4.1128" lemma="tero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">teriturque</w>
+    <w ref="4.1127-4.1128" lemma="que" pos="CON" msd="MORPH=empty">{teriturque}</w>
+    <w ref="4.1127-4.1128" lemma="thalassinus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">thalassina</w>
+    <w ref="4.1127-4.1128" lemma="uestis" pos="NOMcom" msd="Case=Nom|Numb=Sing">vestis</w>
+    <w ref="4.1127-4.1128" lemma="assidue" pos="ADV" msd="Deg=Pos">adsidue</w>
+    <w ref="4.1127-4.1128" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.1127-4.1128" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#ErnoutVenus">Veneris</w>
+    <w ref="4.1127-4.1128" lemma="sudor" pos="NOMcom" msd="Case=Acc|Numb=Sing">sudorem</w>
+    <w ref="4.1127-4.1128" lemma="exerceo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">exercita</w>
+    <w ref="4.1127-4.1128" lemma="poto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potat</w>
+    <w ref="4.1127-4.1128" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

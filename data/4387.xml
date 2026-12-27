@@ -1,0 +1,21 @@
+<div type="fragment" ana="">
+    <bibl ref="#levinrichardson"><author>S. Levin-Richardson</author>, <title xml:lang="eng">Facilis hic futuit: Graffiti and Masculinity in Pompeii’s ‘Purpose-Built’ Brothel</title> (Helios 38.1, 2011), <biblScope unit="page">65</biblScope></bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">2246</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-02200.02246.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-02200.02246.manfred-lat1">
+    <w ref="2246" lemma="hic2" pos="ADV" msd="Deg=Pos">Hic</w>
+    <w ref="2246" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="2246" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="2246" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">veni</w>
+    <w ref="2246" lemma="futuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1" ana="#levinrichardson">futui</w>
+    <w ref="2246" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="2246" lemma="redeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">redei</w>
+    <w ref="2246" lemma="domus" pos="NOMcom" msd="Case=Loc|Numb=Sing">domi</w>
+  </quote>
+</div>

@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#clerice"><author>T. Clérice</author>, <title xml:lang="fra">Détection d’isotopies par apprentissage profond : l’exemple de la sexualité en latin classique et tardif</title> (thèse, Université Lyon 3, 2022), <biblScope unit="chapter">ch. 4, « Attention et faux positifs »</biblScope></bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Eucher de Lyon</persName> [<persName xml:lang="eng">Eucherius of Lyon</persName>]
+        </author>,
+        <title xml:lang="lat">Formulae spiritalis intelligentiae</title>,
+        <biblScope unit="ref">6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0117.stoa002.opp-lat1</idno>
+    </bibl>
+    <commentary ref="#clerice" xml:lang="fr">
+        <translation>Le nombril a est le lieux des penchants pour la concupiscence. Chez Job, ses qualités sont au dessus du centre du ventre, c'est-à-dire que les organes génitaux de le femme expriment à travers-lui la même chose que dans les organes génitaux des hommes.</translation>
+        <p>Il s'agit encore de faux positifs « vrais positifs », donc des données d'entraînement mal classées et non répertoriées par J. N. Adams et le LLT, de données présentant des problèmes de lemmatisation qui ont empêché le recensement, ou enfin de données qui étaient absentes du corpus au moment de la compilation du catalogue d'exemples.</p>
+        <p>Ces quatre extraits de trois auteurs différents sont tous tardifs et proposent tous une analyse des corps, qu'il s'agisse de discours médicalisant chez Caelius Aurelianus et Vindicianus Afer, ou d'interprétation du rôle de chaque partie du corps dans une exégèse chez Eucher. Les mots qui y retiennent l'attention sont majoritairement connus du corpus d'Adams du lexique médical de la sexualité (<i>vulva, genitalia, genitalium, seminis</i>). Pour <i>corruptus</i>, précédé de <i>seminis</i> (fr. semence), on se trouve face à deux tropes classiques de l'expression de la sexualité en latin: d'une part, la corruption (notamment des moeurs en latin tardif; d'autre part, d'un sperme ou d'une relation sexuelle corrompue par les règles. Particularité du premier extrait de Vindicianus, d'après le commentaire de Louise Cilliers sur une recension différente (Cilliers, <i>The Journal of Medieval Latin</i> 15, 2005, p. 236), l'alternance <i>collum</i>/<i>ceruix</i> servirait à éviter une répétition et désignerait <i>in extenso</i> le vagin (<i>cuius collum</i>: le cou de la matrice), là où <i>vulva</i> désignerait l'utérus et non ce que l'on appelle aujourd'hui la vulve.</p>
+    </commentary>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0117.stoa002.opp-lat1:6">
+    <w ref="6" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing">eius</w>
+    <w ref="6" lemma="super2" pos="PRE" msd="MORPH=empty">super</w>
+    <w ref="6" lemma="umbilicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">umbilicum</w>
+    <w ref="6" lemma="uenter" pos="NOMcom" msd="Case=Gen|Numb=Sing">uentris</w>
+    <w ref="6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="6" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="6" lemma="quod2" pos="CONsub" msd="Case=Nom">quod</w>
+    <w ref="6" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Sing">feminae</w>
+    <w ref="6" lemma="genitalia" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos" ana="#clerice">genitalia</w>
+    <w ref="6" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="6" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="6" lemma="significo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">significet</w>
+    <w ref="6" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="6" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="6" lemma="lumbus" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#clerice">lumbis</w>
+    <w ref="6" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Plur">uirorum</w>
+    <w ref="6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

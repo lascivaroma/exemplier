@@ -1,5 +1,6 @@
 """Checks on the data of the repository itself, not on fixtures."""
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -61,7 +62,7 @@ def test_montero_index_matches_the_bibliographies(excerpts, montero):
     cited = {i for i, e in excerpts.items() if "montero" in e["bibliography"]}
     assert indexed == cited
     assert not [i for i, e in excerpts.items()
-                if i >= FIRST_MONTERO_ONLY and not {"montero", "voisenet", "adams1983", "richlin"} & set(e["bibliography"])]
+                if i >= FIRST_MONTERO_ONLY and not {"montero", "voisenet", "adams1983", "richlin", "ErnoutVenus", "levinrichardson", "clerice"} & set(e["bibliography"])]
     for entries in montero["excerpts"].values():
         for entry in entries:
             assert isinstance(entry["words"], list) and 0 <= entry["section"] < len(montero["headings"])
@@ -75,3 +76,10 @@ def test_later_book_indexes_match_the_bibliographies(excerpts, book):
 
 def test_adams_pages_belong_to_the_thesis(excerpts):
     assert not [i for i, e in excerpts.items() if i >= FIRST_MONTERO_ONLY and "adams" in e["bibliography"]]
+
+
+def test_inscriptions_give_one_reading_per_letter(excerpts):
+    """A capital inside a word meant that the reading on the stone and its correction had both been kept."""
+    mixed = [(i, t["form"]) for i, e in excerpts.items() if ":pompei:" in e["urn"]
+             for t in e["tokens"] if re.search(r"[a-z][A-Z]", t["form"])]
+    assert not mixed

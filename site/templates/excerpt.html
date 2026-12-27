@@ -9,6 +9,7 @@
       {% for type, url in e.authority %}<a href="{{ url }}">{{ type }}</a> · {% endfor %}
       <code>{{ e.urn }}</code>
     </p>
+    <p class="excerpt-edition"><strong>{{ t("edition") }}:</strong> {{ e.edition or t("edition_unknown") }}</p>
   </div>
 
   <section class="excerpt-text" aria-labelledby="h-text">
@@ -25,13 +26,23 @@
     {% endfor %}
   </section>
 
+  {% for c in e.commentaries %}
+  <section class="excerpt-commentary" aria-labelledby="h-commentary-{{ loop.index }}">
+    <h2 class="zone-title" id="h-commentary-{{ loop.index }}">{{ t("commentary") }} · <a href="{{ root }}{{ search_url(bibliography=c.ref) }}">{{ label("bibliography", c.ref) }}</a></h2>
+    <div lang="{{ c.lang }}">
+      {% if c.translation %}<blockquote class="commentary-translation">{{ c.translation }}</blockquote>{% endif %}
+      {% for p in c.paragraphs %}<p>{{ p }}</p>{% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+
   <div class="row g-4 mb-4">
     <section class="col-lg-7" aria-labelledby="h-bibliography">
       <h2 class="zone-title" id="h-bibliography">{{ t("bibliography") }}</h2>
       <ul class="bibl-list">
         {% for b in e.bibls %}
         <li>
-          <span class="tag src-{{ b.ref if b.ref in ("adams", "montero", "voisenet") else "other" }}">{{ "Adams" if b.ref == "adams" else "Montero Cartelle" if b.ref == "montero" else "Voisenet" if b.ref == "voisenet" else "Adams 1983" if b.ref == "adams1983" else "Richlin" if b.ref == "richlin" else "Ernout" if b.ref == "ErnoutVenus" else b.ref }}</span>
+          <span class="tag src-{{ b.ref if b.ref in ("adams", "montero", "voisenet") else "other" }}">{{ "Adams" if b.ref == "adams" else "Montero Cartelle" if b.ref == "montero" else "Voisenet" if b.ref == "voisenet" else "Adams 1983" if b.ref == "adams1983" else "Richlin" if b.ref == "richlin" else "Ernout" if b.ref == "ErnoutVenus" else "Levin-Richardson" if b.ref == "levinrichardson" else "Clérice" if b.ref == "clerice" else b.ref }}</span>
           <div class="bibl-ref">{% if b.author %}{{ b.author }}, {% endif %}<i>{{ b.title }}</i>{% if b.scope %}, {{ b.scope }}{% endif %}</div>
           <div class="bibl-links">
             <a href="{{ root }}{{ search_url(bibliography=b.ref) }}">{{ t("more_book") }}</a>
