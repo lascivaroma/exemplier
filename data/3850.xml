@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">325</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Truculentus </title>,
+        <biblScope unit="ref">227</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi020.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi020.perseus-lat2:227">
+    <w ref="227" lemma="meretrix" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">meretricem</w>
+    <w ref="227" lemma="sentio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">sentis</w>
+    <w ref="227" lemma="similis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">similem</w>
+    <w ref="227" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ésse</w>
+    <w ref="227" lemma="condecet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">condecet</w>
+    <w ref="227" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

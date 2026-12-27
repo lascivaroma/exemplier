@@ -1,0 +1,46 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">324</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Arnobe</persName> [<persName xml:lang="eng">Arnobius, of Sicca</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100902203/</idno>
+            <idno type="LC">n79-63599</idno>
+        </author>,
+        <title xml:lang="lat">Adversus Nationes \ Disputationum Adversus Gentes</title>,
+        <biblScope unit="ref">1.28</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0034.stoa001.opp-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0034.stoa001.opp-lat1:1.28">
+    <w ref="1.28" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.28" lemma="ciuitas" pos="NOMcom" msd="Case=Abl|Numb=Plur">ciuitatibus</w>
+    <w ref="1.28" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Sup">maximis</w>
+    <w ref="1.28" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="1.28" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.28" lemma="potens" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Comp">potentioribus</w>
+    <w ref="1.28" lemma="populus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">populis</w>
+    <w ref="1.28" lemma="sacrum" pos="NOMcom" msd="Case=Nom|Numb=Plur|Deg=Pos">sacra</w>
+    <w ref="1.28" lemma="publice" pos="ADV" msd="Deg=Pos">publice</w>
+    <w ref="1.28" lemma="fio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fiunt</w>
+    <w ref="1.28" lemma="scortum" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#adams1983">scortis</w>
+    <w ref="1.28" lemma="meritorius" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos" ana="#adams1983">meritoriis</w>
+    <w ref="1.28" lemma="quondam" pos="ADV" msd="Deg=Pos">quondam</w>
+    <w ref="1.28" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="1.28" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.28" lemma="uulgaris" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">uolgarem</w>
+    <w ref="1.28" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing">libidinem</w>
+    <w ref="1.28" lemma="prostituo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">prostitutis</w>
+    <w ref="1.28" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1.28" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">nullus</w>
+    <w ref="1.28" lemma="tumor" pos="NOMcom" msd="Case=Nom|Numb=Sing">tumor</w>
+    <w ref="1.28" lemma="indignatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">indignationis</w>
+    <w ref="1.28" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.28" lemma="deus" pos="NOMcom" msd="Case=Abl|Numb=Plur">diis</w>
+    <w ref="1.28" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.28" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

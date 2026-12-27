@@ -1,0 +1,51 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">240, 242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Philippicae / Orationes Philippicae in M. Antonium</title>,
+        <biblScope unit="ref">2.58</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi035.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi035.perseus-lat2:2.58">
+    <w ref="2.58" lemma="reicio" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">reiecta</w>
+    <w ref="2.58" lemma="mater" pos="NOMcom" msd="Case=Nom|Numb=Sing">mater</w>
+    <w ref="2.58" lemma="amica" pos="NOMcom" msd="Case=Acc|Numb=Sing">amicam</w>
+    <w ref="2.58" lemma="impurus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">impuri</w>
+    <w ref="2.58" lemma="filius" pos="NOMcom" msd="Case=Gen|Numb=Sing">fili</w>
+    <w ref="2.58" lemma="tamquam1" pos="ADVrel" msd="MORPH=empty">tamquam</w>
+    <w ref="2.58" lemma="nurus" pos="NOMcom" msd="Case=Acc|Numb=Sing">nurum</w>
+    <w ref="2.58" lemma="sequor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Dep|Person=3">sequebatur</w>
+    <w ref="2.58" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.58" lemma="o" pos="INJ" msd="MORPH=empty">O</w>
+    <w ref="2.58" lemma="miser" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">miserae</w>
+    <w ref="2.58" lemma="mulier" pos="NOMcom" msd="Case=Gen|Numb=Sing">mulieris</w>
+    <w ref="2.58" lemma="fecunditas" pos="NOMcom" msd="Case=Acc|Numb=Sing">fecunditatem</w>
+    <w ref="2.58" lemma="calamitosus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">calamitosam</w>
+    <w ref="2.58" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+    <w ref="2.58" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=MascNeut">Horum</w>
+    <w ref="2.58" lemma="flagitium" pos="NOMcom" msd="Case=Gen|Numb=Plur">flagitiorum</w>
+    <w ref="2.58" lemma="iste" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">iste</w>
+    <w ref="2.58" lemma="uestigium" pos="NOMcom" msd="Case=Abl|Numb=Plur">vestigiis</w>
+    <w ref="2.58" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="2.58" lemma="municipium" pos="NOMcom" msd="Case=Acc|Numb=Plur">municipia</w>
+    <w ref="2.58" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.58" lemma="praefectura" pos="NOMcom" msd="Case=Acc|Numb=Plur">praefecturas</w>
+    <w ref="2.58" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.58" lemma="colonia" pos="NOMcom" msd="Case=Acc|Numb=Plur">colonias</w>
+    <w ref="2.58" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.58" lemma="totus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">totam</w>
+    <w ref="2.58" lemma="denique" pos="ADV" msd="Deg=Pos">denique</w>
+    <w ref="2.58" lemma="Italia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Italiam</w>
+    <w ref="2.58" lemma="imprimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">impressit</w>
+    <w ref="2.58" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

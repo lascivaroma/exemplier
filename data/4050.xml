@@ -1,0 +1,50 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">325</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tite-Live</persName> [<persName xml:lang="eng">Livy</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/76310470/</idno>
+            <idno type="LC">n79-15690</idno>
+        </author>,
+        <title xml:lang="lat">Ab Urbe Condita / ab Vrbe Condita </title>,
+        <biblScope unit="ref">2.23.45.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0914.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0914.phi001.perseus-lat2:2.23.45.2">
+    <w ref="2.23.45.2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.23.45.2" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=MascFem">omnis</w>
+    <w ref="2.23.45.2" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="2.23.45.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.23.45.2" lemma="acies" pos="NOMcom" msd="Case=Abl|Numb=Sing">acie</w>
+    <w ref="2.23.45.2" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="2.23.45.2" lemma="praedor" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep">praedantis</w>
+    <w ref="2.23.45.2" lemma="uagor2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">vagari</w>
+    <w ref="2.23.45.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.23.45.2" lemma="ager" pos="NOMcom" msd="Case=Abl|Numb=Plur">agris</w>
+    <w ref="2.23.45.2" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="2.23.45.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.23.45.2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="2.23.45.2" lemma="pugno" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">pugnent</w>
+    <w ref="2.23.45.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.23.45.2" lemma="marceo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">marcere</w>
+    <w ref="2.23.45.2" lemma="Campanus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">Campana</w>
+    <w ref="2.23.45.2" lemma="luxuria" pos="NOMcom" msd="Case=Abl|Numb=Sing">luxuria</w>
+    <w ref="2.23.45.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.23.45.2" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="2.23.45.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.23.45.2" lemma="scortum" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#adams1983">scortis</w>
+    <w ref="2.23.45.2" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">omnibusque</w>
+    <w ref="2.23.45.2" lemma="que" pos="CON" msd="MORPH=empty">{omnibusque}</w>
+    <w ref="2.23.45.2" lemma="lustrum1" pos="NOMcom" msd="Case=Abl|Numb=Plur">lustris</w>
+    <w ref="2.23.45.2" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="2.23.45.2" lemma="totus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">totam</w>
+    <w ref="2.23.45.2" lemma="hiems" pos="NOMcom" msd="Case=Acc|Numb=Sing">hiemem</w>
+    <w ref="2.23.45.2" lemma="conficio" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">confectos</w>
+    <w ref="2.23.45.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

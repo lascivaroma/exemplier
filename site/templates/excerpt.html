@@ -19,7 +19,7 @@
   <dl>
     <dt>{{ t("bibliography") }}</dt>
     {% for b in e.bibls %}
-    <dd><span class="tag src-{{ b.ref if b.ref in ("adams", "montero", "voisenet") else "other" }}">{{ "Adams" if b.ref == "adams" else "Montero Cartelle" if b.ref == "montero" else "Voisenet" if b.ref == "voisenet" else b.ref }}</span> {% if b.author %}{{ b.author }}, {% endif %}<i>{{ b.title }}</i>{% if b.scope %}, {{ b.scope }}{% endif %}
+    <dd><span class="tag src-{{ b.ref if b.ref in ("adams", "montero", "voisenet") else "other" }}">{{ "Adams" if b.ref == "adams" else "Montero Cartelle" if b.ref == "montero" else "Voisenet" if b.ref == "voisenet" else "Adams 1983" if b.ref == "adams1983" else "Richlin" if b.ref == "richlin" else "Ernout" if b.ref == "ErnoutVenus" else b.ref }}</span> {% if b.author %}{{ b.author }}, {% endif %}<i>{{ b.title }}</i>{% if b.scope %}, {{ b.scope }}{% endif %}
       – <a href="{{ root }}{{ search_url(bibliography=b.ref) }}">{{ t("more_book") }}</a>
       {% if b.ref == "TLL" and parse_tll(b.scope) %} · <a href="{{ root }}tll/{{ parse_tll(b.scope).slug }}.html">{{ t("more_tll") }}</a>{% endif %}
       {% if b.ref == "voisenet" %}{% for n in e.voisenetPages %} · <a href="{{ root }}voisenet/{{ n }}.html">{{ t("page_word") }} {{ n }}</a>{% endfor %}{% endif %}

@@ -1,0 +1,60 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">99</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Pro Sestio</title>,
+        <biblScope unit="ref">22</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi022.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi022.perseus-lat2:22">
+    <w ref="22" lemma="nequam2" pos="ADJqua" msd="Case=Ind|Deg=Pos">nequam</w>
+    <w ref="22" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="22" lemma="homo" pos="NOMcom" msd="Case=Acc|Numb=Sing">hominem</w>
+    <w ref="22" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="22" lemma="leuis1" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">levem</w>
+    <w ref="22" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="22" lemma="falsus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">falsa</w>
+    <w ref="22" lemma="opinio" pos="NOMcom" msd="Case=Abl|Numb=Sing">opinione</w>
+    <w ref="22" lemma="error" pos="NOMcom" msd="Case=Abl|Numb=Sing">errore</w>
+    <w ref="22" lemma="homo" pos="NOMcom" msd="Case=Gen|Numb=Plur">hominum</w>
+    <w ref="22" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="22" lemma="adolescentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">adulescentia</w>
+    <w ref="22" lemma="commendo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">commendatum</w>
+    <w ref="22" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=1">sciebam</w>
+    <w ref="22" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="22" lemma="etenim" pos="CONcoo" msd="MORPH=empty">etenim</w>
+    <w ref="22" lemma="animus" pos="NOMcom" msd="Case=Nom|Numb=Sing">animus</w>
+    <w ref="22" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="22" lemma="uultus" pos="NOMcom" msd="Case=Abl|Numb=Sing">vultu</w>
+    <w ref="22" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="22" lemma="flagitium" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">flagitia</w>
+    <w ref="22" lemma="paries" pos="NOMcom" msd="Case=Abl|Numb=Plur">parietibus</w>
+    <w ref="22" lemma="tego" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">tegebantur</w>
+    <w ref="22" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="22" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="22" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">haec</w>
+    <w ref="22" lemma="obstructio" pos="NOMcom" msd="Case=Nom|Numb=Sing">obstructio</w>
+    <w ref="22" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="22" lemma="diuturnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">diuturna</w>
+    <w ref="22" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="22" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="22" lemma="obduco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">obducta</w>
+    <w ref="22" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="22" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="22" lemma="curiosus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">curiosis</w>
+    <w ref="22" lemma="oculus" pos="NOMcom" msd="Case=Abl|Numb=Plur">oculis</w>
+    <w ref="22" lemma="perspicio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">perspici</w>
+    <w ref="22" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="22" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possit</w>
+    <w ref="22" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

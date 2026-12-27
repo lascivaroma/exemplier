@@ -1,0 +1,61 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">353</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pline l'Ancien</persName> [<persName xml:lang="eng">Pliny the Elder</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219162/</idno>
+            <idno type="LC">n79-42075</idno>
+        </author>,
+        <title xml:lang="lat">Naturalis Historia / Historia Naturalis</title>,
+        <biblScope unit="ref">9.35</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0978.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0978.phi001.perseus-lat2:9.35">
+    <w ref="9.35" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="9.35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.35" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="9.35" lemma="exquiro" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">exquisitis</w>
+    <w ref="9.35" lemma="cotidie" pos="ADV" msd="Deg=Pos">cotidie</w>
+    <w ref="9.35" lemma="Antonius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Antonius</w>
+    <w ref="9.35" lemma="sagino" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">saginaretur</w>
+    <w ref="9.35" lemma="epulae" pos="NOMcom" msd="Case=Abl|Numb=Plur">epulis</w>
+    <w ref="9.35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.35" lemma="superbus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">superbo</w>
+    <w ref="9.35" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="9.35" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="9.35" lemma="procax" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">procaci</w>
+    <w ref="9.35" lemma="fastus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">fastu</w>
+    <w ref="9.35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.35" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="9.35" lemma="regina" pos="NOMcom" msd="Case=Nom|Numb=Sing">regina</w>
+    <w ref="9.35" lemma="meretrix" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">meretrix</w>
+    <w ref="9.35" lemma="lautitia" pos="NOMcom" msd="Case=Acc|Numb=Sing">lautitiam</w>
+    <w ref="9.35" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="9.35" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascFem">omnem</w>
+    <w ref="9.35" lemma="apparatus" pos="NOMcom" msd="Case=Acc|Numb=Sing">apparatumque</w>
+    <w ref="9.35" lemma="que" pos="CON" msd="MORPH=empty">{apparatumque}</w>
+    <w ref="9.35" lemma="obtrecto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">obtrectans</w>
+    <w ref="9.35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.35" lemma="quaero" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">quaerente</w>
+    <w ref="9.35" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="9.35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.35" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="9.35" lemma="astruo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">adstrui</w>
+    <w ref="9.35" lemma="magnificentia" pos="NOMcom" msd="Case=Dat|Numb=Sing">magnificentiae</w>
+    <w ref="9.35" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">posset</w>
+    <w ref="9.35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="9.35" lemma="respondeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">respondit</w>
+    <w ref="9.35" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=Fem">una</w>
+    <w ref="9.35" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="9.35" lemma="cena" pos="NOMcom" msd="Case=Abl|Numb=Sing">cena</w>
+    <w ref="9.35" lemma="centiens" pos="ADJadv.mul" msd="MORPH=empty">centiens</w>
+    <w ref="9.35" lemma="sestertius1" pos="NOMcom" msd="Case=Acc|Numb=Plur">HS</w>
+    <w ref="9.35" lemma="absumo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Fut|Voice=Act">absumpturam</w>
+    <w ref="9.35" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

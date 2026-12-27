@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">129, 133, 246</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">6.93.1-6.93.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:6.93.1-6.93.2">
+    <w ref="6.93.1-6.93.2" lemma="tam" pos="ADV" msd="Deg=Pos">Tam</w>
+    <w ref="6.93.1-6.93.2" lemma="male" pos="ADV" msd="Deg=Pos">male</w>
+    <w ref="6.93.1-6.93.2" lemma="Thais" pos="NOMpro" msd="Case=Nom|Numb=Sing">Thais</w>
+    <w ref="6.93.1-6.93.2" lemma="oleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">olet</w>
+    <w ref="6.93.1-6.93.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.93.1-6.93.2" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="6.93.1-6.93.2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="6.93.1-6.93.2" lemma="fullo" pos="NOMcom" msd="Case=Gen|Numb=Sing">fullonis</w>
+    <w ref="6.93.1-6.93.2" lemma="auarus2" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">avari</w>
+    <w ref="6.93.1-6.93.2" lemma="testa" pos="NOMcom" msd="Case=Nom|Numb=Sing">Testa</w>
+    <w ref="6.93.1-6.93.2" lemma="uetus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">vetus</w>
+    <w ref="6.93.1-6.93.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.93.1-6.93.2" lemma="medius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">media</w>
+    <w ref="6.93.1-6.93.2" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="6.93.1-6.93.2" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="6.93.1-6.93.2" lemma="frango" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">fracta</w>
+    <w ref="6.93.1-6.93.2" lemma="uia" pos="NOMcom" msd="Case=Abl|Numb=Sing">via</w>
+    <w ref="6.93.1-6.93.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

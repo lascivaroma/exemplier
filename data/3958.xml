@@ -1,0 +1,76 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">326</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Domo sua / Oratio de Domo Sua / pro Domo Sua</title>,
+        <biblScope unit="ref">112</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi020.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi020.perseus-lat2:112">
+    <w ref="112" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="112" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="112" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="112" lemma="intelligo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">intellexit</w>
+    <w ref="112" lemma="possum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">posse</w>
+    <w ref="112" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="112" lemma="interuerto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">interversa</w>
+    <w ref="112" lemma="aedilitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">aedilitate</w>
+    <w ref="112" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="112" lemma="Lucius" pos="NOMpro" msd="Case=Abl|Numb=Sing">L.</w>
+    <w ref="112" lemma="Piso" pos="NOMpro" msd="Case=Abl|Numb=Sing">Pisone</w>
+    <w ref="112" lemma="consul" pos="NOMcom" msd="Case=Abl|Numb=Sing">consule</w>
+    <w ref="112" lemma="praetor" pos="NOMcom" msd="Case=Acc|Numb=Sing">praetorem</w>
+    <w ref="112" lemma="renuntio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">renuntiari</w>
+    <w ref="112" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="112" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="112" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="112" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">eadem</w>
+    <w ref="112" lemma="primus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Sup">prima</w>
+    <w ref="112" lemma="littera" pos="NOMcom" msd="Case=Abl|Numb=Sing">littera</w>
+    <w ref="112" lemma="competitor" pos="NOMcom" msd="Case=Acc|Numb=Sing">competitorem</w>
+    <w ref="112" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">habuisset</w>
+    <w ref="112" lemma="aliquis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Masc">aliquem</w>
+    <w ref="112" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="112" lemma="aedilitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">aedilitatem</w>
+    <w ref="112" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=MascNeut">duobus</w>
+    <w ref="112" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="112" lemma="locus" pos="NOMcom" msd="Case=Abl|Numb=Plur">locis</w>
+    <w ref="112" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="112" lemma="partim" pos="ADV" msd="Deg=Pos">partim</w>
+    <w ref="112" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="112" lemma="arca" pos="NOMcom" msd="Case=Abl|Numb=Sing">arca</w>
+    <w ref="112" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="112" lemma="partim" pos="ADV" msd="Deg=Pos">partim</w>
+    <w ref="112" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="112" lemma="hortus" pos="NOMcom" msd="Case=Abl|Numb=Plur">hortis</w>
+    <w ref="112" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="112" lemma="colloco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">conlocavit</w>
+    <w ref="112" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="112" lemma="signum" pos="NOMcom" msd="Case=Acc|Numb=Sing">signum</w>
+    <w ref="112" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="112" lemma="bustum" pos="NOMcom" msd="Case=Abl|Numb=Sing">busto</w>
+    <w ref="112" lemma="meretrix" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">meretricis</w>
+    <w ref="112" lemma="aufero" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">ablatum</w>
+    <w ref="112" lemma="iste" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">isti</w>
+    <w ref="112" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dedit</w>
+    <w ref="112" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="112" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="112" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="112" lemma="signum" pos="NOMcom" msd="Case=Nom|Numb=Sing">signum</w>
+    <w ref="112" lemma="magis2" pos="ADV" msd="Deg=Comp">magis</w>
+    <w ref="112" lemma="iste" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=MascNeut">istorum</w>
+    <w ref="112" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="112" lemma="publicus2" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">publicae</w>
+    <w ref="112" lemma="libertas" pos="NOMcom" msd="Case=Gen|Numb=Sing">libertatis</w>
+    <w ref="112" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

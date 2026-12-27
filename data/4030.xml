@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">63, 174, 175, 176, 256</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">1.2.45</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:1.2.45">
+    <w ref="1.2.45" lemma="accido1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">accidit</w>
+    <w ref="1.2.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.45" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1.2.45" lemma="quidam" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">cuidam</w>
+    <w ref="1.2.45" lemma="testis1" pos="NOMcom" msd="Case=Nom|Numb=Sing">testis</w>
+    <w ref="1.2.45" lemma="cauda" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">caudamque</w>
+    <w ref="1.2.45" lemma="que" pos="CON" msd="MORPH=empty">{caudamque}</w>
+    <w ref="1.2.45" lemma="salax" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos" ana="#richlin">salacem</w>
+  </quote>
+</div>

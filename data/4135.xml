@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">4</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 4 B.C.-65 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/90637919/</idno>
+            <idno type="LC">n79-4229</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae / Epistulae Morales ad Lucilium</title>,
+        <biblScope unit="ref">19.114.6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1017.phi015.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1017.phi015.perseus-lat2:19.114.6">
+    <w ref="19.114.6" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="19.114.6" lemma="statim" pos="ADV" msd="Deg=Pos">statim</w>
+    <w ref="19.114.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.114.6" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="19.114.6" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="19.114.6" lemma="lego2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=2">legeris</w>
+    <w ref="19.114.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.114.6" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="19.114.6" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="19.114.6" lemma="occurro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">occurret</w>
+    <w ref="19.114.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.114.6" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">hunc</w>
+    <w ref="19.114.6" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="19.114.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.114.6" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="19.114.6" lemma="solutus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos" ana="#richlin">solutis</w>
+    <w ref="19.114.6" lemma="tunica" pos="NOMcom" msd="Case=Abl|Numb=Plur">tunicis</w>
+    <w ref="19.114.6" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="19.114.6" lemma="urbs" pos="NOMcom" msd="Case=Abl|Numb=Sing">urbe</w>
+    <w ref="19.114.6" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="19.114.6" lemma="incedo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">incesserit</w>
+    <w ref="19.114.6" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

@@ -1,0 +1,53 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">129, 153</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">97.1-97.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:97.1-97.4">
+    <w ref="97.1-97.4" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="97.1-97.4" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="97.1-97.4" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="97.1-97.4" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="97.1-97.4" lemma="deus" pos="NOMcom" msd="Case=Nom|Numb=Plur">di</w>
+    <w ref="97.1-97.4" lemma="amo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">ament</w>
+    <w ref="97.1-97.4" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="97.1-97.4" lemma="quisquam" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">quicquam</w>
+    <w ref="97.1-97.4" lemma="refero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">referre</w>
+    <w ref="97.1-97.4" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">putavi</w>
+    <w ref="97.1-97.4" lemma="utrumne" pos="ADVint" msd="Gend=MascNeut">utrumne</w>
+    <w ref="97.1-97.4" lemma="os1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">os</w>
+    <w ref="97.1-97.4" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="97.1-97.4" lemma="culus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">culum</w>
+    <w ref="97.1-97.4" lemma="olfacio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">olfacerem</w>
+    <w ref="97.1-97.4" lemma="Aemilius" pos="NOMpro" msd="Case=Dat|Numb=Sing">Aemilio</w>
+    <w ref="97.1-97.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="97.1-97.4" lemma="nihilum" pos="NOMcom" msd="Case=Abl|Numb=Sing">nilo</w>
+    <w ref="97.1-97.4" lemma="mundus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">mundius</w>
+    <w ref="97.1-97.4" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="97.1-97.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="97.1-97.4" lemma="nihilum" pos="NOMcom" msd="Case=Abl|Numb=Sing">nihiloque</w>
+    <w ref="97.1-97.4" lemma="que" pos="CON" msd="MORPH=empty">{nihiloque}</w>
+    <w ref="97.1-97.4" lemma="immundus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">immundius</w>
+    <w ref="97.1-97.4" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">illud</w>
+    <w ref="97.1-97.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="97.1-97.4" lemma="uerum4" pos="CONcoo" msd="MORPH=empty">verum</w>
+    <w ref="97.1-97.4" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="97.1-97.4" lemma="culus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">culus</w>
+    <w ref="97.1-97.4" lemma="mundus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">mundior</w>
+    <w ref="97.1-97.4" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="97.1-97.4" lemma="bonus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">melior</w>
+    <w ref="97.1-97.4" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

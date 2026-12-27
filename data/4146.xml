@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">124, 126</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">34.1-34.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:34.1-34.5">
+    <w ref="34.1-34.5" lemma="cum3" pos="CONsub" msd="MORPH=empty">Cum</w>
+    <w ref="34.1-34.5" lemma="sacrum" pos="NOMcom" msd="Case=Nom|Numb=Sing">sacrum</w>
+    <w ref="34.1-34.5" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">fieret</w>
+    <w ref="34.1-34.5" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing">deo</w>
+    <w ref="34.1-34.5" lemma="salax" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Com|Deg=Pos" ana="#richlin">salaci</w>
+    <w ref="34.1-34.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="34.1-34.5" lemma="conduco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">conducta</w>
+    <w ref="34.1-34.5" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="34.1-34.5" lemma="pretium" pos="NOMcom" msd="Case=Abl|Numb=Sing">pretio</w>
+    <w ref="34.1-34.5" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="34.1-34.5" lemma="paruus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">paruo</w>
+    <w ref="34.1-34.5" lemma="commune" pos="NOMcom" msd="Case=Nom|Numb=Sing">communis</w>
+    <w ref="34.1-34.5" lemma="satis1" pos="ADJqua" msd="Case=Ind|Deg=Pos">satis</w>
+    <w ref="34.1-34.5" lemma="omnis" pos="PROind" msd="Case=Dat|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="34.1-34.5" lemma="sum1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Fut|Voice=Act">futura</w>
+    <w ref="34.1-34.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="34.1-34.5" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="34.1-34.5" lemma="quot1" pos="PROrel" msd="Case=Ind">quot</w>
+    <w ref="34.1-34.5" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="34.1-34.5" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Plur">uiros</w>
+    <w ref="34.1-34.5" lemma="perago" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">peregit</w>
+    <w ref="34.1-34.5" lemma="unus" pos="ADJcar" msd="Case=Nom|Numb=Sing|Gend=Fem">una</w>
+    <w ref="34.1-34.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="34.1-34.5" lemma="tot" pos="PROdem" msd="Case=Ind">tot</w>
+    <w ref="34.1-34.5" lemma="uerpa" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">uerpas</w>
+    <w ref="34.1-34.5" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="34.1-34.5" lemma="dedico1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dedicat</w>
+    <w ref="34.1-34.5" lemma="salignus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">salignas</w>
+    <w ref="34.1-34.5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

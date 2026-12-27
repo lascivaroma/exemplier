@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">135, 246</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">339</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">3.82.1-3.82.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:3.82.1-3.82.5">
+    <w ref="3.82.1-3.82.5" lemma="conuiua" pos="NOMcom" msd="Case=Nom|Numb=Sing">Conviva</w>
+    <w ref="3.82.1-3.82.5" lemma="quisquis1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=MascFem">quisquis</w>
+    <w ref="3.82.1-3.82.5" lemma="Zoilus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Zoili</w>
+    <w ref="3.82.1-3.82.5" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="3.82.1-3.82.5" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="3.82.1-3.82.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.82.1-3.82.5" lemma="Summemmianus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos" ana="#richlin #adams1983">Summemmianas</w>
+    <w ref="3.82.1-3.82.5" lemma="ceno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cenet</w>
+    <w ref="3.82.1-3.82.5" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="3.82.1-3.82.5" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin #adams1983">uxores</w>
+    <w ref="3.82.1-3.82.5" lemma="Curta" pos="NOMpro" msd="Case=Nom|Numb=Sing|Deg=Pos">Curtaque</w>
+    <w ref="3.82.1-3.82.5" lemma="que" pos="CON" msd="MORPH=empty">{Curtaque}</w>
+    <w ref="3.82.1-3.82.5" lemma="Leda" pos="NOMpro" msd="Case=Gen|Numb=Sing">Ledae</w>
+    <w ref="3.82.1-3.82.5" lemma="sobrius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">sobrius</w>
+    <w ref="3.82.1-3.82.5" lemma="bibo2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">bibat</w>
+    <w ref="3.82.1-3.82.5" lemma="testa" pos="NOMcom" msd="Case=Abl|Numb=Sing">testa</w>
+    <w ref="3.82.1-3.82.5" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="3.82.1-3.82.5" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut">Hoc</w>
+    <w ref="3.82.1-3.82.5" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="3.82.1-3.82.5" lemma="leuis1" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Comp">levius</w>
+    <w ref="3.82.1-3.82.5" lemma="pure" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Comp">puriusque</w>
+    <w ref="3.82.1-3.82.5" lemma="que" pos="CON" msd="MORPH=empty">{puriusque}</w>
+    <w ref="3.82.1-3.82.5" lemma="contendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">contendo</w>
+    <w ref="3.82.1-3.82.5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="3.82.1-3.82.5" lemma="iaceo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Iacet</w>
+    <w ref="3.82.1-3.82.5" lemma="occupatus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">occupato</w>
+    <w ref="3.82.1-3.82.5" lemma="galbinor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">galbinatus</w>
+    <w ref="3.82.1-3.82.5" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="3.82.1-3.82.5" lemma="lectus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">lecto</w>
+  </quote>
+</div>

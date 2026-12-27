@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">98, 242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Pro Sestio</title>,
+        <biblScope unit="ref">20</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi022.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi022.perseus-lat2:20">
+    <w ref="20" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="20" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="20" lemma="clauus" pos="NOMcom" msd="Case=Acc|Numb=Sing">clavum</w>
+    <w ref="20" lemma="tantus" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=MascNeut">tanti</w>
+    <w ref="20" lemma="imperium" pos="NOMcom" msd="Case=Gen|Numb=Sing">imperi</w>
+    <w ref="20" lemma="teneo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">tenere</w>
+    <w ref="20" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="20" lemma="gubernaculum" pos="NOMcom" msd="Case=Acc|Numb=Plur">gubernacula</w>
+    <w ref="20" lemma="res" pos="NOMcom" msd="Case=Gen|Numb=Sing">rei</w>
+    <w ref="20" lemma="publicus2" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">publicae</w>
+    <w ref="20" lemma="tracto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">tractare</w>
+    <w ref="20" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="20" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">maximo</w>
+    <w ref="20" lemma="cursus" pos="NOMcom" msd="Case=Abl|Numb=Sing">cursu</w>
+    <w ref="20" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="20" lemma="fluctus" pos="NOMcom" msd="Case=Abl|Numb=Plur">fluctibus</w>
+    <w ref="20" lemma="possum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">posse</w>
+    <w ref="20" lemma="arbitror" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">arbitraretur</w>
+    <w ref="20" lemma="homo" pos="NOMcom" msd="Case=Acc|Numb=Sing">hominem</w>
+    <w ref="20" lemma="emergo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">emersum</w>
+    <w ref="20" lemma="subito" pos="ADV" msd="Deg=Pos">subito</w>
+    <w ref="20" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="20" lemma="diuturnus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">diuturnis</w>
+    <w ref="20" lemma="tenebrae" pos="NOMcom" msd="Case=Abl|Numb=Plur">tenebris</w>
+    <w ref="20" lemma="lustrum1" pos="NOMcom" msd="Case=Gen|Numb=Plur">lustrorum</w>
+    <w ref="20" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="20" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Plur">stuprorum</w>
+    <w ref="20" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="20" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="20" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="20" lemma="ganea" pos="NOMcom" msd="Case=Abl|Numb=Plur">ganeis</w>
+    <w ref="20" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="20" lemma="lenocinium" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#richlin">lenociniis</w>
+    <w ref="20" lemma="adulterium" pos="NOMcom" msd="Case=Abl|Numb=Plur">adulteriisque</w>
+    <w ref="20" lemma="que" pos="CON" msd="MORPH=empty">{adulteriisque}</w>
+    <w ref="20" lemma="conficio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">confectum</w>
+    <w ref="20" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

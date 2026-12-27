@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">235, 243</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">344</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">2.63.1-2.63.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:2.63.1-2.63.2">
+    <w ref="2.63.1-2.63.2" lemma="solus" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Neut">Sola</w>
+    <w ref="2.63.1-2.63.2" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="2.63.1-2.63.2" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">fuerant</w>
+    <w ref="2.63.1-2.63.2" lemma="sestertium" pos="NOMcom" msd="Case=Nom|Numb=Plur">sestertia</w>
+    <w ref="2.63.1-2.63.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.63.1-2.63.2" lemma="Milichus" pos="NOMpro" msd="Case=Voc|Numb=Sing">Miliche</w>
+    <w ref="2.63.1-2.63.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.63.1-2.63.2" lemma="centum" pos="ADJcar" msd="Case=Ind">centum</w>
+    <w ref="2.63.1-2.63.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.63.1-2.63.2" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">Quae</w>
+    <w ref="2.63.1-2.63.2" lemma="fero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">tulit</w>
+    <w ref="2.63.1-2.63.2" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="2.63.1-2.63.2" lemma="sacer" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">sacra</w>
+    <w ref="2.63.1-2.63.2" lemma="Leda" pos="NOMpro" msd="Case=Abl|Numb=Sing" ana="#adams1983">Leda</w>
+    <w ref="2.63.1-2.63.2" lemma="redimo" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">redempta</w>
+    <w ref="2.63.1-2.63.2" lemma="uia" pos="NOMcom" msd="Case=Abl|Numb=Sing">via</w>
+    <w ref="2.63.1-2.63.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

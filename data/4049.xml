@@ -1,0 +1,53 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">325</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tite-Live</persName> [<persName xml:lang="eng">Livy</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/76310470/</idno>
+            <idno type="LC">n79-15690</idno>
+        </author>,
+        <title xml:lang="lat">Ab Urbe Condita / ab Vrbe Condita </title>,
+        <biblScope unit="ref">2.23.18.12</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0914.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0914.phi001.perseus-lat2:2.23.18.12">
+    <w ref="2.23.18.12" lemma="somnus" pos="NOMcom" msd="Case=Nom|Numb=Sing">somnus</w>
+    <w ref="2.23.18.12" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="2.23.18.12" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.23.18.12" lemma="uinum" pos="NOMcom" msd="Case=Nom|Numb=Sing">vinum</w>
+    <w ref="2.23.18.12" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.23.18.12" lemma="epulae" pos="NOMcom" msd="Case=Nom|Numb=Plur">epulae</w>
+    <w ref="2.23.18.12" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.23.18.12" lemma="scortum" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#adams1983">scorta</w>
+    <w ref="2.23.18.12" lemma="balineum" pos="NOMcom" msd="Case=Nom|Numb=Plur">balineaque</w>
+    <w ref="2.23.18.12" lemma="que" pos="CON" msd="MORPH=empty">{balineaque}</w>
+    <w ref="2.23.18.12" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.23.18.12" lemma="otium" pos="NOMcom" msd="Case=Nom|Numb=Sing">otium</w>
+    <w ref="2.23.18.12" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing">consuetudine</w>
+    <w ref="2.23.18.12" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.23.18.12" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="2.23.18.12" lemma="blande" pos="ADV" msd="Deg=Comp">blandius</w>
+    <w ref="2.23.18.12" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="2.23.18.12" lemma="eneruo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">enervaverunt</w>
+    <w ref="2.23.18.12" lemma="corpus" pos="NOMcom" msd="Case=Acc|Numb=Plur">corpora</w>
+    <w ref="2.23.18.12" lemma="animus" pos="NOMcom" msd="Case=Acc|Numb=Plur">animosque</w>
+    <w ref="2.23.18.12" lemma="que" pos="CON" msd="MORPH=empty">{animosque}</w>
+    <w ref="2.23.18.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.23.18.12" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="2.23.18.12" lemma="magis2" pos="ADV" msd="Deg=Comp">magis</w>
+    <w ref="2.23.18.12" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="2.23.18.12" lemma="praeteritus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">praeteritae</w>
+    <w ref="2.23.18.12" lemma="uictoria" pos="NOMcom" msd="Case=Gen|Numb=Plur">victoriae</w>
+    <w ref="2.23.18.12" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="2.23.18.12" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="2.23.18.12" lemma="praesens" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">praesentes</w>
+    <w ref="2.23.18.12" lemma="tutor2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">tutarentur</w>
+    <w ref="2.23.18.12" lemma="uis" pos="NOMcom" msd="Case=Nom|Numb=Plur">vires</w>
+    <w ref="2.23.18.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

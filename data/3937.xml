@@ -1,0 +1,69 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">325, 326</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">In Catilinam / Orationes in Catilinam</title>,
+        <biblScope unit="ref">2.10</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi013.perseus-lat2:2.10">
+    <w ref="2.10" lemma="quod1" pos="CONcoo" msd="MORPH=empty">quod</w>
+    <w ref="2.10" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="2.10" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.10" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="2.10" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.10" lemma="alea" pos="NOMcom" msd="Case=Abl|Numb=Sing">alea</w>
+    <w ref="2.10" lemma="comissatio" pos="NOMcom" msd="Case=Nom|Numb=Plur">comissationes</w>
+    <w ref="2.10" lemma="solum2" pos="ADV" msd="Deg=Pos">solum</w>
+    <w ref="2.10" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.10" lemma="scortum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#adams1983">scorta</w>
+    <w ref="2.10" lemma="quaero" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">quaererent</w>
+    <w ref="2.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.10" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">essent</w>
+    <w ref="2.10" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">illi</w>
+    <w ref="2.10" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="2.10" lemma="despero" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Ger|Voice=Act">desperandi</w>
+    <w ref="2.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.10" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="2.10" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="2.10" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">essent</w>
+    <w ref="2.10" lemma="fero" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Adj|Voice=Pass">ferendi</w>
+    <w ref="2.10" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.10" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="2.10" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="2.10" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.10" lemma="fero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ferre</w>
+    <w ref="2.10" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possit</w>
+    <w ref="2.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.10" lemma="iners" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">inertis</w>
+    <w ref="2.10" lemma="homo" pos="NOMcom" msd="Case=Acc|Numb=Plur">homines</w>
+    <w ref="2.10" lemma="fortis" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Sup">fortissimis</w>
+    <w ref="2.10" lemma="uir" pos="NOMcom" msd="Case=Dat|Numb=Plur">viris</w>
+    <w ref="2.10" lemma="insidior" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">insidiari</w>
+    <w ref="2.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.10" lemma="stultus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">stultissimos</w>
+    <w ref="2.10" lemma="prudens" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Sup">prudentissimis</w>
+    <w ref="2.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.10" lemma="ebrius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">ebrios</w>
+    <w ref="2.10" lemma="sobrius" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">sobriis</w>
+    <w ref="2.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.10" lemma="dormio" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">dormientis</w>
+    <w ref="2.10" lemma="uigilo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">vigilantibus</w>
+    <w ref="2.10" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

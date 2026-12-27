@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">349</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Pseudolus </title>,
+        <biblScope unit="ref">174</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi016.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi016.perseus-lat2:174">
+    <w ref="174" lemma="uir" pos="NOMcom" msd="Case=Dat|Numb=Plur">viris</w>
+    <w ref="174" lemma="cum2" pos="PRE" msd="MORPH=empty">cúm</w>
+    <w ref="174" lemma="superus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Sup">summis</w>
+    <w ref="174" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174" lemma="inclutus" pos="ADJqua" msd="Case=Voc|Numb=Plur|Gend=Fem|Deg=Pos" ana="#adams1983">inclútae</w>
+    <w ref="174" lemma="amica" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">amicae</w>
+    <w ref="174" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="174" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">égo</w>
+    <w ref="174" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">scibo</w>
+    <w ref="174" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="174" lemma="hodie" pos="ADV" msd="Deg=Pos">hodie</w>
+    <w ref="174" lemma="experior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=1">éxperiar</w>
+    <w ref="174" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">90</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Vitellius</title>,
+        <biblScope unit="ref">3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo019.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo019.perseus-lat2:3">
+    <w ref="3" lemma="pueritia" pos="NOMcom" msd="Case=Acc|Numb=Sing">pueritiam</w>
+    <w ref="3" lemma="primus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Sup">primamque</w>
+    <w ref="3" lemma="que" pos="CON" msd="MORPH=empty">{primamque}</w>
+    <w ref="3" lemma="adolescentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulescentiam</w>
+    <w ref="3" lemma="Capreae" pos="NOMpro" msd="Case=Dat|Numb=Plur">Capreis</w>
+    <w ref="3" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">egit</w>
+    <w ref="3" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="3" lemma="Tiberianus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">Tiberiana</w>
+    <w ref="3" lemma="scortum" pos="NOMcom" msd="Case=Acc|Numb=Plur">scorta</w>
+    <w ref="3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="3" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="3" lemma="perpetuo2" pos="ADV" msd="Deg=Pos">perpetuo</w>
+    <w ref="3" lemma="spintria" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#richlin">spintriae</w>
+    <w ref="3" lemma="cognomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">cognomine</w>
+    <w ref="3" lemma="noto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">notatus</w>
+    <w ref="3" lemma="existimo" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">existimatusque</w>
+    <w ref="3" lemma="que" pos="CON" msd="MORPH=empty">{existimatusque}</w>
+    <w ref="3" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="3" lemma="gratia" pos="NOMcom" msd="Case=Abl|Numb=Sing">gratia</w>
+    <w ref="3" lemma="initium" pos="NOMcom" msd="Case=Acc|Numb=Sing">initium</w>
+    <w ref="3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="3" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="3" lemma="incrementum" pos="NOMcom" msd="Case=Gen|Numb=Plur">incrementorum</w>
+    <w ref="3" lemma="pater" pos="NOMcom" msd="Case=Dat|Numb=Sing">patri</w>
+    <w ref="3" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fuisse</w>
+    <w ref="3" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

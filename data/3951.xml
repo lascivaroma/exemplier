@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Domo sua / Oratio de Domo Sua / pro Domo Sua</title>,
+        <biblScope unit="ref">6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi020.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi020.perseus-lat2:6">
+    <w ref="6" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="6" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="6" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="6" lemma="nuntio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">nuntiaretur</w>
+    <w ref="6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Fut|Voice=Act|Person=2">scito</w>
+    <w ref="6" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="6" lemma="domus" pos="NOMcom" msd="Case=Loc|Numb=Sing">domi</w>
+    <w ref="6" lemma="maneo" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">mansisse</w>
+    <w ref="6" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="6" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6" lemma="gladiator" pos="NOMcom" msd="Case=Dat|Numb=Plur" ana="#richlin">gladiatoribus</w>
+    <w ref="6" lemma="tuus" pos="PROpos" msd="Case=Dat|Numb=Plur|Gend=Com">tuis</w>
+    <w ref="6" lemma="instauro" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">instaurandae</w>
+    <w ref="6" lemma="caedes" pos="NOMcom" msd="Case=Gen|Numb=Sing">caedis</w>
+    <w ref="6" lemma="potestas" pos="NOMcom" msd="Case=Acc|Numb=Sing">potestatem</w>
+    <w ref="6" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="6" lemma="facio" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fecisse</w>
+    <w ref="6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

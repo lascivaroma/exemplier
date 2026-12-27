@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">66, 121, 122, 221, 245, 258</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">64.1-64.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:64.1-64.3">
+    <w ref="64.1-64.3" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">Quidam</w>
+    <w ref="64.1-64.3" lemma="mollis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp" ana="#richlin">mollior</w>
+    <w ref="64.1-64.3" lemma="anser" pos="NOMcom" msd="Case=Gen|Numb=Sing">anseris</w>
+    <w ref="64.1-64.3" lemma="medulla" pos="NOMcom" msd="Case=Abl|Numb=Sing">medulla</w>
+    <w ref="64.1-64.3" lemma="furor2" pos="VER" msd="Mood=SupUm|Voice=Dep">furatum</w>
+    <w ref="64.1-64.3" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">uenit</w>
+    <w ref="64.1-64.3" lemma="huc" pos="ADV" msd="Deg=Pos">huc</w>
+    <w ref="64.1-64.3" lemma="amor" pos="NOMcom" msd="Case=Abl|Numb=Sing">amore</w>
+    <w ref="64.1-64.3" lemma="poena" pos="NOMcom" msd="Case=Gen|Numb=Sing">poenae</w>
+    <w ref="64.1-64.3" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="64.1-64.3" lemma="furo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">furetur</w>
+    <w ref="64.1-64.3" lemma="licet2" pos="ADV" msd="Deg=Pos">licet</w>
+    <w ref="64.1-64.3" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="64.1-64.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="64.1-64.3" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="64.1-64.3" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">uidebo</w>
+    <w ref="64.1-64.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

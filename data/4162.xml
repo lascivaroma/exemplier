@@ -1,0 +1,88 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">88, 93, 226</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Aulu-Gelle</persName> [<persName xml:lang="eng">Gellius, Aulus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100198334/</idno>
+            <idno type="LC">n79-142673</idno>
+        </author>,
+        <title xml:lang="lat">Noctes Atticae</title>,
+        <biblScope unit="ref">1.5.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1254.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1254.phi001.perseus-lat2:1.5.3">
+    <w ref="1.5.3" lemma="sed" pos="CONcoo" msd="MORPH=empty">Sed</w>
+    <w ref="1.5.3" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.5.3" lemma="Lucius" pos="NOMpro" msd="Case=Nom|Numb=Sing">L.</w>
+    <w ref="1.5.3" lemma="Torquatus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Torquatus</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="subagredior" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">subagresti</w>
+    <w ref="1.5.3" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="1.5.3" lemma="ingenium" pos="NOMcom" msd="Case=Abl|Numb=Sing">ingenio</w>
+    <w ref="1.5.3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.5.3" lemma="infestiuus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">infestivo</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="grauis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">gravius</w>
+    <w ref="1.5.3" lemma="acerbiusqeacius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">acerbiusqueacerliusque</w>
+    <w ref="1.5.3" lemma="qu" pos="UNK" msd="MORPH=empty">{acerbiusqueacerliusque}</w>
+    <w ref="1.5.3" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="1.5.3" lemma="consilium" pos="NOMcom" msd="Case=Acc|Numb=Sing">consilium</w>
+    <w ref="1.5.3" lemma="iudex" pos="NOMcom" msd="Case=Gen|Numb=Plur">iudicum</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.5.3" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1.5.3" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="1.5.3" lemma="Sylla" pos="NOMpro" msd="Case=Gen|Numb=Sing">Sullae</w>
+    <w ref="1.5.3" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">quaereretur</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.5.3" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="1.5.3" lemma="histrio" pos="NOMcom" msd="Case=Acc|Numb=Sing">histrionem</w>
+    <w ref="1.5.3" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="1.5.3" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="1.5.3" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">diceret</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="1.5.3" lemma="gesticularius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">gesticulariam</w>
+    <w ref="1.5.3" lemma="Dionysius" pos="NOMpro" msd="Case=Acc|Numb=Sing">Dionysiamque</w>
+    <w ref="1.5.3" lemma="que" pos="CON" msd="MORPH=empty">{Dionysiamque}</w>
+    <w ref="1.5.3" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="1.5.3" lemma="notus2" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Sup">notissimae</w>
+    <w ref="1.5.3" lemma="saltatricula" pos="NOMcom" msd="Case=Gen|Numb=Sing">saltatriculae</w>
+    <w ref="1.5.3" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="1.5.3" lemma="appello1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">appellaret</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="1.5.3" lemma="uox" pos="NOMcom" msd="Case=Abl|Numb=Sing">voce</w>
+    <w ref="1.5.3" lemma="mollis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">molli</w>
+    <w ref="1.5.3" lemma="atqueatus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">atqueatoue</w>
+    <w ref="1.5.3" lemma="ue" pos="CON" msd="MORPH=empty">{atqueatoue}</w>
+    <w ref="1.5.3" lemma="demitto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">demissa</w>
+    <w ref="1.5.3" lemma="Hortensius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Hortensius</w>
+    <w ref="1.5.3" lemma="Dionysia" pos="NOMpro" msd="Case=Nom|Numb=Sing">Dionysia</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="Dionysia" pos="NOMpro" msd="Case=Nom|Numb=Sing">Dionysia</w>
+    <w ref="1.5.3" lemma="malum1" pos="NOMcom" msd="Case=Abl|Numb=Sing">malo</w>
+    <w ref="1.5.3" lemma="equidem" pos="ADV" msd="Deg=Pos">equidem</w>
+    <w ref="1.5.3" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="1.5.3" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="1.5.3" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="1.5.3" lemma="tu" pos="PROper" msd="Case=Nom|Numb=Sing">tu</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="Torquatus" pos="NOMpro" msd="Case=Voc|Numb=Sing">Torquate</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ἄμουσος</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ἀναφρόδιτος</w>
+    <w ref="1.5.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.3" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ἀπροσδιόνυσος</w>
+    <w ref="1.5.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

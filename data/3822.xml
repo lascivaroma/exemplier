@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">354</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Pseudolus </title>,
+        <biblScope unit="ref">675</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi016.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi016.perseus-lat2:675">
+    <w ref="675" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="675" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="675" lemma="quisque2" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">quícque</w>
+    <w ref="675" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">agerem</w>
+    <w ref="675" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="675" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="675" lemma="leno1" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#adams1983">lenoni</w>
+    <w ref="675" lemma="surripio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">surruperem</w>
+    <w ref="675" lemma="muliercula" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">mulierculam</w>
+    <w ref="675" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

@@ -1,0 +1,148 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">99, 242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Domo sua / Oratio de Domo Sua / pro Domo Sua</title>,
+        <biblScope unit="ref">104</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi020.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi020.perseus-lat2:104">
+    <w ref="104" lemma="o" pos="INJ" msd="MORPH=empty">O</w>
+    <w ref="104" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Sing">rem</w>
+    <w ref="104" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="104" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Plur">homines</w>
+    <w ref="104" lemma="solutus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">soluti</w>
+    <w ref="104" lemma="rideo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ridere</w>
+    <w ref="104" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="104" lemma="desino" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">desinant</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="tristis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Comp">tristiores</w>
+    <w ref="104" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="104" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="104" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">maximo</w>
+    <w ref="104" lemma="dolor" pos="NOMcom" msd="Case=Abl|Numb=Sing">dolore</w>
+    <w ref="104" lemma="audio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">audire</w>
+    <w ref="104" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="104" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possint</w>
+    <w ref="104" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+    <w ref="104" lemma="Publius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Publiusne</w>
+    <w ref="104" lemma="ne2" pos="ADV" msd="MORPH=empty">{Publiusne}</w>
+    <w ref="104" lemma="Clodius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Clodius</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="104" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="104" lemma="pontifex" pos="NOMcom" msd="Case=Gen|Numb=Sing">pontificis</w>
+    <w ref="104" lemma="magnus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Sup">maximi</w>
+    <w ref="104" lemma="domus" pos="NOMcom" msd="Case=Abl|Numb=Sing">domo</w>
+    <w ref="104" lemma="religio" pos="NOMcom" msd="Case=Acc|Numb=Sing">religionem</w>
+    <w ref="104" lemma="eripio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">eripuit</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="104" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="104" lemma="meus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=Fem">meam</w>
+    <w ref="104" lemma="infero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">intulit</w>
+    <w ref="104" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="104" lemma="hiccine" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Masc">Huncin</w>
+    <w ref="104" lemma="uos" pos="PROper" msd="Case=Nom|Numb=Plur">vos</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="104" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=2">estis</w>
+    <w ref="104" lemma="antistes" pos="NOMcom" msd="Case=Nom|Numb=Plur">antistites</w>
+    <w ref="104" lemma="caerimonia" pos="NOMcom" msd="Case=Gen|Numb=Plur">caerimoniarum</w>
+    <w ref="104" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="104" lemma="sacrum" pos="NOMcom" msd="Case=Gen|Numb=Plur">sacrorum</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="auctor" pos="NOMcom" msd="Case=Acc|Numb=Sing">auctorem</w>
+    <w ref="104" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=2">habetis</w>
+    <w ref="104" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="104" lemma="magister" pos="NOMcom" msd="Case=Acc|Numb=Sing">magistrum</w>
+    <w ref="104" lemma="publicus2" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">publicae</w>
+    <w ref="104" lemma="religio" pos="NOMcom" msd="Case=Gen|Numb=Sing">religionis</w>
+    <w ref="104" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="104" lemma="o" pos="INJ" msd="MORPH=empty">O</w>
+    <w ref="104" lemma="deus" pos="NOMcom" msd="Case=Voc|Numb=Plur">di</w>
+    <w ref="104" lemma="immortalis" pos="ADJqua" msd="Case=Voc|Numb=Plur|Gend=MascFem|Deg=Pos">immortales</w>
+    <w ref="104" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+    <w ref="104" lemma="—" pos="PUNC" msd="MORPH=empty">—</w>
+    <w ref="104" lemma="uos" pos="PROper" msd="Case=Acc|Numb=Plur">vos</w>
+    <w ref="104" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="104" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="104" lemma="audio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">audire</w>
+    <w ref="104" lemma="cupio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">cupio</w>
+    <w ref="104" lemma="—" pos="PUNC" msd="MORPH=empty">—</w>
+    <w ref="104" lemma="Publius" pos="NOMpro" msd="Case=Nom|Numb=Sing">P.</w>
+    <w ref="104" lemma="Clodius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Clodius</w>
+    <w ref="104" lemma="uester" pos="PROpos" msd="Case=Acc|Numb=Plur|Gend=Neut">vestra</w>
+    <w ref="104" lemma="sacrum" pos="NOMcom" msd="Case=Acc|Numb=Plur">sacra</w>
+    <w ref="104" lemma="curo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">curat</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="uester" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=MascNeut">vestrum</w>
+    <w ref="104" lemma="numen" pos="NOMcom" msd="Case=Acc|Numb=Sing">numen</w>
+    <w ref="104" lemma="horreo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">horret</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Plur">res</w>
+    <w ref="104" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=MascFem">omnis</w>
+    <w ref="104" lemma="humanus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">humanas</w>
+    <w ref="104" lemma="religio" pos="NOMcom" msd="Case=Abl|Numb=Sing">religione</w>
+    <w ref="104" lemma="uester" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=Fem">vestra</w>
+    <w ref="104" lemma="contineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">contineri</w>
+    <w ref="104" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">putat</w>
+    <w ref="104" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="104" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">hic</w>
+    <w ref="104" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="104" lemma="illudo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inludit</w>
+    <w ref="104" lemma="auctoritas" pos="NOMcom" msd="Case=Dat|Numb=Sing">auctoritati</w>
+    <w ref="104" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=MascNeut">horum</w>
+    <w ref="104" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="104" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="104" lemma="assum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">adsunt</w>
+    <w ref="104" lemma="superus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Sup">summorum</w>
+    <w ref="104" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Plur">virorum</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="104" lemma="uester" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=Fem">vestra</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="pontifex" pos="NOMcom" msd="Case=Voc|Numb=Plur">pontifices</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="grauitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">gravitate</w>
+    <w ref="104" lemma="abutor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">abutitur</w>
+    <w ref="104" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="104" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="104" lemma="iste" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">isto</w>
+    <w ref="104" lemma="os1" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin">ore</w>
+    <w ref="104" lemma="religio" pos="NOMcom" msd="Case=Gen|Numb=Sing">religionis</w>
+    <w ref="104" lemma="uerbum" pos="NOMcom" msd="Case=Nom|Numb=Sing">verbum</w>
+    <w ref="104" lemma="excido1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">excidere</w>
+    <w ref="104" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="104" lemma="elabor2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">elabi</w>
+    <w ref="104" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="104" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="104" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="104" lemma="tu" pos="PROper" msd="Case=Nom|Numb=Sing">tu</w>
+    <w ref="104" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eodem</w>
+    <w ref="104" lemma="os1" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin">ore</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="accuso" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Adj|Voice=Pass">accusando</w>
+    <w ref="104" lemma="senatus" pos="NOMcom" msd="Case=Acc|Numb=Sing">senatum</w>
+    <w ref="104" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="104" lemma="seuere" pos="ADV" msd="Deg=Pos">severe</w>
+    <w ref="104" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="104" lemma="religio" pos="NOMcom" msd="Case=Abl|Numb=Sing">religione</w>
+    <w ref="104" lemma="decerno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">decerneret</w>
+    <w ref="104" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="104" lemma="impure" pos="ADV" msd="Deg=Sup">impurissime</w>
+    <w ref="104" lemma="tetre" pos="ADV" msd="Deg=Sup">taeterrimeque</w>
+    <w ref="104" lemma="que" pos="CON" msd="MORPH=empty">{taeterrimeque}</w>
+    <w ref="104" lemma="uiolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">violasti</w>
+    <w ref="104" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

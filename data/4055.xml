@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">59</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Amores </title>,
+        <biblScope unit="ref">1.9.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi001.perseus-lat2:1.9.1">
+    <w ref="1.9.1" lemma="milito2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#richlin">Militat</w>
+    <w ref="1.9.1" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">omnis</w>
+    <w ref="1.9.1" lemma="amans1" pos="NOMcom" msd="Case=Nom|Numb=Sing">amans</w>
+    <w ref="1.9.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.9.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.9.1" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="1.9.1" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Neut">sua</w>
+    <w ref="1.9.1" lemma="castra2" pos="NOMcom" msd="Case=Acc|Numb=Plur">castra</w>
+    <w ref="1.9.1" lemma="Cupido" pos="NOMpro" msd="Case=Nom|Numb=Sing">Cupido</w>
+    <w ref="1.9.1" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

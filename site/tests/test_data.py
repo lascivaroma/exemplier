@@ -51,10 +51,16 @@ def test_montero_index_matches_the_bibliographies(excerpts, montero):
     cited = {i for i, e in excerpts.items() if "montero" in e["bibliography"]}
     assert indexed == cited
     assert not [i for i, e in excerpts.items()
-                if i >= FIRST_MONTERO_ONLY and not {"montero", "voisenet"} & set(e["bibliography"])]
+                if i >= FIRST_MONTERO_ONLY and not {"montero", "voisenet", "adams1983", "richlin"} & set(e["bibliography"])]
     for entries in montero["excerpts"].values():
         for entry in entries:
             assert isinstance(entry["words"], list) and 0 <= entry["section"] < len(montero["headings"])
+
+
+@pytest.mark.parametrize("book", ["richlin", "adams1983"])
+def test_later_book_indexes_match_the_bibliographies(excerpts, book):
+    index = json.loads((ROOT / book / "index.json").read_text(encoding="utf-8"))
+    assert {int(i) for i in index["excerpts"]} == {i for i, e in excerpts.items() if book in e["bibliography"]}
 
 
 def test_adams_pages_belong_to_the_thesis(excerpts):

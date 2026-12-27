@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">349</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Pseudolus </title>,
+        <biblScope unit="ref">173</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi016.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi016.perseus-lat2:173">
+    <w ref="173" lemma="uos" pos="PROper" msd="Case=Nom|Numb=Plur">vós</w>
+    <w ref="173" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="173" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="173" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="173" lemma="munditia" pos="NOMcom" msd="Case=Abl|Numb=Plur">munditiís</w>
+    <w ref="173" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="173" lemma="mollitia" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#adams1983">mollitiis</w>
+    <w ref="173" lemma="delicia" pos="NOMcom" msd="Case=Abl|Numb=Plur">déliciisque</w>
+    <w ref="173" lemma="que" pos="CON" msd="MORPH=empty">{déliciisque}</w>
+    <w ref="173" lemma="aetatula" pos="NOMcom" msd="Case=Acc|Numb=Sing">aetátulam</w>
+    <w ref="173" lemma="ago" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=2">agitis</w>
+    <w ref="173" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

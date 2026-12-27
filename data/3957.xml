@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">326</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Domo sua / Oratio de Domo Sua / pro Domo Sua</title>,
+        <biblScope unit="ref">111</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi020.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi020.perseus-lat2:111">
+    <w ref="111" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">quaesivi</w>
+    <w ref="111" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="111" lemma="diligenter" pos="ADV" msd="Deg=Pos">diligenter</w>
+    <w ref="111" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="111" lemma="Tanagraeus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">Tanagraea</w>
+    <w ref="111" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">quaedam</w>
+    <w ref="111" lemma="meretrix" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">meretrix</w>
+    <w ref="111" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fuisse</w>
+    <w ref="111" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicitur</w>
+    <w ref="111" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="111" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="111" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="111" lemma="longe" pos="ADV" msd="Deg=Pos">longe</w>
+    <w ref="111" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="111" lemma="Tanagra" pos="NOMpro" msd="Case=Abl|Numb=Sing">Tanagra</w>
+    <w ref="111" lemma="simulacrum" pos="NOMcom" msd="Case=Nom|Numb=Sing">simulacrum</w>
+    <w ref="111" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="111" lemma="marmor" pos="NOMcom" msd="Case=Abl|Numb=Sing">marmore</w>
+    <w ref="111" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="111" lemma="sepulcrum" pos="NOMcom" msd="Case=Abl|Numb=Sing">sepulcro</w>
+    <w ref="111" lemma="pono" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">positum</w>
+    <w ref="111" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="111" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

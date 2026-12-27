@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">109, 176, 184, 237, 244</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Epodi </title>,
+        <biblScope unit="ref">8.1-8.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi003.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi003.perseus-lat2:8.1-8.8">
+    <w ref="8.1-8.8" lemma="rogo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">Rogare</w>
+    <w ref="8.1-8.8" lemma="longus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">longo</w>
+    <w ref="8.1-8.8" lemma="putidus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">putidam</w>
+    <w ref="8.1-8.8" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="8.1-8.8" lemma="saeculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">saeculo</w>
+    <w ref="8.1-8.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1-8.8" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Plur">viris</w>
+    <w ref="8.1-8.8" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="8.1-8.8" lemma="eneruo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">enervet</w>
+    <w ref="8.1-8.8" lemma="meus" pos="PROpos" msd="Case=Acc|Numb=Plur|Gend=Fem">meas</w>
+    <w ref="8.1-8.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1-8.8" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="8.1-8.8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="8.1-8.8" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="8.1-8.8" lemma="dens" pos="NOMcom" msd="Case=Nom|Numb=Sing">dens</w>
+    <w ref="8.1-8.8" lemma="ater" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">ater</w>
+    <w ref="8.1-8.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.1-8.8" lemma="ruga" pos="NOMcom" msd="Case=Abl|Numb=Plur">rugis</w>
+    <w ref="8.1-8.8" lemma="uetus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">vetus</w>
+    <w ref="8.1-8.8" lemma="frons1" pos="NOMcom" msd="Case=Acc|Numb=Sing">frontem</w>
+    <w ref="8.1-8.8" lemma="senectus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">senectus</w>
+    <w ref="8.1-8.8" lemma="exaro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">exaret</w>
+    <w ref="8.1-8.8" lemma="hio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">hietque</w>
+    <w ref="8.1-8.8" lemma="que" pos="CON" msd="MORPH=empty">{hietque}</w>
+    <w ref="8.1-8.8" lemma="turpis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">turpis</w>
+    <w ref="8.1-8.8" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="8.1-8.8" lemma="aridus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">aridas</w>
+    <w ref="8.1-8.8" lemma="natis" pos="NOMcom" msd="Case=Dat|Numb=Plur">natis</w>
+    <w ref="8.1-8.8" lemma="podex" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">podex</w>
+    <w ref="8.1-8.8" lemma="uelut1" pos="ADVrel" msd="MORPH=empty">velut</w>
+    <w ref="8.1-8.8" lemma="crudus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">crudae</w>
+    <w ref="8.1-8.8" lemma="bos" pos="NOMcom" msd="Case=Gen|Numb=Sing">bovis</w>
+    <w ref="8.1-8.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8.1-8.8" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="8.1-8.8" lemma="incito1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">incitat</w>
+    <w ref="8.1-8.8" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="8.1-8.8" lemma="pectus" pos="NOMcom" msd="Case=Nom|Numb=Sing">pectus</w>
+    <w ref="8.1-8.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.1-8.8" lemma="mamma" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#richlin">mammae</w>
+    <w ref="8.1-8.8" lemma="putris" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">putres</w>
+    <w ref="8.1-8.8" lemma="equinus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">equina</w>
+    <w ref="8.1-8.8" lemma="qualis1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=MascFem">quales</w>
+    <w ref="8.1-8.8" lemma="uber1" pos="NOMcom" msd="Case=Acc|Numb=Plur">ubera</w>
+  </quote>
+</div>

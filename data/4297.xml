@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">91, 224</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">342</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Domitianus</title>,
+        <biblScope unit="ref">8.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo022.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo022.perseus-lat2:8.3">
+    <w ref="8.3" lemma="probrosus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos" ana="#adams1983">probrosis</w>
+    <w ref="8.3" lemma="femina" pos="NOMcom" msd="Case=Dat|Numb=Plur">feminis</w>
+    <w ref="8.3" lemma="lectica" pos="NOMcom" msd="Case=Gen|Numb=Sing">lecticae</w>
+    <w ref="8.3" lemma="usus" pos="NOMcom" msd="Case=Acc|Numb=Sing">usum</w>
+    <w ref="8.3" lemma="adimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">ademit</w>
+    <w ref="8.3" lemma="ius" pos="NOMcom" msd="Case=Acc|Numb=Sing">iusque</w>
+    <w ref="8.3" lemma="que" pos="CON" msd="MORPH=empty">{iusque}</w>
+    <w ref="8.3" lemma="capio2" pos="VER" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Mood=Ger|Voice=Act">capiendi</w>
+    <w ref="8.3" lemma="legatum" pos="NOMcom" msd="Case=Acc|Numb=Plur">legata</w>
+    <w ref="8.3" lemma="hereditas" pos="NOMcom" msd="Case=Acc|Numb=Plur">hereditatesque</w>
+    <w ref="8.3" lemma="que" pos="CON" msd="MORPH=empty">{hereditatesque}</w>
+    <w ref="8.3" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,71 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">124</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">10.1-10.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:10.1-10.8">
+    <w ref="10.1-10.8" lemma="insulsus" pos="ADJqua" msd="Case=Voc|Numb=Sing|Gend=Fem|Deg=Sup">Insulsissima</w>
+    <w ref="10.1-10.8" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="10.1-10.8" lemma="puella" pos="NOMcom" msd="Case=Voc|Numb=Sing">puella</w>
+    <w ref="10.1-10.8" lemma="rideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">rides</w>
+    <w ref="10.1-10.8" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="10.1-10.8" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="10.1-10.8" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="10.1-10.8" lemma="Praxiteles" pos="NOMpro" msd="Case=Nom|Numb=Sing">Praxiteles</w>
+    <w ref="10.1-10.8" lemma="Scopas" pos="NOMpro" msd="Case=Nom|Numb=Sing">Scopasue</w>
+    <w ref="10.1-10.8" lemma="ue" pos="CON" msd="MORPH=empty">{Scopasue}</w>
+    <w ref="10.1-10.8" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fecit</w>
+    <w ref="10.1-10.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1-10.8" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="10.1-10.8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">sum</w>
+    <w ref="10.1-10.8" lemma="Phidiacus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">Phidiaca</w>
+    <w ref="10.1-10.8" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">manu</w>
+    <w ref="10.1-10.8" lemma="polio2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">politus</w>
+    <w ref="10.1-10.8" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="10.1-10.8" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="10.1-10.8" lemma="lignum" pos="NOMcom" msd="Case=Acc|Numb=Sing">lignum</w>
+    <w ref="10.1-10.8" lemma="rudis2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos">rude</w>
+    <w ref="10.1-10.8" lemma="uillicus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">uillicus</w>
+    <w ref="10.1-10.8" lemma="dolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dolauit</w>
+    <w ref="10.1-10.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.1-10.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="10.1-10.8" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dixit</w>
+    <w ref="10.1-10.8" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="10.1-10.8" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="10.1-10.8" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="10.1-10.8" lemma="tu" pos="PROper" msd="Case=Nom|Numb=Sing">tu</w>
+    <w ref="10.1-10.8" lemma="Priapus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Priapus</w>
+    <w ref="10.1-10.8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Fut|Voice=Act|Person=2">esto</w>
+    <w ref="10.1-10.8" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="10.1-10.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="10.1-10.8" lemma="specto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">spectas</w>
+    <w ref="10.1-10.8" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="10.1-10.8" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="10.1-10.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="10.1-10.8" lemma="subinde" pos="ADV" msd="Deg=Pos">subinde</w>
+    <w ref="10.1-10.8" lemma="rideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">rides</w>
+    <w ref="10.1-10.8" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="10.1-10.8" lemma="nimirum" pos="ADV" msd="Deg=Pos">nimirum</w>
+    <w ref="10.1-10.8" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="10.1-10.8" lemma="salsus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">salsa</w>
+    <w ref="10.1-10.8" lemma="res" pos="NOMcom" msd="Case=Nom|Numb=Sing">res</w>
+    <w ref="10.1-10.8" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">uidetur</w>
+    <w ref="10.1-10.8" lemma="asto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">adstans</w>
+    <w ref="10.1-10.8" lemma="inguen" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#richlin">inguinibus</w>
+    <w ref="10.1-10.8" lemma="columna" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">columna</w>
+    <w ref="10.1-10.8" lemma="noster" pos="PROpos" msd="Case=Dat|Numb=Plur|Gend=Com">nostris</w>
+    <w ref="10.1-10.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

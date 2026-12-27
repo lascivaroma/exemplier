@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">325</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">2.3.252</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:2.3.252">
+    <w ref="2.3.252" lemma="qualis2" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quale</w>
+    <w ref="2.3.252" lemma="prius" pos="ADJadv.ord" msd="Deg=Comp">prius</w>
+    <w ref="2.3.252" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.3.252" lemma="ludo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">ludas</w>
+    <w ref="2.3.252" lemma="opus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">opus</w>
+    <w ref="2.3.252" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.3.252" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="2.3.252" lemma="meretrix" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">meretricis</w>
+    <w ref="2.3.252" lemma="amor" pos="NOMcom" msd="Case=Abl|Numb=Sing">amore</w>
+  </quote>
+</div>

@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">94, 257</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tacitus, Cornelius</persName> [<persName xml:lang="eng">Tacitus, Cornelius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100226923/</idno>
+            <idno type="LC">n80-145600</idno>
+        </author>,
+        <title xml:lang="lat">Annales / Ab excessu divi Augusti</title>,
+        <biblScope unit="ref">14.60</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1351.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1351.phi005.perseus-lat2:14.60">
+    <w ref="14.60" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="14.60" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="14.60" lemma="unus" pos="ADJcar" msd="Case=Nom|Numb=Sing|Gend=Fem">una</w>
+    <w ref="14.60" lemma="insto" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">instanti</w>
+    <w ref="14.60" lemma="Tigellinus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Tigellino</w>
+    <w ref="14.60" lemma="castus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Comp">castiora</w>
+    <w ref="14.60" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="14.60" lemma="muliebria" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">muliebria</w>
+    <w ref="14.60" lemma="Octauia" pos="NOMpro" msd="Case=Gen|Numb=Sing">Octaviae</w>
+    <w ref="14.60" lemma="respondeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">respondit</w>
+    <w ref="14.60" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="14.60" lemma="os1" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">os</w>
+    <w ref="14.60" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="14.60" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

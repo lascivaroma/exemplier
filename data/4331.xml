@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">82</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">4447</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-04400.04447.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-04400.04447.manfred-lat1">
+    <w ref="4447" lemma="fonticulus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">Fonticulus</w>
+    <w ref="4447" lemma="pisciculus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin">pisciculo</w>
+    <w ref="4447" lemma="suus" pos="PROpos.ref" msd="Case=Dat|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="4447" lemma="pulurus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Sup">pulurimam</w>
+    <w ref="4447" lemma="salus" pos="NOMcom" msd="Case=Acc|Numb=Sing">salutem</w>
+  </quote>
+</div>

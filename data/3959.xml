@@ -1,0 +1,62 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">97, 242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Domo sua / Oratio de Domo Sua / pro Domo Sua</title>,
+        <biblScope unit="ref">139</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi020.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi020.perseus-lat2:139">
+    <w ref="139" lemma="Coruncanius" pos="NOMpro" msd="Case=Gen|Numb=Plur">Coruncani</w>
+    <w ref="139" lemma="scientia" pos="NOMcom" msd="Case=Nom|Numb=Sing">scientia</w>
+    <w ref="139" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="139" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="139" lemma="peritus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Sup">peritissimus</w>
+    <w ref="139" lemma="pontifex" pos="NOMcom" msd="Case=Nom|Numb=Sing">pontifex</w>
+    <w ref="139" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fuisse</w>
+    <w ref="139" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicitur</w>
+    <w ref="139" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="139" lemma="actum" pos="NOMcom" msd="Case=Acc|Numb=Plur|Gend=Neut">acta</w>
+    <w ref="139" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="139" lemma="consto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">constaret</w>
+    <w ref="139" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="139" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="139" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="139" lemma="Marcus" pos="NOMpro" msd="Case=Nom|Numb=Sing">M.</w>
+    <w ref="139" lemma="Horatius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Horatius</w>
+    <w ref="139" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="139" lemma="puluillus" pos="NOMcom" msd="Case=Nom|Numb=Sing">pulvillus</w>
+    <w ref="139" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="139" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="139" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="139" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="139" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="139" lemma="multi" pos="NOMcom" msd="Case=Nom|Numb=Plur">multi</w>
+    <w ref="139" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="139" lemma="inuidia" pos="NOMcom" msd="Case=Acc|Numb=Sing">invidiam</w>
+    <w ref="139" lemma="fictus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">fictis</w>
+    <w ref="139" lemma="religio" pos="NOMcom" msd="Case=Abl|Numb=Plur">religionibus</w>
+    <w ref="139" lemma="impedio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">impedirent</w>
+    <w ref="139" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="139" lemma="resisto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">restitit</w>
+    <w ref="139" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="139" lemma="constans" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Sup">constantissima</w>
+    <w ref="139" lemma="mens" pos="NOMcom" msd="Case=Abl|Numb=Sing">mente</w>
+    <w ref="139" lemma="Capitolium" pos="NOMpro" msd="Case=Acc|Numb=Sing">Capitolium</w>
+    <w ref="139" lemma="dedico1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dedicavit</w>
+    <w ref="139" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="139" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">huius</w>
+    <w ref="139" lemma="modus" pos="NOMcom" msd="Case=Gen|Numb=Sing">modi</w>
+    <w ref="139" lemma="aliquis" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">alicui</w>
+    <w ref="139" lemma="dedicatio" pos="NOMcom" msd="Case=Dat|Numb=Sing">dedicationi</w>
+  </quote>
+</div>

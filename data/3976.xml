@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242, 243</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">in Pisonem / Oratio in Pisonem</title>,
+        <biblScope unit="ref">22</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi027.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi027.perseus-lat2:22">
+    <w ref="22" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="22" lemma="collega" pos="NOMcom" msd="Case=Gen|Numb=Sing">conlegae</w>
+    <w ref="22" lemma="tuus" pos="PROpos" msd="Case=Gen|Numb=Sing|Gend=MascNeut">tui</w>
+    <w ref="22" lemma="domus" pos="NOMcom" msd="Case=Nom|Numb=Sing">domus</w>
+    <w ref="22" lemma="cantus" pos="NOMcom" msd="Case=Abl|Numb=Sing">cantu</w>
+    <w ref="22" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="22" lemma="cymbalum" pos="NOMcom" msd="Case=Abl|Numb=Plur">cymbalis</w>
+    <w ref="22" lemma="persono1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">personaret</w>
+    <w ref="22" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="22" lemma="cum" pos="CONsub" msd="MORPH=empty">cumque</w>
+    <w ref="22" lemma="que" pos="CON" msd="MORPH=empty">{cumque}</w>
+    <w ref="22" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="22" lemma="nudus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos" ana="#richlin">nudus</w>
+    <w ref="22" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="22" lemma="conuiuium" pos="NOMcom" msd="Case=Abl|Numb=Sing">convivio</w>
+    <w ref="22" lemma="salto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3" ana="#richlin">saltaret</w>
+    <w ref="22" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

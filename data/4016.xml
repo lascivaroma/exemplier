@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">327</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Lucrèce</persName> [<persName xml:lang="eng">Lucretius Carus, Titus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/106388020/</idno>
+            <idno type="LC">n79-33010</idno>
+        </author>,
+        <title xml:lang="lat">De Rerum Natura</title>,
+        <biblScope unit="ref">4.1274</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0550.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0550.phi001.perseus-lat1:4.1274">
+    <w ref="4.1274" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">idque</w>
+    <w ref="4.1274" lemma="que" pos="CON" msd="MORPH=empty">{idque}</w>
+    <w ref="4.1274" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="4.1274" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="4.1274" lemma="consuesco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">consuerunt</w>
+    <w ref="4.1274" lemma="scortum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#adams1983">scorta</w>
+    <w ref="4.1274" lemma="moueo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">moveri</w>
+    <w ref="4.1274" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

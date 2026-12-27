@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">344</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">pro Caelio / Oratio pro M. Caelio</title>,
+        <biblScope unit="ref">36</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi024.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi024.perseus-lat2:36">
+    <w ref="36" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="36" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="36" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="36" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="36" lemma="aliquis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">aliqua</w>
+    <w ref="36" lemma="dissimilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">dissimilis</w>
+    <w ref="36" lemma="iste" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">istius</w>
+    <w ref="36" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="36" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="36" lemma="omnis" pos="PROind" msd="Case=Dat|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="36" lemma="peruulgo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3" ana="#adams1983">pervolgaret</w>
+    <w ref="36" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="36" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="36" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">haberet</w>
+    <w ref="36" lemma="palam1" pos="ADV" msd="Deg=Pos">palam</w>
+    <w ref="36" lemma="decerno" pos="VER" msd="Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">decretum</w>
+    <w ref="36" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="36" lemma="aliquis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Masc">aliquem</w>
+    <w ref="36" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="36" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="36" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="36" lemma="hortus" pos="NOMcom" msd="Case=Acc|Numb=Plur">hortos</w>
+    <w ref="36" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="36" lemma="domus" pos="NOMcom" msd="Case=Acc|Numb=Sing">domum</w>
+    <w ref="36" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="36" lemma="Baiae" pos="NOMpro" msd="Case=Acc|Numb=Plur">Baias</w>
+    <w ref="36" lemma="ius1" pos="NOMcom" msd="Case=Abl|Numb=Sing">iure</w>
+    <w ref="36" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="36" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Plur">libidines</w>
+    <w ref="36" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="36" lemma="commeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">commearent</w>
+    <w ref="36" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="36" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="36" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="36" lemma="alo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">aleret</w>
+    <w ref="36" lemma="adolescens1" pos="NOMcom" msd="Case=Acc|Numb=Plur">adulescentis</w>
+    <w ref="36" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="36" lemma="parsimonia" pos="NOMcom" msd="Case=Acc|Numb=Sing">parsimoniam</w>
+    <w ref="36" lemma="pater" pos="NOMcom" msd="Case=Gen|Numb=Plur">patrum</w>
+    <w ref="36" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="36" lemma="sumptus2" pos="NOMcom" msd="Case=Abl|Numb=Plur">sumptibus</w>
+    <w ref="36" lemma="sustineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">sustineret</w>
+    <w ref="36" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

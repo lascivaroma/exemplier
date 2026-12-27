@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">43, 136, 258</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">2.43.13-2.43.14</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:2.43.13-2.43.14">
+    <w ref="2.43.13-2.43.14" lemma="grex" pos="NOMcom" msd="Case=Nom|Numb=Sing">Grex</w>
+    <w ref="2.43.13-2.43.14" lemma="tuus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Masc">tuus</w>
+    <w ref="2.43.13-2.43.14" lemma="Iliacus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">Iliaco</w>
+    <w ref="2.43.13-2.43.14" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">poterat</w>
+    <w ref="2.43.13-2.43.14" lemma="certo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">certare</w>
+    <w ref="2.43.13-2.43.14" lemma="cinaedus1" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#richlin">cinaedo</w>
+    <w ref="2.43.13-2.43.14" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.43.13-2.43.14" lemma="at2" pos="CONcoo" msd="MORPH=empty">At</w>
+    <w ref="2.43.13-2.43.14" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="2.43.13-2.43.14" lemma="succurro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">succurrit</w>
+    <w ref="2.43.13-2.43.14" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="2.43.13-2.43.14" lemma="Ganymedes" pos="NOMpro" msd="Case=Abl|Numb=Sing">Ganymede</w>
+    <w ref="2.43.13-2.43.14" lemma="manus1" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">manus</w>
+    <w ref="2.43.13-2.43.14" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

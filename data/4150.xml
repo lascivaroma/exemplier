@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">120, 122, 123, 237, 244</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">46.7-46.10</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:46.7-46.10">
+    <w ref="46.7-46.10" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="46.7-46.10" lemma="quamuis2" pos="CONsub" msd="MORPH=empty">quamuis</w>
+    <w ref="46.7-46.10" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=1">uidear</w>
+    <w ref="46.7-46.10" lemma="satis2" pos="ADV" msd="Deg=Pos">satis</w>
+    <w ref="46.7-46.10" lemma="paratus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">paratus</w>
+    <w ref="46.7-46.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="46.7-46.10" lemma="eruca" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#richlin">erucarum</w>
+    <w ref="46.7-46.10" lemma="opus2" pos="NOMcom" msd="Case=Ind">opus</w>
+    <w ref="46.7-46.10" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="46.7-46.10" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="46.7-46.10" lemma="manipulus" pos="NOMcom" msd="Case=Abl|Numb=Plur">maniplis</w>
+    <w ref="46.7-46.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="46.7-46.10" lemma="fossa" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">fossas</w>
+    <w ref="46.7-46.10" lemma="inguen" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#richlin">inguinis</w>
+    <w ref="46.7-46.10" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="46.7-46.10" lemma="tero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">teram</w>
+    <w ref="46.7-46.10" lemma="dolo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">dolemque</w>
+    <w ref="46.7-46.10" lemma="que" pos="CON" msd="MORPH=empty">{dolemque}</w>
+    <w ref="46.7-46.10" lemma="cunnus" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#richlin">cunni</w>
+    <w ref="46.7-46.10" lemma="uermiculus" pos="NOMcom" msd="Case=Acc|Numb=Plur">uermiculos</w>
+    <w ref="46.7-46.10" lemma="scaturio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">scaturrientis</w>
+    <w ref="46.7-46.10" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,51 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">332</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pline l'Ancien</persName> [<persName xml:lang="eng">Pliny the Elder</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219162/</idno>
+            <idno type="LC">n79-42075</idno>
+        </author>,
+        <title xml:lang="lat">Naturalis Historia / Historia Naturalis</title>,
+        <biblScope unit="ref">10.63</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0978.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0978.phi001.perseus-lat2:10.63">
+    <w ref="10.63" lemma="Messalina" pos="NOMpro" msd="Case=Nom|Numb=Sing">Messalina</w>
+    <w ref="10.63" lemma="Claudius" pos="NOMpro" msd="Case=Gen|Numb=Sing">Claudi</w>
+    <w ref="10.63" lemma="Caesar" pos="NOMpro" msd="Case=Gen|Numb=Sing">Caesaris</w>
+    <w ref="10.63" lemma="coniux" pos="NOMcom" msd="Case=Nom|Numb=Sing">coniunx</w>
+    <w ref="10.63" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.63" lemma="regalis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">regalem</w>
+    <w ref="10.63" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="10.63" lemma="existimo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">existimans</w>
+    <w ref="10.63" lemma="palma" pos="NOMcom" msd="Case=Acc|Numb=Sing">palmam</w>
+    <w ref="10.63" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.63" lemma="eligo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">elegit</w>
+    <w ref="10.63" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="10.63" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">id</w>
+    <w ref="10.63" lemma="certamen" pos="NOMcom" msd="Case=Acc|Numb=Sing">certamen</w>
+    <w ref="10.63" lemma="nobilis2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Sup">nobilissimam</w>
+    <w ref="10.63" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="10.63" lemma="prostituo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass" ana="#adams1983">prostitutis</w>
+    <w ref="10.63" lemma="ancilla" pos="NOMcom" msd="Case=Acc|Numb=Sing">ancillam</w>
+    <w ref="10.63" lemma="mercenarius2" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">mercenariae</w>
+    <w ref="10.63" lemma="stips" pos="NOMcom" msd="Case=Gen|Numb=Sing">stipis</w>
+    <w ref="10.63" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eamque</w>
+    <w ref="10.63" lemma="que" pos="CON" msd="MORPH=empty">{eamque}</w>
+    <w ref="10.63" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="10.63" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="10.63" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="10.63" lemma="supero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">superavit</w>
+    <w ref="10.63" lemma="quintus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">quinto</w>
+    <w ref="10.63" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="10.63" lemma="uicesimus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">vicensimo</w>
+    <w ref="10.63" lemma="concubitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">concubitu</w>
+    <w ref="10.63" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

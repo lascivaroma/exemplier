@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">353</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Quintilien</persName> [<persName xml:lang="eng">Quintilian</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/34451872/</idno>
+            <idno type="LC">n80-46563</idno>
+        </author>,
+        <title xml:lang="lat">Institutio Oratoria / Institutiones Oratoriae</title>,
+        <biblScope unit="ref">8.4.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1002.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1002.phi001.perseus-lat2:8.4.2">
+    <w ref="8.4.2" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="8.4.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.4.2" lemma="impudicus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos" ana="#adams1983">impudicam</w>
+    <w ref="8.4.2" lemma="meretrix" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">meretricem</w>
+    <w ref="8.4.2" lemma="uoco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">vocavit</w>
+    <w ref="8.4.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.4.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.4.2" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="8.4.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.4.2" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="8.4.2" lemma="longus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">longus</w>
+    <w ref="8.4.2" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="8.4.2" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="8.4.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">fuerat</w>
+    <w ref="8.4.2" lemma="usus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Masc">usus</w>
+    <w ref="8.4.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.4.2" lemma="libere" pos="ADV" msd="Deg=Comp">liberius</w>
+    <w ref="8.4.2" lemma="saluto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">salutasset</w>
+    <w ref="8.4.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

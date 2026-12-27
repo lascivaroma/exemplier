@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">45, 47, 166</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Ovide</persName> [<persName xml:lang="eng">Ovid, 43 B.C.-17 or 18 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/88342447/</idno>
+            <idno type="LC">n79-41738</idno>
+        </author>,
+        <title xml:lang="lat">Amores </title>,
+        <biblScope unit="ref">1.5.19</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0959.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0959.phi001.perseus-lat2:1.5.19">
+    <w ref="1.5.19" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Plur|Gend=Masc">Quos</w>
+    <w ref="1.5.19" lemma="humerus" pos="NOMcom" msd="Case=Acc|Numb=Plur">umeros</w>
+    <w ref="1.5.19" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.5.19" lemma="qualis2" pos="PROint" msd="Case=Acc|Numb=Plur|Gend=MascFem">quales</w>
+    <w ref="1.5.19" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">vidi</w>
+    <w ref="1.5.19" lemma="tango" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">tetigique</w>
+    <w ref="1.5.19" lemma="que" pos="CON" msd="MORPH=empty">{tetigique}</w>
+    <w ref="1.5.19" lemma="lacertus1" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">lacertos</w>
+    <w ref="1.5.19" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+  </quote>
+</div>

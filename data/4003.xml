@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">257</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">352</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae ad Familiares </title>,
+        <biblScope unit="ref">8.7.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi056.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi056.perseus-lat2:8.7.2">
+    <w ref="8.7.2" lemma="Seruius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Servius</w>
+    <w ref="8.7.2" lemma="ocella" pos="NOMcom" msd="Case=Nom|Numb=Sing">Ocella</w>
+    <w ref="8.7.2" lemma="nemo" pos="PROind" msd="Case=Dat|Numb=Sing">nemini</w>
+    <w ref="8.7.2" lemma="persuadeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">persuasisset</w>
+    <w ref="8.7.2" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="8.7.2" lemma="moechus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">moechum</w>
+    <w ref="8.7.2" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="8.7.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.7.2" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="8.7.2" lemma="triduum" pos="NOMcom" msd="Case=Abl|Numb=Sing">triduo</w>
+    <w ref="8.7.2" lemma="bis" pos="ADJadv.mul" msd="MORPH=empty">bis</w>
+    <w ref="8.7.2" lemma="deprehendo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">deprensus</w>
+    <w ref="8.7.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="8.7.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

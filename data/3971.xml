@@ -1,0 +1,53 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">340</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">pro Caelio / Oratio pro M. Caelio</title>,
+        <biblScope unit="ref">62</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi024.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi024.perseus-lat2:62">
+    <w ref="62" lemma="sin" pos="CONsub" msd="MORPH=empty">sin</w>
+    <w ref="62" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="62" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="62" lemma="interior2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Deg=Pos">intimum</w>
+    <w ref="62" lemma="conicio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">conicere</w>
+    <w ref="62" lemma="uolo3" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">vellent</w>
+    <w ref="62" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="62" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="62" lemma="satis2" pos="ADV" msd="Deg=Pos">satis</w>
+    <w ref="62" lemma="commode" pos="ADV" msd="Deg=Pos">commode</w>
+    <w ref="62" lemma="calceo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">calceati</w>
+    <w ref="62" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="62" lemma="uestio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">vestiti</w>
+    <w ref="62" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">id</w>
+    <w ref="62" lemma="facio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">facere</w>
+    <w ref="62" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">possent</w>
+    <w ref="62" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="62" lemma="fortasse" pos="ADV" msd="Deg=Pos">fortasse</w>
+    <w ref="62" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="62" lemma="recipio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">reciperentur</w>
+    <w ref="62" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="62" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="62" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="62" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="62" lemma="potens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">potens</w>
+    <w ref="62" lemma="quadrantarius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos" ana="#adams1983">quadrantaria</w>
+    <w ref="62" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="62" lemma="permutatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">permutatione</w>
+    <w ref="62" lemma="familiaris2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">familiaris</w>
+    <w ref="62" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">facta</w>
+    <w ref="62" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="62" lemma="balneator" pos="NOMcom" msd="Case=Dat|Numb=Sing">balneatori</w>
+    <w ref="62" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

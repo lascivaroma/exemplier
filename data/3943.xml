@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Pro Murena</title>,
+        <biblScope unit="ref">13</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi014.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi014.perseus-lat2:13">
+    <w ref="13" lemma="saltator" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">saltatorem</w>
+    <w ref="13" lemma="appello1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">appellat</w>
+    <w ref="13" lemma="LLucius" pos="NOMpro" msd="Case=Acc|Numb=Sing">L.Lucium</w>
+    <w ref="13" lemma="Murena" pos="NOMpro" msd="Case=Acc|Numb=Sing">Murenam</w>
+    <w ref="13" lemma="Cato" pos="NOMpro" msd="Case=Nom|Numb=Sing">Cato</w>
+    <w ref="13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="13" lemma="maledictum" pos="NOMcom" msd="Case=Nom|Numb=Sing">maledictum</w>
+    <w ref="13" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="13" lemma="uere" pos="ADV" msd="Deg=Pos">vere</w>
+    <w ref="13" lemma="obicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">obicitur</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="uehemens" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">vehementis</w>
+    <w ref="13" lemma="accusator" pos="NOMcom" msd="Case=Gen|Numb=Sing">accusatoris</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="sin" pos="CONsub" msd="MORPH=empty">sin</w>
+    <w ref="13" lemma="falso2" pos="ADV" msd="Deg=Pos">falso</w>
+    <w ref="13" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13" lemma="maledicus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">maledici</w>
+    <w ref="13" lemma="conuiciator" pos="NOMcom" msd="Case=Gen|Numb=Sing">conviciatoris</w>
+    <w ref="13" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

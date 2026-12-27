@@ -1,0 +1,92 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">175, 176, 177</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">1.2.126-1.2.133</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:1.2.126-1.2.133">
+    <w ref="1.2.126-1.2.133" lemma="Ilia" pos="NOMpro" msd="Case=Nom|Numb=Sing">Ilia</w>
+    <w ref="1.2.126-1.2.133" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.2.126-1.2.133" lemma="Egeria" pos="NOMpro" msd="Case=Nom|Numb=Sing">Egeria</w>
+    <w ref="1.2.126-1.2.133" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.2.126-1.2.133" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="1.2.126-1.2.133" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">do</w>
+    <w ref="1.2.126-1.2.133" lemma="nomen" pos="NOMcom" msd="Case=Acc|Numb=Sing">nomen</w>
+    <w ref="1.2.126-1.2.133" lemma="quilibet" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">quodlibet</w>
+    <w ref="1.2.126-1.2.133" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">illi</w>
+    <w ref="1.2.126-1.2.133" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.2.126-1.2.133" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="1.2.126-1.2.133" lemma="uereor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">vereor</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="1.2.126-1.2.133" lemma="futuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1" ana="#richlin">futuo</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="1.2.126-1.2.133" lemma="rus" pos="NOMcom" msd="Case=Abl|Numb=Sing">rure</w>
+    <w ref="1.2.126-1.2.133" lemma="recurro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">recurrat</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="ianua" pos="NOMcom" msd="Case=Nom|Numb=Sing">ianua</w>
+    <w ref="1.2.126-1.2.133" lemma="frango" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">frangatur</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="latro2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">latret</w>
+    <w ref="1.2.126-1.2.133" lemma="canis" pos="NOMcom" msd="Case=Nom|Numb=Sing">canis</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="undique" pos="ADV" msd="Deg=Pos">undique</w>
+    <w ref="1.2.126-1.2.133" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">magno</w>
+    <w ref="1.2.126-1.2.133" lemma="pello" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">pulsa</w>
+    <w ref="1.2.126-1.2.133" lemma="domus" pos="NOMcom" msd="Case=Nom|Numb=Sing">domus</w>
+    <w ref="1.2.126-1.2.133" lemma="strepitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">strepitu</w>
+    <w ref="1.2.126-1.2.133" lemma="resono1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">resonet</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="uepallidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">vepallida</w>
+    <w ref="1.2.126-1.2.133" lemma="lectus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">lecto</w>
+    <w ref="1.2.126-1.2.133" lemma="desilio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">desiliat</w>
+    <w ref="1.2.126-1.2.133" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="miser" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">miseram</w>
+    <w ref="1.2.126-1.2.133" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="1.2.126-1.2.133" lemma="conscius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">conscia</w>
+    <w ref="1.2.126-1.2.133" lemma="clamo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">clamet</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="crus" pos="NOMcom" msd="Case=Abl|Numb=Plur">cruribus</w>
+    <w ref="1.2.126-1.2.133" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">haec</w>
+    <w ref="1.2.126-1.2.133" lemma="metuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">metuat</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="dos" pos="NOMcom" msd="Case=Dat|Numb=Sing">doti</w>
+    <w ref="1.2.126-1.2.133" lemma="deprehendo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">deprensa</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">egomet</w>
+    <w ref="1.2.126-1.2.133" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mi</w>
+    <w ref="1.2.126-1.2.133" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.2.126-1.2.133" lemma="discingo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">discincta</w>
+    <w ref="1.2.126-1.2.133" lemma="tunica" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin">tunica</w>
+    <w ref="1.2.126-1.2.133" lemma="fugio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">fugiendum</w>
+    <w ref="1.2.126-1.2.133" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.2.126-1.2.133" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.2.126-1.2.133" lemma="pes" pos="NOMcom" msd="Case=Abl|Numb=Sing">pede</w>
+    <w ref="1.2.126-1.2.133" lemma="nudus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">nudo</w>
+    <w ref="1.2.126-1.2.133" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.126-1.2.133" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="1.2.126-1.2.133" lemma="numus" pos="NOMcom" msd="Case=Nom|Numb=Plur">nummi</w>
+    <w ref="1.2.126-1.2.133" lemma="pereo1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">pereant</w>
+    <w ref="1.2.126-1.2.133" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1.2.126-1.2.133" lemma="puga" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">puga</w>
+    <w ref="1.2.126-1.2.133" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1.2.126-1.2.133" lemma="denique" pos="ADV" msd="Deg=Pos">denique</w>
+    <w ref="1.2.126-1.2.133" lemma="fama" pos="NOMcom" msd="Case=Nom|Numb=Sing">fama</w>
+    <w ref="1.2.126-1.2.133" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

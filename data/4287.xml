@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">91</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Caligula</title>,
+        <biblScope unit="ref">16.1-16.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo014.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo014.perseus-lat2:16.1-16.4">
+    <w ref="16.1-16.4" lemma="spintria" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">spintrias</w>
+    <w ref="16.1-16.4" lemma="monstrosus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Fem|Deg=Pos">monstrosarum</w>
+    <w ref="16.1-16.4" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Plur">libidinum</w>
+    <w ref="16.1-16.4" lemma="aegre" pos="ADV" msd="Deg=Pos">aegre</w>
+    <w ref="16.1-16.4" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="16.1-16.4" lemma="profundum" pos="VER" msd="Case=Abl|Numb=Sing">profundo</w>
+    <w ref="16.1-16.4" lemma="mergo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">mergeret</w>
+    <w ref="16.1-16.4" lemma="exoro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">exoratus</w>
+    <w ref="16.1-16.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.1-16.4" lemma="urbs" pos="NOMcom" msd="Case=Abl|Numb=Sing">urbe</w>
+    <w ref="16.1-16.4" lemma="submoueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">submouit</w>
+    <w ref="16.1-16.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

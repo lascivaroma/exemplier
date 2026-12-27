@@ -1,0 +1,83 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">88, 257</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Iulius / Julius Caesar</title>,
+        <biblScope unit="ref">52.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo011.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo011.perseus-lat2:52.3">
+    <w ref="52.3" lemma="Heluius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Heluius</w>
+    <w ref="52.3" lemma="Cinna" pos="NOMpro" msd="Case=Nom|Numb=Sing">Cinna</w>
+    <w ref="52.3" lemma="tribunus" pos="NOMcom" msd="Case=Abl|Numb=Sing">tr</w>
+    <w ref="52.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="52.3" lemma="plebs" pos="NOMcom" msd="Case=Gen|Numb=Sing">pl</w>
+    <w ref="52.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="52.3" lemma="plerique" pos="NOMcom" msd="Case=Dat|Numb=Plur">plerisque</w>
+    <w ref="52.3" lemma="confiteor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">confessus</w>
+    <w ref="52.3" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="52.3" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">habuisse</w>
+    <w ref="52.3" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="52.3" lemma="scribo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">scriptam</w>
+    <w ref="52.3" lemma="paro" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">paratamque</w>
+    <w ref="52.3" lemma="que" pos="CON" msd="MORPH=empty">{paratamque}</w>
+    <w ref="52.3" lemma="lex" pos="NOMcom" msd="Case=Acc|Numb=Sing">legem</w>
+    <w ref="52.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="52.3" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="52.3" lemma="Caesar" pos="NOMpro" msd="Case=Nom|Numb=Sing">Caesar</w>
+    <w ref="52.3" lemma="fero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ferre</w>
+    <w ref="52.3" lemma="iubeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">iussisset</w>
+    <w ref="52.3" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="52.3" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="52.3" lemma="absum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">abesset</w>
+    <w ref="52.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="52.3" lemma="ut1" pos="ADVrel" msd="MORPH=empty">uti</w>
+    <w ref="52.3" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Plur">uxores</w>
+    <w ref="52.3" lemma="liberi" pos="NOMcom" msd="Case=Gen|Numb=Plur">liberorum</w>
+    <w ref="52.3" lemma="quaero" pos="VER" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Mood=Adj|Voice=Pass">quaerendorum</w>
+    <w ref="52.3" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="52.3" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quas</w>
+    <w ref="52.3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="52.3" lemma="quot2" pos="PROint" msd="Case=Ind">quot</w>
+    <w ref="52.3" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">uellet</w>
+    <w ref="52.3" lemma="duco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ducere</w>
+    <w ref="52.3" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">liceret</w>
+    <w ref="52.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="52.3" lemma="at2" pos="CONcoo" msd="MORPH=empty">at</w>
+    <w ref="52.3" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="52.3" lemma="quis2" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="52.3" lemma="dubius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">dubium</w>
+    <w ref="52.3" lemma="omnino" pos="ADV" msd="Deg=Pos">omnino</w>
+    <w ref="52.3" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="52.3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="52.3" lemma="impudicitia" pos="NOMcom" msd="Case=Gen|Numb=Sing">impudicitiae</w>
+    <w ref="52.3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="52.3" lemma="adulterium" pos="NOMcom" msd="Case=Gen|Numb=Plur">adulteriorum</w>
+    <w ref="52.3" lemma="flagro" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">flagrasse</w>
+    <w ref="52.3" lemma="infamia" pos="NOMcom" msd="Case=Abl|Numb=Sing">infamia</w>
+    <w ref="52.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="52.3" lemma="Curio" pos="NOMpro" msd="Case=Nom|Numb=Sing">Curio</w>
+    <w ref="52.3" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Sing">pater</w>
+    <w ref="52.3" lemma="quidam" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">quadam</w>
+    <w ref="52.3" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="52.3" lemma="oratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">oratione</w>
+    <w ref="52.3" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="52.3" lemma="mulier" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#richlin">mulierum</w>
+    <w ref="52.3" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#richlin">uirum</w>
+    <w ref="52.3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="52.3" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="52.3" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#richlin">uirorum</w>
+    <w ref="52.3" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">mulierem</w>
+    <w ref="52.3" lemma="appello1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">appellat</w>
+    <w ref="52.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

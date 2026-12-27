@@ -1,0 +1,58 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">344, 349</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">pro Caelio / Oratio pro M. Caelio</title>,
+        <biblScope unit="ref">32</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi024.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi024.perseus-lat2:32">
+    <w ref="32" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="32" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">agam</w>
+    <w ref="32" lemma="modice" pos="ADV" msd="Deg=Pos">modice</w>
+    <w ref="32" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="32" lemma="longe" pos="ADV" msd="Deg=Comp">longius</w>
+    <w ref="32" lemma="progredior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=1">progrediar</w>
+    <w ref="32" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="32" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="32" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">mea</w>
+    <w ref="32" lemma="fides2" pos="NOMcom" msd="Case=Nom|Numb=Sing">fides</w>
+    <w ref="32" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="32" lemma="causa" pos="NOMcom" msd="Case=Nom|Numb=Sing">causa</w>
+    <w ref="32" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="32" lemma="cogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">coget</w>
+    <w ref="32" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="32" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="32" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="32" lemma="muliebris" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">muliebris</w>
+    <w ref="32" lemma="umquam" pos="ADV" msd="Deg=Pos">umquam</w>
+    <w ref="32" lemma="inimicitia" pos="NOMcom" msd="Case=Acc|Numb=Plur">inimicitias</w>
+    <w ref="32" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="32" lemma="gero" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Adj|Voice=Pass">gerendas</w>
+    <w ref="32" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">putavi</w>
+    <w ref="32" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="32" lemma="praesertim" pos="ADV" msd="Deg=Pos">praesertim</w>
+    <w ref="32" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="32" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="32" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="32" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="32" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="32" lemma="amica" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">amicam</w>
+    <w ref="32" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="32" lemma="potius" pos="ADV" msd="Deg=Comp">potius</w>
+    <w ref="32" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="32" lemma="quisquam" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">cuiusquam</w>
+    <w ref="32" lemma="inimicus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">inimicam</w>
+    <w ref="32" lemma="puto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">putaverunt</w>
+    <w ref="32" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

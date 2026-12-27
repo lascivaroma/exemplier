@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">341</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pétrone</persName> [<persName xml:lang="eng">Petronius Arbiter</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95155909/</idno>
+            <idno type="LC">n79-142770</idno>
+        </author>,
+        <title xml:lang="lat">Satyricon / Satirae</title>,
+        <biblScope unit="ref">74</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0972.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0972.phi001.perseus-lat2:74">
+    <w ref="74" lemma="contra1" pos="ADV" msd="Deg=Pos">Contra</w>
+    <w ref="74" lemma="Trimalchio" pos="NOMpro" msd="Case=Nom|Numb=Sing">Trimalchio</w>
+    <w ref="74" lemma="“" pos="PUNC" msd="MORPH=empty">“</w>
+    <w ref="74" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="74" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="74" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="74" lemma="”" pos="PUNC" msd="MORPH=empty">”</w>
+    <w ref="74" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="74" lemma="“" pos="PUNC" msd="MORPH=empty">“</w>
+    <w ref="74" lemma="ambubaia" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">ambubaia</w>
+    <w ref="74" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="74" lemma="memini" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">meminit</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="74" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="74" lemma="machina" pos="NOMcom" msd="Case=Abl|Numb=Sing">machina</w>
+    <w ref="74" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illam</w>
+    <w ref="74" lemma="tollo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">sustuli</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="homo" pos="NOMcom" msd="Case=Acc|Numb=Sing">hominem</w>
+    <w ref="74" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="74" lemma="homo" pos="NOMcom" msd="Case=Acc|Numb=Plur">homines</w>
+    <w ref="74" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">feci</w>
+    <w ref="74" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

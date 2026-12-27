@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">19</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae ad Familiares </title>,
+        <biblScope unit="ref">9.22.2-9.22.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi056.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi056.perseus-lat2:9.22.2-9.22.3">
+    <w ref="9.22.2-9.22.3" lemma="nusquam" pos="ADVneg" msd="MORPH=empty">nusquam</w>
+    <w ref="9.22.2-9.22.3" lemma="igitur" pos="CONcoo" msd="MORPH=empty">igitur</w>
+    <w ref="9.22.2-9.22.3" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="9.22.2-9.22.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="9.22.2-9.22.3" lemma="liberi" pos="NOMcom" msd="Case=Dat|Numb=Plur">Liberis</w>
+    <w ref="9.22.2-9.22.3" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+    <w ref="9.22.2-9.22.3" lemma="opera" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">operam</w>
+    <w ref="9.22.2-9.22.3" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="9.22.2-9.22.3" lemma="honeste" pos="ADV" msd="Deg=Pos">honeste</w>
+    <w ref="9.22.2-9.22.3" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicitur</w>
+    <w ref="9.22.2-9.22.3" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+    <w ref="9.22.2-9.22.3" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="9.22.2-9.22.3" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Plur">patres</w>
+    <w ref="9.22.2-9.22.3" lemma="rogo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">rogant</w>
+    <w ref="9.22.2-9.22.3" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Plur">filios</w>
+    <w ref="9.22.2-9.22.3" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

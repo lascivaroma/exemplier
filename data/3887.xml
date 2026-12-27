@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">153</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">347</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">41.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:41.5">
+    <w ref="41.5" lemma="propinqui" pos="NOMcom" msd="Case=Nom|Numb=Plur">propinqui</w>
+    <w ref="41.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="41.5" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="41.5" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="41.5" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">puella</w>
+    <w ref="41.5" lemma="cura" pos="NOMcom" msd="Case=Gen|Numb=Sing">curae</w>
+    <w ref="41.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

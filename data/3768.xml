@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">334, 337, 349</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Cistellaria </title>,
+        <biblScope unit="ref">405-406</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi007.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi007.perseus-lat2:405-406">
+    <w ref="405-406" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="405-406" lemma="quasi2" pos="CONsub" msd="MORPH=empty">quasi</w>
+    <w ref="405-406" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="405-406" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="405-406" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="405-406" lemma="hic2" pos="ADV" msd="Deg=Pos">hic</w>
+    <w ref="405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405-406" lemma="limax" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#adams1983">limaces</w>
+    <w ref="405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405-406" lemma="liuidus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">lividae</w>
+    <w ref="405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405-406" lemma="febriculosus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">febriculosae</w>
+    <w ref="405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405-406" lemma="miser" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">miserae</w>
+    <w ref="405-406" lemma="amica" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#adams1983">amicae</w>
+    <w ref="405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405-406" lemma="osseus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">ósseae</w>
+    <w ref="405-406" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

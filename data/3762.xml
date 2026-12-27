@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">349</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Asinaria</title>,
+        <biblScope unit="ref">863</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi002.perseus-lat2:863">
+    <w ref="863" lemma="poto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">potet</w>
+    <w ref="863" lemma="una" pos="ADJcar" msd="Case=Nom">una</w>
+    <w ref="863" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="863" lemma="unus" pos="ADJcar" msd="Gend=Fem">una</w>
+    <w ref="863" lemma="amica" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">amicam</w>
+    <w ref="863" lemma="ducto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">ductet</w>
+    <w ref="863" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="863" lemma="decrepitus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">decrepitus</w>
+    <w ref="863" lemma="senex1" pos="NOMcom" msd="Case=Nom|Numb=Sing">senex</w>
+    <w ref="863" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

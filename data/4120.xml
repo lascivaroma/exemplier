@@ -1,0 +1,60 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">28</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque le Père</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 55 B.C.-ca. 39 A.D. (Seneca the Elder)</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/23497389/</idno>
+            <idno type="LC">n82-166595</idno>
+        </author>,
+        <title xml:lang="lat">Controuersiae / Controversiae</title>,
+        <biblScope unit="ref">1.2.11</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1014.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1014.phi001.perseus-lat1:1.2.11">
+    <w ref="1.2.11" lemma="sic" pos="ADV" msd="Deg=Pos">Sic</w>
+    <w ref="1.2.11" lemma="iste" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">istam</w>
+    <w ref="1.2.11" lemma="seruo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">seruauerunt</w>
+    <w ref="1.2.11" lemma="pirata" pos="NOMcom" msd="Case=Nom|Numb=Plur">piratae</w>
+    <w ref="1.2.11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.11" lemma="quemadmodum1" pos="ADVrel" msd="MORPH=empty">quemadmodum</w>
+    <w ref="1.2.11" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1.2.11" lemma="leno1" pos="NOMcom" msd="Case=Dat|Numb=Sing">lenoni</w>
+    <w ref="1.2.11" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">essent</w>
+    <w ref="1.2.11" lemma="uendo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Fut|Voice=Act">uendituri</w>
+    <w ref="1.2.11" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="1.2.11" lemma="iste" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">istam</w>
+    <w ref="1.2.11" lemma="seruo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">seruauit</w>
+    <w ref="1.2.11" lemma="leno1" pos="NOMcom" msd="Case=Nom|Numb=Sing">leno</w>
+    <w ref="1.2.11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.11" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1.2.11" lemma="cogo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">cogeretur</w>
+    <w ref="1.2.11" lemma="sto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">stare</w>
+    <w ref="1.2.11" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.2.11" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">illo</w>
+    <w ref="1.2.11" lemma="ordo" pos="NOMcom" msd="Case=Abl|Numb=Sing">ordine</w>
+    <w ref="1.2.11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.11" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="1.2.11" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">eadem</w>
+    <w ref="1.2.11" lemma="uescor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">uesci</w>
+    <w ref="1.2.11" lemma="mensa" pos="NOMcom" msd="Case=Abl|Numb=Sing">mensa</w>
+    <w ref="1.2.11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.11" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.2.11" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="1.2.11" lemma="locus" pos="NOMcom" msd="Case=Abl|Numb=Sing">loco</w>
+    <w ref="1.2.11" lemma="uiuo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">uiuere</w>
+    <w ref="1.2.11" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.11" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.2.11" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="1.2.11" lemma="etiamsi" pos="CONsub" msd="MORPH=empty">etiamsi</w>
+    <w ref="1.2.11" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.2.11" lemma="patior" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=2" ana="#richlin">patiaris</w>
+    <w ref="1.2.11" lemma="stuprum" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">stuprum</w>
+    <w ref="1.2.11" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">uideas</w>
+    <w ref="1.2.11" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">7</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pline le Jeune</persName> [<persName xml:lang="eng">Pliny the Younger</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/10638270/</idno>
+            <idno type="LC">n79-75182</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae </title>,
+        <biblScope unit="ref">8.14.20</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1318.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1318.phi001.perseus-lat1:8.14.20">
+    <w ref="8.14.20" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="8.14.20" lemma="consul" pos="NOMcom" msd="Case=Nom|Numb=Sing">consul</w>
+    <w ref="8.14.20" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="8.14.20" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.14.20" lemma="ubi2" pos="ADVint" msd="MORPH=empty">ubi</w>
+    <w ref="8.14.20" lemma="quisque2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quisque</w>
+    <w ref="8.14.20" lemma="remaneo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">remanere</w>
+    <w ref="8.14.20" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.14.20" lemma="quo3" pos="ADVint" msd="MORPH=empty">quo</w>
+    <w ref="8.14.20" lemma="transgredior" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">transgredi</w>
+    <w ref="8.14.20" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">debeat</w>
+    <w ref="8.14.20" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.14.20" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="8.14.20" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="8.14.20" lemma="sollemnis" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">sollemnibus</w>
+    <w ref="8.14.20" lemma="uerbum" pos="NOMcom" msd="Case=Abl|Numb=Plur">verbis</w>
+    <w ref="8.14.20" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.14.20" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="8.14.20" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">manu</w>
+    <w ref="8.14.20" lemma="gestus" pos="NOMcom" msd="Case=Abl|Numb=Sing">gestuque</w>
+    <w ref="8.14.20" lemma="que" pos="CON" msd="MORPH=empty">{gestuque}</w>
+    <w ref="8.14.20" lemma="demonstro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">demonstrat</w>
+    <w ref="8.14.20" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

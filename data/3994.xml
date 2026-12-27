@@ -1,0 +1,70 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">101</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Philippicae / Orationes Philippicae in M. Antonium</title>,
+        <biblScope unit="ref">11.9</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi035.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi035.perseus-lat2:11.9">
+    <w ref="11.9" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="11.9" lemma="consilium" pos="NOMcom" msd="Case=Acc|Numb=Sing">consilium</w>
+    <w ref="11.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.9" lemma="ingenium" pos="NOMcom" msd="Case=Acc|Numb=Sing">ingenium</w>
+    <w ref="11.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.9" lemma="humanitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">humanitatem</w>
+    <w ref="11.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.9" lemma="innocentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">innocentiam</w>
+    <w ref="11.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.9" lemma="magnitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">magnitudinem</w>
+    <w ref="11.9" lemma="animus" pos="NOMcom" msd="Case=Gen|Numb=Sing">animi</w>
+    <w ref="11.9" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11.9" lemma="patria" pos="NOMcom" msd="Case=Abl|Numb=Sing">patria</w>
+    <w ref="11.9" lemma="libero" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">liberanda</w>
+    <w ref="11.9" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="11.9" lemma="ignoro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ignorat</w>
+    <w ref="11.9" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="11.9" lemma="alter" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">alteri</w>
+    <w ref="11.9" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="11.9" lemma="puer" pos="NOMcom" msd="Case=Abl|Numb=Sing">puero</w>
+    <w ref="11.9" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="11.9" lemma="delicia1" pos="NOMcom" msd="Case=Abl|Numb=Plur">deliciis</w>
+    <w ref="11.9" lemma="crudelitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">crudelitas</w>
+    <w ref="11.9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="11.9" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="11.9" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="11.9" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="11.9" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#richlin">libidinum</w>
+    <w ref="11.9" lemma="turpitudo" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">turpitudo</w>
+    <w ref="11.9" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="11.9" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11.9" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="11.9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="11.9" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="11.9" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="11.9" lemma="laetor" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">laetatus</w>
+    <w ref="11.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.9" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="11.9" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="11.9" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">faceret</w>
+    <w ref="11.9" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="11.9" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="11.9" lemma="obicio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">obici</w>
+    <w ref="11.9" lemma="ne3" pos="ADVneg" msd="MORPH=empty">ne</w>
+    <w ref="11.9" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="11.9" lemma="inimicus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">inimico</w>
+    <w ref="11.9" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="11.9" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">possent</w>
+    <w ref="11.9" lemma="uerecundus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">verecundo</w>
+    <w ref="11.9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

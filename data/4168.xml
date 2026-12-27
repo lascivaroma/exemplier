@@ -1,0 +1,60 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">322</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Aulu-Gelle</persName> [<persName xml:lang="eng">Gellius, Aulus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100198334/</idno>
+            <idno type="LC">n79-142673</idno>
+        </author>,
+        <title xml:lang="lat">Noctes Atticae</title>,
+        <biblScope unit="ref">13.8.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1254.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1254.phi001.perseus-lat2:13.8.5">
+    <w ref="13.8.5" lemma="nihil" pos="PROind" msd="Case=Ind">Nihil</w>
+    <w ref="13.8.5" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="13.8.5" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fieri</w>
+    <w ref="13.8.5" lemma="possum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">posse</w>
+    <w ref="13.8.5" lemma="indignus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Comp">indignius</w>
+    <w ref="13.8.5" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="13.8.5" lemma="intoleranter" pos="ADV" msd="Gend=Neut|Deg=Comp">intolerantius</w>
+    <w ref="13.8.5" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">dicebat</w>
+    <w ref="13.8.5" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="13.8.5" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="13.8.5" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Plur">homines</w>
+    <w ref="13.8.5" lemma="ignauus2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">ignavi</w>
+    <w ref="13.8.5" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="13.8.5" lemma="deses" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">desides</w>
+    <w ref="13.8.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13.8.5" lemma="operio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">operti</w>
+    <w ref="13.8.5" lemma="barba" pos="NOMcom" msd="Case=Abl|Numb=Sing">barba</w>
+    <w ref="13.8.5" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="13.8.5" lemma="pallium" pos="NOMcom" msd="Case=Abl|Numb=Sing">pallio</w>
+    <w ref="13.8.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13.8.5" lemma="mos" pos="NOMcom" msd="Case=Nom|Numb=Plur">mores</w>
+    <w ref="13.8.5" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="13.8.5" lemma="emolumentum" pos="NOMcom" msd="Case=Nom|Numb=Plur">emolumenta</w>
+    <w ref="13.8.5" lemma="philosophia" pos="NOMcom" msd="Case=Gen|Numb=Sing">philosophiae</w>
+    <w ref="13.8.5" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="13.8.5" lemma="lingua" pos="NOMcom" msd="Case=Gen|Numb=Sing">linguae</w>
+    <w ref="13.8.5" lemma="uerbum" pos="NOMcom" msd="Case=Gen|Numb=Plur">verborumque</w>
+    <w ref="13.8.5" lemma="que" pos="CON" msd="MORPH=empty">{verborumque}</w>
+    <w ref="13.8.5" lemma="ars" pos="NOMcom" msd="Case=Acc|Numb=Plur">artes</w>
+    <w ref="13.8.5" lemma="conuerto" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">converterent</w>
+    <w ref="13.8.5" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="13.8.5" lemma="uitium" pos="NOMcom" msd="Case=Acc|Numb=Plur">vitia</w>
+    <w ref="13.8.5" lemma="facunde" pos="ADV" msd="Deg=Sup">facundissime</w>
+    <w ref="13.8.5" lemma="accuso" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">accusarent</w>
+    <w ref="13.8.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13.8.5" lemma="intercus" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#adams1983">intercutibus</w>
+    <w ref="13.8.5" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">ipsi</w>
+    <w ref="13.8.5" lemma="uitium" pos="NOMcom" msd="Case=Abl|Numb=Plur">vitiis</w>
+    <w ref="13.8.5" lemma="madeo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">madentes</w>
+    <w ref="13.8.5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

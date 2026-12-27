@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">232</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">344</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">4.4.9</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:4.4.9">
+    <w ref="4.4.9" lemma="quod1" pos="PROrel" msd="Gend=Neut">Quod</w>
+    <w ref="4.4.9" lemma="spurcus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos" ana="#adams1983">spurcae</w>
+    <w ref="4.4.9" lemma="morior" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">moriens</w>
+    <w ref="4.4.9" lemma="lucerna" pos="NOMcom" msd="Case=Nom|Numb=Sing">lucerna</w>
+    <w ref="4.4.9" lemma="Leda" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#adams1983">Ledae</w>
+    <w ref="4.4.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

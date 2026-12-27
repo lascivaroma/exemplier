@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">344, 346</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">1860</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-01800.01860.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-01800.01860.manfred-lat1">
+    <w ref="1860" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com">Quoi</w>
+    <w ref="1860" lemma="scribo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">scripsi</w>
+    <w ref="1860" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="1860" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1860" lemma="lego2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">legit</w>
+    <w ref="1860" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">mea</w>
+    <w ref="1860" lemma="ius1" pos="NOMcom" msd="Case=Abl|Numb=Sing">iure</w>
+    <w ref="1860" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">puella</w>
+    <w ref="1860" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1860" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1860" lemma="pretium" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">pretium</w>
+    <w ref="1860" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dixit</w>
+    <w ref="1860" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1860" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">mea</w>
+    <w ref="1860" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="1860" lemma="populus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">populi</w>
+    <w ref="1860" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+  </quote>
+</div>

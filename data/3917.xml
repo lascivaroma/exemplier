@@ -1,0 +1,93 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">326</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">in Verrem /Actio in Verrem</title>,
+        <biblScope unit="ref">2.1.101</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.1.101">
+    <w ref="2.1.101" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="2.1.101" lemma="scilicet" pos="ADV" msd="Deg=Pos">scilicet</w>
+    <w ref="2.1.101" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="2.1.101" lemma="industria" pos="NOMcom" msd="Case=Abl|Numb=Sing">industria</w>
+    <w ref="2.1.101" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="2.1.101" lemma="opera" pos="NOMcom" msd="Case=Abl|Numb=Sing">opera</w>
+    <w ref="2.1.101" lemma="probatus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">probata</w>
+    <w ref="2.1.101" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="2.1.101" lemma="frugalitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">frugalitatis</w>
+    <w ref="2.1.101" lemma="existimatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">existimatione</w>
+    <w ref="2.1.101" lemma="praeclarus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">praeclara</w>
+    <w ref="2.1.101" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="2.1.101" lemma="denique" pos="ADV" msd="Deg=Pos">denique</w>
+    <w ref="2.1.101" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.101" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="2.1.101" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="2.1.101" lemma="leuis1" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Sup">levissimum</w>
+    <w ref="2.1.101" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="2.1.101" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.101" lemma="assiduitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">adsiduitate</w>
+    <w ref="2.1.101" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.101" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="2.1.101" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="2.1.101" lemma="quaestura" pos="NOMcom" msd="Case=Acc|Numb=Sing">quaesturam</w>
+    <w ref="2.1.101" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="2.1.101" lemma="meretrix" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#adams1983">meretricibus</w>
+    <w ref="2.1.101" lemma="leno" pos="NOMcom" msd="Case=Abl|Numb=Plur">lenonibusque</w>
+    <w ref="2.1.101" lemma="que" pos="CON" msd="MORPH=empty">{lenonibusque}</w>
+    <w ref="2.1.101" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">vixisset</w>
+    <w ref="2.1.101" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.101" lemma="quaestura" pos="NOMcom" msd="Case=Acc|Numb=Sing">quaesturam</w>
+    <w ref="2.1.101" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="2.1.101" lemma="gero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">gessisset</w>
+    <w ref="2.1.101" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="2.1.101" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="2.1.101" lemma="modus" pos="NOMcom" msd="Case=Acc|Numb=Sing">modum</w>
+    <w ref="2.1.101" lemma="cognosco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=2">cognovistis</w>
+    <w ref="2.1.101" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.101" lemma="Roma" pos="NOMpro" msd="Case=Loc|Numb=Sing">Romae</w>
+    <w ref="2.1.101" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="2.1.101" lemma="quaestura" pos="NOMcom" msd="Case=Acc|Numb=Sing">quaesturam</w>
+    <w ref="2.1.101" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illam</w>
+    <w ref="2.1.101" lemma="nefarius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">nefariam</w>
+    <w ref="2.1.101" lemma="uix" pos="ADV" msd="Deg=Pos">vix</w>
+    <w ref="2.1.101" lemma="triduum" pos="NOMcom" msd="Case=Acc|Numb=Sing">triduum</w>
+    <w ref="2.1.101" lemma="consisto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">constitisset</w>
+    <w ref="2.1.101" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.101" lemma="absum1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">absens</w>
+    <w ref="2.1.101" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.1.101" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.1.101" lemma="obliuio" pos="NOMcom" msd="Case=Abl|Numb=Sing">oblivione</w>
+    <w ref="2.1.101" lemma="iaceo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">iacuisset</w>
+    <w ref="2.1.101" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="2.1.101" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.1.101" lemma="assiduus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">adsidua</w>
+    <w ref="2.1.101" lemma="commemoratio" pos="NOMcom" msd="Case=Abl|Numb=Sing">commemoratione</w>
+    <w ref="2.1.101" lemma="omnis" pos="PROind" msd="Case=Dat|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="2.1.101" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="2.1.101" lemma="flagitium" pos="NOMcom" msd="Case=Gen|Numb=Plur">flagitiorum</w>
+    <w ref="2.1.101" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">fuisset</w>
+    <w ref="2.1.101" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.101" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="2.1.101" lemma="repente" pos="ADV" msd="Deg=Pos">repente</w>
+    <w ref="2.1.101" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.101" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="2.1.101" lemma="Roma" pos="NOMpro" msd="Case=Acc|Numb=Sing">Romam</w>
+    <w ref="2.1.101" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">venit</w>
+    <w ref="2.1.101" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.1.101" lemma="gratis" pos="ADV" msd="Deg=Pos">gratiis</w>
+    <w ref="2.1.101" lemma="praetor" pos="NOMcom" msd="Case=Nom|Numb=Sing">praetor</w>
+    <w ref="2.1.101" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">factus</w>
+    <w ref="2.1.101" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="2.1.101" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

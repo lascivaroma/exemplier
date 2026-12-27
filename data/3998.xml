@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">16</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">De oratore</title>,
+        <biblScope unit="ref">2.252</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi037.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi037.perseus-lat2:2.252">
+    <w ref="2.252" lemma="quartus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">quartum</w>
+    <w ref="2.252" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.252" lemma="obscenitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">obscenitas</w>
+    <w ref="2.252" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.252" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.252" lemma="solum2" pos="ADV" msd="Deg=Pos">solum</w>
+    <w ref="2.252" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.252" lemma="forum1" pos="NOMcom" msd="Case=Abl|Numb=Sing">foro</w>
+    <w ref="2.252" lemma="dignus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">digna</w>
+    <w ref="2.252" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.252" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="2.252" lemma="uix" pos="ADV" msd="Deg=Pos">vix</w>
+    <w ref="2.252" lemma="conuiuium" pos="NOMcom" msd="Case=Abl|Numb=Sing">convivio</w>
+    <w ref="2.252" lemma="liberi" pos="NOMcom" msd="Case=Gen|Numb=Plur|Deg=Pos">liberorum</w>
+    <w ref="2.252" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

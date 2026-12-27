@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">145, 149, 153, 221, 247</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">57.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:57.8">
+    <w ref="57.8" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="57.8" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">hic</w>
+    <w ref="57.8" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="57.8" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="57.8" lemma="magis2" pos="ADV" msd="Deg=Comp">magis</w>
+    <w ref="57.8" lemma="uorax" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos" ana="#richlin">vorax</w>
+    <w ref="57.8" lemma="adulter1" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">adulter</w>
+    <w ref="57.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

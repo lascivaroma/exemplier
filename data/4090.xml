@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">188, 189</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Perse</persName> [<persName xml:lang="eng">Persius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100198157/</idno>
+            <idno type="LC">n79-60980</idno>
+        </author>,
+        <title xml:lang="lat">Saturae / Satires</title>,
+        <biblScope unit="ref">4.43-4.45</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0969.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.43-4.45">
+    <w ref="4.43-4.45" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">vivitur</w>
+    <w ref="4.43-4.45" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">hoc</w>
+    <w ref="4.43-4.45" lemma="pactum" pos="NOMcom" msd="Case=Abl|Numb=Sing">pacto</w>
+    <w ref="4.43-4.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.43-4.45" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="4.43-4.45" lemma="nosco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">novimus</w>
+    <w ref="4.43-4.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.43-4.45" lemma="ilia" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">ilia</w>
+    <w ref="4.43-4.45" lemma="subter1" pos="ADV" msd="Deg=Pos">subterp</w>
+    <w ref="4.43-4.45" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="4.43-4.45" lemma="caecus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">caecum</w>
+    <w ref="4.43-4.45" lemma="uulnus" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">vulnus</w>
+    <w ref="4.43-4.45" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">habes</w>
+    <w ref="4.43-4.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.43-4.45" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="4.43-4.45" lemma="latus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">lato</w>
+    <w ref="4.43-4.45" lemma="balteus" pos="NOMcom" msd="Case=Nom|Numb=Sing">balteus</w>
+    <w ref="4.43-4.45" lemma="aurum" pos="NOMcom" msd="Case=Abl|Numb=Sing">auro</w>
+    <w ref="4.43-4.45" lemma="praetego" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">praetegit</w>
+    <w ref="4.43-4.45" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="4.43-4.45" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="4.43-4.45" lemma="malo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">mavis</w>
+    <w ref="4.43-4.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.43-4.45" lemma="do" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">da</w>
+    <w ref="4.43-4.45" lemma="uerbum" pos="NOMcom" msd="Case=Acc|Numb=Plur">verba</w>
+    <w ref="4.43-4.45" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.43-4.45" lemma="decipio" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">decipe</w>
+    <w ref="4.43-4.45" lemma="neruus" pos="NOMcom" msd="Case=Acc|Numb=Plur">nervos</w>
+    <w ref="4.43-4.45" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

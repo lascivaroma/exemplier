@@ -1,0 +1,46 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">257</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">332</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque le Père</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 55 B.C.-ca. 39 A.D. (Seneca the Elder)</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/23497389/</idno>
+            <idno type="LC">n82-166595</idno>
+        </author>,
+        <title xml:lang="lat">Controuersiae / Controversiae</title>,
+        <biblScope unit="ref">2.7.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1014.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1014.phi001.perseus-lat1:2.7.8">
+    <w ref="2.7.8" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="2.7.8" lemma="illic2" pos="ADV" msd="Deg=Pos">illic</w>
+    <w ref="2.7.8" lemma="ubi3" pos="CONsub" msd="MORPH=empty">ubi</w>
+    <w ref="2.7.8" lemma="negotior" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">negotiatus</w>
+    <w ref="2.7.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7.8" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="2.7.8" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">nulla</w>
+    <w ref="2.7.8" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.7.8" lemma="prostituo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass" ana="#adams1983">prostituta</w>
+    <w ref="2.7.8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="2.7.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7.8" lemma="uacuus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">uacuo</w>
+    <w ref="2.7.8" lemma="testamentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">testamento</w>
+    <w ref="2.7.8" lemma="pudicus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">pudica</w>
+    <w ref="2.7.8" lemma="heres" pos="NOMcom" msd="Case=Nom|Numb=Sing">heres</w>
+    <w ref="2.7.8" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="2.7.8" lemma="error" pos="NOMcom" msd="Case=Acc|Numb=Sing">errorem</w>
+    <w ref="2.7.8" lemma="quaero" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">quaesita</w>
+    <w ref="2.7.8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="2.7.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

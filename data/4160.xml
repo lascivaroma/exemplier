@@ -1,0 +1,102 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">325</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Apulée</persName> [<persName xml:lang="eng">Apuleius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/32115433</idno>
+            <idno type="LC">n80-126286</idno>
+        </author>,
+        <title xml:lang="lat">Metamorphoses</title>,
+        <biblScope unit="ref">8.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1212.phi002.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1212.phi002.perseus-lat1:8.1">
+    <w ref="8.1" lemma="sed" pos="CONcoo" msd="MORPH=empty">Sed</w>
+    <w ref="8.1" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="8.1" lemma="cunctus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">cuncta</w>
+    <w ref="8.1" lemma="nosco" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=2">noritis</w>
+    <w ref="8.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1" lemma="refero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">referam</w>
+    <w ref="8.1" lemma="uos" pos="PROper" msd="Case=Dat|Numb=Plur">vobis</w>
+    <w ref="8.1" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="8.1" lemma="caput" pos="NOMcom" msd="Case=Abl|Numb=Sing">capite</w>
+    <w ref="8.1" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="8.1" lemma="gero" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">gesta</w>
+    <w ref="8.1" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="8.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1" lemma="qui" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quaeque</w>
+    <w ref="8.1" lemma="que" pos="CON" msd="MORPH=empty">{quaeque}</w>
+    <w ref="8.1" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">possent</w>
+    <w ref="8.1" lemma="merito2" pos="ADV" msd="Deg=Pos">merito</w>
+    <w ref="8.1" lemma="doctus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Comp">doctiores</w>
+    <w ref="8.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="8.1" lemma="stilus" pos="NOMcom" msd="Case=Acc|Numb=Plur">stilos</w>
+    <w ref="8.1" lemma="Fortuna" pos="NOMpro" msd="Case=Nom|Numb=Sing">Fortuna</w>
+    <w ref="8.1" lemma="subministro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">subministrat</w>
+    <w ref="8.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="8.1" lemma="historia" pos="NOMcom" msd="Case=Gen|Numb=Sing">historiae</w>
+    <w ref="8.1" lemma="specimen" pos="NOMcom" msd="Case=Acc|Numb=Sing">specimen</w>
+    <w ref="8.1" lemma="charta" pos="NOMcom" msd="Case=Abl|Numb=Plur">chartis</w>
+    <w ref="8.1" lemma="inuoluo" pos="VER" msd="Numb=Plur|Mood=Inf|Tense=Pres|Voice=Act|Person=3">involvere</w>
+    <w ref="8.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="8.1" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">Erat</w>
+    <w ref="8.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="8.1" lemma="propior" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">proxuma</w>
+    <w ref="8.1" lemma="ciuitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">civitate</w>
+    <w ref="8.1" lemma="iuuenis1" pos="NOMcom" msd="Case=Nom|Numb=Sing">iuvenis</w>
+    <w ref="8.1" lemma="natales" pos="NOMcom" msd="Case=Dat|Numb=Plur">natalibus</w>
+    <w ref="8.1" lemma="praenobilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">praenobilis</w>
+    <w ref="8.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1" lemma="quo2" pos="ADVrel" msd="MORPH=empty">quo</w>
+    <w ref="8.1" lemma="clarus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clarus</w>
+    <w ref="8.1" lemma="eo3" pos="ADV" msd="Deg=Pos">eo</w>
+    <w ref="8.1" lemma="pecunia" pos="NOMcom" msd="Case=Gen|Numb=Sing">pecuniae</w>
+    <w ref="8.1" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="8.1" lemma="satis2" pos="ADV" msd="Deg=Pos">satis</w>
+    <w ref="8.1" lemma="locuples" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">locuples</w>
+    <w ref="8.1" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="8.1" lemma="luxuria" pos="NOMcom" msd="Case=Gen|Numb=Sing">luxuriae</w>
+    <w ref="8.1" lemma="popinalis" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">popinalis</w>
+    <w ref="8.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1" lemma="scortum" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#adams1983">scortisque</w>
+    <w ref="8.1" lemma="que" pos="CON" msd="MORPH=empty">{scortisque}</w>
+    <w ref="8.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.1" lemma="diurnus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">diurnis</w>
+    <w ref="8.1" lemma="potatio" pos="NOMcom" msd="Case=Abl|Numb=Plur">potationibus</w>
+    <w ref="8.1" lemma="exercito" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">exercitatus</w>
+    <w ref="8.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="8.1" lemma="ob" pos="PRE" msd="MORPH=empty">ob</w>
+    <w ref="8.1" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">id</w>
+    <w ref="8.1" lemma="factio" pos="NOMcom" msd="Case=Abl|Numb=Plur">factionibus</w>
+    <w ref="8.1" lemma="latro1" pos="NOMcom" msd="Case=Gen|Numb=Plur">latronum</w>
+    <w ref="8.1" lemma="male" pos="ADV" msd="Deg=Pos">male</w>
+    <w ref="8.1" lemma="socio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">sociatus</w>
+    <w ref="8.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1" lemma="necnon" pos="CONcoo" msd="MORPH=empty">necnon</w>
+    <w ref="8.1" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="8.1" lemma="manus1" pos="NOMcom" msd="Case=Nom|Numb=Plur">manus</w>
+    <w ref="8.1" lemma="illicio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">inlectus</w>
+    <w ref="8.1" lemma="humanus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">humano</w>
+    <w ref="8.1" lemma="cruor" pos="NOMcom" msd="Case=Abl|Numb=Sing">cruore</w>
+    <w ref="8.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1" lemma="Thrasyllus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Thrasyllus</w>
+    <w ref="8.1" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="8.1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="8.1" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">idque</w>
+    <w ref="8.1" lemma="que" pos="CON" msd="MORPH=empty">{idque}</w>
+    <w ref="8.1" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="8.1" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="8.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.1" lemma="fama" pos="NOMcom" msd="Case=Nom|Numb=Sing">fama</w>
+    <w ref="8.1" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">dicebat</w>
+    <w ref="8.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

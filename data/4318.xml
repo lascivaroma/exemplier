@@ -1,0 +1,105 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">92</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Macrobe</persName> [<persName xml:lang="eng">Macrobius, Ambrosius Aurelius Theodosius.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/39387062/</idno>
+            <idno type="LC">n50-43606</idno>
+        </author>,
+        <title xml:lang="lat">Saturnalia</title>,
+        <biblScope unit="ref">2.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0186.stoa001.thayer-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0186.stoa001.thayer-lat1:2.4">
+    <w ref="2.4" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">Idem</w>
+    <w ref="2.4" lemma="Augustus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Augustus</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="2.4" lemma="Maecenas" pos="NOMpro" msd="Case=Acc|Numb=Sing">Maecenatem</w>
+    <w ref="2.4" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="2.4" lemma="nosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">noverat</w>
+    <w ref="2.4" lemma="stilus" pos="NOMcom" msd="Case=Abl|Numb=Sing">stilo</w>
+    <w ref="2.4" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="2.4" lemma="remissus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">remisso</w>
+    <w ref="2.4" lemma="mollis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">molli</w>
+    <w ref="2.4" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.4" lemma="dissolutus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">dissoluto</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascFem">talem</w>
+    <w ref="2.4" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="2.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.4" lemma="epistola" pos="NOMcom" msd="Case=Abl|Numb=Plur">epistolis</w>
+    <w ref="2.4" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quas</w>
+    <w ref="2.4" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="2.4" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="2.4" lemma="scribo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">scribebat</w>
+    <w ref="2.4" lemma="saepe" pos="ADV" msd="Deg=Comp">saepius</w>
+    <w ref="2.4" lemma="exhibeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">exhibebat</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.4" lemma="contra2" pos="PRE" msd="MORPH=empty">contra</w>
+    <w ref="2.4" lemma="castigatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">castigationem</w>
+    <w ref="2.4" lemma="loquor" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Dep">loquendi</w>
+    <w ref="2.4" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="2.4" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Fem">alias</w>
+    <w ref="2.4" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="2.4" lemma="scribo" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">scribendo</w>
+    <w ref="2.4" lemma="seruo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">servabat</w>
+    <w ref="2.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.4" lemma="epistola" pos="NOMcom" msd="Case=Abl|Numb=Sing">epistola</w>
+    <w ref="2.4" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="2.4" lemma="Maecenas" pos="NOMpro" msd="Case=Acc|Numb=Sing">Maecenatem</w>
+    <w ref="2.4" lemma="familiaris2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">familiari</w>
+    <w ref="2.4" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Comp">plura</w>
+    <w ref="2.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.4" lemma="iocus" pos="NOMcom" msd="Case=Acc|Numb=Plur">iocos</w>
+    <w ref="2.4" lemma="effusus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">effusa</w>
+    <w ref="2.4" lemma="subtexo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">subtexuit</w>
+    <w ref="2.4" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.4" lemma="ualeo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">Vale</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="mel" pos="NOMcom" msd="Case=Acc|Numb=Sing">mel</w>
+    <w ref="2.4" lemma="gens" pos="NOMcom" msd="Case=Gen|Numb=Plur">gentium</w>
+    <w ref="2.4" lemma="*" pos="PUNC" msd="MORPH=empty">*</w>
+    <w ref="2.4" lemma="mecullus" pos="NOMcom" msd="Case=Abl|Numb=Sing">meculle</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="ebur" pos="NOMcom" msd="Case=Acc|Numb=Sing">ebur</w>
+    <w ref="2.4" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="2.4" lemma="Etruria" pos="NOMpro" msd="Case=Abl|Numb=Sing">Etruria</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="lasar" pos="NOMcom" msd="Case=Acc|Numb=Sing">lasar</w>
+    <w ref="2.4" lemma="Arretinus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">Arretinum</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="adamas" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">adamas</w>
+    <w ref="2.4" lemma="supernus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">supernas</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="Tiberinus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">Tiberinum</w>
+    <w ref="2.4" lemma="margaritum" pos="NOMcom" msd="Case=Acc|Numb=Sing">margaritum</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="Cilnii" pos="NOMpro" msd="Case=Gen|Numb=Plur">Cilniorum</w>
+    <w ref="2.4" lemma="smaragdus" pos="NOMcom" msd="Case=Abl|Numb=Sing">smaragde</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="iaspis" pos="NOMpro" msd="Case=Gen">iaspi</w>
+    <w ref="2.4" lemma="figulus" pos="NOMcom" msd="Case=Gen|Numb=Plur">figulorum</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="berylles" pos="NOMcom" msd="Case=Voc|Numb=Sing">berylle</w>
+    <w ref="2.4" lemma="Porsena" pos="NOMpro" msd="Case=Gen|Numb=Sing">Porsenae</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="carbunculus" pos="NOMcom" msd="Case=Acc|Numb=Sing">carbunculum</w>
+    <w ref="2.4" lemma="*" pos="PUNC" msd="MORPH=empty">*</w>
+    <w ref="2.4" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">habeas</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ἵνα</w>
+    <w ref="2.4" lemma="[Greek]" pos="FOR" msd="MORPH=empty">συντέμω</w>
+    <w ref="2.4" lemma="[Greek]" pos="FOR" msd="MORPH=empty">πάντα</w>
+    <w ref="2.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4" lemma="[Greek]" pos="FOR" msd="MORPH=empty">μάλαγμα</w>
+    <w ref="2.4" lemma="moecha" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#richlin">moecharum</w>
+    <w ref="2.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

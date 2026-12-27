@@ -1,0 +1,82 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">113, 120, 122, 134, 244</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">57.1-57.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:57.1-57.8">
+    <w ref="57.1-57.8" lemma="cornix" pos="NOMcom" msd="Case=Nom|Numb=Sing">Cornix</w>
+    <w ref="57.1-57.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="57.1-57.8" lemma="caries" pos="NOMcom" msd="Case=Nom|Numb=Sing">caries</w>
+    <w ref="57.1-57.8" lemma="uetus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">uetusque</w>
+    <w ref="57.1-57.8" lemma="que" pos="CON" msd="MORPH=empty">{uetusque}</w>
+    <w ref="57.1-57.8" lemma="bustum" pos="NOMcom" msd="Case=Nom|Numb=Sing">bustum</w>
+    <w ref="57.1-57.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="57.1-57.8" lemma="turba" pos="NOMcom" msd="Case=Abl|Numb=Sing">turba</w>
+    <w ref="57.1-57.8" lemma="putidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">putida</w>
+    <w ref="57.1-57.8" lemma="facio" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">facta</w>
+    <w ref="57.1-57.8" lemma="saeculum" pos="NOMcom" msd="Case=Gen|Numb=Plur">saeculorum</w>
+    <w ref="57.1-57.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="57.1-57.8" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="57.1-57.8" lemma="forsan" pos="ADV" msd="Deg=Pos">forsan</w>
+    <w ref="57.1-57.8" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">potuisset</w>
+    <w ref="57.1-57.8" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="57.1-57.8" lemma="nutrix" pos="NOMcom" msd="Case=Nom|Numb=Sing">nutrix</w>
+    <w ref="57.1-57.8" lemma="Tithonus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Tithoni</w>
+    <w ref="57.1-57.8" lemma="Priamus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Priamique</w>
+    <w ref="57.1-57.8" lemma="que" pos="CON" msd="MORPH=empty">{Priamique}</w>
+    <w ref="57.1-57.8" lemma="Nestor" pos="NOMpro" msd="Case=Gen|Numb=Sing">Nestorisque</w>
+    <w ref="57.1-57.8" lemma="que" pos="CON" msd="MORPH=empty">{Nestorisque}</w>
+    <w ref="57.1-57.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="57.1-57.8" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Plur|Gend=Com">illis</w>
+    <w ref="57.1-57.8" lemma="ni2" pos="CONsub" msd="MORPH=empty">ni</w>
+    <w ref="57.1-57.8" lemma="puer" pos="NOMcom" msd="Case=Dat|Numb=Plur">pueris</w>
+    <w ref="57.1-57.8" lemma="anus2" pos="NOMcom" msd="Case=Nom|Numb=Sing">anus</w>
+    <w ref="57.1-57.8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">fuisset</w>
+    <w ref="57.1-57.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="57.1-57.8" lemma="ne3" pos="ADVneg" msd="MORPH=empty">ne</w>
+    <w ref="57.1-57.8" lemma="desimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">desimdesit</w>
+    <w ref="57.1-57.8" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="57.1-57.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="57.1-57.8" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="57.1-57.8" lemma="rogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">rogat</w>
+    <w ref="57.1-57.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="57.1-57.8" lemma="fututor" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">fututor</w>
+    <w ref="57.1-57.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="57.1-57.8" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="57.1-57.8" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="57.1-57.8" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="57.1-57.8" lemma="rogo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">roget</w>
+    <w ref="57.1-57.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="57.1-57.8" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="57.1-57.8" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="57.1-57.8" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">fiat</w>
+    <w ref="57.1-57.8" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="57.1-57.8" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="57.1-57.8" lemma="numus" pos="NOMcom" msd="Case=Acc|Numb=Plur">nummos</w>
+    <w ref="57.1-57.8" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="57.1-57.8" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">haec</w>
+    <w ref="57.1-57.8" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="57.1-57.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="57.1-57.8" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="57.1-57.8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="57.1-57.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="57.1-57.8" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="57.1-57.8" lemma="spurium" pos="NOMcom" msd="Case=Acc|Numb=Sing">spurium</w>
+    <w ref="57.1-57.8" lemma="damno" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">damnarunt</w>
+    <w ref="57.1-57.8" lemma="Barthius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Barthius</w>
+    <w ref="57.1-57.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="57.1-57.8" lemma="Antonius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Antonius</w>
+  </quote>
+</div>

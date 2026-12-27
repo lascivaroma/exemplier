@@ -1,0 +1,46 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">326</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">in Verrem /Actio in Verrem</title>,
+        <biblScope unit="ref">2.3.83</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.3.83">
+    <w ref="2.3.83" lemma="utrum" pos="ADVint" msd="MORPH=empty">Vtrum</w>
+    <w ref="2.3.83" lemma="impudenter" pos="ADV" msd="Deg=Comp">impudentius</w>
+    <w ref="2.3.83" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="2.3.83" lemma="socius1" pos="NOMcom" msd="Case=Abl|Numb=Plur">sociis</w>
+    <w ref="2.3.83" lemma="aufero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">abstulit</w>
+    <w ref="2.3.83" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="2.3.83" lemma="turpiter" pos="ADV" msd="Deg=Comp">turpius</w>
+    <w ref="2.3.83" lemma="meretrix" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#adams1983">meretrici</w>
+    <w ref="2.3.83" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dedit</w>
+    <w ref="2.3.83" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="2.3.83" lemma="improbe" pos="ADV" msd="Deg=Comp">improbius</w>
+    <w ref="2.3.83" lemma="populus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">populo</w>
+    <w ref="2.3.83" lemma="Romanus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=MascNeut|Deg=Pos">Romano</w>
+    <w ref="2.3.83" lemma="adimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">ademit</w>
+    <w ref="2.3.83" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="2.3.83" lemma="audaciter" pos="ADV" msd="Deg=Comp">audacius</w>
+    <w ref="2.3.83" lemma="tabula" pos="NOMcom" msd="Case=Acc|Numb=Plur">tabulas</w>
+    <w ref="2.3.83" lemma="publicus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">publicas</w>
+    <w ref="2.3.83" lemma="commuto2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">commutavit</w>
+    <w ref="2.3.83" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

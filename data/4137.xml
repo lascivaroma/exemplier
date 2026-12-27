@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">229, 230</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Valère Maxime</persName> [<persName xml:lang="eng">Valerius Maximus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/25395604/</idno>
+            <idno type="LC">n82-97560</idno>
+        </author>,
+        <title xml:lang="lat">Facta et Dicta Memorabilia</title>,
+        <biblScope unit="ref">2.10.7-2.10.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1038.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1038.phi001.perseus-lat1:2.10.7-2.10.8">
+    <w ref="2.10.7-2.10.8" lemma="eodem" pos="ADV" msd="MORPH=empty">Eodem</w>
+    <w ref="2.10.7-2.10.8" lemma="ludus" pos="NOMcom" msd="Case=Acc|Numb=Plur">ludos</w>
+    <w ref="2.10.7-2.10.8" lemma="Floralis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">Florales</w>
+    <w ref="2.10.7-2.10.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.10.7-2.10.8" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Masc">quos</w>
+    <w ref="2.10.7-2.10.8" lemma="Messius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Messius</w>
+    <w ref="2.10.7-2.10.8" lemma="aedilis" pos="NOMcom" msd="Case=Nom|Numb=Sing">aedilis</w>
+    <w ref="2.10.7-2.10.8" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">faciebat</w>
+    <w ref="2.10.7-2.10.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.10.7-2.10.8" lemma="specto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">spectante</w>
+    <w ref="2.10.7-2.10.8" lemma="populus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">populus</w>
+    <w ref="2.10.7-2.10.8" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="2.10.7-2.10.8" lemma="mima" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#richlin">mimae</w>
+    <w ref="2.10.7-2.10.8" lemma="nudo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Pass|Person=3" ana="#richlin">nudarentur</w>
+    <w ref="2.10.7-2.10.8" lemma="postulo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">postulare</w>
+    <w ref="2.10.7-2.10.8" lemma="erubesco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">erubuit</w>
+    <w ref="2.10.7-2.10.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

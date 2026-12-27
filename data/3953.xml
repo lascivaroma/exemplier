@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">322, 326, 344</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Domo sua / Oratio de Domo Sua / pro Domo Sua</title>,
+        <biblScope unit="ref">49</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi020.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi020.perseus-lat2:49">
+    <w ref="49" lemma="itaque" pos="CONcoo" msd="MORPH=empty">itaque</w>
+    <w ref="49" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="49" lemma="tu" pos="PROper" msd="Case=Nom|Numb=Sing">tu</w>
+    <w ref="49" lemma="florens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">florens</w>
+    <w ref="49" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="49" lemma="potens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">potens</w>
+    <w ref="49" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="49" lemma="medius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">medium</w>
+    <w ref="49" lemma="forum1" pos="NOMcom" msd="Case=Acc|Numb=Sing">forum</w>
+    <w ref="49" lemma="scortum" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">scortum</w>
+    <w ref="49" lemma="popularis2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos" ana="#adams1983">populare</w>
+    <w ref="49" lemma="uolito" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=2">volitares</w>
+    <w ref="49" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49" lemma="amicus1" pos="NOMcom" msd="Case=Nom|Numb=Plur">amici</w>
+    <w ref="49" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">illi</w>
+    <w ref="49" lemma="tuus" pos="PROpos" msd="Case=Nom|Numb=Plur|Gend=Masc">tui</w>
+    <w ref="49" lemma="tu" pos="PROper" msd="Case=Abl|Numb=Sing">te</w>
+    <w ref="49" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=MascNeut">uno</w>
+    <w ref="49" lemma="amicus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">amico</w>
+    <w ref="49" lemma="tego" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">tecti</w>
+    <w ref="49" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="49" lemma="beatus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">beati</w>
+    <w ref="49" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="49" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="49" lemma="populus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">populo</w>
+    <w ref="49" lemma="committo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">commiserant</w>
+    <w ref="49" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="49" lemma="repello" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">repellebantur</w>
+    <w ref="49" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="49" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="49" lemma="Palatinus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">Palatinam</w>
+    <w ref="49" lemma="tuus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=Fem">tuam</w>
+    <w ref="49" lemma="perdo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">perderent</w>
+    <w ref="49" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

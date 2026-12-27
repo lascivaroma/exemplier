@@ -1,0 +1,80 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">217</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">344</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tacitus, Cornelius</persName> [<persName xml:lang="eng">Tacitus, Cornelius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100226923/</idno>
+            <idno type="LC">n80-145600</idno>
+        </author>,
+        <title xml:lang="lat">Germania  (De Origine et Situ Germanorum)</title>,
+        <biblScope unit="ref">19.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1351.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1351.phi002.perseus-lat2:19.2">
+    <w ref="19.2" lemma="littera" pos="NOMcom" msd="Case=Gen|Numb=Plur">litterarum</w>
+    <w ref="19.2" lemma="secretum" pos="NOMcom" msd="Case=Acc|Numb=Plur">secreta</w>
+    <w ref="19.2" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Plur">viri</w>
+    <w ref="19.2" lemma="pariter" pos="ADV" msd="Deg=Pos">pariter</w>
+    <w ref="19.2" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="19.2" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Plur">feminae</w>
+    <w ref="19.2" lemma="ignoro" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ignorant</w>
+    <w ref="19.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="19.2" lemma="paucus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Sup">paucissima</w>
+    <w ref="19.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="19.2" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="19.2" lemma="numerosus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">numerosa</w>
+    <w ref="19.2" lemma="gens" pos="NOMcom" msd="Case=Abl|Numb=Sing">gente</w>
+    <w ref="19.2" lemma="adulterium" pos="NOMcom" msd="Case=Nom|Numb=Plur">adulteria</w>
+    <w ref="19.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.2" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Plur|Gend=MascNeut">quorum</w>
+    <w ref="19.2" lemma="poena" pos="NOMcom" msd="Case=Nom|Numb=Sing">poena</w>
+    <w ref="19.2" lemma="praesens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">praesens</w>
+    <w ref="19.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="19.2" lemma="maritus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">maritis</w>
+    <w ref="19.2" lemma="permitto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">permissa</w>
+    <w ref="19.2" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="19.2" lemma="abscindo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">abscisis</w>
+    <w ref="19.2" lemma="crinis" pos="NOMcom" msd="Case=Abl|Numb=Plur">crinibus</w>
+    <w ref="19.2" lemma="nudo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">nudatam</w>
+    <w ref="19.2" lemma="coram2" pos="PRE" msd="MORPH=empty">coram</w>
+    <w ref="19.2" lemma="propinquus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">propinquis</w>
+    <w ref="19.2" lemma="expello" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">expellit</w>
+    <w ref="19.2" lemma="domus" pos="NOMcom" msd="Case=Abl|Numb=Sing">domo</w>
+    <w ref="19.2" lemma="maritus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">maritus</w>
+    <w ref="19.2" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="19.2" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="19.2" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascFem">omnem</w>
+    <w ref="19.2" lemma="uicus" pos="NOMcom" msd="Case=Acc|Numb=Sing">vicum</w>
+    <w ref="19.2" lemma="uerber" pos="NOMcom" msd="Case=Abl|Numb=Sing">verbere</w>
+    <w ref="19.2" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">agit</w>
+    <w ref="19.2" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="19.2" lemma="publico" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass" ana="#adams1983">publicatae</w>
+    <w ref="19.2" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="19.2" lemma="pudicitia" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#adams1983">pudicitiae</w>
+    <w ref="19.2" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">nulla</w>
+    <w ref="19.2" lemma="uenia" pos="NOMcom" msd="Case=Nom|Numb=Sing">venia</w>
+    <w ref="19.2" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="19.2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="19.2" lemma="forma" pos="NOMcom" msd="Case=Abl|Numb=Sing">forma</w>
+    <w ref="19.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="19.2" lemma="aetas" pos="NOMcom" msd="Case=Abl|Numb=Sing">aetate</w>
+    <w ref="19.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="19.2" lemma="ops" pos="NOMcom" msd="Case=Abl|Numb=Plur">opibus</w>
+    <w ref="19.2" lemma="maritus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">maritum</w>
+    <w ref="19.2" lemma="inuenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">invenerit</w>
+    <w ref="19.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

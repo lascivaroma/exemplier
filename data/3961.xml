@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">98, 242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Haruspicum Responso  /  Oratio de Haruspicum Responsis</title>,
+        <biblScope unit="ref">42</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi021.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi021.perseus-lat2:42">
+    <w ref="42" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="42" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="42" lemma="robustus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">robustus</w>
+    <w ref="42" lemma="prouincia" pos="NOMcom" msd="Case=Dat|Numb=Sing">provinciae</w>
+    <w ref="42" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="42" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="42" lemma="res" pos="NOMcom" msd="Case=Dat|Numb=Sing">rei</w>
+    <w ref="42" lemma="militaris" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Com|Deg=Pos">militari</w>
+    <w ref="42" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dedit</w>
+    <w ref="42" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="42" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="42" lemma="ibi" pos="ADV" msd="Deg=Pos">ibi</w>
+    <w ref="42" lemma="pirata" pos="NOMcom" msd="Case=Gen|Numb=Plur">piratarum</w>
+    <w ref="42" lemma="contumelia" pos="NOMcom" msd="Case=Acc|Numb=Plur">contumelias</w>
+    <w ref="42" lemma="perpetior" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">perpessus</w>
+    <w ref="42" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="42" lemma="Cilices" pos="NOMpro" msd="Case=Gen|Numb=Plur">Cilicum</w>
+    <w ref="42" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">libidines</w>
+    <w ref="42" lemma="barbarus" pos="NOMcom" msd="Case=Gen|Numb=Plur">barbarorumque</w>
+    <w ref="42" lemma="que" pos="CON" msd="MORPH=empty">{barbarorumque}</w>
+    <w ref="42" lemma="satio2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">satiavit</w>
+    <w ref="42" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

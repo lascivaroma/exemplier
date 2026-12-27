@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">120, 124</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">78.2-78.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:78.2-78.4">
+    <w ref="78.2-78.4" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="78.2-78.4" lemma="exprobro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">exprobrauit</w>
+    <w ref="78.2-78.4" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="78.2-78.4" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="78.2-78.4" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="78.2-78.4" lemma="uersus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">uersu</w>
+    <w ref="78.2-78.4" lemma="poeta" pos="NOMcom" msd="Case=Voc|Numb=Sing">poeta</w>
+    <w ref="78.2-78.4" lemma="noster" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Masc">noster</w>
+    <w ref="78.2-78.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="78.2-78.4" lemma="erubesco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">erubescere</w>
+    <w ref="78.2-78.4" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="78.2-78.4" lemma="nolo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">noli</w>
+    <w ref="78.2-78.4" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="78.2-78.4" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="78.2-78.4" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">es</w>
+    <w ref="78.2-78.4" lemma="poeta" pos="NOMcom" msd="Case=Nom|Numb=Sing">poeta</w>
+    <w ref="78.2-78.4" lemma="fascinosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp" ana="#richlin">fascinosior</w>
+    <w ref="78.2-78.4" lemma="noster" pos="PROpos" msd="Case=Dat|Numb=Sing|Gend=MascNeut">nostro</w>
+    <w ref="78.2-78.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

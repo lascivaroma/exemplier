@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">240, 241</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">pro Caelio / Oratio pro M. Caelio</title>,
+        <biblScope unit="ref">18</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi024.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi024.perseus-lat2:18">
+    <w ref="18" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="18" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18" lemma="iudex" pos="NOMcom" msd="Case=Voc|Numb=Plur">iudices</w>
+    <w ref="18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18" lemma="reperio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=2">reperietis</w>
+    <w ref="18" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="18" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="18" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">id</w>
+    <w ref="18" lemma="locus" pos="NOMcom" msd="Case=Gen|Numb=Sing">loci</w>
+    <w ref="18" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=1">venero</w>
+    <w ref="18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18" lemma="ostendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">ostendam</w>
+    <w ref="18" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="18" lemma="Palatinus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">Palatinam</w>
+    <w ref="18" lemma="Medea" pos="NOMpro" msd="Case=Acc|Numb=Sing">Medeam</w>
+    <w ref="18" lemma="migratio" pos="NOMcom" msd="Case=Acc|Numb=Sing">migrationemque</w>
+    <w ref="18" lemma="que" pos="CON" msd="MORPH=empty">{migrationemque}</w>
+    <w ref="18" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="18" lemma="adolescens1" pos="NOMcom" msd="Case=Dat|Numb=Sing">adulescenti</w>
+    <w ref="18" lemma="causa" pos="NOMcom" msd="Case=Acc|Numb=Sing">causam</w>
+    <w ref="18" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="18" lemma="malum1" pos="NOMcom" msd="Case=Gen|Numb=Plur">malorum</w>
+    <w ref="18" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="18" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="18" lemma="potius" pos="ADV" msd="Deg=Comp">potius</w>
+    <w ref="18" lemma="sermo" pos="NOMcom" msd="Case=Gen|Numb=Plur">sermonum</w>
+    <w ref="18" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fuisse</w>
+    <w ref="18" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

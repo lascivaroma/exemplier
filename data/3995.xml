@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">98, 101, 242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Philippicae / Orationes Philippicae in M. Antonium</title>,
+        <biblScope unit="ref">14.9</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi035.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi035.perseus-lat2:14.9">
+    <w ref="14.9" lemma="refugio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">refugit</w>
+    <w ref="14.9" lemma="animus" pos="NOMcom" msd="Case=Nom|Numb=Sing">animus</w>
+    <w ref="14.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14.9" lemma="pater" pos="NOMcom" msd="Case=Voc|Numb=Plur">patres</w>
+    <w ref="14.9" lemma="conscribo" pos="VER" msd="Case=Voc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">conscripti</w>
+    <w ref="14.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="14.9" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">eaque</w>
+    <w ref="14.9" lemma="que" pos="CON" msd="MORPH=empty">{eaque}</w>
+    <w ref="14.9" lemma="dico2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dicere</w>
+    <w ref="14.9" lemma="reformido2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">reformidat</w>
+    <w ref="14.9" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="14.9" lemma="Lucius" pos="NOMpro" msd="Case=Nom|Numb=Sing">L.</w>
+    <w ref="14.9" lemma="Antonius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Antonius</w>
+    <w ref="14.9" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="14.9" lemma="Parmenses" pos="NOMpro" msd="Case=Gen|Numb=Plur">Parmensium</w>
+    <w ref="14.9" lemma="liberi" pos="NOMcom" msd="Case=Abl|Numb=Plur">liberis</w>
+    <w ref="14.9" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="14.9" lemma="coniux" pos="NOMcom" msd="Case=Abl|Numb=Plur">coniugibus</w>
+    <w ref="14.9" lemma="efficio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">effecerit</w>
+    <w ref="14.9" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">322</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">1655</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-01600.01655.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-01600.01655.manfred-lat1">
+    <w ref="1655" lemma="Hysocrys" pos="NOMpro" msd="Case=Voc|Numb=Sing">Hysocryse</w>
+    <w ref="1655" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Sing">puer</w>
+    <w ref="1655" lemma="Natalis" pos="NOMpro" msd="Case=Nom|Numb=Sing">Natalis</w>
+    <w ref="1655" lemma="uerpa" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">verpa</w>
+    <w ref="1655" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="1655" lemma="saluto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">salutat</w>
+  </quote>
+</div>

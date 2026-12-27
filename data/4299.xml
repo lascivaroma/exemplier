@@ -1,0 +1,82 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">164</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">De Grammaticis</title>,
+        <biblScope unit="ref">15</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.phi005a.thayer-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.phi005a.thayer-lat1:15">
+    <w ref="15" lemma="doceo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">docuitque</w>
+    <w ref="15" lemma="que" pos="CON" msd="MORPH=empty">{docuitque}</w>
+    <w ref="15" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="15" lemma="Carina" pos="NOMpro" msd="Case=Abl|Numb=Plur">Carinis</w>
+    <w ref="15" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="15" lemma="Tellus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Telluris</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="15" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="15" lemma="regio" pos="NOMcom" msd="Case=Abl|Numb=Sing">regione</w>
+    <w ref="15" lemma="Pompeius" pos="NOMpro" msd="Case=Gen|Numb=Plur">Pompeiorum</w>
+    <w ref="15" lemma="domus" pos="NOMcom" msd="Case=Nom|Numb=Sing">domus</w>
+    <w ref="15" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">fuerat</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="15" lemma="tantus" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">tanto</w>
+    <w ref="15" lemma="amor" pos="NOMcom" msd="Case=Abl|Numb=Sing">amore</w>
+    <w ref="15" lemma="erga" pos="PRE" msd="MORPH=empty">erga</w>
+    <w ref="15" lemma="patronus" pos="NOMcom" msd="Case=Gen|Numb=Sing">patroni</w>
+    <w ref="15" lemma="memoria" pos="NOMcom" msd="Case=Acc|Numb=Sing">memoriam</w>
+    <w ref="15" lemma="exsisto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">exstitit</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="15" lemma="Sallustius" pos="NOMpro" msd="Case=Acc|Numb=Sing">Sallustium</w>
+    <w ref="15" lemma="historicus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">historicum</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="15" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="15" lemma="os?" pos="NOMcom" msd="Case=Gen|Numb=Plur">oris</w>
+    <w ref="15" lemma="probus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">probi</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="animus" pos="NOMcom" msd="Case=Abl|Numb=Sing">animo</w>
+    <w ref="15" lemma="inuerecundus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#richlin">inverecundo</w>
+    <w ref="15" lemma="scribo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">scripsisset</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="acerbus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup">acerbissima</w>
+    <w ref="15" lemma="satura" pos="NOMcom" msd="Case=Nom|Numb=Sing">satura</w>
+    <w ref="15" lemma="lacero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">laceraverit</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="lastaurum" pos="NOMcom" msd="Case=Acc|Numb=Sing">lastaurum</w>
+    <w ref="15" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="15" lemma="lurco" pos="NOMcom" msd="Case=Acc|Numb=Sing">lurconem</w>
+    <w ref="15" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="15" lemma="nebulo" pos="NOMcom" msd="Case=Acc|Numb=Sing">nebulonem</w>
+    <w ref="15" lemma="popino" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">popinonemque</w>
+    <w ref="15" lemma="que" pos="CON" msd="MORPH=empty">{popinonemque}</w>
+    <w ref="15" lemma="appello1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">appellans</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="15" lemma="uita" pos="NOMcom" msd="Case=Abl|Numb=Sing">vita</w>
+    <w ref="15" lemma="scripta" pos="NOMcom" msd="Case=Abl|Numb=Plur">scriptisque</w>
+    <w ref="15" lemma="que" pos="CON" msd="MORPH=empty">{scriptisque}</w>
+    <w ref="15" lemma="monstrosus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">monstrosum</w>
+    <w ref="15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="15" lemma="praeterea" pos="ADV" msd="Deg=Pos">praeterea</w>
+    <w ref="15" lemma="priscus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut">priscorum</w>
+    <w ref="15" lemma="Cato" pos="NOMpro" msd="Case=Gen|Numb=Sing">Catonisque</w>
+    <w ref="15" lemma="que" pos="CON" msd="MORPH=empty">{Catonisque}</w>
+    <w ref="15" lemma="uerbum" pos="NOMcom" msd="Case=Gen|Numb=Plur">verborum</w>
+    <w ref="15" lemma="ineruditus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Sup">ineruditissimum</w>
+    <w ref="15" lemma="fur" pos="NOMcom" msd="Case=Acc|Numb=Sing">furem</w>
+    <w ref="15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

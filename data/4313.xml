@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">357</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Isidore de Séville</persName> [<persName xml:lang="eng">Isidore, of Seville, Saint, d. 636</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/803890/</idno>
+            <idno type="LC">n80-139470</idno>
+        </author>,
+        <title xml:lang="lat">Origines (Etymologiarum)</title>,
+        <biblScope unit="ref">19.26</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0159.stoa004.thayer-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0159.stoa004.thayer-lat1:19.26">
+    <w ref="19.26" lemma="3" pos="ADJcar" msd="MORPH=empty">31</w>
+    <w ref="19.26" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.26" lemma="3" pos="ADJcar" msd="MORPH=empty">22</w>
+    <w ref="19.26" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="19.26" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="19.26" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="19.26" lemma="stragulum" pos="NOMcom" msd="Case=Acc|Numb=Sing">Stragulum</w>
+    <w ref="19.26" lemma="uestis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vestem</w>
+    <w ref="19.26" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="19.26" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fecit</w>
+    <w ref="19.26" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="19.26" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="19.26" lemma="ludex" pos="NOMcom" msd="Case=Acc|Numb=Plur">Ludices</w>
+    <w ref="19.26" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="19.26" lemma="ludus" pos="NOMcom" msd="Case=Abl|Numb=Plur">ludis</w>
+    <w ref="19.26" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.26" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="19.26" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="19.26" lemma="theatrum" pos="NOMcom" msd="Case=Abl|Numb=Plur">theatris</w>
+    <w ref="19.26" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.26" lemma="uoco" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">vocatos</w>
+    <w ref="19.26" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">quidam</w>
+    <w ref="19.26" lemma="existimo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">existimant</w>
+    <w ref="19.26" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="19.26" lemma="cum1" pos="PROrel" msd="Case=Acc|Numb=Sing">quum</w>
+    <w ref="19.26" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="19.26" lemma="egredior" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">egrediebantur</w>
+    <w ref="19.26" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="19.26" lemma="ludus" pos="NOMcom" msd="Case=Abl|Numb=Plur">ludi</w>
+    <w ref="19.26" lemma="prostibulum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#adams1983">prostibulo</w>
+    <w ref="19.26" lemma="iuuenis1" pos="NOMcom" msd="Case=Nom|Numb=Plur">iuvenes</w>
+    <w ref="19.26" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.26" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=MascNeut">horum</w>
+    <w ref="19.26" lemma="uelamentum" pos="NOMcom" msd="Case=Dat|Numb=Sing">velamento</w>
+    <w ref="19.26" lemma="tego" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">tegebant</w>
+    <w ref="19.26" lemma="caput" pos="NOMcom" msd="Case=Acc|Numb=Sing">caput</w>
+    <w ref="19.26" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="19.26" lemma="facies" pos="NOMcom" msd="Case=Acc|Numb=Sing">faciem</w>
+    <w ref="19.26" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="19.26" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="19.26" lemma="soleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">solet</w>
+    <w ref="19.26" lemma="erubesco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">erubescere</w>
+    <w ref="19.26" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="19.26" lemma="lupanar" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">lupanar</w>
+    <w ref="19.26" lemma="intro1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">intraverit</w>
+    <w ref="19.26" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="19.26" lemma="Galnapes" pos="NOMpro" msd="Case=Nom|Numb=Sing">Galnapes</w>
+    <w ref="19.26" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

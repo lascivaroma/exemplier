@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">175, 176</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">1.2.89</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:1.2.89">
+    <w ref="1.2.89" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="1.2.89" lemma="pulcher" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">pulcrae</w>
+    <w ref="1.2.89" lemma="clunis" pos="NOMcom" msd="Numb=Plur|Person=2" ana="#richlin">clunes</w>
+    <w ref="1.2.89" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.89" lemma="breuis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">breve</w>
+    <w ref="1.2.89" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="1.2.89" lemma="caput" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">caput</w>
+    <w ref="1.2.89" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.89" lemma="arduus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">ardua</w>
+    <w ref="1.2.89" lemma="ceruix" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">cervix</w>
+    <w ref="1.2.89" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>
