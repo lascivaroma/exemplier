@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">333</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Isidore de Séville</persName> [<persName xml:lang="eng">Isidore, of Seville, Saint, d. 636</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/803890/</idno>
+            <idno type="LC">n80-139470</idno>
+        </author>,
+        <title xml:lang="lat">Origines (Etymologiarum)</title>,
+        <biblScope unit="ref">10.L</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0159.stoa004.thayer-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0159.stoa004.thayer-lat1:10.L">
+    <w ref="10.L" lemma="lupa" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">Lupa</w>
+    <w ref="10.L" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.L" lemma="meretrix" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">meretrix</w>
+    <w ref="10.L" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.L" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="10.L" lemma="rapacitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">rapacitate</w>
+    <w ref="10.L" lemma="uoco" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">vocata</w>
+    <w ref="10.L" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="10.L" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="10.L" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="10.L" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="10.L" lemma="rapio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">rapiat</w>
+    <w ref="10.L" lemma="miser" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">miseros</w>
+    <w ref="10.L" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="10.L" lemma="apprehendo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">adprehendat</w>
+    <w ref="10.L" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

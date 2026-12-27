@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">224</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Valère Maxime</persName> [<persName xml:lang="eng">Valerius Maximus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/25395604/</idno>
+            <idno type="LC">n82-97560</idno>
+        </author>,
+        <title xml:lang="lat">Facta et Dicta Memorabilia</title>,
+        <biblScope unit="ref">8.1a.12</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1038.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1038.phi001.perseus-lat1:8.1a.12">
+    <w ref="8.1a.12" lemma="suspectus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">suspectus</w>
+    <w ref="8.1a.12" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="8.1a.12" lemma="locus" pos="NOMcom" msd="Case=Nom|Numb=Sing">locus</w>
+    <w ref="8.1a.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.12" lemma="suspectus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">suspectum</w>
+    <w ref="8.1a.12" lemma="tempus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">tempus</w>
+    <w ref="8.1a.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.12" lemma="suspectus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">suspecta</w>
+    <w ref="8.1a.12" lemma="mater" pos="NOMcom" msd="Case=Gen|Numb=Sing">matris</w>
+    <w ref="8.1a.12" lemma="familia" pos="NOMcom" msd="Case=Gen|Numb=Sing">familiae</w>
+    <w ref="8.1a.12" lemma="persona" pos="NOMcom" msd="Case=Nom|Numb=Sing">persona</w>
+    <w ref="8.1a.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.12" lemma="suspectus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">suspecta</w>
+    <w ref="8.1a.12" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="8.1a.12" lemma="adolescentia" pos="NOMcom" msd="Case=Nom|Numb=Sing">adulescentia</w>
+    <w ref="8.1a.12" lemma="ipse" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ipsius</w>
+    <w ref="8.1a.12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.12" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="8.1a.12" lemma="crimen" pos="NOMcom" msd="Case=Acc|Numb=Sing">crimen</w>
+    <w ref="8.1a.12" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#richlin">libidinis</w>
+    <w ref="8.1a.12" lemma="confessio" pos="NOMcom" msd="Case=Nom|Numb=Sing">confessio</w>
+    <w ref="8.1a.12" lemma="intemperantia" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#richlin">intemperantiae</w>
+    <w ref="8.1a.12" lemma="libero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">liberauit</w>
+    <w ref="8.1a.12" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

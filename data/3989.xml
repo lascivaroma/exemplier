@@ -1,0 +1,58 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">324, 326</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Philippicae / Orationes Philippicae in M. Antonium</title>,
+        <biblScope unit="ref">2.105</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi035.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi035.perseus-lat2:2.105">
+    <w ref="2.105" lemma="at2" pos="CONcoo" msd="MORPH=empty">at</w>
+    <w ref="2.105" lemma="uero3" pos="ADV" msd="Deg=Pos">vero</w>
+    <w ref="2.105" lemma="tu" pos="PROper" msd="Case=Abl|Numb=Sing">te</w>
+    <w ref="2.105" lemma="inquilinus" pos="NOMcom" msd="Case=Abl|Numb=Sing">inquilino</w>
+    <w ref="2.105" lemma="—" pos="PUNC" msd="MORPH=empty">—</w>
+    <w ref="2.105" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.105" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="2.105" lemma="dominus" pos="NOMcom" msd="Case=Dat|Numb=Sing">domino</w>
+    <w ref="2.105" lemma="—" pos="PUNC" msd="MORPH=empty">—</w>
+    <w ref="2.105" lemma="persono1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">personabant</w>
+    <w ref="2.105" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="2.105" lemma="uox" pos="NOMcom" msd="Case=Abl|Numb=Plur">vocibus</w>
+    <w ref="2.105" lemma="ebrius" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">ebriorum</w>
+    <w ref="2.105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.105" lemma="nato" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">natabant</w>
+    <w ref="2.105" lemma="pauimentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">pavimenta</w>
+    <w ref="2.105" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="2.105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.105" lemma="madeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">madebant</w>
+    <w ref="2.105" lemma="paries" pos="NOMcom" msd="Case=Nom|Numb=Plur">parietes</w>
+    <w ref="2.105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.105" lemma="ingenuus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">ingenui</w>
+    <w ref="2.105" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">pueri</w>
+    <w ref="2.105" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="2.105" lemma="meritorius" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos" ana="#richlin #adams1983">meritoriis</w>
+    <w ref="2.105" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.105" lemma="scortum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin #adams1983">scorta</w>
+    <w ref="2.105" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="2.105" lemma="mater" pos="NOMcom" msd="Case=Acc|Numb=Plur">matres</w>
+    <w ref="2.105" lemma="familia" pos="NOMcom" msd="Case=Gen|Numb=Sing">familias</w>
+    <w ref="2.105" lemma="uersor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Dep|Person=3">versabantur</w>
+    <w ref="2.105" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

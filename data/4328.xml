@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">325, 347</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">2450</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-02400.02450.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-02400.02450.manfred-lat1">
+    <w ref="2450" lemma="ante2" pos="PRE" msd="MORPH=empty">Ante</w>
+    <w ref="2450" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Sing">diem</w>
+    <w ref="2450" lemma="11" pos="ADJord" msd="MORPH=empty">XI</w>
+    <w ref="2450" lemma="kalendae" pos="NOMcom" msd="Case=Acc|Numb=Plur">Kalendas</w>
+    <w ref="2450" lemma="December" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">Decembres</w>
+    <w ref="2450" lemma="as" pos="NOMcom" msd="Case=Abl|Numb=Plur">assibus</w>
+    <w ref="2450" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="2450" lemma="Epaphra" pos="NOMpro" msd="Case=Acc|Numb=Sing">Epaphra</w>
+    <w ref="2450" lemma="Acutus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">Acutus</w>
+    <w ref="2450" lemma="augeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">Auctus</w>
+    <w ref="2450" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="2450" lemma="locus" pos="NOMcom" msd="Case=Acc|Numb=Sing">locum</w>
+    <w ref="2450" lemma="duco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3" ana="#adams1983">duxserunt</w>
+    <w ref="2450" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">mulierem</w>
+    <w ref="2450" lemma="Tyches" pos="NOMpro" msd="Case=Acc|Numb=Sing">Tychen</w>
+    <w ref="2450" lemma="pretium" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">pretium</w>
+    <w ref="2450" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2450" lemma="singulus" pos="ADJdis" msd="Case=Acc|Numb=Plur|Gend=Masc">singulos</w>
+    <w ref="2450" lemma="as" pos="NOMcom" msd="Case=Abl|Numb=Plur">assibus</w>
+    <w ref="2450" lemma="5" pos="ADJcar" msd="MORPH=empty">V</w>
+    <w ref="2450" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="2450" lemma="Marcus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Marco</w>
+    <w ref="2450" lemma="Messalla" pos="NOMpro" msd="Case=Nom|Numb=Sing">Messalla</w>
+    <w ref="2450" lemma="Lucius" pos="NOMpro" msd="Case=Dat|Numb=Sing">Lucio</w>
+    <w ref="2450" lemma="Lentulus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Lentulo</w>
+    <w ref="2450" lemma="consul" pos="NOMcom" msd="Case=Abl|Numb=Plur">consulibus</w>
+  </quote>
+</div>

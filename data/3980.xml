@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">97</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">pro Milone  / Oratio pro Milone</title>,
+        <biblScope unit="ref">89</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi031.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi031.perseus-lat2:89">
+    <w ref="89" lemma="posterius" pos="ADV" msd="Deg=Sup">postremo</w>
+    <w ref="89" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="89" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="89" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="89" lemma="deus" pos="NOMcom" msd="Case=Nom|Numb=Plur">di</w>
+    <w ref="89" lemma="immortalis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">immortales</w>
+    <w ref="89" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="89" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="89" lemma="mens" pos="NOMcom" msd="Case=Acc|Numb=Sing">mentem</w>
+    <w ref="89" lemma="impello" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">impulissent</w>
+    <w ref="89" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="89" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="89" lemma="effeminatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos" ana="#richlin">effeminatus</w>
+    <w ref="89" lemma="fortis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Sup">fortissimum</w>
+    <w ref="89" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="89" lemma="conor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">conaretur</w>
+    <w ref="89" lemma="occido2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">occidere</w>
+    <w ref="89" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="89" lemma="hodie" pos="ADV" msd="Deg=Pos">hodie</w>
+    <w ref="89" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Sing">rem</w>
+    <w ref="89" lemma="publicus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">publicam</w>
+    <w ref="89" lemma="nullus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">nullam</w>
+    <w ref="89" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=2">haberetis</w>
+    <w ref="89" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

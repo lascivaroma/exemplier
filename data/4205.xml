@@ -1,0 +1,54 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">233, 246</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">1.65.1-1.65.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:1.65.1-1.65.4">
+    <w ref="1.65.1-1.65.4" lemma="cum3" pos="CONsub" msd="MORPH=empty">Cum</w>
+    <w ref="1.65.1-1.65.4" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">dixi</w>
+    <w ref="1.65.1-1.65.4" lemma="ficus1" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">ficus</w>
+    <w ref="1.65.1-1.65.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.65.1-1.65.4" lemma="rideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">rides</w>
+    <w ref="1.65.1-1.65.4" lemma="quasi1" pos="ADVrel" msd="MORPH=empty">quasi</w>
+    <w ref="1.65.1-1.65.4" lemma="barbarus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">barbara</w>
+    <w ref="1.65.1-1.65.4" lemma="uerbum" pos="NOMcom" msd="Case=Acc|Numb=Plur">verba</w>
+    <w ref="1.65.1-1.65.4" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="1.65.1-1.65.4" lemma="dico2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">dici</w>
+    <w ref="1.65.1-1.65.4" lemma="ficus1" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">ficos</w>
+    <w ref="1.65.1-1.65.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.65.1-1.65.4" lemma="Laetilia" pos="NOMpro" msd="Case=Abl|Numb=Sing">Laetiliane</w>
+    <w ref="1.65.1-1.65.4" lemma="ne2" pos="ADV" msd="MORPH=empty">{Laetiliane}</w>
+    <w ref="1.65.1-1.65.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.65.1-1.65.4" lemma="iubeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">iubes</w>
+    <w ref="1.65.1-1.65.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.65.1-1.65.4" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=1">Dicemus</w>
+    <w ref="1.65.1-1.65.4" lemma="ficus1" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">ficus</w>
+    <w ref="1.65.1-1.65.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.65.1-1.65.4" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quas</w>
+    <w ref="1.65.1-1.65.4" lemma="scio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">scimus</w>
+    <w ref="1.65.1-1.65.4" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.65.1-1.65.4" lemma="arbor" pos="NOMcom" msd="Case=Abl|Numb=Sing">arbore</w>
+    <w ref="1.65.1-1.65.4" lemma="nascor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">nasci</w>
+    <w ref="1.65.1-1.65.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.65.1-1.65.4" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=1">Dicemus</w>
+    <w ref="1.65.1-1.65.4" lemma="ficus1" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">ficos</w>
+    <w ref="1.65.1-1.65.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.65.1-1.65.4" lemma="Caecilia" pos="NOMpro" msd="Case=Voc|Numb=Sing">Caeciliane</w>
+    <w ref="1.65.1-1.65.4" lemma="ne2" pos="ADV" msd="MORPH=empty">{Caeciliane}</w>
+    <w ref="1.65.1-1.65.4" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.65.1-1.65.4" lemma="tuus" pos="PROpos" msd="Case=Acc|Numb=Plur|Gend=Masc">tuos</w>
+    <w ref="1.65.1-1.65.4" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

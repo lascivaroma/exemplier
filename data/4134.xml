@@ -1,0 +1,60 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">343</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 4 B.C.-65 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/90637919/</idno>
+            <idno type="LC">n79-4229</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae / Epistulae Morales ad Lucilium</title>,
+        <biblScope unit="ref">11_13.88.37</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1017.phi015.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1017.phi015.perseus-lat2:11_13.88.37">
+    <w ref="11_13.88.37" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="11_13.88.37" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="11_13.88.37" lemma="liber1" pos="NOMcom" msd="Case=Abl|Numb=Plur">libris</w>
+    <w ref="11_13.88.37" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="11_13.88.37" lemma="patria" pos="NOMcom" msd="Case=Abl|Numb=Sing">patria</w>
+    <w ref="11_13.88.37" lemma="Homerus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Homeri</w>
+    <w ref="11_13.88.37" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">quaeritur</w>
+    <w ref="11_13.88.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11_13.88.37" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11_13.88.37" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="11_13.88.37" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="11_13.88.37" lemma="Aeneas" pos="NOMpro" msd="Case=Gen|Numb=Sing">Aeneae</w>
+    <w ref="11_13.88.37" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="11_13.88.37" lemma="uerus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">vera</w>
+    <w ref="11_13.88.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11_13.88.37" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11_13.88.37" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="11_13.88.37" lemma="libidinosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">libidinosior</w>
+    <w ref="11_13.88.37" lemma="Anacreon" pos="NOMpro" msd="Case=Nom|Numb=Sing">Anacreon</w>
+    <w ref="11_13.88.37" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="11_13.88.37" lemma="ebriosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">ebriosior</w>
+    <w ref="11_13.88.37" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">vixerit</w>
+    <w ref="11_13.88.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11_13.88.37" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11_13.88.37" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="11_13.88.37" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="11_13.88.37" lemma="Sappho" pos="NOMpro" msd="Case=Nom|Numb=Sing">Sappho</w>
+    <w ref="11_13.88.37" lemma="publica" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">publica</w>
+    <w ref="11_13.88.37" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="11_13.88.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11_13.88.37" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="11_13.88.37" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">alia</w>
+    <w ref="11_13.88.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11_13.88.37" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="11_13.88.37" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erant</w>
+    <w ref="11_13.88.37" lemma="dedisco" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Adj|Voice=Pass">dediscenda</w>
+    <w ref="11_13.88.37" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11_13.88.37" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="11_13.88.37" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=2">scires</w>
+    <w ref="11_13.88.37" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

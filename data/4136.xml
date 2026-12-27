@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">92</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 4 B.C.-65 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/90637919/</idno>
+            <idno type="LC">n79-4229</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae / Epistulae Morales ad Lucilium</title>,
+        <biblScope unit="ref">19.114.6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1017.phi015.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1017.phi015.perseus-lat2:19.114.6">
+    <w ref="19.114.6" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="19.114.6" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="19.114.6" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="19.114.6" lemma="absum1" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">absentis</w>
+    <w ref="19.114.6" lemma="Caesar" pos="NOMpro" msd="Case=Gen|Numb=Sing">Caesaris</w>
+    <w ref="19.114.6" lemma="pars" pos="NOMcom" msd="Case=Abl|Numb=Plur">partibus</w>
+    <w ref="19.114.6" lemma="fungor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">fungeretur</w>
+    <w ref="19.114.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.114.6" lemma="signum" pos="NOMcom" msd="Case=Nom|Numb=Sing">signum</w>
+    <w ref="19.114.6" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="19.114.6" lemma="discinctus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#richlin">discincto</w>
+    <w ref="19.114.6" lemma="peto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">petebatur</w>
+    <w ref="19.114.6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

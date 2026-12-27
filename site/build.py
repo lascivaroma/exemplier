@@ -375,7 +375,9 @@ def set_montero(excerpts):
                                  "lineage": [*section["parents"], section["slug"]], "words": entry["words"]})
         e["source"] = [name for name, cited in
                        (("adams", e["adamsPage"] is not None), ("montero", bool(e["montero"])),
-                        ("voisenet", "voisenet" in e["bibliography"])) if cited]
+                        ("voisenet", "voisenet" in e["bibliography"]),
+                        ("adams1983", "adams1983" in e["bibliography"]), ("richlin", "richlin" in e["bibliography"]),
+                        ("ernout", "ErnoutVenus" in e["bibliography"])) if cited]
         e["section"] = list(dict.fromkeys(s for m in e["montero"] for s in m["lineage"]))
         e["term"] = sorted({w for m in e["montero"] for w in m["words"]})
         e["monteroPages"] = sorted({m["page"] for m in e["montero"]})
@@ -552,9 +554,14 @@ def render_language(env, out, lang, excerpts):
 
     render("index.html", "index.html", total=len(excerpts))
     # Excerpts not taken from Montero Cartelle's quotations are those of the thesis.
-    thesis = sum(1 for e in excerpts if "adams" in e["bibliography"] or not {"montero", "voisenet"} & set(e["bibliography"]))
-    voisenet = sum(1 for e in excerpts if "voisenet" in e["bibliography"] and e["source"] == ["voisenet"])
-    render(f"about_{lang}.html", "about.html", total=len(excerpts), thesis=thesis, voisenet=voisenet)
+    # Each excerpt is counted once, with the first of these that brought it in: thesis, Montero Cartelle,
+    # Voisenet, then the later books.
+    books = {"montero", "voisenet", "adams1983", "richlin"}
+    later = [e for e in excerpts if "adams" not in e["bibliography"] and books & set(e["bibliography"])]
+    montero = sum(1 for e in later if "montero" in e["bibliography"])
+    voisenet = sum(1 for e in later if "montero" not in e["bibliography"] and "voisenet" in e["bibliography"])
+    render(f"about_{lang}.html", "about.html", total=len(excerpts), thesis=len(excerpts) - len(later),
+           montero=montero, voisenet=voisenet, recent=len(later) - montero - voisenet)
     render("search.html", "search.html", config={
         "lang": lang,
         "assets": "../" * prefix.count("/"),

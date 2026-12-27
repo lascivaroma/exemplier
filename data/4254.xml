@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">7</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">11.20.9</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:11.20.9">
+    <w ref="11.20.9" lemma="absoluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">Absolvis</w>
+    <w ref="11.20.9" lemma="lepidus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">lepidos</w>
+    <w ref="11.20.9" lemma="nimirum" pos="ADV" msd="Deg=Pos">nimirum</w>
+    <w ref="11.20.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.20.9" lemma="Augustus" pos="NOMpro" msd="Case=Voc|Numb=Sing">Auguste</w>
+    <w ref="11.20.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.20.9" lemma="libellus" pos="NOMcom" msd="Case=Acc|Numb=Plur">libellos</w>
+    <w ref="11.20.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

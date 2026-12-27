@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">29</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque le Père</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 55 B.C.-ca. 39 A.D. (Seneca the Elder)</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/23497389/</idno>
+            <idno type="LC">n82-166595</idno>
+        </author>,
+        <title xml:lang="lat">Controuersiae / Controversiae</title>,
+        <biblScope unit="ref">1.2.16</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1014.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1014.phi001.perseus-lat1:1.2.16">
+    <w ref="1.2.16" lemma="tracto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">tractauit</w>
+    <w ref="1.2.16" lemma="impurus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos" ana="#richlin">impuram</w>
+    <w ref="1.2.16" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="1.2.16" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1.2.16" lemma="osculum" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">osculum</w>
+    <w ref="1.2.16" lemma="impurus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos" ana="#richlin">impuris</w>
+    <w ref="1.2.16" lemma="do" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">dederit</w>
+    <w ref="1.2.16" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.16" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1.2.16" lemma="cibus" pos="NOMcom" msd="Case=Acc|Numb=Sing">cibum</w>
+    <w ref="1.2.16" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1.2.16" lemma="impurus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos" ana="#richlin">impuris</w>
+    <w ref="1.2.16" lemma="capio2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">ceperit</w>
+    <w ref="1.2.16" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

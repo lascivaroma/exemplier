@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">350</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">4.29.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:4.29.5">
+    <w ref="4.29.5" lemma="sic" pos="ADV" msd="Deg=Pos">Sic</w>
+    <w ref="4.29.5" lemma="spoliatrix" pos="NOMcom" msd="Case=Acc|Numb=Sing">spoliatricem</w>
+    <w ref="4.29.5" lemma="commendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">commendat</w>
+    <w ref="4.29.5" lemma="fastus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">fastus</w>
+    <w ref="4.29.5" lemma="amica" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">amicam</w>
+    <w ref="4.29.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

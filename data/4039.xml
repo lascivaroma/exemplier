@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">175</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Horace</persName> [<persName xml:lang="eng">Horace</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100227522/</idno>
+            <idno type="LC">n79-81354</idno>
+        </author>,
+        <title xml:lang="lat">Sermones  / Saturae</title>,
+        <biblScope unit="ref">1.2.114-1.2.115</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0893.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0893.phi004.perseus-lat2:1.2.114-1.2.115">
+    <w ref="1.2.114-1.2.115" lemma="num" pos="ADVint" msd="MORPH=empty">num</w>
+    <w ref="1.2.114-1.2.115" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.114-1.2.115" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="1.2.114-1.2.115" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.2.114-1.2.115" lemma="faux" pos="NOMcom" msd="Case=Acc|Numb=Plur">faucis</w>
+    <w ref="1.2.114-1.2.115" lemma="uro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">urit</w>
+    <w ref="1.2.114-1.2.115" lemma="sitis" pos="NOMcom" msd="Case=Nom|Numb=Sing">sitis</w>
+    <w ref="1.2.114-1.2.115" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.114-1.2.115" lemma="aureus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">aurea</w>
+    <w ref="1.2.114-1.2.115" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">quaeris</w>
+    <w ref="1.2.114-1.2.115" lemma="poculum" pos="NOMcom" msd="Case=Acc|Numb=Plur">pocula</w>
+    <w ref="1.2.114-1.2.115" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="1.2.114-1.2.115" lemma="num" pos="ADVint" msd="MORPH=empty">num</w>
+    <w ref="1.2.114-1.2.115" lemma="esurio2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">esuriens</w>
+    <w ref="1.2.114-1.2.115" lemma="fastidio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">fastidis</w>
+    <w ref="1.2.114-1.2.115" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="1.2.114-1.2.115" lemma="praeter2" pos="PRE" msd="MORPH=empty">praeter</w>
+  </quote>
+</div>

@@ -1,0 +1,104 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">85, 257</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae ad Familiares </title>,
+        <biblScope unit="ref">1.9.15</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi056.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi056.perseus-lat2:1.9.15">
+    <w ref="1.9.15" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="1.9.15" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="1.9.15" lemma="furia" pos="NOMcom" msd="Case=Nom|Numb=Sing">furia</w>
+    <w ref="1.9.15" lemma="muliebris" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos">muliebrium</w>
+    <w ref="1.9.15" lemma="religio" pos="NOMcom" msd="Case=Gen|Numb=Plur">religionum</w>
+    <w ref="1.9.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.9.15" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="1.9.15" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.9.15" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Comp">pluris</w>
+    <w ref="1.9.15" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">fecerat</w>
+    <w ref="1.9.15" lemma="bonus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">bonam</w>
+    <w ref="1.9.15" lemma="dea" pos="NOMcom" msd="Case=Acc|Numb=Sing">deam</w>
+    <w ref="1.9.15" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="1.9.15" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tris</w>
+    <w ref="1.9.15" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Plur">sorores</w>
+    <w ref="1.9.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.9.15" lemma="impunitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">impunitatem</w>
+    <w ref="1.9.15" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.9.15" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=MascNeut">illorum</w>
+    <w ref="1.9.15" lemma="sententia" pos="NOMcom" msd="Case=Abl|Numb=Plur">sententiis</w>
+    <w ref="1.9.15" lemma="assequor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">adsecutus</w>
+    <w ref="1.9.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.9.15" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1.9.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.9.15" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.9.15" lemma="tribunus" pos="NOMcom" msd="Case=Abl|Numb=Sing">tr</w>
+    <w ref="1.9.15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.9.15" lemma="plebs" pos="NOMcom" msd="Case=Gen|Numb=Sing">pl</w>
+    <w ref="1.9.15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.9.15" lemma="poena" pos="NOMcom" msd="Case=Acc|Numb=Plur">poenas</w>
+    <w ref="1.9.15" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1.9.15" lemma="seditiosus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">seditioso</w>
+    <w ref="1.9.15" lemma="ciuis" pos="NOMcom" msd="Case=Abl|Numb=Sing">civi</w>
+    <w ref="1.9.15" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="1.9.15" lemma="bonus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">bonos</w>
+    <w ref="1.9.15" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Plur">viros</w>
+    <w ref="1.9.15" lemma="iudicium" pos="NOMcom" msd="Case=Abl|Numb=Sing">iudicio</w>
+    <w ref="1.9.15" lemma="persequor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">persequi</w>
+    <w ref="1.9.15" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">vellet</w>
+    <w ref="1.9.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.9.15" lemma="exemplum" pos="NOMcom" msd="Case=Acc|Numb=Sing">exemplum</w>
+    <w ref="1.9.15" lemma="praeclarus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Sup">praeclarissimum</w>
+    <w ref="1.9.15" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.9.15" lemma="posterus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">posterum</w>
+    <w ref="1.9.15" lemma="uindico" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">vindicandae</w>
+    <w ref="1.9.15" lemma="seditio" pos="NOMcom" msd="Case=Gen|Numb=Sing">seditionis</w>
+    <w ref="1.9.15" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1.9.15" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Sing">re</w>
+    <w ref="1.9.15" lemma="publicus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">publica</w>
+    <w ref="1.9.15" lemma="tollo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">sustulerunt</w>
+    <w ref="1.9.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.9.15" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idemque</w>
+    <w ref="1.9.15" lemma="que" pos="CON" msd="MORPH=empty">{idemque}</w>
+    <w ref="1.9.15" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="1.9.15" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.9.15" lemma="meus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=MascNeut">meum</w>
+    <w ref="1.9.15" lemma="monumentum" pos="NOMcom" msd="Case=Nom|Numb=Sing">monumentum</w>
+    <w ref="1.9.15" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="1.9.15" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.9.15" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1.9.15" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Fem">illae</w>
+    <w ref="1.9.15" lemma="manubiae" pos="NOMcom" msd="Case=Nom|Numb=Sing">manubiae</w>
+    <w ref="1.9.15" lemma="meus" pos="PROpos" msd="Case=Gen|Numb=Sing|Gend=Fem">meae</w>
+    <w ref="1.9.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.9.15" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="1.9.15" lemma="opus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">operis</w>
+    <w ref="1.9.15" lemma="locatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">locatio</w>
+    <w ref="1.9.15" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">mea</w>
+    <w ref="1.9.15" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">fuerat</w>
+    <w ref="1.9.15" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="1.9.15" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.9.15" lemma="monumentum" pos="NOMcom" msd="Case=Nom|Numb=Sing">monumentum</w>
+    <w ref="1.9.15" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="1.9.15" lemma="senatus" pos="NOMcom" msd="Case=Nom|Numb=Sing">senatus</w>
+    <w ref="1.9.15" lemma="hostilis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">hostili</w>
+    <w ref="1.9.15" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="1.9.15" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.9.15" lemma="cruentus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">cruentis</w>
+    <w ref="1.9.15" lemma="inuro" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">inustum</w>
+    <w ref="1.9.15" lemma="littera" pos="NOMcom" msd="Case=Abl|Numb=Plur">litteris</w>
+    <w ref="1.9.15" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="1.9.15" lemma="patior" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">passi</w>
+    <w ref="1.9.15" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="1.9.15" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

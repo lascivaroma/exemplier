@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">345</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Pseudolus </title>,
+        <biblScope unit="ref">1055</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi016.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi016.perseus-lat2:1055">
+    <w ref="1055" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1055" lemma="abduco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">abdúcere</w>
+    <w ref="1055" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1055" lemma="ego" pos="PROper" msd="Case=Abl|Numb=Sing">me</w>
+    <w ref="1055" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">mulierem</w>
+    <w ref="1055" lemma="fallacia" pos="NOMcom" msd="Case=Abl|Numb=Plur">fallaciis</w>
+    <w ref="1055" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

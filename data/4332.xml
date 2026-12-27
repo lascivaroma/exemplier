@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">83</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">4957</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-04900.04957.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-04900.04957.manfred-lat1">
+    <w ref="4957" lemma="migto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">Miximus</w>
+    <w ref="4957" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="4957" lemma="lectus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">lecto</w>
+    <w ref="4957" lemma="fateor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">fateor</w>
+    <w ref="4957" lemma="pecco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">peccavimus</w>
+    <w ref="4957" lemma="hospes" pos="NOMcom" msd="Case=Nom|Numb=Sing">hospes</w>
+    <w ref="4957" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="4957" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">dices</w>
+    <w ref="4957" lemma="quare2" pos="ADVint" msd="MORPH=empty">quare</w>
+    <w ref="4957" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">nulla</w>
+    <w ref="4957" lemma="matella" pos="NOMcom" msd="Case=Nom|Numb=Sing">matella</w>
+    <w ref="4957" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+  </quote>
+</div>

@@ -44,3 +44,10 @@ Excerpts from 3283 on come from the passages cited in J. Voisenet, *Les délits 
 pénitentiels du Haut Moyen-Age* (mémoire de maîtrise, Toulouse, 1978), and carry `<bibl ref="#voisenet">`. The
 marked words (`ana="#voisenet"`) word the sexual act. Texts were corrected from digitised editions and identified
 automatically. The `urn:cts:penitential:…` URNs are local identifiers, not registered CTS URNs.
+
+## Richlin and Adams 1983
+
+Excerpts 3753 and above were added for passages quoted or cited by A. Richlin, *The Garden of Priapus*
+(rev. ed., 1992), and J. N. Adams, “Words for ‘prostitute’ in Latin” (1983). `richlin/index.json` and
+`adams1983/index.json` record the page and the words; each `unresolved.csv` lists the citations that
+were not used. The extraction was made by a language model and has not been proofread by a person.

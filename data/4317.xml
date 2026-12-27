@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">323</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Macrobe</persName> [<persName xml:lang="eng">Macrobius, Ambrosius Aurelius Theodosius.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/39387062/</idno>
+            <idno type="LC">n50-43606</idno>
+        </author>,
+        <title xml:lang="lat">Saturnalia</title>,
+        <biblScope unit="ref">2.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0186.stoa001.thayer-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0186.stoa001.thayer-lat1:2.2">
+    <w ref="2.2" lemma="post2" pos="PRE" msd="MORPH=empty">Post</w>
+    <w ref="2.2" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">hunc</w>
+    <w ref="2.2" lemma="Caecina" pos="NOMpro" msd="Case=Nom|Numb=Sing">Caecina</w>
+    <w ref="2.2" lemma="Albinus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Albinus</w>
+    <w ref="2.2" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.2" lemma="Plancus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Plancus</w>
+    <w ref="2.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.2" lemma="iudicium" pos="NOMcom" msd="Case=Abl|Numb=Sing">iudicio</w>
+    <w ref="2.2" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="2.2" lemma="amicus1" pos="NOMcom" msd="Case=Nom|Numb=Plur">amici</w>
+    <w ref="2.2" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="2.2" lemma="molestus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">molestum</w>
+    <w ref="2.2" lemma="testis1" pos="NOMcom" msd="Case=Acc|Numb=Sing">testem</w>
+    <w ref="2.2" lemma="destruo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">destruere</w>
+    <w ref="2.2" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">vellet</w>
+    <w ref="2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.2" lemma="interrogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">interrogavit</w>
+    <w ref="2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.2" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="2.2" lemma="sutor" pos="NOMcom" msd="Case=Acc|Numb=Sing">sutorem</w>
+    <w ref="2.2" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">sciebat</w>
+    <w ref="2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.2" lemma="quis1" pos="PROint" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="2.2" lemma="artificium" pos="NOMcom" msd="Case=Abl|Numb=Sing">artificio</w>
+    <w ref="2.2" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="2.2" lemma="tueor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">tueretur</w>
+    <w ref="2.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.2" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">Ille</w>
+    <w ref="2.2" lemma="urbane" pos="ADJqua" msd="Case=Abl|Numb=Sing|Deg=Pos">urbane</w>
+    <w ref="2.2" lemma="respondeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">respondit</w>
+    <w ref="2.2" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.2" lemma="Galla" pos="NOMpro" msd="Case=Acc|Numb=Sing">Gallam</w>
+    <w ref="2.2" lemma="subigo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1" ana="#adams1983">subigo</w>
+    <w ref="2.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.2" lemma="sutorium" pos="NOMcom" msd="Case=Nom|Numb=Sing">Sutorium</w>
+    <w ref="2.2" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="2.2" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">habetur</w>
+    <w ref="2.2" lemma="instrumentum" pos="NOMcom" msd="Case=Nom|Numb=Sing">instrumentum</w>
+    <w ref="2.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.2" lemma="qui1" pos="PROrel" msd="Gend=Neut">quod</w>
+    <w ref="2.2" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.2" lemma="infacete" pos="ADV" msd="Deg=Pos">infacete</w>
+    <w ref="2.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.2" lemma="adulterium" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">adulterii</w>
+    <w ref="2.2" lemma="exprobratio" pos="NOMcom" msd="Case=Acc|Numb=Sing">exprobrationem</w>
+    <w ref="2.2" lemma="ambiguitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">ambiguitate</w>
+    <w ref="2.2" lemma="conuerto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">convertit</w>
+    <w ref="2.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

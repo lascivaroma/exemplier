@@ -1,0 +1,65 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Post reditum in senatu</title>,
+        <biblScope unit="ref">12</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi019.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi019.perseus-lat2:12">
+    <w ref="12" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idemque</w>
+    <w ref="12" lemma="que" pos="CON" msd="MORPH=empty">{idemque}</w>
+    <w ref="12" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="12" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="12" lemma="innumerabilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">innumerabilis</w>
+    <w ref="12" lemma="multitudo" pos="NOMcom" msd="Case=Nom|Numb=Sing">multitudo</w>
+    <w ref="12" lemma="bonum" pos="NOMcom" msd="Case=Gen|Numb=Plur">bonorum</w>
+    <w ref="12" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="12" lemma="Capitolium" pos="NOMpro" msd="Case=Abl|Numb=Sing">Capitolio</w>
+    <w ref="12" lemma="supplex2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">supplex</w>
+    <w ref="12" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="12" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="12" lemma="sordidatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">sordidata</w>
+    <w ref="12" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">venisset</w>
+    <w ref="12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="12" lemma="cum" pos="CONsub" msd="MORPH=empty">cumque</w>
+    <w ref="12" lemma="que" pos="CON" msd="MORPH=empty">{cumque}</w>
+    <w ref="12" lemma="adolescens1" pos="NOMcom" msd="Case=Nom|Numb=Plur">adulescentes</w>
+    <w ref="12" lemma="nobilis2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Sup">nobilissimi</w>
+    <w ref="12" lemma="cunctus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">cunctique</w>
+    <w ref="12" lemma="que" pos="CON" msd="MORPH=empty">{cunctique}</w>
+    <w ref="12" lemma="eques" pos="NOMcom" msd="Case=Nom|Numb=Plur">equites</w>
+    <w ref="12" lemma="Romanus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">Romani</w>
+    <w ref="12" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="12" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="12" lemma="leno1" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#richlin">lenonis</w>
+    <w ref="12" lemma="impudicus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Sup">impudicissimi</w>
+    <w ref="12" lemma="pes" pos="NOMcom" msd="Case=Acc|Numb=Plur">pedes</w>
+    <w ref="12" lemma="abicio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">abiecissent</w>
+    <w ref="12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="12" lemma="quis1" pos="PROint" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="12" lemma="uultus" pos="NOMcom" msd="Case=Abl|Numb=Sing">vultu</w>
+    <w ref="12" lemma="cincinnatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">cincinnatus</w>
+    <w ref="12" lemma="ganeo" pos="NOMcom" msd="Case=Nom|Numb=Sing">ganeo</w>
+    <w ref="12" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="12" lemma="solum2" pos="ADV" msd="Deg=Pos">solum</w>
+    <w ref="12" lemma="ciuis" pos="NOMcom" msd="Case=Gen|Numb=Plur">civium</w>
+    <w ref="12" lemma="lacrima" pos="NOMcom" msd="Case=Acc|Numb=Plur">lacrimas</w>
+    <w ref="12" lemma="uerum4" pos="CONcoo" msd="MORPH=empty">verum</w>
+    <w ref="12" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="12" lemma="patria" pos="NOMcom" msd="Case=Gen|Numb=Sing">patriae</w>
+    <w ref="12" lemma="prex" pos="NOMcom" msd="Case=Acc|Numb=Plur">preces</w>
+    <w ref="12" lemma="repudio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">repudiavit</w>
+    <w ref="12" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+  </quote>
+</div>

@@ -1,0 +1,80 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">90</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Caligula</title>,
+        <biblScope unit="ref">56.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo014.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo014.perseus-lat2:56.2">
+    <w ref="56.2" lemma="cum3" pos="CONsub" msd="MORPH=empty">Cum</w>
+    <w ref="56.2" lemma="placeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">placuisset</w>
+    <w ref="56.2" lemma="Palatinus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">Palatinis</w>
+    <w ref="56.2" lemma="ludus" pos="NOMcom" msd="Case=Abl|Numb=Plur">ludis</w>
+    <w ref="56.2" lemma="spectaculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">spectaculo</w>
+    <w ref="56.2" lemma="egredior" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Dep">egressum</w>
+    <w ref="56.2" lemma="meridies" pos="NOMcom" msd="Case=Abl|Numb=Sing">meridie</w>
+    <w ref="56.2" lemma="aggredior" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">adgredi</w>
+    <w ref="56.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="56.2" lemma="primus" pos="ADJord" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Sup">primas</w>
+    <w ref="56.2" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="56.2" lemma="pars" pos="NOMcom" msd="Case=Acc|Numb=Plur">partes</w>
+    <w ref="56.2" lemma="Cassius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Cassius</w>
+    <w ref="56.2" lemma="Chaerea" pos="NOMpro" msd="Case=Nom|Numb=Sing">Chaerea</w>
+    <w ref="56.2" lemma="tribunus" pos="NOMcom" msd="Case=Nom|Numb=Sing">tribunus</w>
+    <w ref="56.2" lemma="cohors" pos="NOMcom" msd="Case=Gen|Numb=Sing">cohortis</w>
+    <w ref="56.2" lemma="praetorius2" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">praetoriae</w>
+    <w ref="56.2" lemma="deposco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">depoposcit</w>
+    <w ref="56.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="56.2" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="56.2" lemma="Gaius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Gaius</w>
+    <w ref="56.2" lemma="senex2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Comp">seniorem</w>
+    <w ref="56.2" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="56.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="56.2" lemma="mollis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos" ana="#richlin">mollem</w>
+    <w ref="56.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="56.2" lemma="effeminatus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#richlin">effeminatum</w>
+    <w ref="56.2" lemma="denoto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">denotare</w>
+    <w ref="56.2" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Com">omni</w>
+    <w ref="56.2" lemma="probrum" pos="NOMcom" msd="Case=Abl|Numb=Sing">probro</w>
+    <w ref="56.2" lemma="consuesco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">consuerat</w>
+    <w ref="56.2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="56.2" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="56.2" lemma="signum" pos="NOMcom" msd="Case=Acc|Numb=Sing">signum</w>
+    <w ref="56.2" lemma="peto" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">petenti</w>
+    <w ref="56.2" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="56.2" lemma="Priapus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Priapum</w>
+    <w ref="56.2" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="56.2" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="56.2" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="56.2" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Venerem</w>
+    <w ref="56.2" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="56.2" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+    <w ref="56.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="56.2" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="56.2" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="56.2" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">aliqua</w>
+    <w ref="56.2" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="56.2" lemma="ago" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">agenti</w>
+    <w ref="56.2" lemma="gratia" pos="NOMcom" msd="Case=Acc|Numb=Plur">gratias</w>
+    <w ref="56.2" lemma="osculor" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Dep">osculandam</w>
+    <w ref="56.2" lemma="manus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">manum</w>
+    <w ref="56.2" lemma="offero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">offerre</w>
+    <w ref="56.2" lemma="formo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">formatam</w>
+    <w ref="56.2" lemma="commoueo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">commotamque</w>
+    <w ref="56.2" lemma="que" pos="CON" msd="MORPH=empty">{commotamque}</w>
+    <w ref="56.2" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="56.2" lemma="obscenus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">obscaenum</w>
+    <w ref="56.2" lemma="modus" pos="NOMcom" msd="Case=Acc|Numb=Sing">modum</w>
+    <w ref="56.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

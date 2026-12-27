@@ -1,0 +1,83 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">343</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">In Catilinam / Orationes in Catilinam</title>,
+        <biblScope unit="ref">2.7</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi013.perseus-lat2:2.7">
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="totus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">tota</w>
+    <w ref="2.7" lemma="Italia" pos="NOMpro" msd="Case=Abl|Numb=Sing">Italia</w>
+    <w ref="2.7" lemma="ueneficus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">veneficus</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="gladiator" pos="NOMcom" msd="Case=Nom|Numb=Sing">gladiator</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="latro1" pos="NOMcom" msd="Case=Nom|Numb=Sing">latro</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="sicarius" pos="NOMcom" msd="Case=Nom|Numb=Sing">sicarius</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="parricida" pos="NOMcom" msd="Case=Nom|Numb=Sing">parricida</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="testamentum" pos="NOMcom" msd="Case=Gen|Numb=Plur">testamentorum</w>
+    <w ref="2.7" lemma="subiector" pos="NOMcom" msd="Case=Nom|Numb=Sing">subiector</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="circumscriptor" pos="NOMcom" msd="Case=Nom|Numb=Sing">circumscriptor</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="ganeo" pos="NOMcom" msd="Case=Nom|Numb=Sing">ganeo</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="nepos1" pos="NOMcom" msd="Case=Nom|Numb=Sing">nepos</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="adulter1" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">adulter</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="2.7" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="2.7" lemma="infamis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos" ana="#adams1983">infamis</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="corruptor" pos="NOMcom" msd="Case=Nom|Numb=Sing">corruptor</w>
+    <w ref="2.7" lemma="iuuentus" pos="NOMcom" msd="Case=Gen|Numb=Sing">iuventutis</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="corrumpo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">corruptus</w>
+    <w ref="2.7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.7" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="2.7" lemma="perditus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">perditus</w>
+    <w ref="2.7" lemma="inuenio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">inveniri</w>
+    <w ref="2.7" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="2.7" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="2.7" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="2.7" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="2.7" lemma="Catilina" pos="NOMpro" msd="Case=Abl|Numb=Sing">Catilina</w>
+    <w ref="2.7" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.7" lemma="familiariter" pos="ADV" msd="Deg=Sup">familiarissime</w>
+    <w ref="2.7" lemma="uiuo" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">vixisse</w>
+    <w ref="2.7" lemma="fateor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">fateatur</w>
+    <w ref="2.7" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

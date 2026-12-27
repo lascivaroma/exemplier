@@ -1,0 +1,96 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">338</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Apulée</persName> [<persName xml:lang="eng">Apuleius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/32115433</idno>
+            <idno type="LC">n80-126286</idno>
+        </author>,
+        <title xml:lang="lat">Apologia / De Magia</title>,
+        <biblScope unit="ref">74</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1212.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1212.phi001.perseus-lat1:74">
+    <w ref="74" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="74" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="74" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="74" lemma="lis" pos="NOMcom" msd="Case=Gen|Numb=Plur">litium</w>
+    <w ref="74" lemma="depector" pos="NOMcom" msd="Case=Nom|Numb=Sing">depector</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="74" lemma="falsum" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut">falsorum</w>
+    <w ref="74" lemma="commentator" pos="NOMcom" msd="Case=Nom|Numb=Sing">commentator</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="74" lemma="simulatio" pos="NOMcom" msd="Case=Gen|Numb=Plur">simulationum</w>
+    <w ref="74" lemma="architectus" pos="NOMcom" msd="Case=Nom|Numb=Sing">architectus</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="74" lemma="malum1" pos="NOMcom" msd="Case=Gen|Numb=Plur">malorum</w>
+    <w ref="74" lemma="seminarium" pos="NOMcom" msd="Case=Nom|Numb=Sing">seminarium</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="74" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="74" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idem</w>
+    <w ref="74" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#adams1983">libidinum</w>
+    <w ref="74" lemma="ganea" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#adams1983">ganearumque</w>
+    <w ref="74" lemma="que" pos="CON" msd="MORPH=empty">{ganearumque}</w>
+    <w ref="74" lemma="locus" pos="NOMcom" msd="Case=Nom|Numb=Sing">locus</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="lustrum1" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">lustrum</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="lupanar" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">lupanar</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="74" lemma="inde" pos="ADV" msd="Deg=Pos">inde</w>
+    <w ref="74" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="74" lemma="ineo1" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">ineunte</w>
+    <w ref="74" lemma="aeuum" pos="NOMcom" msd="Case=Abl|Numb=Sing">aeuo</w>
+    <w ref="74" lemma="cunctus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">cunctis</w>
+    <w ref="74" lemma="probrum" pos="NOMcom" msd="Case=Abl|Numb=Plur">probris</w>
+    <w ref="74" lemma="palam1" pos="ADV" msd="Deg=Pos">palam</w>
+    <w ref="74" lemma="notus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">notus</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="olim" pos="ADV" msd="Deg=Pos">olim</w>
+    <w ref="74" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="74" lemma="pueritia" pos="NOMcom" msd="Case=Abl|Numb=Sing">pueritia</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="priusquam" pos="CONsub" msd="MORPH=empty">priusquam</w>
+    <w ref="74" lemma="iste" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">isto</w>
+    <w ref="74" lemma="caluitium" pos="NOMcom" msd="Case=Nom|Numb=Sing">caluitio</w>
+    <w ref="74" lemma="deformo2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">deformaretur</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="emasculator" pos="NOMcom" msd="Case=Dat|Numb=Plur">emasculatoribus</w>
+    <w ref="74" lemma="suus" pos="PROpos.ref" msd="Case=Dat|Numb=Plur|Gend=Com">suis</w>
+    <w ref="74" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="74" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="74" lemma="infandus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">infanda</w>
+    <w ref="74" lemma="morigerus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">morigerus</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="mox" pos="ADV" msd="Deg=Pos">mox</w>
+    <w ref="74" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="74" lemma="iuuentus" pos="NOMcom" msd="Case=Abl|Numb=Sing">iuuentute</w>
+    <w ref="74" lemma="salto" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Adj|Voice=Pass">saltandis</w>
+    <w ref="74" lemma="fabula1" pos="NOMcom" msd="Case=Abl|Numb=Plur">fabulis</w>
+    <w ref="74" lemma="exodo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">exossis</w>
+    <w ref="74" lemma="plane" pos="ADV" msd="Deg=Pos">plane</w>
+    <w ref="74" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="74" lemma="eneruis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">eneruis</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="74" lemma="audio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">audio</w>
+    <w ref="74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="74" lemma="indoctus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">indocta</w>
+    <w ref="74" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="74" lemma="rudis2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">rudi</w>
+    <w ref="74" lemma="mollitia" pos="NOMcom" msd="Case=Abl|Numb=Sing">mollitia</w>
+    <w ref="74" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

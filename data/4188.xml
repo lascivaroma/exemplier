@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">204</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Juvénal</persName> [<persName xml:lang="eng">Juvenal</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/83985148/</idno>
+            <idno type="LC">n79-60985</idno>
+        </author>,
+        <title xml:lang="lat">Saturae </title>,
+        <biblScope unit="ref">2.6.445-2.6.447</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:2.6.445-2.6.447">
+    <w ref="2.6.445-2.6.447" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="2.6.445-2.6.447" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="2.6.445-2.6.447" lemma="doctus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">docta</w>
+    <w ref="2.6.445-2.6.447" lemma="nimis" pos="ADV" msd="Deg=Pos">nimis</w>
+    <w ref="2.6.445-2.6.447" lemma="cupio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">cupit</w>
+    <w ref="2.6.445-2.6.447" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.6.445-2.6.447" lemma="facundus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">facunda</w>
+    <w ref="2.6.445-2.6.447" lemma="uideo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">videri</w>
+    <w ref="2.6.445-2.6.447" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.445-2.6.447" lemma="crus" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin">crure</w>
+    <w ref="2.6.445-2.6.447" lemma="tenus2" pos="PRE" msd="MORPH=empty">tenus</w>
+    <w ref="2.6.445-2.6.447" lemma="medius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">medio</w>
+    <w ref="2.6.445-2.6.447" lemma="tunica" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">tunicas</w>
+    <w ref="2.6.445-2.6.447" lemma="succingo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">succingere</w>
+    <w ref="2.6.445-2.6.447" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debet</w>
+    <w ref="2.6.445-2.6.447" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.445-2.6.447" lemma="caedo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">caedere</w>
+    <w ref="2.6.445-2.6.447" lemma="Siluanus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Silvano</w>
+    <w ref="2.6.445-2.6.447" lemma="porcus" pos="NOMcom" msd="Case=Acc|Numb=Sing">porcum</w>
+    <w ref="2.6.445-2.6.447" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.445-2.6.447" lemma="quadrans" pos="NOMcom" msd="Case=Abl|Numb=Sing">quadrante</w>
+    <w ref="2.6.445-2.6.447" lemma="lauo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">lavari</w>
+    <w ref="2.6.445-2.6.447" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

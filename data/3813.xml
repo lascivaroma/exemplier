@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">256</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">352</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Poenulus</title>,
+        <biblScope unit="ref">862b</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi015.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi015.perseus-lat2:862b">
+    <w ref="862b" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">Facio</w>
+    <w ref="862b" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="862b" lemma="manifestus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">manufesti</w>
+    <w ref="862b" lemma="moechus" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#adams1983">moechi</w>
+    <w ref="862b" lemma="haud" pos="ADVneg" msd="MORPH=empty">haú</w>
+    <w ref="862b" lemma="ferme" pos="ADV" msd="Deg=Pos">ferme</w>
+    <w ref="862b" lemma="soleo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">solent</w>
+    <w ref="862b" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

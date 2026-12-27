@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">85</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae ad Atticum</title>,
+        <biblScope unit="ref">1.14.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi057.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi057.perseus-lat2:1.14.5">
+    <w ref="1.14.5" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="1.14.5" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.14.5" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Sing">dies</w>
+    <w ref="1.14.5" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">venisset</w>
+    <w ref="1.14.5" lemma="rogatio" pos="NOMcom" msd="Case=Dat|Numb=Sing">rogationi</w>
+    <w ref="1.14.5" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="1.14.5" lemma="senatus" pos="NOMcom" msd="Case=Gen|Numb=Sing">senatus</w>
+    <w ref="1.14.5" lemma="consultum" pos="NOMcom" msd="Case=Abl|Numb=Sing">consulto</w>
+    <w ref="1.14.5" lemma="fero" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Adj|Voice=Pass">ferendae</w>
+    <w ref="1.14.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.14.5" lemma="concurso" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">concursabant</w>
+    <w ref="1.14.5" lemma="barbatulus" pos="NOMcom" msd="Case=Nom|Numb=Plur">barbatuli</w>
+    <w ref="1.14.5" lemma="iuuenis1" pos="NOMcom" msd="Case=Nom|Numb=Plur">iuvenes</w>
+    <w ref="1.14.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.14.5" lemma="totus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">totus</w>
+    <w ref="1.14.5" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="1.14.5" lemma="grex" pos="NOMcom" msd="Case=Nom|Numb=Sing">grex</w>
+    <w ref="1.14.5" lemma="Catilina" pos="NOMpro" msd="Case=Gen|Numb=Sing">Catilinae</w>
+    <w ref="1.14.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.14.5" lemma="dux" pos="NOMcom" msd="Case=Abl|Numb=Sing">duce</w>
+    <w ref="1.14.5" lemma="filiola" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin">filiola</w>
+    <w ref="1.14.5" lemma="Curio" pos="NOMpro" msd="Case=Gen|Numb=Sing">Curionis</w>
+    <w ref="1.14.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.14.5" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.14.5" lemma="populus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">populum</w>
+    <w ref="1.14.5" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1.14.5" lemma="antiquo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">antiquaret</w>
+    <w ref="1.14.5" lemma="rogo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">rogabant</w>
+    <w ref="1.14.5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

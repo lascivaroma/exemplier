@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">228</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Aulu-Gelle</persName> [<persName xml:lang="eng">Gellius, Aulus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100198334/</idno>
+            <idno type="LC">n79-142673</idno>
+        </author>,
+        <title xml:lang="lat">Noctes Atticae</title>,
+        <biblScope unit="ref">13.14.6</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1254.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1254.phi001.perseus-lat2:13.14.6">
+    <w ref="13.14.6" lemma="idcirco" pos="ADV" msd="Deg=Pos">Idcirco</w>
+    <w ref="13.14.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13.14.6" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="13.14.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13.14.6" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="13.14.6" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="13.14.6" lemma="pomerium" pos="NOMcom" msd="Case=Acc|Numb=Sing">pomerium</w>
+    <w ref="13.14.6" lemma="profero" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">protulerunt</w>
+    <w ref="13.14.6" lemma="mons" pos="NOMcom" msd="Case=Acc|Numb=Sing">montem</w>
+    <w ref="13.14.6" lemma="iste" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">istum</w>
+    <w ref="13.14.6" lemma="excludo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">excluserunt</w>
+    <w ref="13.14.6" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="13.14.6" lemma="quasi1" pos="ADVrel" msd="MORPH=empty">quasi</w>
+    <w ref="13.14.6" lemma="auis" pos="NOMcom" msd="Case=Dat|Numb=Plur">avibus</w>
+    <w ref="13.14.6" lemma="obscenum" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos" ana="#richlin">obscenis</w>
+    <w ref="13.14.6" lemma="ominosus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">ominosum</w>
+    <w ref="13.14.6" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">354</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">in Verrem /Actio in Verrem</title>,
+        <biblScope unit="ref">2.3.30</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.3.30">
+    <w ref="2.3.30" lemma="etenim" pos="CONcoo" msd="MORPH=empty">etenim</w>
+    <w ref="2.3.30" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="2.3.30" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="2.3.30" lemma="iudicium" pos="NOMcom" msd="Case=Nom|Numb=Sing">iudicium</w>
+    <w ref="2.3.30" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.3.30" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="2.3.30" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="2.3.30" lemma="Uerres" pos="NOMpro" msd="Case=Gen|Numb=Sing">Verris</w>
+    <w ref="2.3.30" lemma="turpis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">turpissimo</w>
+    <w ref="2.3.30" lemma="flagitiosus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">flagitiosissimoque</w>
+    <w ref="2.3.30" lemma="que" pos="CON" msd="MORPH=empty">{flagitiosissimoque}</w>
+    <w ref="2.3.30" lemma="comitatus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">comitatu</w>
+    <w ref="2.3.30" lemma="tres" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="2.3.30" lemma="recuperator" pos="NOMcom" msd="Case=Gen|Numb=Plur">recuperatorum</w>
+    <w ref="2.3.30" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="2.3.30" lemma="assideo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">adsedissent</w>
+    <w ref="2.3.30" lemma="assecla" pos="NOMcom" msd="Case=Nom|Numb=Plur">adseculae</w>
+    <w ref="2.3.30" lemma="iste" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">istius</w>
+    <w ref="2.3.30" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.3.30" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.3.30" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="2.3.30" lemma="pater" pos="NOMcom" msd="Case=Abl|Numb=Sing">patre</w>
+    <w ref="2.3.30" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="2.3.30" lemma="trado" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">traditi</w>
+    <w ref="2.3.30" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="2.3.30" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="2.3.30" lemma="meretricula" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#adams1983">meretricula</w>
+    <w ref="2.3.30" lemma="commendo" pos="VER" msd="Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">commendati</w>
+    <w ref="2.3.30" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

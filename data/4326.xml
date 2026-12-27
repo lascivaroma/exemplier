@@ -1,0 +1,22 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">82, 243</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">1969</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-01900.01969.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-01900.01969.manfred-lat1">
+    <w ref="1969" lemma="Lahis" pos="NOMpro" msd="Case=Nom|Numb=Sing">Lahis</w>
+    <w ref="1969" lemma="fello" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#richlin">fellat</w>
+    <w ref="1969" lemma="as" pos="NOMcom" msd="Case=Abl|Numb=Plur">assibus</w>
+    <w ref="1969" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+  </quote>
+</div>

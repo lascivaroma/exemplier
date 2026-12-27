@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">343, 349</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">72.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:72.3">
+    <w ref="72.3" lemma="diligo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">dilexi</w>
+    <w ref="72.3" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="72.3" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="72.3" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="72.3" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="72.3" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="72.3" lemma="uulgus" pos="NOMcom" msd="Case=Nom|Numb=Sing">vulgus</w>
+    <w ref="72.3" lemma="amica" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">amicam</w>
+    <w ref="72.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

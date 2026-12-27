@@ -1,0 +1,69 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">91</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">342</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Tiberius </title>,
+        <biblScope unit="ref">35</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo013.perseus-lat2:35">
+    <w ref="35" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Plur">feminae</w>
+    <w ref="35" lemma="famosus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos" ana="#adams1983">famosae</w>
+    <w ref="35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="35" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="35" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="35" lemma="euito" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Adj|Voice=Pass">euitandas</w>
+    <w ref="35" lemma="lex" pos="NOMcom" msd="Case=Gen|Numb=Plur">legum</w>
+    <w ref="35" lemma="poena" pos="NOMcom" msd="Case=Acc|Numb=Plur">poenas</w>
+    <w ref="35" lemma="ius1" pos="NOMcom" msd="Case=Abl|Numb=Sing">iure</w>
+    <w ref="35" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="35" lemma="dignitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">dignitate</w>
+    <w ref="35" lemma="matronalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">matronali</w>
+    <w ref="35" lemma="exsoluo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">exoluerentur</w>
+    <w ref="35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="35" lemma="lenocinium" pos="NOMcom" msd="Case=Acc|Numb=Sing">lenocinium</w>
+    <w ref="35" lemma="profiteor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">profiteri</w>
+    <w ref="35" lemma="coepio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">coeperant</w>
+    <w ref="35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="35" lemma="iuuentus" pos="NOMcom" msd="Case=Abl|Numb=Sing">iuuentute</w>
+    <w ref="35" lemma="uterque" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">utriusque</w>
+    <w ref="35" lemma="ordo" pos="NOMcom" msd="Case=Gen|Numb=Sing">ordinis</w>
+    <w ref="35" lemma="profligatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Sup">profligatissimus</w>
+    <w ref="35" lemma="quisque2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quisque</w>
+    <w ref="35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="35" lemma="quominus" pos="CONsub" msd="MORPH=empty">quominus</w>
+    <w ref="35" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="35" lemma="opus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">opera</w>
+    <w ref="35" lemma="scena" pos="NOMcom" msd="Case=Gen|Numb=Sing">scaenae</w>
+    <w ref="35" lemma="arena" pos="NOMcom" msd="Case=Gen|Numb=Sing">harenaeque</w>
+    <w ref="35" lemma="que" pos="CON" msd="MORPH=empty">{harenaeque}</w>
+    <w ref="35" lemma="edo1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">edenda</w>
+    <w ref="35" lemma="senatus" pos="NOMcom" msd="Case=Gen|Numb=Sing">senatus</w>
+    <w ref="35" lemma="consultum" pos="NOMcom" msd="Case=Abl|Numb=Sing">consulto</w>
+    <w ref="35" lemma="teneo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">teneretur</w>
+    <w ref="35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="35" lemma="famosus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#adams1983">famosi</w>
+    <w ref="35" lemma="iudicium" pos="NOMcom" msd="Case=Gen|Numb=Sing">iudicii</w>
+    <w ref="35" lemma="nota" pos="NOMcom" msd="Case=Acc|Numb=Sing">notam</w>
+    <w ref="35" lemma="sponte" pos="ADV" msd="Deg=Pos">sponte</w>
+    <w ref="35" lemma="subeo1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">subibant</w>
+    <w ref="35" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

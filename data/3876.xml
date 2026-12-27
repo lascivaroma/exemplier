@@ -1,0 +1,77 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">122, 148, 153, 154, 247</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">25.1-25.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:25.1-25.8">
+    <w ref="25.1-25.8" lemma="cinaedus2" pos="ADJqua" msd="Case=Voc|Numb=Sing|Gend=Masc|Deg=Pos" ana="#richlin">Cinaede</w>
+    <w ref="25.1-25.8" lemma="Thalles" pos="NOMpro" msd="Case=Voc|Numb=Sing">Thalle</w>
+    <w ref="25.1-25.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.8" lemma="mollis" pos="ADJqua" msd="Case=Voc|Numb=Sing|Gend=MascFem|Deg=Comp" ana="#richlin">mollior</w>
+    <w ref="25.1-25.8" lemma="cuniculus" pos="NOMcom" msd="Case=Gen|Numb=Sing">cuniculi</w>
+    <w ref="25.1-25.8" lemma="capillus" pos="NOMcom" msd="Case=Abl|Numb=Sing">capillo</w>
+    <w ref="25.1-25.8" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="25.1-25.8" lemma="anser" pos="NOMcom" msd="Case=Gen|Numb=Sing">anseris</w>
+    <w ref="25.1-25.8" lemma="medullula" pos="NOMcom" msd="Case=Abl|Numb=Sing">medullula</w>
+    <w ref="25.1-25.8" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="25.1-25.8" lemma="imulus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">imula</w>
+    <w ref="25.1-25.8" lemma="auricilla" pos="NOMcom" msd="Case=Abl|Numb=Sing">auricilla</w>
+    <w ref="25.1-25.8" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="25.1-25.8" lemma="penis" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin">pene</w>
+    <w ref="25.1-25.8" lemma="languidus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">languido</w>
+    <w ref="25.1-25.8" lemma="senex1" pos="NOMcom" msd="Case=Gen|Numb=Sing">senis</w>
+    <w ref="25.1-25.8" lemma="situs" pos="NOMcom" msd="Case=Abl|Numb=Sing">situque</w>
+    <w ref="25.1-25.8" lemma="que" pos="CON" msd="MORPH=empty">{situque}</w>
+    <w ref="25.1-25.8" lemma="araneosus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">araneoso</w>
+    <w ref="25.1-25.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.8" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idemque</w>
+    <w ref="25.1-25.8" lemma="que" pos="CON" msd="MORPH=empty">{idemque}</w>
+    <w ref="25.1-25.8" lemma="Thalles" pos="NOMpro" msd="Case=Abl|Numb=Sing">Thalle</w>
+    <w ref="25.1-25.8" lemma="turbidus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">turbida</w>
+    <w ref="25.1-25.8" lemma="rapax" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">rapacior</w>
+    <w ref="25.1-25.8" lemma="procella" pos="NOMcom" msd="Case=Abl|Numb=Sing">procella</w>
+    <w ref="25.1-25.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.8" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="25.1-25.8" lemma="†" pos="PUNC" msd="MORPH=empty">†</w>
+    <w ref="25.1-25.8" lemma="diua" pos="NOMcom" msd="Case=Voc|Numb=Sing">diva</w>
+    <w ref="25.1-25.8" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="25.1-25.8" lemma="aries" pos="NOMcom" msd="Case=Nom|Numb=Sing">aries</w>
+    <w ref="25.1-25.8" lemma="ostendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ostendit</w>
+    <w ref="25.1-25.8" lemma="oscito" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">oscitantes</w>
+    <w ref="25.1-25.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.8" lemma="remitto" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">remitte</w>
+    <w ref="25.1-25.8" lemma="pallium" pos="NOMcom" msd="Case=Acc|Numb=Sing">pallium</w>
+    <w ref="25.1-25.8" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="25.1-25.8" lemma="meus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=MascNeut">meum</w>
+    <w ref="25.1-25.8" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="25.1-25.8" lemma="inuolo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">involasti</w>
+    <w ref="25.1-25.8" lemma="sudarium" pos="NOMcom" msd="Case=Acc|Numb=Sing">sudariumque</w>
+    <w ref="25.1-25.8" lemma="que" pos="CON" msd="MORPH=empty">{sudariumque}</w>
+    <w ref="25.1-25.8" lemma="Saetabus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">Saetabum</w>
+    <w ref="25.1-25.8" lemma="catagraphus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">catagraphosque</w>
+    <w ref="25.1-25.8" lemma="que" pos="CON" msd="MORPH=empty">{catagraphosque}</w>
+    <w ref="25.1-25.8" lemma="Thynus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">Thynos</w>
+    <w ref="25.1-25.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.8" lemma="ineptus" pos="ADJqua" msd="Case=Voc|Numb=Sing|Gend=Masc|Deg=Pos">inepte</w>
+    <w ref="25.1-25.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="25.1-25.8" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="25.1-25.8" lemma="palam1" pos="ADV" msd="Deg=Pos">palam</w>
+    <w ref="25.1-25.8" lemma="soleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=SemDep|Person=2">soles</w>
+    <w ref="25.1-25.8" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">habere</w>
+    <w ref="25.1-25.8" lemma="tamquam1" pos="ADVrel" msd="MORPH=empty">tanquam</w>
+    <w ref="25.1-25.8" lemma="auitus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">avita</w>
+    <w ref="25.1-25.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

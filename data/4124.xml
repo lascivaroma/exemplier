@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">16</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque le Père</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 55 B.C.-ca. 39 A.D. (Seneca the Elder)</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/23497389/</idno>
+            <idno type="LC">n82-166595</idno>
+        </author>,
+        <title xml:lang="lat">Controuersiae / Controversiae</title>,
+        <biblScope unit="ref">1.2.21-1.2.23</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1014.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1014.phi001.perseus-lat1:1.2.21-1.2.23">
+    <w ref="1.2.21-1.2.23" lemma="TRIARIus" pos="NOMpro" msd="Case=Nom|Numb=Sing">TRIARIVS</w>
+    <w ref="1.2.21-1.2.23" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dixit</w>
+    <w ref="1.2.21-1.2.23" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1.2.21-1.2.23" lemma="nego" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">negabat</w>
+    <w ref="1.2.21-1.2.23" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="1.2.21-1.2.23" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="1.2.21-1.2.23" lemma="facio" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fecisse</w>
+    <w ref="1.2.21-1.2.23" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

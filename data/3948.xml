@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Post reditum in senatu</title>,
+        <biblScope unit="ref">13</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi019.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi019.perseus-lat2:13">
+    <w ref="13" lemma="cur" pos="ADVint" msd="MORPH=empty">cur</w>
+    <w ref="13" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="13" lemma="lustrum1" pos="NOMcom" msd="Case=Abl|Numb=Plur">lustris</w>
+    <w ref="13" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="13" lemma="heluatio" pos="NOMcom" msd="Case=Abl|Numb=Plur">helluationibus</w>
+    <w ref="13" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">huius</w>
+    <w ref="13" lemma="calamistratus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">calamistrati</w>
+    <w ref="13" lemma="saltator" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#richlin">saltatoris</w>
+    <w ref="13" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="13" lemma="eximius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">eximia</w>
+    <w ref="13" lemma="uirtus" pos="NOMcom" msd="Case=Nom|Numb=Sing">virtus</w>
+    <w ref="13" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="13" lemma="diu" pos="ADV" msd="Deg=Pos">diu</w>
+    <w ref="13" lemma="cesso" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">cessavit</w>
+    <w ref="13" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">341</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Jérôme</persName> [<persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95147024/</idno>
+            <idno type="LC">n79-124709</idno>
+        </author>,
+        <title xml:lang="lat">Epistulae</title>,
+        <biblScope unit="ref">77.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0162.stoa004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0162.stoa004.perseus-lat2:77.3">
+    <w ref="77.3" lemma="apud" pos="PRE" msd="MORPH=empty">Apud</w>
+    <w ref="77.3" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">illos</w>
+    <w ref="77.3" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="77.3" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Plur">viris</w>
+    <w ref="77.3" lemma="pudicitia" pos="NOMcom" msd="Case=Gen|Numb=Sing">pudicitiae</w>
+    <w ref="77.3" lemma="frenum" pos="NOMcom" msd="Case=Acc|Numb=Plur">frena</w>
+    <w ref="77.3" lemma="laxo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">laxantur</w>
+    <w ref="77.3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="77.3" lemma="solum1" pos="NOMcom" msd="Case=Abl|Numb=Sing">solo</w>
+    <w ref="77.3" lemma="stuprum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#adams1983">stupro</w>
+    <w ref="77.3" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="77.3" lemma="adulterium" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#adams1983">adulterio</w>
+    <w ref="77.3" lemma="condemno" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">condemnato</w>
+    <w ref="77.3" lemma="passim" pos="ADV" msd="Deg=Pos">passim</w>
+    <w ref="77.3" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="77.3" lemma="lupanar" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#adams1983">lupanaria</w>
+    <w ref="77.3" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="77.3" lemma="ancillula" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#adams1983">ancillulas</w>
+    <w ref="77.3" lemma="libido" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">libido</w>
+    <w ref="77.3" lemma="permitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">permittitur</w>
+    <w ref="77.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="77.3" lemma="quasi2" pos="CONsub" msd="MORPH=empty">quasi</w>
+    <w ref="77.3" lemma="culpa" pos="NOMcom" msd="Case=Acc|Numb=Sing">culpam</w>
+    <w ref="77.3" lemma="dignitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">dignitas</w>
+    <w ref="77.3" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">faciat</w>
+    <w ref="77.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="77.3" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="77.3" lemma="uoluptas" pos="NOMcom" msd="Case=Nom|Numb=Sing">voluptas</w>
+    <w ref="77.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

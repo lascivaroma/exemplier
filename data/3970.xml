@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">344</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">pro Caelio / Oratio pro M. Caelio</title>,
+        <biblScope unit="ref">49</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi024.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi024.perseus-lat2:49">
+    <w ref="49" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="49" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="49" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="49" lemma="nubo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">nupta</w>
+    <w ref="49" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="49" lemma="domus" pos="NOMcom" msd="Case=Acc|Numb=Sing">domum</w>
+    <w ref="49" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="49" lemma="patefacio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">patefecerit</w>
+    <w ref="49" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="49" lemma="cupiditas" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#adams1983">cupiditati</w>
+    <w ref="49" lemma="palam" pos="ADV" msd="Deg=Pos">palamque</w>
+    <w ref="49" lemma="que" pos="CON" msd="MORPH=empty">{palamque}</w>
+    <w ref="49" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">sese</w>
+    <w ref="49" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="49" lemma="meretricius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">meretricia</w>
+    <w ref="49" lemma="uita" pos="NOMcom" msd="Case=Abl|Numb=Sing">vita</w>
+    <w ref="49" lemma="colloco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">conlocarit</w>
+    <w ref="49" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Plur">virorum</w>
+    <w ref="49" lemma="alienus2" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Sup">alienissimorum</w>
+    <w ref="49" lemma="conuiuium" pos="NOMcom" msd="Case=Abl|Numb=Plur">conviviis</w>
+    <w ref="49" lemma="utor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">uti</w>
+    <w ref="49" lemma="instituo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">instituerit</w>
+    <w ref="49" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="49" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="49" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="49" lemma="urbs" pos="NOMcom" msd="Case=Abl|Numb=Sing">urbe</w>
+    <w ref="49" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="49" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="49" lemma="hortus" pos="NOMcom" msd="Case=Abl|Numb=Plur">hortis</w>
+    <w ref="49" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="49" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+  </quote>
+</div>

@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">66, 124, 126</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">340, 346</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/184679300/</idno>
+            <idno type="LC">n79-056813</idno>
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">40.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:40.1">
+    <w ref="40.1" lemma="nosco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">Nota</w>
+    <w ref="40.1" lemma="Suburanus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">Suburanas</w>
+    <w ref="40.1" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="40.1" lemma="urbanus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">urbanas</w>
+    <w ref="40.1" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="40.1" lemma="Telethusa" pos="NOMpro" msd="Case=Acc|Numb=Sing">Telethusa</w>
+    <w ref="40.1" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#adams1983">puellas</w>
+    <w ref="40.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

@@ -1,0 +1,88 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">257</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">324</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 4 B.C.-65 A.D.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/90637919/</idno>
+            <idno type="LC">n79-4229</idno>
+        </author>,
+        <title xml:lang="lat">de Beneficiis</title>,
+        <biblScope unit="ref">6.32.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1017.phi013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.32.1">
+    <w ref="6.32.1" lemma="diuus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">Divus</w>
+    <w ref="6.32.1" lemma="Augustus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Augustus</w>
+    <w ref="6.32.1" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="6.32.1" lemma="ultra2" pos="PRE" msd="MORPH=empty">ultra</w>
+    <w ref="6.32.1" lemma="impudicitia" pos="NOMcom" msd="Case=Gen|Numb=Sing">impudicitiae</w>
+    <w ref="6.32.1" lemma="maledictum" pos="NOMcom" msd="Case=Acc|Numb=Sing">maledictum</w>
+    <w ref="6.32.1" lemma="impudicus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">impudicam</w>
+    <w ref="6.32.1" lemma="relego1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">relegavit</w>
+    <w ref="6.32.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6.32.1" lemma="flagitium" pos="NOMcom" msd="Case=Acc|Numb=Plur">flagitia</w>
+    <w ref="6.32.1" lemma="principalis" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">principalis</w>
+    <w ref="6.32.1" lemma="domus" pos="NOMcom" msd="Case=Gen|Numb=Sing">domus</w>
+    <w ref="6.32.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="6.32.1" lemma="publicum" pos="NOMcom" msd="Case=Acc|Numb=Sing">publicum</w>
+    <w ref="6.32.1" lemma="emitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">emisit</w>
+    <w ref="6.32.1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="6.32.1" lemma="admitto" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">admissos</w>
+    <w ref="6.32.1" lemma="gregatim" pos="ADV" msd="Deg=Pos">gregatim</w>
+    <w ref="6.32.1" lemma="adulter1" pos="NOMcom" msd="Case=Acc|Numb=Plur">adulteros</w>
+    <w ref="6.32.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.32.1" lemma="pererro2" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">pererratam</w>
+    <w ref="6.32.1" lemma="nocturnus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">nocturnis</w>
+    <w ref="6.32.1" lemma="comissatio" pos="NOMcom" msd="Case=Abl|Numb=Plur">comissationibus</w>
+    <w ref="6.32.1" lemma="ciuitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">civitatem</w>
+    <w ref="6.32.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.32.1" lemma="forum1" pos="NOMcom" msd="Case=Acc|Numb=Sing">forum</w>
+    <w ref="6.32.1" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut">ipsum</w>
+    <w ref="6.32.1" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="6.32.1" lemma="rostrum" pos="NOMcom" msd="Case=Acc|Numb=Plur">rostra</w>
+    <w ref="6.32.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.32.1" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="6.32.1" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="6.32.1" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Sing">pater</w>
+    <w ref="6.32.1" lemma="lex" pos="NOMcom" msd="Case=Acc|Numb=Sing">legem</w>
+    <w ref="6.32.1" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="6.32.1" lemma="adulterium" pos="NOMcom" msd="Case=Abl|Numb=Plur">adulteriis</w>
+    <w ref="6.32.1" lemma="fero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">tulerat</w>
+    <w ref="6.32.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.32.1" lemma="filia" pos="NOMcom" msd="Case=Dat|Numb=Sing">filiae</w>
+    <w ref="6.32.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="6.32.1" lemma="stuprum" pos="NOMcom" msd="Case=Acc|Numb=Plur">stupra</w>
+    <w ref="6.32.1" lemma="placeo" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">placuisse</w>
+    <w ref="6.32.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.32.1" lemma="cotidianus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">cotidianum</w>
+    <w ref="6.32.1" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="6.32.1" lemma="Marsyas" pos="NOMpro" msd="Case=Acc|Numb=Sing">Marsyam</w>
+    <w ref="6.32.1" lemma="concursus" pos="NOMcom" msd="Case=Acc|Numb=Sing">concursum</w>
+    <w ref="6.32.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.32.1" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="6.32.1" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="6.32.1" lemma="adultera" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#adams1983">adultera</w>
+    <w ref="6.32.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="6.32.1" lemma="quaestuaria" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">quaestuariam</w>
+    <w ref="6.32.1" lemma="uerto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">versa</w>
+    <w ref="6.32.1" lemma="ius1" pos="NOMcom" msd="Case=Acc|Numb=Sing">ius</w>
+    <w ref="6.32.1" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">omnis</w>
+    <w ref="6.32.1" lemma="licentia" pos="NOMcom" msd="Case=Gen|Numb=Sing">licentiae</w>
+    <w ref="6.32.1" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="6.32.1" lemma="ignotus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">ignoto</w>
+    <w ref="6.32.1" lemma="adulter1" pos="NOMcom" msd="Case=Abl|Numb=Sing">adultero</w>
+    <w ref="6.32.1" lemma="peto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">peteret</w>
+    <w ref="6.32.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

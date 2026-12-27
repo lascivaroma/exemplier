@@ -1,0 +1,67 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">191, 194</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pétrone</persName> [<persName xml:lang="eng">Petronius Arbiter</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/95155909/</idno>
+            <idno type="LC">n79-142770</idno>
+        </author>,
+        <title xml:lang="lat">Satyricon / Satirae</title>,
+        <biblScope unit="ref">7</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0972.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0972.phi001.perseus-lat2:7">
+    <w ref="7" lemma="diuina2" pos="NOMcom" msd="Case=Acc|Numb=Sing">Divinam</w>
+    <w ref="7" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="7" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=1">putabam</w>
+    <w ref="7" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="7" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="7" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="7" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="7" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="7" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="7" lemma="subinde" pos="ADV" msd="Deg=Pos">Subinde</w>
+    <w ref="7" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="7" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="7" lemma="locus" pos="NOMcom" msd="Case=Acc|Numb=Sing">locum</w>
+    <w ref="7" lemma="secretus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Comp">secretiorem</w>
+    <w ref="7" lemma="uenio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">venimus</w>
+    <w ref="7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="7" lemma="cento" pos="NOMcom" msd="Case=Acc|Numb=Sing">centonem</w>
+    <w ref="7" lemma="anus2" pos="NOMcom" msd="Case=Nom|Numb=Sing">anus</w>
+    <w ref="7" lemma="urbanus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">urbana</w>
+    <w ref="7" lemma="reicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">reiecit</w>
+    <w ref="7" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="7" lemma="“" pos="PUNC" msd="MORPH=empty">“</w>
+    <w ref="7" lemma="hic2" pos="ADV" msd="Deg=Pos">Hic</w>
+    <w ref="7" lemma="”" pos="PUNC" msd="MORPH=empty">”</w>
+    <w ref="7" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="7" lemma="“" pos="PUNC" msd="MORPH=empty">“</w>
+    <w ref="7" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">debes</w>
+    <w ref="7" lemma="habito" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">habitare</w>
+    <w ref="7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="7" lemma="”" pos="PUNC" msd="MORPH=empty">”</w>
+    <w ref="7" lemma="cum3" pos="CONsub" msd="MORPH=empty">Cum</w>
+    <w ref="7" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="7" lemma="nego" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">negarem</w>
+    <w ref="7" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="7" lemma="agnosco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">agnoscere</w>
+    <w ref="7" lemma="domus" pos="NOMcom" msd="Case=Acc|Numb=Sing">domum</w>
+    <w ref="7" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="7" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">video</w>
+    <w ref="7" lemma="quidam" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Masc">quosdam</w>
+    <w ref="7" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="7" lemma="titulus" pos="NOMcom" msd="Case=Acc|Numb=Plur">titulos</w>
+    <w ref="7" lemma="nudus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">nudasque</w>
+    <w ref="7" lemma="que" pos="CON" msd="MORPH=empty">{nudasque}</w>
+    <w ref="7" lemma="meretrix" pos="NOMcom" msd="Case=Acc|Numb=Plur">meretrices</w>
+    <w ref="7" lemma="furtim" pos="ADV" msd="Deg=Pos">furtim</w>
+    <w ref="7" lemma="spatior" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep">spatiantes</w>
+    <w ref="7" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

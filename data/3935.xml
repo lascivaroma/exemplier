@@ -1,0 +1,72 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">In Catilinam / Orationes in Catilinam</title>,
+        <biblScope unit="ref">2.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi013.perseus-lat2:2.5">
+    <w ref="2.5" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">hos</w>
+    <w ref="2.5" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Masc">quos</w>
+    <w ref="2.5" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">video</w>
+    <w ref="2.5" lemma="uolito" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">volitare</w>
+    <w ref="2.5" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.5" lemma="forum1" pos="NOMcom" msd="Case=Abl|Numb=Sing">foro</w>
+    <w ref="2.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.5" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Masc">quos</w>
+    <w ref="2.5" lemma="sto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">stare</w>
+    <w ref="2.5" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="2.5" lemma="curia" pos="NOMcom" msd="Case=Acc|Numb=Sing">curiam</w>
+    <w ref="2.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.5" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Masc">quos</w>
+    <w ref="2.5" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="2.5" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.5" lemma="senatus" pos="NOMcom" msd="Case=Acc|Numb=Sing">senatum</w>
+    <w ref="2.5" lemma="uenio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">venire</w>
+    <w ref="2.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.5" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="2.5" lemma="niteo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">nitent</w>
+    <w ref="2.5" lemma="unguentum" pos="NOMcom" msd="Case=Abl|Numb=Plur" ana="#richlin">unguentis</w>
+    <w ref="2.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.5" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="2.5" lemma="fulgeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fulgent</w>
+    <w ref="2.5" lemma="purpura" pos="NOMcom" msd="Case=Abl|Numb=Sing">purpura</w>
+    <w ref="2.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.5" lemma="malo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">mallem</w>
+    <w ref="2.5" lemma="sui" pos="PROref" msd="Case=Abl|Numb=Sing">secum</w>
+    <w ref="2.5" lemma="cum3" pos="CON" msd="MORPH=empty">{secum}</w>
+    <w ref="2.5" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Masc">suos</w>
+    <w ref="2.5" lemma="miles" pos="NOMcom" msd="Case=Acc|Numb=Plur">milites</w>
+    <w ref="2.5" lemma="educo2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">eduxisset</w>
+    <w ref="2.5" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.5" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="2.5" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="2.5" lemma="hic2" pos="ADV" msd="Deg=Pos">hic</w>
+    <w ref="2.5" lemma="permaneo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">permanent</w>
+    <w ref="2.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.5" lemma="memini" pos="VER" msd="Numb=Plur|Mood=Imp|Tense=Fut|Voice=Act|Person=2">mementote</w>
+    <w ref="2.5" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.5" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="2.5" lemma="exercitus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">exercitum</w>
+    <w ref="2.5" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">illum</w>
+    <w ref="2.5" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="2.5" lemma="nos" pos="PROper" msd="Case=Dat|Numb=Plur">nobis</w>
+    <w ref="2.5" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="2.5" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">hos</w>
+    <w ref="2.5" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="2.5" lemma="exercitus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">exercitum</w>
+    <w ref="2.5" lemma="desero2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">deseruerunt</w>
+    <w ref="2.5" lemma="pertimesco" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Adj|Voice=Pass">pertimescendos</w>
+    <w ref="2.5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

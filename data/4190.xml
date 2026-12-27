@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">204</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Juvénal</persName> [<persName xml:lang="eng">Juvenal</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/83985148/</idno>
+            <idno type="LC">n79-60985</idno>
+        </author>,
+        <title xml:lang="lat">Saturae </title>,
+        <biblScope unit="ref">2.6.611-2.6.612</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:2.6.611-2.6.612">
+    <w ref="2.6.611-2.6.612" lemma="philtrum" pos="NOMcom" msd="Case=Nom|Numb=Plur">philtra</w>
+    <w ref="2.6.611-2.6.612" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.611-2.6.612" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="2.6.611-2.6.612" lemma="ualeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">valeat</w>
+    <w ref="2.6.611-2.6.612" lemma="mens" pos="NOMcom" msd="Case=Acc|Numb=Sing">mentem</w>
+    <w ref="2.6.611-2.6.612" lemma="uexo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">vexare</w>
+    <w ref="2.6.611-2.6.612" lemma="maritus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">mariti</w>
+    <w ref="2.6.611-2.6.612" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.6.611-2.6.612" lemma="solea" pos="NOMcom" msd="Case=Abl|Numb=Sing">solea</w>
+    <w ref="2.6.611-2.6.612" lemma="pulso" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">pulsare</w>
+    <w ref="2.6.611-2.6.612" lemma="natus1" pos="NOMcom" msd="Case=Dat|Numb=Plur" ana="#richlin">natis</w>
+    <w ref="2.6.611-2.6.612" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="2.6.611-2.6.612" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="2.6.611-2.6.612" lemma="desipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">desipis</w>
+    <w ref="2.6.611-2.6.612" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.611-2.6.612" lemma="inde" pos="ADV" msd="Deg=Pos">inde</w>
+    <w ref="2.6.611-2.6.612" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="2.6.611-2.6.612" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

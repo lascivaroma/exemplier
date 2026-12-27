@@ -1,0 +1,65 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">89, 228</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">331</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Tiberius </title>,
+        <biblScope unit="ref">43</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo013.perseus-lat2:43">
+    <w ref="43" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="43" lemma="silua" pos="NOMcom" msd="Case=Abl|Numb=Plur">siluis</w>
+    <w ref="43" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="43" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="43" lemma="nemus" pos="NOMcom" msd="Case=Abl|Numb=Plur">nemoribus</w>
+    <w ref="43" lemma="passim" pos="ADV" msd="Deg=Pos">passim</w>
+    <w ref="43" lemma="Uenereus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">Venerios</w>
+    <w ref="43" lemma="locus" pos="NOMcom" msd="Case=Acc|Numb=Plur">locos</w>
+    <w ref="43" lemma="comminiscor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">commentus</w>
+    <w ref="43" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="43" lemma="prosto" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act" ana="#adams1983">prostantisque</w>
+    <w ref="43" lemma="que" pos="CON" msd="MORPH=empty">{prostantisque}</w>
+    <w ref="43" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="43" lemma="antrum" pos="NOMcom" msd="Case=Acc|Numb=Plur">antra</w>
+    <w ref="43" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="43" lemma="cauus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">cauas</w>
+    <w ref="43" lemma="rupes" pos="NOMcom" msd="Case=Acc|Numb=Plur">rupes</w>
+    <w ref="43" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="43" lemma="uterque" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">utriusque</w>
+    <w ref="43" lemma="sexus" pos="NOMcom" msd="Case=Gen|Numb=Sing">sexus</w>
+    <w ref="43" lemma="pubes1" pos="NOMcom" msd="Case=Abl|Numb=Sing">pube</w>
+    <w ref="43" lemma="Panisci" pos="NOMpro" msd="Case=Gen|Numb=Plur">Paniscorum</w>
+    <w ref="43" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="43" lemma="Nympha" pos="NOMpro" msd="Case=Gen|Numb=Plur">Nympharum</w>
+    <w ref="43" lemma="habitus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">habitu</w>
+    <w ref="43" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="43" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="43" lemma="palam1" pos="ADV" msd="Deg=Pos">palam</w>
+    <w ref="43" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="43" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="43" lemma="uulgus" pos="NOMcom" msd="Case=Abl|Numb=Sing|Deg=Pos">uulgo</w>
+    <w ref="43" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="43" lemma="insula" pos="NOMcom" msd="Case=Nom|Numb=Plur">insulae</w>
+    <w ref="43" lemma="abutor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep">abutentes</w>
+    <w ref="43" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="43" lemma="Caprineus" pos="NOMpro" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">Caprineum</w>
+    <w ref="43" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="43" lemma="dictito" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">dictitabant</w>
+    <w ref="43" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

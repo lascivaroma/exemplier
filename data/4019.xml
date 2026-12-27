@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">353</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Properce</persName> [<persName xml:lang="eng">Propertius, Sextus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100907186/</idno>
+            <idno type="LC">n79-42233</idno>
+        </author>,
+        <title xml:lang="lat">Elegiae</title>,
+        <biblScope unit="ref">3.11.39</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0620.phi001.perseus-lat3</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0620.phi001.perseus-lat3:3.11.39">
+    <w ref="3.11.39" lemma="scilicet" pos="ADV" msd="Deg=Pos">scilicet</w>
+    <w ref="3.11.39" lemma="incestus2" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">incesti</w>
+    <w ref="3.11.39" lemma="meretrix" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">meretrix</w>
+    <w ref="3.11.39" lemma="regina" pos="NOMcom" msd="Case=Nom|Numb=Sing">regina</w>
+    <w ref="3.11.39" lemma="Canopus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Canopi</w>
+    <w ref="3.11.39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">235, 246, 256</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">9.67.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:9.67.5">
+    <w ref="9.67.5" lemma="improbus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Comp" ana="#richlin">Inprobius</w>
+    <w ref="9.67.5" lemma="quidam" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">quiddam</w>
+    <w ref="9.67.5" lemma="rideo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">ridensque</w>
+    <w ref="9.67.5" lemma="que" pos="CON" msd="MORPH=empty">{ridensque}</w>
+    <w ref="9.67.5" lemma="rubens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">rubensque</w>
+    <w ref="9.67.5" lemma="que" pos="CON" msd="MORPH=empty">{rubensque}</w>
+    <w ref="9.67.5" lemma="rogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">rogavi</w>
+    <w ref="9.67.5" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

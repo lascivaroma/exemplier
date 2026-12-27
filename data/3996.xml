@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">15</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">De oratore</title>,
+        <biblScope unit="ref">2.241</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi037.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi037.perseus-lat2:2.241">
+    <w ref="2.241" lemma="orator" pos="NOMcom" msd="Case=Nom|Numb=Sing">Orator</w>
+    <w ref="2.241" lemma="surripio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">surripiat</w>
+    <w ref="2.241" lemma="oportet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">oportet</w>
+    <w ref="2.241" lemma="imitatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">imitationem</w>
+    <w ref="2.241" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.241" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="2.241" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="2.241" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.241" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="2.241" lemma="audio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">audiet</w>
+    <w ref="2.241" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.241" lemma="cogito" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cogitet</w>
+    <w ref="2.241" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Comp">plura</w>
+    <w ref="2.241" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="2.241" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">videat</w>
+    <w ref="2.241" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

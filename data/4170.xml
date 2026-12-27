@@ -1,0 +1,81 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">39</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Aulu-Gelle</persName> [<persName xml:lang="eng">Gellius, Aulus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100198334/</idno>
+            <idno type="LC">n79-142673</idno>
+        </author>,
+        <title xml:lang="lat">Noctes Atticae</title>,
+        <biblScope unit="ref">19.11.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1254.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1254.phi001.perseus-lat2:19.11.1">
+    <w ref="19.11.1" lemma="cELEoR" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">CELEBRANTUR</w>
+    <w ref="19.11.1" lemma="duo" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=MascNeut">duo</w>
+    <w ref="19.11.1" lemma="iste" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">isti</w>
+    <w ref="19.11.1" lemma="Graecus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">Graeci</w>
+    <w ref="19.11.1" lemma="uersiculus" pos="NOMcom" msd="Case=Nom|Numb=Plur">versiculi</w>
+    <w ref="19.11.1" lemma="multus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">multorumque</w>
+    <w ref="19.11.1" lemma="que" pos="CON" msd="MORPH=empty">{multorumque}</w>
+    <w ref="19.11.1" lemma="doctus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">doctorum</w>
+    <w ref="19.11.1" lemma="homo" pos="NOMcom" msd="Case=Gen|Numb=Plur">hominum</w>
+    <w ref="19.11.1" lemma="memoria" pos="NOMcom" msd="Case=Abl|Numb=Sing">memoria</w>
+    <w ref="19.11.1" lemma="dignor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">dignantur</w>
+    <w ref="19.11.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.11.1" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="19.11.1" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sint</w>
+    <w ref="19.11.1" lemma="lepidus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Sup">lepidissimi</w>
+    <w ref="19.11.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="19.11.1" lemma="uenustus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Sup">venustissimae</w>
+    <w ref="19.11.1" lemma="breuitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">brevitatis</w>
+    <w ref="19.11.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="19.11.1" lemma="neque" pos="CONcoo" msd="MORPH=empty">Neque</w>
+    <w ref="19.11.1" lemma="adeo2" pos="ADV" msd="Deg=Pos">adeo</w>
+    <w ref="19.11.1" lemma="paucus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">pauci</w>
+    <w ref="19.11.1" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="19.11.1" lemma="uetus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">veteres</w>
+    <w ref="19.11.1" lemma="scriptor" pos="NOMcom" msd="Case=Nom|Numb=Plur">scriptores</w>
+    <w ref="19.11.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.11.1" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="19.11.1" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="19.11.1" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="19.11.1" lemma="Platon" pos="NOMpro" msd="Case=Gen|Numb=Sing">Platonis</w>
+    <w ref="19.11.1" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="19.11.1" lemma="philosophus1" pos="NOMcom" msd="Case=Nom|Numb=Plur">philosophi</w>
+    <w ref="19.11.1" lemma="affirmo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">adfirmant</w>
+    <w ref="19.11.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.11.1" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="19.11.1" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="19.11.1" lemma="adolescens1" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">adulescens</w>
+    <w ref="19.11.1" lemma="ludo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">luserit</w>
+    <w ref="19.11.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="19.11.1" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="19.11.1" lemma="tragoedia" pos="NOMcom" msd="Case=Abl|Numb=Plur">tragoediis</w>
+    <w ref="19.11.1" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="19.11.1" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eodem</w>
+    <w ref="19.11.1" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="19.11.1" lemma="facio" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Mood=Adj|Voice=Pass">faciendis</w>
+    <w ref="19.11.1" lemma="praeludo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">praeluderet</w>
+    <w ref="19.11.1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">Τὴν</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ψυχὴν</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">Ἀγάθωνα</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">φιλῶν</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ἐπὶ</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">χείλεσιν</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ἔσχον</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">Ἤλθε</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">γὰρ</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ἡ</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">τλήμων</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">ὡς</w>
+    <w ref="19.11.1" lemma="[Greek]" pos="FOR" msd="MORPH=empty">διαβησομένη</w>
+    <w ref="19.11.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,111 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">98, 242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">de Domo sua / Oratio de Domo Sua / pro Domo Sua</title>,
+        <biblScope unit="ref">60</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi020.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi020.perseus-lat2:60">
+    <w ref="60" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="60" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="60" lemma="tu" pos="PROper" msd="Case=Acc|Numb=Sing">te</w>
+    <w ref="60" lemma="arbitror" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">arbitror</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="60" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="60" lemma="meus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=MascNeut">meum</w>
+    <w ref="60" lemma="discessus" pos="NOMcom" msd="Case=Acc|Numb=Sing">discessum</w>
+    <w ref="60" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="60" lemma="locuples" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos">locupletium</w>
+    <w ref="60" lemma="fortuna" pos="NOMcom" msd="Case=Acc|Numb=Plur">fortunas</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="60" lemma="prouincia" pos="NOMcom" msd="Case=Gen|Numb=Plur">provinciarum</w>
+    <w ref="60" lemma="fructus" pos="NOMcom" msd="Case=Acc|Numb=Plur">fructus</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="tetrarches" pos="NOMcom" msd="Case=Gen|Numb=Plur">tetrarcharum</w>
+    <w ref="60" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="60" lemma="rex" pos="NOMcom" msd="Case=Gen|Numb=Plur">regum</w>
+    <w ref="60" lemma="bonum" pos="NOMcom" msd="Case=Acc|Numb=Plur">bona</w>
+    <w ref="60" lemma="spes" pos="NOMcom" msd="Case=Abl|Numb=Sing">spe</w>
+    <w ref="60" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="60" lemma="auaritia" pos="NOMcom" msd="Case=Abl|Numb=Sing">avaritia</w>
+    <w ref="60" lemma="deuoro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=2">devorasses</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="argentum" pos="NOMcom" msd="Case=Gen|Numb=Sing">argenti</w>
+    <w ref="60" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="60" lemma="supellex" pos="NOMcom" msd="Case=Gen|Numb=Sing">supellectilis</w>
+    <w ref="60" lemma="meus" pos="PROpos" msd="Case=Gen|Numb=Sing|Gend=Fem">meae</w>
+    <w ref="60" lemma="cupiditas" pos="NOMcom" msd="Case=Abl|Numb=Sing">cupiditate</w>
+    <w ref="60" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="60" lemma="caeco" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">caecatum</w>
+    <w ref="60" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="60" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="60" lemma="existimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">existimo</w>
+    <w ref="60" lemma="Campanus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">Campanum</w>
+    <w ref="60" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">illum</w>
+    <w ref="60" lemma="consul" pos="NOMcom" msd="Case=Acc|Numb=Sing">consulem</w>
+    <w ref="60" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="60" lemma="saltator" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin">saltatore</w>
+    <w ref="60" lemma="collega" pos="NOMcom" msd="Case=Abl|Numb=Sing">conlega</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="60" lemma="alter" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">alteri</w>
+    <w ref="60" lemma="totus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">totam</w>
+    <w ref="60" lemma="Achaia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Achaiam</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="Thessalia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Thessaliam</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="Boeotia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Boeotiam</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="Graecia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Graeciam</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="Macedonia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Macedoniam</w>
+    <w ref="60" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascFem">omnemque</w>
+    <w ref="60" lemma="que" pos="CON" msd="MORPH=empty">{omnemque}</w>
+    <w ref="60" lemma="barbaria" pos="NOMcom" msd="Case=Acc|Numb=Sing">barbariam</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="bonum" pos="NOMcom" msd="Case=Acc|Numb=Plur">bona</w>
+    <w ref="60" lemma="ciuis" pos="NOMcom" msd="Case=Gen|Numb=Plur">civium</w>
+    <w ref="60" lemma="Romanus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">Romanorum</w>
+    <w ref="60" lemma="condono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=2">condonasses</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="alter" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">alteri</w>
+    <w ref="60" lemma="Syria" pos="NOMpro" msd="Case=Acc|Numb=Sing">Syriam</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="Babylon" pos="NOMpro" msd="Case=Acc|Numb=Sing">Babylonem</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="Persae" pos="NOMpro" msd="Case=Acc|Numb=Plur">Persas</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="integer" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Sup">integerrimas</w>
+    <w ref="60" lemma="pacatus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Sup">pacatissimasque</w>
+    <w ref="60" lemma="que" pos="CON" msd="MORPH=empty">{pacatissimasque}</w>
+    <w ref="60" lemma="gens" pos="NOMcom" msd="Case=Acc|Numb=Plur">gentis</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="60" lemma="diripio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Ger|Voice=Act">diripiendum</w>
+    <w ref="60" lemma="trado" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=2">tradidisses</w>
+    <w ref="60" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">illos</w>
+    <w ref="60" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="60" lemma="cupidus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">cupidos</w>
+    <w ref="60" lemma="limen" pos="NOMcom" msd="Case=Gen|Numb=Plur">liminum</w>
+    <w ref="60" lemma="meus" pos="PROpos" msd="Case=Gen|Numb=Plur|Gend=MascNeut">meorum</w>
+    <w ref="60" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="60" lemma="columna" pos="NOMcom" msd="Case=Gen|Numb=Plur">columnarum</w>
+    <w ref="60" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="60" lemma="ualuae" pos="NOMcom" msd="Case=Gen|Numb=Plur">valvarum</w>
+    <w ref="60" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fuisse</w>
+    <w ref="60" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

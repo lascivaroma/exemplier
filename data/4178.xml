@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">331, 346</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Juvénal</persName> [<persName xml:lang="eng">Juvenal</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/83985148/</idno>
+            <idno type="LC">n79-60985</idno>
+        </author>,
+        <title xml:lang="lat">Saturae </title>,
+        <biblScope unit="ref">1.3.65</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:1.3.65">
+    <w ref="1.3.65" lemma="ueho" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">vexit</w>
+    <w ref="1.3.65" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.3.65" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1.3.65" lemma="circum2" pos="PRE" msd="Case=Acc">circum</w>
+    <w ref="1.3.65" lemma="iubeo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">iussas</w>
+    <w ref="1.3.65" lemma="prosto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#adams1983">prostare</w>
+    <w ref="1.3.65" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#adams1983">puellas</w>
+    <w ref="1.3.65" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

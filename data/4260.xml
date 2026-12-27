@@ -1,0 +1,79 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">108, 232</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">339</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">11.61.1-11.61.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:11.61.1-11.61.8">
+    <w ref="11.61.1-11.61.8" lemma="lingua" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin #adams1983">Lingua</w>
+    <w ref="11.61.1-11.61.8" lemma="maritus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">maritus</w>
+    <w ref="11.61.1-11.61.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.61.1-11.61.8" lemma="moechus" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin #adams1983">moechus</w>
+    <w ref="11.61.1-11.61.8" lemma="os1" pos="NOMcom" msd="Case=Abl|Numb=Sing">ore</w>
+    <w ref="11.61.1-11.61.8" lemma="Nanneius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Nanneius</w>
+    <w ref="11.61.1-11.61.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.61.1-11.61.8" lemma="submemmianus" pos="NOMcom" msd="Case=Abl|Numb=Plur">Summemmianis</w>
+    <w ref="11.61.1-11.61.8" lemma="inquinatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">inquinatior</w>
+    <w ref="11.61.1-11.61.8" lemma="bucca" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin #adams1983">buccis</w>
+    <w ref="11.61.1-11.61.8" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="11.61.1-11.61.8" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">Quem</w>
+    <w ref="11.61.1-11.61.8" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="11.61.1-11.61.8" lemma="fenestra" pos="NOMcom" msd="Case=Abl|Numb=Sing">fenestra</w>
+    <w ref="11.61.1-11.61.8" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">vidit</w>
+    <w ref="11.61.1-11.61.8" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="11.61.1-11.61.8" lemma="Suburanus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">Suburana</w>
+    <w ref="11.61.1-11.61.8" lemma="obscenus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">Obscena</w>
+    <w ref="11.61.1-11.61.8" lemma="nudus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">nudum</w>
+    <w ref="11.61.1-11.61.8" lemma="Leda" pos="NOMpro" msd="Case=Abl|Numb=Sing">Leda</w>
+    <w ref="11.61.1-11.61.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.61.1-11.61.8" lemma="fornix" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicem</w>
+    <w ref="11.61.1-11.61.8" lemma="claudo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">cludit</w>
+    <w ref="11.61.1-11.61.8" lemma="medius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">Mediumque</w>
+    <w ref="11.61.1-11.61.8" lemma="que" pos="CON" msd="MORPH=empty">{Mediumque}</w>
+    <w ref="11.61.1-11.61.8" lemma="malo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">mavult</w>
+    <w ref="11.61.1-11.61.8" lemma="basio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">basiare</w>
+    <w ref="11.61.1-11.61.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.61.1-11.61.8" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="11.61.1-11.61.8" lemma="superus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Sup">summum</w>
+    <w ref="11.61.1-11.61.8" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="11.61.1-11.61.8" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing|Deg=Pos">Modo</w>
+    <w ref="11.61.1-11.61.8" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="11.61.1-11.61.8" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="11.61.1-11.61.8" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="11.61.1-11.61.8" lemma="uiscus2" pos="NOMcom" msd="Case=Gen|Numb=Plur">viscerum</w>
+    <w ref="11.61.1-11.61.8" lemma="tubus" pos="NOMcom" msd="Case=Acc|Numb=Plur">tubos</w>
+    <w ref="11.61.1-11.61.8" lemma="eo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">ibat</w>
+    <w ref="11.61.1-11.61.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="11.61.1-11.61.8" lemma="uox" pos="NOMcom" msd="Case=Abl|Numb=Sing">voce</w>
+    <w ref="11.61.1-11.61.8" lemma="certus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">certa</w>
+    <w ref="11.61.1-11.61.8" lemma="conscius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">consciaque</w>
+    <w ref="11.61.1-11.61.8" lemma="que" pos="CON" msd="MORPH=empty">{consciaque}</w>
+    <w ref="11.61.1-11.61.8" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">dicebat</w>
+    <w ref="11.61.1-11.61.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="11.61.1-11.61.8" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Sing">Puer</w>
+    <w ref="11.61.1-11.61.8" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="11.61.1-11.61.8" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="11.61.1-11.61.8" lemma="mater" pos="NOMcom" msd="Case=Gen|Numb=Sing">matris</w>
+    <w ref="11.61.1-11.61.8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="11.61.1-11.61.8" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="11.61.1-11.61.8" lemma="uenter" pos="NOMcom" msd="Case=Abl|Numb=Sing">ventre</w>
+    <w ref="11.61.1-11.61.8" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

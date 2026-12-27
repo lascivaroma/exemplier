@@ -1,0 +1,105 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">355</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Arnobe</persName> [<persName xml:lang="eng">Arnobius, of Sicca</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100902203/</idno>
+            <idno type="LC">n79-63599</idno>
+        </author>,
+        <title xml:lang="lat">Adversus Nationes \ Disputationum Adversus Gentes</title>,
+        <biblScope unit="ref">4.34</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0034.stoa001.opp-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0034.stoa001.opp-lat1:4.34">
+    <w ref="4.34" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="4.34" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="4.34" lemma="Iuppiter" pos="NOMpro" msd="Case=Nom|Numb=Sing">Iuppiter</w>
+    <w ref="4.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.34" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="4.34" lemma="uos" pos="PROper" msd="Case=Acc|Numb=Plur">uos</w>
+    <w ref="4.34" lemma="nomen" pos="NOMcom" msd="Case=Acc|Numb=Sing">nomen</w>
+    <w ref="4.34" lemma="effor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">effari</w>
+    <w ref="4.34" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="4.34" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="4.34" lemma="metus" pos="NOMcom" msd="Case=Abl|Numb=Sing">metu</w>
+    <w ref="4.34" lemma="decet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">decuit</w>
+    <w ref="4.34" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.34" lemma="totus" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">totius</w>
+    <w ref="4.34" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="4.34" lemma="concussio" pos="NOMcom" msd="Case=Abl|Numb=Sing">concussione</w>
+    <w ref="4.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.34" lemma="amasio" pos="NOMcom" msd="Case=Abl|Numb=Sing">amasio</w>
+    <w ref="4.34" lemma="capio2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">captus</w>
+    <w ref="4.34" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="4.34" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="4.34" lemma="describo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">describitur</w>
+    <w ref="4.34" lemma="confiteor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">confiteri</w>
+    <w ref="4.34" lemma="culpa" pos="NOMcom" msd="Case=Acc|Numb=Plur">culpas</w>
+    <w ref="4.34" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Fem">suas</w>
+    <w ref="4.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.34" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="4.34" lemma="uelut1" pos="ADVrel" msd="MORPH=empty">uelut</w>
+    <w ref="4.34" lemma="demens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">demens</w>
+    <w ref="4.34" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="4.34" lemma="nescius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">nescius</w>
+    <w ref="4.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.34" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quas</w>
+    <w ref="4.34" lemma="amiculum" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#adams1983">amiculas</w>
+    <w ref="4.34" lemma="coniux" pos="NOMcom" msd="Case=Dat|Numb=Sing">coniugi</w>
+    <w ref="4.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.34" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quas</w>
+    <w ref="4.34" lemma="uxor" pos="NOMcom" msd="Case=Dat|Numb=Sing">uxori</w>
+    <w ref="4.34" lemma="antepono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">anteposuerit</w>
+    <w ref="4.34" lemma="pellex" pos="NOMcom" msd="Case=Acc|Numb=Plur">pelices</w>
+    <w ref="4.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.34" lemma="obduro" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">obduratus</w>
+    <w ref="4.34" lemma="inuerecundia" pos="NOMcom" msd="Case=Abl|Numb=Sing">inuerecundia</w>
+    <w ref="4.34" lemma="respubo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">publicare</w>
+    <w ref="4.34" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="4.34" lemma="uos" pos="PROper" msd="Case=Acc|Numb=Plur">uos</w>
+    <w ref="4.34" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">talia</w>
+    <w ref="4.34" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="4.34" lemma="effero?" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">extulere</w>
+    <w ref="4.34" lemma="prodigium" pos="NOMcom" msd="Case=Acc|Numb=Plur">prodigia</w>
+    <w ref="4.34" lemma="poeta" pos="NOMcom" msd="Case=Gen|Numb=Plur">poetarum</w>
+    <w ref="4.34" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="4.34" lemma="princeps1" pos="NOMcom" msd="Case=Acc|Numb=Plur|Gend=MascFem">principes</w>
+    <w ref="4.34" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="4.34" lemma="rex" pos="NOMcom" msd="Case=Acc|Numb=Plur">reges</w>
+    <w ref="4.34" lemma="diuinus2" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">diuinis</w>
+    <w ref="4.34" lemma="ingenium" pos="NOMcom" msd="Case=Abl|Numb=Plur">ingeniis</w>
+    <w ref="4.34" lemma="praeditus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">praeditos</w>
+    <w ref="4.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.34" lemma="caput" pos="NOMcom" msd="Case=Acc|Numb=Plur">capita</w>
+    <w ref="4.34" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="4.34" lemma="memoro" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">memoratis</w>
+    <w ref="4.34" lemma="sanctus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Sup">sanctissima</w>
+    <w ref="4.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.34" lemma="tantum" pos="ADV" msd="Deg=Pos">tantumque</w>
+    <w ref="4.34" lemma="que" pos="CON" msd="MORPH=empty">{tantumque}</w>
+    <w ref="4.34" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="4.34" lemma="officium" pos="NOMcom" msd="Case=Abl|Numb=Sing">officio</w>
+    <w ref="4.34" lemma="religio" pos="NOMcom" msd="Case=Gen|Numb=Plur">religionum</w>
+    <w ref="4.34" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quas</w>
+    <w ref="4.34" lemma="induco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=2">induxistis</w>
+    <w ref="4.34" lemma="euolo2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=2">euolastis</w>
+    <w ref="4.34" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.34" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="4.34" lemma="grauis" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Comp">grauioris</w>
+    <w ref="4.34" lemma="pondus" pos="NOMcom" msd="Case=Gen|Numb=Sing">ponderis</w>
+    <w ref="4.34" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sint</w>
+    <w ref="4.34" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="4.34" lemma="uos" pos="PROper" msd="Case=Acc|Numb=Plur">uos</w>
+    <w ref="4.34" lemma="uerbum" pos="NOMcom" msd="Case=Nom|Numb=Plur">uerba</w>
+    <w ref="4.34" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="4.34" lemma="caeles1" pos="NOMcom" msd="Case=Gen|Numb=Plur">caelitum</w>
+    <w ref="4.34" lemma="uiolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">uiolatur</w>
+    <w ref="4.34" lemma="sublimitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">sublimitas</w>
+    <w ref="4.34" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

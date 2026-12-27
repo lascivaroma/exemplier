@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">246, 258</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">10.65.10</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:10.65.10">
+    <w ref="10.65.10" lemma="os1" pos="NOMcom" msd="Case=Nom|Numb=Sing">Os</w>
+    <w ref="10.65.10" lemma="blaesus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascNeut|Deg=Pos">blaesum</w>
+    <w ref="10.65.10" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="10.65.10" lemma="debilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos" ana="#richlin">debilisque</w>
+    <w ref="10.65.10" lemma="que" pos="CON" msd="MORPH=empty">{debilisque}</w>
+    <w ref="10.65.10" lemma="lingua" pos="NOMcom" msd="Case=Nom|Numb=Sing">lingua</w>
+    <w ref="10.65.10" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="10.65.10" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

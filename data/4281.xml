@@ -1,0 +1,85 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">88, 94, 96</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">338, 339</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Iulius / Julius Caesar</title>,
+        <biblScope unit="ref">49.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo011.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo011.perseus-lat2:49.1">
+    <w ref="49.1" lemma="pudicitia" pos="NOMcom" msd="Case=Gen|Numb=Sing">Pudicitiae</w>
+    <w ref="49.1" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="49.1" lemma="fama" pos="NOMcom" msd="Case=Acc|Numb=Sing">famam</w>
+    <w ref="49.1" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="49.1" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="49.1" lemma="praeter2" pos="PRE" msd="MORPH=empty">praeter</w>
+    <w ref="49.1" lemma="Nicomedes" pos="NOMpro" msd="Case=Gen|Numb=Sing">Nicomedis</w>
+    <w ref="49.1" lemma="contubernium" pos="NOMcom" msd="Case=Acc|Numb=Sing">contubernium</w>
+    <w ref="49.1" lemma="laedo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">laesit</w>
+    <w ref="49.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49.1" lemma="grauis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">graui</w>
+    <w ref="49.1" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="49.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="49.1" lemma="perennis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">perenni</w>
+    <w ref="49.1" lemma="opprobrium" pos="NOMcom" msd="Case=Abl|Numb=Sing">obprobrio</w>
+    <w ref="49.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="49.1" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="49.1" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="49.1" lemma="conuicium" pos="NOMcom" msd="Case=Acc|Numb=Plur">conuicia</w>
+    <w ref="49.1" lemma="expono" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">exposito</w>
+    <w ref="49.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="49.1" lemma="omitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">omitto</w>
+    <w ref="49.1" lemma="Caluus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Calui</w>
+    <w ref="49.1" lemma="Licinius" pos="NOMpro" msd="Case=Gen|Numb=Sing">Licini</w>
+    <w ref="49.1" lemma="notus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">notissimos</w>
+    <w ref="49.1" lemma="uersus1" pos="NOMcom" msd="Case=Acc|Numb=Plur|Deg=Pos">uersus</w>
+    <w ref="49.1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="49.1" lemma="praetereo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">praetereo</w>
+    <w ref="49.1" lemma="actio" pos="NOMcom" msd="Case=Acc|Numb=Plur">actiones</w>
+    <w ref="49.1" lemma="Dolabella" pos="NOMpro" msd="Case=Gen|Numb=Sing">Dolabellae</w>
+    <w ref="49.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="49.1" lemma="Curio" pos="NOMpro" msd="Case=Gen|Numb=Sing">Curionis</w>
+    <w ref="49.1" lemma="pater" pos="NOMcom" msd="Case=Gen|Numb=Sing">patris</w>
+    <w ref="49.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="49.1" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="49.1" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="49.1" lemma="Dolabella" pos="NOMpro" msd="Case=Nom|Numb=Sing">Dolabella</w>
+    <w ref="49.1" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="49.1" lemma="pellex" pos="NOMcom" msd="Case=Acc|Numb=Sing">paelicem</w>
+    <w ref="49.1" lemma="regina" pos="NOMcom" msd="Case=Dat|Numb=Sing">reginae</w>
+    <w ref="49.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49.1" lemma="spondeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">spondam</w>
+    <w ref="49.1" lemma="interior2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">interiorem</w>
+    <w ref="49.1" lemma="regius" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Fem|Deg=Pos">regiae</w>
+    <w ref="49.1" lemma="lectica" pos="NOMcom" msd="Case=Dat|Numb=Sing">lecticae</w>
+    <w ref="49.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="49.1" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="49.1" lemma="at2" pos="CONcoo" msd="MORPH=empty">at</w>
+    <w ref="49.1" lemma="Curio" pos="NOMpro" msd="Case=Nom|Numb=Sing">Curio</w>
+    <w ref="49.1" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="49.1" lemma="stabulum" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">stabulum</w>
+    <w ref="49.1" lemma="Nicomedes" pos="NOMpro" msd="Case=Gen|Numb=Sing">Nicomedis</w>
+    <w ref="49.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="49.1" lemma="Bithynicus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">Bithynicum</w>
+    <w ref="49.1" lemma="fornix" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">fornicem</w>
+    <w ref="49.1" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="49.1" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicunt</w>
+    <w ref="49.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

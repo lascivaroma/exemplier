@@ -1,0 +1,64 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">92</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Macrobe</persName> [<persName xml:lang="eng">Macrobius, Ambrosius Aurelius Theodosius.</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/39387062/</idno>
+            <idno type="LC">n50-43606</idno>
+        </author>,
+        <title xml:lang="lat">Saturnalia</title>,
+        <biblScope unit="ref">3.14</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0186.stoa001.thayer-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0186.stoa001.thayer-lat1:3.14">
+    <w ref="3.14" lemma="Gracchus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Gracchi</w>
+    <w ref="3.14" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="3.14" lemma="aio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ait</w>
+    <w ref="3.14" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="3.14" lemma="doceo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">Docentur</w>
+    <w ref="3.14" lemma="praestigiae" pos="NOMcom" msd="Case=Acc|Numb=Plur">praestigias</w>
+    <w ref="3.14" lemma="inhonestus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">inhonestas</w>
+    <w ref="3.14" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="3.14" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="3.14" lemma="cinaedulus" pos="ADJqua" msd="Case=Abl|Numb=Plur">cinaedulis</w>
+    <w ref="3.14" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="3.14" lemma="sambuca" pos="NOMcom" msd="Case=Abl|Numb=Plur">sambuca</w>
+    <w ref="3.14" lemma="psalterium" pos="NOMcom" msd="Case=Abl|Numb=Sing">psalterioque</w>
+    <w ref="3.14" lemma="que" pos="CON" msd="MORPH=empty">{psalterioque}</w>
+    <w ref="3.14" lemma="eo1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">eunt</w>
+    <w ref="3.14" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="3.14" lemma="ludus" pos="NOMcom" msd="Case=Acc|Numb=Sing">ludum</w>
+    <w ref="3.14" lemma="histrio" pos="NOMcom" msd="Case=Gen|Numb=Plur">histrionum</w>
+    <w ref="3.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.14" lemma="disco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">discunt</w>
+    <w ref="3.14" lemma="canto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">cantare</w>
+    <w ref="3.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.14" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="3.14" lemma="maiores" pos="NOMcom" msd="Case=Nom|Numb=Plur">maiores</w>
+    <w ref="3.14" lemma="noster" pos="PROpos" msd="Case=Nom|Numb=Plur|Gend=Masc">nostri</w>
+    <w ref="3.14" lemma="ingenuus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">ingenuis</w>
+    <w ref="3.14" lemma="probrum" pos="NOMcom" msd="Case=Abl|Numb=Sing">probro</w>
+    <w ref="3.14" lemma="duco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">ducier</w>
+    <w ref="3.14" lemma="uolo3" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">voluerunt</w>
+    <w ref="3.14" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="3.14" lemma="eo1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">eunt</w>
+    <w ref="3.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.14" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">inquam</w>
+    <w ref="3.14" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="3.14" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="3.14" lemma="ludus" pos="NOMcom" msd="Case=Acc|Numb=Sing">ludum</w>
+    <w ref="3.14" lemma="saltatorius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">saltatorium</w>
+    <w ref="3.14" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="3.14" lemma="cinaedus1" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">cinaedos</w>
+    <w ref="3.14" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Plur">virgines</w>
+    <w ref="3.14" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">puerique</w>
+    <w ref="3.14" lemma="que" pos="CON" msd="MORPH=empty">{puerique}</w>
+    <w ref="3.14" lemma="ingenuus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">ingenui</w>
+    <w ref="3.14" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

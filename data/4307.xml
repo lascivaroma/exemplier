@@ -1,0 +1,74 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">334</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Augustin</persName> [<persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66806872/</idno>
+            <idno type="LC">n80-126290</idno>
+        </author>,
+        <title xml:lang="lat">De Ciutate Dei / De Civitate Dei</title>,
+        <biblScope unit="ref">18.21</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0040.stoa003.opp-lat4</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0040.stoa003.opp-lat4:18.21">
+    <w ref="18.21" lemma="quamuis2" pos="CONsub" msd="MORPH=empty">quamuis</w>
+    <w ref="18.21" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="18.21" lemma="desum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">desint</w>
+    <w ref="18.21" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="18.21" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">dicant</w>
+    <w ref="18.21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18.21" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="18.21" lemma="expono" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">expositi</w>
+    <w ref="18.21" lemma="uagio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep">uagientes</w>
+    <w ref="18.21" lemma="iaceo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">iacerent</w>
+    <w ref="18.21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18.21" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="18.21" lemma="nescius" pos="VER" msd="Case=Abl|Numb=Sing">nescio</w>
+    <w ref="18.21" lemma="quis1" pos="PROint" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="18.21" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="18.21" lemma="meretrix" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#adams1983">meretrice</w>
+    <w ref="18.21" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fuisse</w>
+    <w ref="18.21" lemma="colligo3" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">collectos</w>
+    <w ref="18.21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="18.21" lemma="primus" pos="ADJord" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Sup">primas</w>
+    <w ref="18.21" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="18.21" lemma="sux" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">suxisse</w>
+    <w ref="18.21" lemma="mamilla" pos="NOMcom" msd="Case=Acc|Numb=Plur">mamillas</w>
+    <w ref="18.21" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="18.21" lemma="meretrix" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#adams1983">meretrices</w>
+    <w ref="18.21" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="18.21" lemma="lupa" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#adams1983">lupas</w>
+    <w ref="18.21" lemma="uoco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">uocabant</w>
+    <w ref="18.21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18.21" lemma="unde1" pos="ADVrel" msd="MORPH=empty">unde</w>
+    <w ref="18.21" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="18.21" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="18.21" lemma="turpis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">turpia</w>
+    <w ref="18.21" lemma="locus" pos="NOMcom" msd="Case=Nom|Numb=Plur">loca</w>
+    <w ref="18.21" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Fem">earum</w>
+    <w ref="18.21" lemma="lupanar" pos="NOMcom" msd="Case=Nom|Numb=Plur" ana="#adams1983">lupanaria</w>
+    <w ref="18.21" lemma="nuncupo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">nuncupantur</w>
+    <w ref="18.21" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="18.21" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="18.21" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="18.21" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="18.21" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="18.21" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="18.21" lemma="Faustulus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Faustulum</w>
+    <w ref="18.21" lemma="peruenio" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">peruenisse</w>
+    <w ref="18.21" lemma="pastor" pos="NOMcom" msd="Case=Acc|Numb=Sing">pastorem</w>
+    <w ref="18.21" lemma="ad" pos="PRE" msd="MORPH=empty">adque</w>
+    <w ref="18.21" lemma="que" pos="CON" msd="MORPH=empty">{adque}</w>
+    <w ref="18.21" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="18.21" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="18.21" lemma="Acca" pos="NOMpro" msd="Case=Abl|Numb=Sing">Acca</w>
+    <w ref="18.21" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="18.21" lemma="nutrio" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">nutritos</w>
+    <w ref="18.21" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

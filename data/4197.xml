@@ -1,0 +1,97 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">6</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">1.pr.1-1.pr.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:1.pr.1-1.pr.8">
+    <w ref="1.pr.1-1.pr.8" lemma="spero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">Spero</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="1.pr.1-1.pr.8" lemma="sequor" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Dep">secutum</w>
+    <w ref="1.pr.1-1.pr.8" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.pr.1-1.pr.8" lemma="libellus" pos="NOMcom" msd="Case=Abl|Numb=Plur">libellis</w>
+    <w ref="1.pr.1-1.pr.8" lemma="meus" pos="PROpos" msd="Case=Abl|Numb=Plur|Gend=Com">meis</w>
+    <w ref="1.pr.1-1.pr.8" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">tale</w>
+    <w ref="1.pr.1-1.pr.8" lemma="temperamen" pos="NOMcom" msd="Case=Acc|Numb=Sing">temperamen</w>
+    <w ref="1.pr.1-1.pr.8" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="1.pr.1-1.pr.8" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="1.pr.1-1.pr.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1.pr.1-1.pr.8" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">illis</w>
+    <w ref="1.pr.1-1.pr.8" lemma="queror" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">queri</w>
+    <w ref="1.pr.1-1.pr.8" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.pr.1-1.pr.8" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possit</w>
+    <w ref="1.pr.1-1.pr.8" lemma="quisquis1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=MascFem">quisquis</w>
+    <w ref="1.pr.1-1.pr.8" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1.pr.1-1.pr.8" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Sing">se</w>
+    <w ref="1.pr.1-1.pr.8" lemma="bene" pos="ADV" msd="Deg=Pos">bene</w>
+    <w ref="1.pr.1-1.pr.8" lemma="sentio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">senserit</w>
+    <w ref="1.pr.1-1.pr.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.1-1.pr.8" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.pr.1-1.pr.8" lemma="saluus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">salva</w>
+    <w ref="1.pr.1-1.pr.8" lemma="inferus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Fem|Deg=Sup">infimarum</w>
+    <w ref="1.pr.1-1.pr.8" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="1.pr.1-1.pr.8" lemma="persona" pos="NOMcom" msd="Case=Gen|Numb=Plur">personarum</w>
+    <w ref="1.pr.1-1.pr.8" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Sing">re</w>
+    <w ref="1.pr.1-1.pr.8" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="1.pr.1-1.pr.8" lemma="uereor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Pres|Voice=Act">verentia</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ludo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">ludant</w>
+    <w ref="1.pr.1-1.pr.8" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="1.pr.1-1.pr.8" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1.pr.1-1.pr.8" lemma="adeo2" pos="ADV" msd="Deg=Pos">adeo</w>
+    <w ref="1.pr.1-1.pr.8" lemma="antiquus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">antiquis</w>
+    <w ref="1.pr.1-1.pr.8" lemma="auctor" pos="NOMcom" msd="Case=Dat|Numb=Plur">auctoribus</w>
+    <w ref="1.pr.1-1.pr.8" lemma="desum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">defuit</w>
+    <w ref="1.pr.1-1.pr.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1.pr.1-1.pr.8" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Plur">nominibus</w>
+    <w ref="1.pr.1-1.pr.8" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.pr.1-1.pr.8" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="1.pr.1-1.pr.8" lemma="uerus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Deg=Pos">veris</w>
+    <w ref="1.pr.1-1.pr.8" lemma="abutor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">abusi</w>
+    <w ref="1.pr.1-1.pr.8" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sint</w>
+    <w ref="1.pr.1-1.pr.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.1-1.pr.8" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="1.pr.1-1.pr.8" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="1.pr.1-1.pr.8" lemma="magnus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">magnis</w>
+    <w ref="1.pr.1-1.pr.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">Mihi</w>
+    <w ref="1.pr.1-1.pr.8" lemma="fama" pos="NOMcom" msd="Case=Nom|Numb=Sing">fama</w>
+    <w ref="1.pr.1-1.pr.8" lemma="uilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">vilius</w>
+    <w ref="1.pr.1-1.pr.8" lemma="consto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">constet</w>
+    <w ref="1.pr.1-1.pr.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1.pr.1-1.pr.8" lemma="probo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">probetur</w>
+    <w ref="1.pr.1-1.pr.8" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="1.pr.1-1.pr.8" lemma="nouus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Sup">novissimum</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ingenium" pos="NOMcom" msd="Case=Acc|Numb=Sing">ingenium</w>
+    <w ref="1.pr.1-1.pr.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1.pr.1-1.pr.8" lemma="absum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">Absit</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1.pr.1-1.pr.8" lemma="iocus" pos="NOMcom" msd="Case=Gen|Numb=Plur">iocorum</w>
+    <w ref="1.pr.1-1.pr.8" lemma="noster" pos="PROpos" msd="Case=Gen|Numb=Plur|Gend=MascNeut">nostrorum</w>
+    <w ref="1.pr.1-1.pr.8" lemma="simplicitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">simplicitate</w>
+    <w ref="1.pr.1-1.pr.8" lemma="ma" pos="NOMcom" msd="Numb=Sing">ma</w>
+    <w ref="1.pr.1-1.pr.8" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="1.pr.1-1.pr.8" lemma="lignus" pos="NOMcom" msd="Case=Nom|Numb=Sing">lignus</w>
+    <w ref="1.pr.1-1.pr.8" lemma="interpres" pos="NOMcom" msd="Case=Nom|Numb=Sing">interpres</w>
+    <w ref="1.pr.1-1.pr.8" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="1.pr.1-1.pr.8" lemma="epigramma" pos="NOMcom" msd="Case=Acc|Numb=Plur">epigrammata</w>
+    <w ref="1.pr.1-1.pr.8" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Plur|Gend=Neut">mea</w>
+    <w ref="1.pr.1-1.pr.8" lemma="scribo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">scribat</w>
+    <w ref="1.pr.1-1.pr.8" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1.pr.1-1.pr.8" lemma="improbus" pos="ADJqua" msd="Gend=Masc|Deg=Pos">inprobe</w>
+  </quote>
+</div>

@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">330, 331, 332, 337</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Cistellaria </title>,
+        <biblScope unit="ref">331</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi007.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi007.perseus-lat2:331">
+    <w ref="331" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="331" lemma="meretrix" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">méretricem</w>
+    <w ref="331" lemma="asto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">astare</w>
+    <w ref="331" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="331" lemma="uia" pos="NOMcom" msd="Case=Abl|Numb=Sing">via</w>
+    <w ref="331" lemma="solus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">solam</w>
+    <w ref="331" lemma="prostibulum" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">prostibuli</w>
+    <w ref="331" lemma="sanis" pos="ADV" msd="Numb=Sing|Deg=Pos">sanest</w>
+    <w ref="331" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">{sanest}</w>
+    <w ref="331" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

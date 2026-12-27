@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">331</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Juvénal</persName> [<persName xml:lang="eng">Juvenal</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/83985148/</idno>
+            <idno type="LC">n79-60985</idno>
+        </author>,
+        <title xml:lang="lat">Saturae </title>,
+        <biblScope unit="ref">3.9.24</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:3.9.24">
+    <w ref="3.9.24" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="3.9.24" lemma="Ceres" pos="NOMpro" msd="Case=Acc|Numb=Sing">Cererem</w>
+    <w ref="3.9.24" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="3.9.24" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="3.9.24" lemma="quo1" pos="PROint" msd="MORPH=empty">quo</w>
+    <w ref="3.9.24" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="3.9.24" lemma="prosto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3" ana="#adams1983">prostat</w>
+    <w ref="3.9.24" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="3.9.24" lemma="templum" pos="NOMcom" msd="Case=Abl|Numb=Sing">templo</w>
+    <w ref="3.9.24" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="3.9.24" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+  </quote>
+</div>

@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">344</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Isidore de Séville</persName> [<persName xml:lang="eng">Isidore, of Seville, Saint, d. 636</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/803890/</idno>
+            <idno type="LC">n80-139470</idno>
+        </author>,
+        <title xml:lang="lat">Origines (Etymologiarum)</title>,
+        <biblScope unit="ref">10.F</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0159.stoa004.thayer-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0159.stoa004.thayer-lat1:10.F">
+    <w ref="10.F" lemma="fornicatrix" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#adams1983">Fornicatrix</w>
+    <w ref="10.F" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="10.F" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="10.F" lemma="corpus" pos="NOMcom" msd="Case=Nom|Numb=Sing">corpus</w>
+    <w ref="10.F" lemma="publicus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">publicum</w>
+    <w ref="10.F" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="10.F" lemma="uulgaris" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">vulgare</w>
+    <w ref="10.F" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="10.F" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

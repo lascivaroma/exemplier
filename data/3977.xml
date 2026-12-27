@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">in Pisonem / Oratio in Pisonem</title>,
+        <biblScope unit="ref">28</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi027.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi027.perseus-lat2:28">
+    <w ref="28" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="28" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="28" lemma="sceleratus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">sceleratus</w>
+    <w ref="28" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="28" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="28" lemma="gladiator" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">gladiator</w>
+    <w ref="28" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="28" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="28" lemma="sceleratus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">scelerato</w>
+    <w ref="28" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="28" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="28" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="28" lemma="par2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">pari</w>
+    <w ref="28" lemma="gladiator" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin">gladiatore</w>
+    <w ref="28" lemma="pugno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">pugnabat</w>
+    <w ref="28" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

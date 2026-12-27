@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">88, 257</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Augustus / Octavius Augustus Caesar</title>,
+        <biblScope unit="ref">69.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo012.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo012.perseus-lat2:69.1">
+    <w ref="69.1" lemma="Marcus" pos="NOMpro" msd="Case=Nom|Numb=Sing">M.</w>
+    <w ref="69.1" lemma="Antonius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Antonius</w>
+    <w ref="69.1" lemma="super2" pos="PRE" msd="MORPH=empty">super</w>
+    <w ref="69.1" lemma="festino" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">festinatas</w>
+    <w ref="69.1" lemma="Liuia" pos="NOMpro" msd="Case=Gen|Numb=Sing">Liuiae</w>
+    <w ref="69.1" lemma="nuptiae" pos="NOMcom" msd="Case=Acc|Numb=Plur">nuptias</w>
+    <w ref="69.1" lemma="obicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">obiecit</w>
+    <w ref="69.1" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="69.1" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Sing">feminam</w>
+    <w ref="69.1" lemma="consularis2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">consularem</w>
+    <w ref="69.1" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="69.1" lemma="triclinium" pos="NOMcom" msd="Case=Abl|Numb=Sing">triclinio</w>
+    <w ref="69.1" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">uiri</w>
+    <w ref="69.1" lemma="coram2" pos="PRE" msd="MORPH=empty">coram</w>
+    <w ref="69.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="69.1" lemma="cubiculum" pos="NOMcom" msd="Case=Acc|Numb=Sing">cubiculum</w>
+    <w ref="69.1" lemma="abduco" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">abductam</w>
+    <w ref="69.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="69.1" lemma="rursus" pos="ADV" msd="Deg=Pos">rursus</w>
+    <w ref="69.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="69.1" lemma="conuiuium" pos="NOMcom" msd="Case=Acc|Numb=Sing">conuiuium</w>
+    <w ref="69.1" lemma="rubens" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">rubentibus</w>
+    <w ref="69.1" lemma="auricula" pos="NOMcom" msd="Case=Abl|Numb=Plur">auriculis</w>
+    <w ref="69.1" lemma="incomptus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Comp">incomptiore</w>
+    <w ref="69.1" lemma="capillus" pos="NOMcom" msd="Case=Abl|Numb=Sing">capillo</w>
+    <w ref="69.1" lemma="reduco" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">reductam</w>
+    <w ref="69.1" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

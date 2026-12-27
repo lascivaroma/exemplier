@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">2, 10, 228</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Martial</persName> [<persName xml:lang="eng">Martial</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8099277/</idno>
+            <idno type="LC">n82-13667</idno>
+        </author>,
+        <title xml:lang="lat">Epigrammata / Epigrams (Book 1-12)</title>,
+        <biblScope unit="ref">1.4.7</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1294.phi002.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1294.phi002.perseus-lat2:1.4.7">
+    <w ref="1.4.7" lemma="innocuus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Masc|Deg=Pos">Innocuos</w>
+    <w ref="1.4.7" lemma="censura" pos="NOMcom" msd="Case=Nom|Numb=Sing">censura</w>
+    <w ref="1.4.7" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="1.4.7" lemma="permitto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">permittere</w>
+    <w ref="1.4.7" lemma="lusus" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">lusus</w>
+    <w ref="1.4.7" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

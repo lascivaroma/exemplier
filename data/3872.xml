@@ -1,0 +1,73 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">12, 13, 146, 248</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Catulle</persName> [<persName xml:lang="eng">Catullus, Gaius Valerius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100218993/</idno>
+            <idno type="LC">n79-6943</idno>
+        </author>,
+        <title xml:lang="lat">Carmina</title>,
+        <biblScope unit="ref">16.1-16.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0472.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0472.phi001.perseus-lat2:16.1-16.8">
+    <w ref="16.1-16.8" lemma="paedico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">Pedicabo</w>
+    <w ref="16.1-16.8" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="16.1-16.8" lemma="uos" pos="PROper" msd="Case=Acc|Numb=Plur">vos</w>
+    <w ref="16.1-16.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="16.1-16.8" lemma="irrumo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1" ana="#richlin">irrumabo</w>
+    <w ref="16.1-16.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.1-16.8" lemma="Aurelius" pos="NOMpro" msd="Case=Voc|Numb=Sing">Aureli</w>
+    <w ref="16.1-16.8" lemma="pathicus" pos="ADJqua" msd="Case=Voc|Numb=Sing|Gend=Masc|Deg=Pos" ana="#richlin">pathice</w>
+    <w ref="16.1-16.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="16.1-16.8" lemma="cinaedus2" pos="ADJqua" msd="Case=Voc|Numb=Sing|Gend=Masc|Deg=Pos" ana="#richlin">cinaede</w>
+    <w ref="16.1-16.8" lemma="Furius" pos="NOMpro" msd="Case=Voc|Numb=Sing">Furi</w>
+    <w ref="16.1-16.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.1-16.8" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="16.1-16.8" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="16.1-16.8" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="16.1-16.8" lemma="uersiculus" pos="NOMcom" msd="Case=Abl|Numb=Plur">versiculis</w>
+    <w ref="16.1-16.8" lemma="meus" pos="PROpos" msd="Case=Abl|Numb=Plur|Gend=Com">meis</w>
+    <w ref="16.1-16.8" lemma="puto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=2">putastis</w>
+    <w ref="16.1-16.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.1-16.8" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="16.1-16.8" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="16.1-16.8" lemma="molliculus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">molliculi</w>
+    <w ref="16.1-16.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.1-16.8" lemma="parum2" pos="ADV" msd="Deg=Pos">parum</w>
+    <w ref="16.1-16.8" lemma="pudicus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#richlin">pudicum</w>
+    <w ref="16.1-16.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="16.1-16.8" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="16.1-16.8" lemma="castus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#richlin">castum</w>
+    <w ref="16.1-16.8" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="16.1-16.8" lemma="decet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">decet</w>
+    <w ref="16.1-16.8" lemma="pius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">pium</w>
+    <w ref="16.1-16.8" lemma="poeta" pos="NOMcom" msd="Case=Acc|Numb=Sing">poetam</w>
+    <w ref="16.1-16.8" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut">ipsum</w>
+    <w ref="16.1-16.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.1-16.8" lemma="uersiculus" pos="NOMcom" msd="Case=Acc|Numb=Plur">versiculos</w>
+    <w ref="16.1-16.8" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="16.1-16.8" lemma="necesse" pos="ADJqua" msd="Case=Ind|Deg=Pos">necesse</w>
+    <w ref="16.1-16.8" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="16.1-16.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.1-16.8" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="16.1-16.8" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="16.1-16.8" lemma="denique" pos="ADV" msd="Deg=Pos">denique</w>
+    <w ref="16.1-16.8" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habent</w>
+    <w ref="16.1-16.8" lemma="sal" pos="NOMcom" msd="Case=Acc|Numb=Sing">salem</w>
+    <w ref="16.1-16.8" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="16.1-16.8" lemma="lepos" pos="NOMcom" msd="Case=Acc|Numb=Sing">leporem</w>
+    <w ref="16.1-16.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="16.1-16.8" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="16.1-16.8" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="16.1-16.8" lemma="molliculus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">molliculi</w>
+    <w ref="16.1-16.8" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="16.1-16.8" lemma="parum2" pos="ADV" msd="Deg=Pos">parum</w>
+    <w ref="16.1-16.8" lemma="pudicus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos" ana="#richlin">pudici</w>
+  </quote>
+</div>

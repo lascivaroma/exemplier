@@ -1,0 +1,83 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">322, 326</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Pro Sestio</title>,
+        <biblScope unit="ref">39</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi022.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi022.perseus-lat2:39">
+    <w ref="39" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="39" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="39" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="39" lemma="res" pos="NOMcom" msd="Case=Nom|Numb=Sing">res</w>
+    <w ref="39" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="39" lemma="Saturninus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Saturnino</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="39" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="39" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="39" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Sing">se</w>
+    <w ref="39" lemma="quaestor" pos="NOMcom" msd="Case=Abl|Numb=Sing">quaestore</w>
+    <w ref="39" lemma="Ostiensis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">Ostiensi</w>
+    <w ref="39" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="39" lemma="ignominia" pos="NOMcom" msd="Case=Acc|Numb=Sing">ignominiam</w>
+    <w ref="39" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="39" lemma="princeps1" pos="NOMcom" msd="Case=Acc|Numb=Sing">principem</w>
+    <w ref="39" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="39" lemma="senatus" pos="NOMcom" msd="Case=Gen|Numb=Sing">senatus</w>
+    <w ref="39" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="39" lemma="ciuitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">civitatis</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="Marcus" pos="NOMpro" msd="Case=Acc|Numb=Sing">M.</w>
+    <w ref="39" lemma="Scaurus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Scaurum</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Sing">rem</w>
+    <w ref="39" lemma="frumentarius2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">frumentariam</w>
+    <w ref="39" lemma="transfero" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">tralatam</w>
+    <w ref="39" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">sciebat</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="dolor" pos="NOMcom" msd="Case=Acc|Numb=Sing">dolorem</w>
+    <w ref="39" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="39" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">magna</w>
+    <w ref="39" lemma="contentio2" pos="NOMcom" msd="Case=Abl|Numb=Sing">contentione</w>
+    <w ref="39" lemma="animus" pos="NOMcom" msd="Case=Gen|Numb=Sing">animi</w>
+    <w ref="39" lemma="persequor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Dep|Person=3">persequebatur</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="39" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="39" lemma="scurra" pos="NOMcom" msd="Case=Gen|Numb=Plur">scurrarum</w>
+    <w ref="39" lemma="locuples" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos">locupletium</w>
+    <w ref="39" lemma="scortum" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#adams1983">scorto</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="39" lemma="soror" pos="NOMcom" msd="Case=Gen|Numb=Sing">sororis</w>
+    <w ref="39" lemma="adulter1" pos="NOMcom" msd="Case=Abl|Numb=Sing">adultero</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="39" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Plur">stuprorum</w>
+    <w ref="39" lemma="sacerdos" pos="NOMcom" msd="Case=Abl|Numb=Sing">sacerdote</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="39" lemma="ueneficus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">venefico</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="39" lemma="testamentarius1" pos="NOMcom" msd="Case=Abl|Numb=Sing">testamentario</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="39" lemma="sicarius" pos="NOMcom" msd="Case=Abl|Numb=Sing">sicario</w>
+    <w ref="39" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="39" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="39" lemma="latro1" pos="NOMcom" msd="Case=Abl|Numb=Sing">latrone</w>
+    <w ref="39" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

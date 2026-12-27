@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">100, 242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">In Catilinam / Orationes in Catilinam</title>,
+        <biblScope unit="ref">2.22</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi013.perseus-lat2:2.22">
+    <w ref="2.22" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Masc">quos</w>
+    <w ref="2.22" lemma="pexum" pos="VER" msd="Numb=Sing|Gend=MascNeut|Mood=Ind|Tense=Pres|Voice=Act|Person=1">pexo</w>
+    <w ref="2.22" lemma="capillus" pos="NOMcom" msd="Case=Abl|Numb=Sing">capillo</w>
+    <w ref="2.22" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.22" lemma="nitidus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">nitidos</w>
+    <w ref="2.22" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.22" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="2.22" lemma="imberbus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">imberbis</w>
+    <w ref="2.22" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="2.22" lemma="bene" pos="ADV" msd="Deg=Pos">bene</w>
+    <w ref="2.22" lemma="barbatus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">barbatos</w>
+    <w ref="2.22" lemma="uideo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=2">videtis</w>
+    <w ref="2.22" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.22" lemma="manicatus" pos="NOMcom" msd="Case=Abl|Numb=Plur|Gend=Com">manicatis</w>
+    <w ref="2.22" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.22" lemma="talaria" pos="NOMcom" msd="Case=Abl|Numb=Plur">talaribus</w>
+    <w ref="2.22" lemma="tunica" pos="NOMcom" msd="Case=Abl|Numb=Plur">tunicis</w>
+    <w ref="2.22" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.22" lemma="uelum" pos="NOMcom" msd="Case=Abl|Numb=Plur">velis</w>
+    <w ref="2.22" lemma="amicio" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">amictos</w>
+    <w ref="2.22" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.22" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.22" lemma="toga" pos="NOMcom" msd="Case=Abl|Numb=Plur">togis</w>
+    <w ref="2.22" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

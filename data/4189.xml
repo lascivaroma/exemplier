@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">30</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Juvénal</persName> [<persName xml:lang="eng">Juvenal</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/83985148/</idno>
+            <idno type="LC">n79-60985</idno>
+        </author>,
+        <title xml:lang="lat">Saturae </title>,
+        <biblScope unit="ref">2.6.513</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:2.6.513">
+    <w ref="2.6.513" lemma="semiuir" pos="NOMcom" msd="Case=Nom|Numb=Sing">semivir</w>
+    <w ref="2.6.513" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.513" lemma="obscenus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos" ana="#richlin">obscaeno</w>
+    <w ref="2.6.513" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">facies</w>
+    <w ref="2.6.513" lemma="reuereor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Dep">reverenda</w>
+    <w ref="2.6.513" lemma="paruus2" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Com|Deg=Comp">minori</w>
+    <w ref="2.6.513" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

@@ -1,0 +1,95 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">326</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">in Verrem /Actio in Verrem</title>,
+        <biblScope unit="ref">2.4.83</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi005.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.4.83">
+    <w ref="2.4.83" lemma="equidem" pos="ADV" msd="Deg=Pos">equidem</w>
+    <w ref="2.4.83" lemma="ceterus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">ceteris</w>
+    <w ref="2.4.83" lemma="iste" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">istius</w>
+    <w ref="2.4.83" lemma="furtum" pos="NOMcom" msd="Case=Abl|Numb=Plur">furtis</w>
+    <w ref="2.4.83" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="2.4.83" lemma="flagitium" pos="NOMcom" msd="Case=Abl|Numb=Plur">flagitiis</w>
+    <w ref="2.4.83" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="2.4.83" lemma="moueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=1">moveor</w>
+    <w ref="2.4.83" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="2.4.83" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="2.4.83" lemma="reprehendo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Adj|Voice=Pass">reprehendenda</w>
+    <w ref="2.4.83" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="2.4.83" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">putem</w>
+    <w ref="2.4.83" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="2.4.83" lemma="hic2" pos="ADV" msd="Deg=Pos">hic</w>
+    <w ref="2.4.83" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="2.4.83" lemma="tantus" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">tanto</w>
+    <w ref="2.4.83" lemma="dolor" pos="NOMcom" msd="Case=Abl|Numb=Sing">dolore</w>
+    <w ref="2.4.83" lemma="afficio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=1">adficior</w>
+    <w ref="2.4.83" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="2.4.83" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="2.4.83" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="2.4.83" lemma="indignus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">indignius</w>
+    <w ref="2.4.83" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4.83" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="2.4.83" lemma="parum2" pos="ADV" msd="Deg=Comp">minus</w>
+    <w ref="2.4.83" lemma="fero" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">ferendum</w>
+    <w ref="2.4.83" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="2.4.83" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">videatur</w>
+    <w ref="2.4.83" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.4.83" lemma="Uerres" pos="NOMpro" msd="Case=Nom|Numb=Sing">Verres</w>
+    <w ref="2.4.83" lemma="Africanus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Africani</w>
+    <w ref="2.4.83" lemma="monumentum" pos="NOMcom" msd="Case=Abl|Numb=Plur">monumentis</w>
+    <w ref="2.4.83" lemma="domus" pos="NOMcom" msd="Case=Acc|Numb=Sing">domum</w>
+    <w ref="2.4.83" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="2.4.83" lemma="plenus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">plenam</w>
+    <w ref="2.4.83" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="2.4.83" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4.83" lemma="plenus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">plenam</w>
+    <w ref="2.4.83" lemma="flagitium" pos="NOMcom" msd="Case=Gen|Numb=Sing">flagiti</w>
+    <w ref="2.4.83" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4.83" lemma="plenus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">plenam</w>
+    <w ref="2.4.83" lemma="dedecus" pos="NOMcom" msd="Case=Gen|Numb=Sing">dedecoris</w>
+    <w ref="2.4.83" lemma="orno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">ornabit</w>
+    <w ref="2.4.83" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="2.4.83" lemma="Uerres" pos="NOMpro" msd="Case=Nom|Numb=Sing">Verres</w>
+    <w ref="2.4.83" lemma="temperans" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Sup">temperantissimi</w>
+    <w ref="2.4.83" lemma="sanctus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Sup">sanctissimique</w>
+    <w ref="2.4.83" lemma="que" pos="CON" msd="MORPH=empty">{sanctissimique}</w>
+    <w ref="2.4.83" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="2.4.83" lemma="monumentum" pos="NOMcom" msd="Case=Acc|Numb=Sing">monumentum</w>
+    <w ref="2.4.83" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4.83" lemma="Diana" pos="NOMpro" msd="Case=Gen|Numb=Sing">Dianae</w>
+    <w ref="2.4.83" lemma="simulacrum" pos="NOMcom" msd="Case=Acc|Numb=Sing">simulacrum</w>
+    <w ref="2.4.83" lemma="uirgo" pos="NOMcom" msd="Case=Gen|Numb=Sing">virginis</w>
+    <w ref="2.4.83" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.4.83" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.4.83" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="2.4.83" lemma="domus" pos="NOMcom" msd="Case=Abl|Numb=Sing">domo</w>
+    <w ref="2.4.83" lemma="colloco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">conlocabit</w>
+    <w ref="2.4.83" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2.4.83" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="2.4.83" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="2.4.83" lemma="meretrix" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#richlin #adams1983">meretricum</w>
+    <w ref="2.4.83" lemma="leno" pos="NOMcom" msd="Case=Gen|Numb=Plur" ana="#richlin #adams1983">lenonumque</w>
+    <w ref="2.4.83" lemma="que" pos="CON" msd="MORPH=empty">{lenonumque}</w>
+    <w ref="2.4.83" lemma="flagitium" pos="NOMcom" msd="Case=Nom|Numb=Plur">flagitia</w>
+    <w ref="2.4.83" lemma="uersor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">versantur</w>
+    <w ref="2.4.83" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

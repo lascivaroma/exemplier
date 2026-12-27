@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">351</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Amphitruo </title>,
+        <biblScope unit="ref">869</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi001.perseus-lat2:869">
+    <w ref="869" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="869" lemma="Alcmena" pos="NOMpro" msd="Case=Gen|Numb=Sing">Alcumenae</w>
+    <w ref="869" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="869" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="869" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="869" lemma="insons" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">insontem</w>
+    <w ref="869" lemma="probrum" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">probri</w>
+  </quote>
+</div>

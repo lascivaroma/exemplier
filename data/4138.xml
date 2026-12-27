@@ -1,0 +1,84 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">225</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Valère Maxime</persName> [<persName xml:lang="eng">Valerius Maximus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/25395604/</idno>
+            <idno type="LC">n82-97560</idno>
+        </author>,
+        <title xml:lang="lat">Facta et Dicta Memorabilia</title>,
+        <biblScope unit="ref">8.1a.8</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1038.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1038.phi001.perseus-lat1:8.1a.8">
+    <w ref="8.1a.8" lemma="Gaius" pos="NOMpro" msd="Case=Acc|Numb=Sing">C.</w>
+    <w ref="8.1a.8" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="8.1a.8" lemma="Cosconius" pos="NOMpro" msd="Case=Acc|Numb=Sing">Cosconium</w>
+    <w ref="8.1a.8" lemma="Seruilius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">Seruilia</w>
+    <w ref="8.1a.8" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="8.1a.8" lemma="reus" pos="NOMcom" msd="Case=Acc|Numb=Sing">reum</w>
+    <w ref="8.1a.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.8" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="8.1a.8" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Sup">plurima</w>
+    <w ref="8.1a.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.1a.8" lemma="euidens" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Sup">euidentissima</w>
+    <w ref="8.1a.8" lemma="facinus" pos="NOMcom" msd="Case=Acc|Numb=Plur">facinora</w>
+    <w ref="8.1a.8" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="8.1a.8" lemma="ullus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">ulla</w>
+    <w ref="8.1a.8" lemma="dubitatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">dubitatione</w>
+    <w ref="8.1a.8" lemma="nocens" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">nocentem</w>
+    <w ref="8.1a.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.8" lemma="Ualerius" pos="NOMpro" msd="Case=Loc|Numb=Sing">Valeri</w>
+    <w ref="8.1a.8" lemma="Ualentinus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Valentini</w>
+    <w ref="8.1a.8" lemma="accusator" pos="NOMcom" msd="Case=Gen|Numb=Sing">accusatoris</w>
+    <w ref="8.1a.8" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="8.1a.8" lemma="recito1" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">recitatum</w>
+    <w ref="8.1a.8" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="8.1a.8" lemma="iudicium" pos="NOMcom" msd="Case=Abl|Numb=Sing">iudicio</w>
+    <w ref="8.1a.8" lemma="carmen1" pos="NOMcom" msd="Case=Acc|Numb=Sing">carmen</w>
+    <w ref="8.1a.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.8" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="8.1a.8" lemma="puer" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">puerum</w>
+    <w ref="8.1a.8" lemma="praetextatus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">praetextatum</w>
+    <w ref="8.1a.8" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="8.1a.8" lemma="ingenuus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">ingenuam</w>
+    <w ref="8.1a.8" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">uirginem</w>
+    <w ref="8.1a.8" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="8.1a.8" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Sing">se</w>
+    <w ref="8.1a.8" lemma="corrumpo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">corruptam</w>
+    <w ref="8.1a.8" lemma="poeticus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">poetico</w>
+    <w ref="8.1a.8" lemma="iocus" pos="NOMcom" msd="Case=Abl|Numb=Sing">ioco</w>
+    <w ref="8.1a.8" lemma="significo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">significauerat</w>
+    <w ref="8.1a.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.8" lemma="erigo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">erexit</w>
+    <w ref="8.1a.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.8" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="8.1a.8" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="8.1a.8" lemma="iudex" pos="NOMcom" msd="Case=Voc|Numb=Plur">iudices</w>
+    <w ref="8.1a.8" lemma="iniquus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">inicum</w>
+    <w ref="8.1a.8" lemma="reor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">rati</w>
+    <w ref="8.1a.8" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="8.1a.8" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="8.1a.8" lemma="uictor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uictorem</w>
+    <w ref="8.1a.8" lemma="dimitto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dimittere</w>
+    <w ref="8.1a.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.8" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="8.1a.8" lemma="palma" pos="NOMcom" msd="Case=Acc|Numb=Sing">palmam</w>
+    <w ref="8.1a.8" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="8.1a.8" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="8.1a.8" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">alio</w>
+    <w ref="8.1a.8" lemma="fero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ferre</w>
+    <w ref="8.1a.8" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="8.1a.8" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="8.1a.8" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="8.1a.8" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Sing">se</w>
+    <w ref="8.1a.8" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+    <w ref="8.1a.8" lemma="mereor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Dep|Person=3">merebatur</w>
+    <w ref="8.1a.8" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

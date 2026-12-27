@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">345</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Rudens </title>,
+        <biblScope unit="ref">1079</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi017.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi017.perseus-lat2:1079">
+    <w ref="1079" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">huius</w>
+    <w ref="1079" lemma="mulier" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">mulieris</w>
+    <w ref="1079" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1079" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="1079" lemma="dudum" pos="ADV" msd="Deg=Pos">dudum</w>
+    <w ref="1079" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">dixi</w>
+    <w ref="1079" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fuisse</w>
+    <w ref="1079" lemma="liber2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">liberam</w>
+    <w ref="1079" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

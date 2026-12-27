@@ -1,0 +1,46 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">89</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Divus Claudius</title>,
+        <biblScope unit="ref">35</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo015.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo015.perseus-lat2:35">
+    <w ref="35" lemma="sero4" pos="ADV" msd="Deg=Pos">sero</w>
+    <w ref="35" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="35" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="35" lemma="uix" pos="ADV" msd="Deg=Pos">uix</w>
+    <w ref="35" lemma="remitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">remisit</w>
+    <w ref="35" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="35" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="35" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Plur">feminae</w>
+    <w ref="35" lemma="praetextatus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">praetextatique</w>
+    <w ref="35" lemma="que" pos="CON" msd="MORPH=empty">{praetextatique}</w>
+    <w ref="35" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">pueri</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Plur">puellae</w>
+    <w ref="35" lemma="contrecto" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">contrectarentur</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="35" lemma="quis2" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="35" lemma="comes" pos="NOMcom" msd="Case=Gen|Numb=Sing">comiti</w>
+    <w ref="35" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="35" lemma="librarius1" pos="NOMcom" msd="Case=Abl|Numb=Sing">librario</w>
+    <w ref="35" lemma="calamarius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">calamariae</w>
+    <w ref="35" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="35" lemma="graphiarius" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">graphiariae</w>
+    <w ref="35" lemma="theca" pos="NOMcom" msd="Case=Nom|Numb=Plur">thecae</w>
+    <w ref="35" lemma="adimo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">adimerentur</w>
+    <w ref="35" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

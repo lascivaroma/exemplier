@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">331</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque le Père</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 55 B.C.-ca. 39 A.D. (Seneca the Elder)</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/23497389/</idno>
+            <idno type="LC">n82-166595</idno>
+        </author>,
+        <title xml:lang="lat">Controuersiae / Controversiae</title>,
+        <biblScope unit="ref">1.2.3</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1014.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1014.phi001.perseus-lat1:1.2.3">
+    <w ref="1.2.3" lemma="hic1" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">huic</w>
+    <w ref="1.2.3" lemma="praetor" pos="NOMcom" msd="Case=Nom|Numb=Sing">praetor</w>
+    <w ref="1.2.3" lemma="uia" pos="NOMcom" msd="Case=Nom|Numb=Sing">uia</w>
+    <w ref="1.2.3" lemma="cedo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">cedet</w>
+    <w ref="1.2.3" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.2.3" lemma="superus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Sup">summum</w>
+    <w ref="1.2.3" lemma="imperium" pos="NOMcom" msd="Case=Nom|Numb=Sing">imperium</w>
+    <w ref="1.2.3" lemma="consul" pos="NOMcom" msd="Case=Nom|Numb=Plur">consules</w>
+    <w ref="1.2.3" lemma="cedo1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">cedent</w>
+    <w ref="1.2.3" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="1.2.3" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="1.2.3" lemma="quicumque1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quaecumque</w>
+    <w ref="1.2.3" lemma="meretrix" pos="NOMcom" msd="Case=Nom|Numb=Sing">meretrix</w>
+    <w ref="1.2.3" lemma="prosto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3" ana="#adams1983">prostabit</w>
+    <w ref="1.2.3" lemma="fugio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">fugiet</w>
+    <w ref="1.2.3" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="1.2.3" lemma="fas" pos="NOMcom" msd="Case=Ind">Fas</w>
+    <w ref="1.2.3" lemma="sacerdos" pos="NOMcom" msd="Case=Dat|Numb=Sing">sacerdoti</w>
+    <w ref="1.2.3" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.2.3" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="1.2.3" lemma="ancilla" pos="NOMcom" msd="Case=Acc|Numb=Sing">ancillam</w>
+    <w ref="1.2.3" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="1.2.3" lemma="similis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">similem</w>
+    <w ref="1.2.3" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">habere</w>
+    <w ref="1.2.3" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1.2.3" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="1.2.3" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fieri</w>
+    <w ref="1.2.3" lemma="sacerdos" pos="NOMcom" msd="Case=Acc|Numb=Sing">sacerdotem</w>
+    <w ref="1.2.3" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascFem">talem</w>
+    <w ref="1.2.3" lemma="fas" pos="NOMcom" msd="Case=Ind">fas</w>
+    <w ref="1.2.3" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="1.2.3" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

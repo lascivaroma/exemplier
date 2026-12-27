@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">243</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">In Catilinam / Orationes in Catilinam</title>,
+        <biblScope unit="ref">2.23</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi013.perseus-lat2:2.23">
+    <w ref="2.23" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">hi</w>
+    <w ref="2.23" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">pueri</w>
+    <w ref="2.23" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="2.23" lemma="lepidus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">lepidi</w>
+    <w ref="2.23" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="2.23" lemma="delicatus2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">delicati</w>
+    <w ref="2.23" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="2.23" lemma="solum2" pos="ADV" msd="Deg=Pos">solum</w>
+    <w ref="2.23" lemma="amo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">amare</w>
+    <w ref="2.23" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.23" lemma="amo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">amari</w>
+    <w ref="2.23" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="2.23" lemma="salto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#richlin">saltare</w>
+    <w ref="2.23" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.23" lemma="canto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">cantare</w>
+    <w ref="2.23" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="2.23" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="2.23" lemma="sica" pos="NOMcom" msd="Case=Acc|Numb=Plur">sicas</w>
+    <w ref="2.23" lemma="uibro" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">vibrare</w>
+    <w ref="2.23" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.23" lemma="spargo2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">spargere</w>
+    <w ref="2.23" lemma="uenenum" pos="NOMcom" msd="Case=Acc|Numb=Plur">venena</w>
+    <w ref="2.23" lemma="disco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">didicerunt</w>
+    <w ref="2.23" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

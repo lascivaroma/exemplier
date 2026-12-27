@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">327</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Tibulle</persName> [<persName xml:lang="eng">Tibullus</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219266/</idno>
+            <idno type="LC">n78-87625</idno>
+        </author>,
+        <title xml:lang="lat">Elegiae</title>,
+        <biblScope unit="ref">3.16.4</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0660.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0660.phi001.perseus-lat2:3.16.4">
+    <w ref="3.16.4" lemma="scortum" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#adams1983">scortum</w>
+    <w ref="3.16.4" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="3.16.4" lemma="Seruius" pos="NOMpro" msd="Case=Gen|Numb=Sing">Serui</w>
+    <w ref="3.16.4" lemma="filia" pos="NOMcom" msd="Case=Nom|Numb=Sing">filia</w>
+    <w ref="3.16.4" lemma="Sulpicia" pos="NOMpro" msd="Case=Nom|Numb=Sing">Sulpicia</w>
+    <w ref="3.16.4" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

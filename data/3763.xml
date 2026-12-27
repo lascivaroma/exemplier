@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">334</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Plaute</persName> [<persName xml:lang="eng">Plautus, Titus Maccius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/66462281/</idno>
+            <idno type="LC">n80-14980</idno>
+        </author>,
+        <title xml:lang="lat">Bacchides </title>,
+        <biblScope unit="ref">454</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0119.phi004.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0119.phi004.perseus-lat2:454">
+    <w ref="454" lemma="haud" pos="ADVneg" msd="MORPH=empty">haud</w>
+    <w ref="454" lemma="consimilis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">consimili</w>
+    <w ref="454" lemma="ingenium" pos="NOMcom" msd="Case=Abl|Numb=Sing">ingenio</w>
+    <w ref="454" lemma="atque2" pos="CONsub" msd="MORPH=empty">atque</w>
+    <w ref="454" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="454" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="454" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="454" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="454" lemma="lupanar" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#adams1983">lupanari</w>
+    <w ref="454" lemma="accubo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">accubat</w>
+    <w ref="454" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

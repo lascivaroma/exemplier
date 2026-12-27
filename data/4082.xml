@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">187</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Perse</persName> [<persName xml:lang="eng">Persius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100198157/</idno>
+            <idno type="LC">n79-60980</idno>
+        </author>,
+        <title xml:lang="lat">Saturae / Satires</title>,
+        <biblScope unit="ref">4.5</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0969.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.5">
+    <w ref="4.5" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="4.5" lemma="pilus1" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#richlin">pilos</w>
+    <w ref="4.5" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">venit</w>
+    <w ref="4.5" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="4.5" lemma="dico2" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Adj|Voice=Pass">dicenda</w>
+    <w ref="4.5" lemma="taceo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Adj|Voice=Pass">tacendave</w>
+    <w ref="4.5" lemma="ue" pos="CON" msd="MORPH=empty">{tacendave}</w>
+    <w ref="4.5" lemma="calleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">calles</w>
+    <w ref="4.5" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

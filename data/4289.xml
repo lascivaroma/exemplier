@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">88, 89, 90, 91, 257</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Caligula</title>,
+        <biblScope unit="ref">36.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo014.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo014.perseus-lat2:36.2">
+    <w ref="36.2" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quas</w>
+    <w ref="36.2" lemma="plerumque" pos="ADV" msd="Deg=Pos">plerumque</w>
+    <w ref="36.2" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="36.2" lemma="maritus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">maritis</w>
+    <w ref="36.2" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="36.2" lemma="cena" pos="NOMcom" msd="Case=Acc|Numb=Sing">cenam</w>
+    <w ref="36.2" lemma="uoco" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">uocatas</w>
+    <w ref="36.2" lemma="praeter" pos="PRE" msd="MORPH=empty">praeterque</w>
+    <w ref="36.2" lemma="que" pos="CON" msd="MORPH=empty">{praeterque}</w>
+    <w ref="36.2" lemma="pes" pos="NOMcom" msd="Case=Acc|Numb=Plur">pedes</w>
+    <w ref="36.2" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Masc">suos</w>
+    <w ref="36.2" lemma="transeo1" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">transeuntis</w>
+    <w ref="36.2" lemma="diligenter" pos="ADV" msd="Deg=Pos">diligenter</w>
+    <w ref="36.2" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="36.2" lemma="lente" pos="ADV" msd="Deg=Pos">lente</w>
+    <w ref="36.2" lemma="mercor" pos="VER" msd="Case=Gen|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">mercantium</w>
+    <w ref="36.2" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing">more</w>
+    <w ref="36.2" lemma="considero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">considerabat</w>
+    <w ref="36.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="36.2" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="36.2" lemma="facies" pos="NOMcom" msd="Case=Acc|Numb=Sing">faciem</w>
+    <w ref="36.2" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">manu</w>
+    <w ref="36.2" lemma="alleuo1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">adleuans</w>
+    <w ref="36.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="36.2" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="36.2" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="36.2" lemma="pudor" pos="NOMcom" msd="Case=Abl|Numb=Sing">pudore</w>
+    <w ref="36.2" lemma="submitto" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">submitterent</w>
+    <w ref="36.2" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

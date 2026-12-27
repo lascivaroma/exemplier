@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">3</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Sénèque le Père</persName> [<persName xml:lang="eng">Seneca, Lucius Annaeus, ca. 55 B.C.-ca. 39 A.D. (Seneca the Elder)</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/23497389/</idno>
+            <idno type="LC">n82-166595</idno>
+        </author>,
+        <title xml:lang="lat">Controuersiae / Controversiae</title>,
+        <biblScope unit="ref">1.pr.8-1.pr.9</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1014.phi001.perseus-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1014.phi001.perseus-lat1:1.pr.8-1.pr.9">
+    <w ref="1.pr.8-1.pr.9" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">Quis</w>
+    <w ref="1.pr.8-1.pr.9" lemma="aequalis1" pos="NOMcom" msd="Case=Gen|Numb=Plur">aequalium</w>
+    <w ref="1.pr.8-1.pr.9" lemma="uester" pos="PROpos" msd="Case=Gen|Numb=Plur|Gend=MascNeut">uestrorum</w>
+    <w ref="1.pr.8-1.pr.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.8-1.pr.9" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="1.pr.8-1.pr.9" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=1">dicam</w>
+    <w ref="1.pr.8-1.pr.9" lemma="satis2" pos="ADV" msd="Deg=Pos">satis</w>
+    <w ref="1.pr.8-1.pr.9" lemma="ingeniosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">ingeniosus</w>
+    <w ref="1.pr.8-1.pr.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.8-1.pr.9" lemma="satis2" pos="ADV" msd="Deg=Pos">satis</w>
+    <w ref="1.pr.8-1.pr.9" lemma="studiosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">studiosus</w>
+    <w ref="1.pr.8-1.pr.9" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.pr.8-1.pr.9" lemma="immo" pos="ADV" msd="Deg=Pos">immo</w>
+    <w ref="1.pr.8-1.pr.9" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1.pr.8-1.pr.9" lemma="satis1" pos="ADJqua" msd="Case=Ind|Deg=Pos">satis</w>
+    <w ref="1.pr.8-1.pr.9" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">uir</w>
+    <w ref="1.pr.8-1.pr.9" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1.pr.8-1.pr.9" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

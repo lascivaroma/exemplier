@@ -1,0 +1,76 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">189, 251</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">351</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Perse</persName> [<persName xml:lang="eng">Persius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100198157/</idno>
+            <idno type="LC">n79-60980</idno>
+        </author>,
+        <title xml:lang="lat">Saturae / Satires</title>,
+        <biblScope unit="ref">6.69-6.74</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0969.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.69-6.74">
+    <w ref="6.69-6.74" lemma="ungo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">ungue</w>
+    <w ref="6.69-6.74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.69-6.74" lemma="puer" pos="NOMcom" msd="Case=Voc|Numb=Sing">puer</w>
+    <w ref="6.69-6.74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.69-6.74" lemma="caulis" pos="NOMcom" msd="Case=Acc|Numb=Plur">caules</w>
+    <w ref="6.69-6.74" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+    <w ref="6.69-6.74" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="6.69-6.74" lemma="festus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">festa</w>
+    <w ref="6.69-6.74" lemma="lux" pos="NOMcom" msd="Case=Abl|Numb=Sing">luce</w>
+    <w ref="6.69-6.74" lemma="coquo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">coquatur</w>
+    <w ref="6.69-6.74" lemma="urtica" pos="NOMcom" msd="Case=Nom|Numb=Sing">urtica</w>
+    <w ref="6.69-6.74" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="6.69-6.74" lemma="findo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">fissa</w>
+    <w ref="6.69-6.74" lemma="fumosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">fumosum</w>
+    <w ref="6.69-6.74" lemma="sinciput" pos="NOMcom" msd="Case=Nom|Numb=Sing">sinciput</w>
+    <w ref="6.69-6.74" lemma="auris" pos="NOMcom" msd="Case=Abl|Numb=Sing">aure</w>
+    <w ref="6.69-6.74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.69-6.74" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="6.69-6.74" lemma="tuus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Masc">tuus</w>
+    <w ref="6.69-6.74" lemma="iste" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">iste</w>
+    <w ref="6.69-6.74" lemma="nepos1" pos="NOMcom" msd="Case=Nom|Numb=Sing">nepos</w>
+    <w ref="6.69-6.74" lemma="olim" pos="ADV" msd="Deg=Pos">olim</w>
+    <w ref="6.69-6.74" lemma="satur" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">satur</w>
+    <w ref="6.69-6.74" lemma="anser" pos="NOMcom" msd="Case=Gen|Numb=Sing">anseris</w>
+    <w ref="6.69-6.74" lemma="exta" pos="NOMcom" msd="Case=Abl|Numb=Plur">extis</w>
+    <w ref="6.69-6.74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.69-6.74" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="6.69-6.74" lemma="morosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">morosa</w>
+    <w ref="6.69-6.74" lemma="uagus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">vago</w>
+    <w ref="6.69-6.74" lemma="singultio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">singultiet</w>
+    <w ref="6.69-6.74" lemma="inguen" pos="NOMcom" msd="Case=Abl|Numb=Sing" ana="#richlin #adams1983">inguine</w>
+    <w ref="6.69-6.74" lemma="uena" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin #adams1983">vena</w>
+    <w ref="6.69-6.74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.69-6.74" lemma="patricius2" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Fem|Deg=Pos">patriciae</w>
+    <w ref="6.69-6.74" lemma="immeio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3" ana="#richlin #adams1983">inmeiat</w>
+    <w ref="6.69-6.74" lemma="uulua" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#richlin #adams1983">vulvae</w>
+    <w ref="6.69-6.74" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+    <w ref="6.69-6.74" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="6.69-6.74" lemma="trama" pos="NOMcom" msd="Case=Nom|Numb=Sing">trama</w>
+    <w ref="6.69-6.74" lemma="figura" pos="NOMcom" msd="Case=Gen|Numb=Sing">figurae</w>
+    <w ref="6.69-6.74" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="6.69-6.74" lemma="reliquus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">reliqua</w>
+    <w ref="6.69-6.74" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="6.69-6.74" lemma="at2" pos="CONcoo" msd="MORPH=empty">ast</w>
+    <w ref="6.69-6.74" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">illi</w>
+    <w ref="6.69-6.74" lemma="tremo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">tremat</w>
+    <w ref="6.69-6.74" lemma="omentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">omento</w>
+    <w ref="6.69-6.74" lemma="popa" pos="NOMcom" msd="Case=Nom|Numb=Sing">popa</w>
+    <w ref="6.69-6.74" lemma="uenter" pos="NOMcom" msd="Case=Nom|Numb=Sing">venter</w>
+    <w ref="6.69-6.74" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

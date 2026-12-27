@@ -1,0 +1,87 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">205</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Juvénal</persName> [<persName xml:lang="eng">Juvenal</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/83985148/</idno>
+            <idno type="LC">n79-60985</idno>
+        </author>,
+        <title xml:lang="lat">Saturae </title>,
+        <biblScope unit="ref">2.6.326-2.6.333</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:2.6.326-2.6.333">
+    <w ref="2.6.326-2.6.333" lemma="Laomedontiades" pos="NOMpro" msd="Case=Nom|Numb=Sing">Laomedontiades</w>
+    <w ref="2.6.326-2.6.333" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.6.326-2.6.333" lemma="Nestor" pos="NOMpro" msd="Case=Gen|Numb=Sing">Nestoris</w>
+    <w ref="2.6.326-2.6.333" lemma="hirnea" pos="NOMcom" msd="Case=Nom|Numb=Sing">hirnea</w>
+    <w ref="2.6.326-2.6.333" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possit</w>
+    <w ref="2.6.326-2.6.333" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.326-2.6.333" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="2.6.326-2.6.333" lemma="prurigo" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">prurigo</w>
+    <w ref="2.6.326-2.6.333" lemma="mora" pos="NOMcom" msd="Case=Gen|Numb=Sing">morae</w>
+    <w ref="2.6.326-2.6.333" lemma="impatiens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">inpatiens</w>
+    <w ref="2.6.326-2.6.333" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.326-2.6.333" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="2.6.326-2.6.333" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">femina</w>
+    <w ref="2.6.326-2.6.333" lemma="simplex" pos="ADJmul" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">simplex</w>
+    <w ref="2.6.326-2.6.333" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.326-2.6.333" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="2.6.326-2.6.333" lemma="pariter" pos="ADV" msd="Deg=Pos">pariter</w>
+    <w ref="2.6.326-2.6.333" lemma="totus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">toto</w>
+    <w ref="2.6.326-2.6.333" lemma="repeto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">repetitus</w>
+    <w ref="2.6.326-2.6.333" lemma="clamor" pos="NOMcom" msd="Case=Nom|Numb=Sing">clamor</w>
+    <w ref="2.6.326-2.6.333" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="2.6.326-2.6.333" lemma="antrum" pos="NOMcom" msd="Case=Abl|Numb=Sing">antro</w>
+    <w ref="2.6.326-2.6.333" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="2.6.326-2.6.333" lemma="fas" pos="NOMcom" msd="Case=Ind">fas</w>
+    <w ref="2.6.326-2.6.333" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="2.6.326-2.6.333" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.326-2.6.333" lemma="admitto" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">admitte</w>
+    <w ref="2.6.326-2.6.333" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Plur">viros</w>
+    <w ref="2.6.326-2.6.333" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="2.6.326-2.6.333" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="2.6.326-2.6.333" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dormit</w>
+    <w ref="2.6.326-2.6.333" lemma="adulter1" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#richlin">adulter</w>
+    <w ref="2.6.326-2.6.333" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.326-2.6.333" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="2.6.326-2.6.333" lemma="iubeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">iubet</w>
+    <w ref="2.6.326-2.6.333" lemma="sumo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">sumpto</w>
+    <w ref="2.6.326-2.6.333" lemma="iuuenis1" pos="NOMcom" msd="Case=Acc|Numb=Sing">iuvenem</w>
+    <w ref="2.6.326-2.6.333" lemma="propero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">properare</w>
+    <w ref="2.6.326-2.6.333" lemma="cucullus" pos="NOMcom" msd="Case=Abl|Numb=Sing">cucullo</w>
+    <w ref="2.6.326-2.6.333" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="2.6.326-2.6.333" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="2.6.326-2.6.333" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="2.6.326-2.6.333" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="2.6.326-2.6.333" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.326-2.6.333" lemma="seruus1" pos="NOMcom" msd="Case=Dat|Numb=Plur">servis</w>
+    <w ref="2.6.326-2.6.333" lemma="incurro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">incurritur</w>
+    <w ref="2.6.326-2.6.333" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="2.6.326-2.6.333" lemma="aufero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=2">abstuleris</w>
+    <w ref="2.6.326-2.6.333" lemma="spes" pos="NOMcom" msd="Case=Acc|Numb=Sing">spem</w>
+    <w ref="2.6.326-2.6.333" lemma="seruus1" pos="NOMcom" msd="Case=Gen|Numb=Plur">servorum</w>
+    <w ref="2.6.326-2.6.333" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.326-2.6.333" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">veniet</w>
+    <w ref="2.6.326-2.6.333" lemma="conduco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">conductus</w>
+    <w ref="2.6.326-2.6.333" lemma="aquarius1" pos="NOMcom" msd="Case=Nom|Numb=Sing">aquarius</w>
+    <w ref="2.6.326-2.6.333" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="2.6.326-2.6.333" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">hic</w>
+    <w ref="2.6.326-2.6.333" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="2.6.326-2.6.333" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">quaeritur</w>
+    <w ref="2.6.326-2.6.333" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2.6.326-2.6.333" lemma="desum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">desunt</w>
+    <w ref="2.6.326-2.6.333" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Plur">homines</w>
+    <w ref="2.6.326-2.6.333" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2.6.326-2.6.333" lemma="mora" pos="NOMcom" msd="Case=Nom|Numb=Sing">mora</w>
+    <w ref="2.6.326-2.6.333" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">nulla</w>
+    <w ref="2.6.326-2.6.333" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="2.6.326-2.6.333" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">ipsam</w>
+    <w ref="2.6.326-2.6.333" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

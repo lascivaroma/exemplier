@@ -1,0 +1,86 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">354</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Caligula</title>,
+        <biblScope unit="ref">33.1</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo014.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo014.perseus-lat2:33.1">
+    <w ref="33.1" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="33.1" lemma="uarius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">uarios</w>
+    <w ref="33.1" lemma="iocus" pos="NOMcom" msd="Case=Acc|Numb=Plur">iocos</w>
+    <w ref="33.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="33.1" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="33.1" lemma="assisto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">assistens</w>
+    <w ref="33.1" lemma="simulacrum" pos="NOMcom" msd="Case=Abl|Numb=Sing">simulacro</w>
+    <w ref="33.1" lemma="Iuppiter" pos="NOMpro" msd="Case=Gen|Numb=Sing">Iouis</w>
+    <w ref="33.1" lemma="Apelles" pos="NOMpro" msd="Case=Acc|Numb=Sing">Apellen</w>
+    <w ref="33.1" lemma="tragoedus" pos="NOMcom" msd="Case=Acc|Numb=Sing">tragoedum</w>
+    <w ref="33.1" lemma="consulo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">consuluisset</w>
+    <w ref="33.1" lemma="uter3" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Masc">uter</w>
+    <w ref="33.1" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">illi</w>
+    <w ref="33.1" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">maior</w>
+    <w ref="33.1" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">uideretur</w>
+    <w ref="33.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="33.1" lemma="cunctor" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep">cunctantem</w>
+    <w ref="33.1" lemma="flagellum" pos="NOMcom" msd="Case=Abl|Numb=Plur">flagellis</w>
+    <w ref="33.1" lemma="discindo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">discidit</w>
+    <w ref="33.1" lemma="collaudo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">conlaudans</w>
+    <w ref="33.1" lemma="subinde" pos="ADV" msd="Deg=Pos">subinde</w>
+    <w ref="33.1" lemma="uox" pos="NOMcom" msd="Case=Acc|Numb=Sing">uocem</w>
+    <w ref="33.1" lemma="deprecor" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">deprecantis</w>
+    <w ref="33.1" lemma="quasi2" pos="CONsub" msd="MORPH=empty">quasi</w>
+    <w ref="33.1" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="33.1" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="33.1" lemma="gemitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">gemitu</w>
+    <w ref="33.1" lemma="praedulce" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">praedulcem</w>
+    <w ref="33.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="33.1" lemma="quotiens1" pos="ADVrel" msd="MORPH=empty">quotiens</w>
+    <w ref="33.1" lemma="uxor" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">uxoris</w>
+    <w ref="33.1" lemma="uel2" pos="CONcoo" msd="MORPH=empty">uel</w>
+    <w ref="33.1" lemma="amicula" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">amiculae</w>
+    <w ref="33.1" lemma="collum" pos="NOMcom" msd="Case=Acc|Numb=Sing">collum</w>
+    <w ref="33.1" lemma="exosculor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">exoscularetur</w>
+    <w ref="33.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="33.1" lemma="addo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">addebat</w>
+    <w ref="33.1" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="33.1" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="33.1" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="33.1" lemma="bonus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">bona</w>
+    <w ref="33.1" lemma="ceruix" pos="NOMcom" msd="Case=Nom|Numb=Sing">ceruix</w>
+    <w ref="33.1" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="33.1" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="33.1" lemma="iubeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=1">iussero</w>
+    <w ref="33.1" lemma="demo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">demetur</w>
+    <w ref="33.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="33.1" lemma="'" pos="PUNC" msd="MORPH=empty">'</w>
+    <w ref="33.1" lemma="quin1" pos="ADV" msd="Deg=Pos">quin</w>
+    <w ref="33.1" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="33.1" lemma="subinde" pos="ADV" msd="Deg=Pos">subinde</w>
+    <w ref="33.1" lemma="iacto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">iactabat</w>
+    <w ref="33.1" lemma="exquiro" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Fut|Voice=Act">exquisiturum</w>
+    <w ref="33.1" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="33.1" lemma="uel2" pos="CONcoo" msd="MORPH=empty">uel</w>
+    <w ref="33.1" lemma="fidicula" pos="NOMcom" msd="Case=Abl|Numb=Plur">fidiculis</w>
+    <w ref="33.1" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="33.1" lemma="Caesonia" pos="NOMpro" msd="Case=Abl|Numb=Sing">Caesonia</w>
+    <w ref="33.1" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="33.1" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="33.1" lemma="cur" pos="ADVint" msd="MORPH=empty">cur</w>
+    <w ref="33.1" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="33.1" lemma="tantus" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">tanto</w>
+    <w ref="33.1" lemma="opus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">opere</w>
+    <w ref="33.1" lemma="diligo3" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">diligeret</w>
+    <w ref="33.1" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

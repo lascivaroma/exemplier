@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">327</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Juvénal</persName> [<persName xml:lang="eng">Juvenal</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/83985148/</idno>
+            <idno type="LC">n79-60985</idno>
+        </author>,
+        <title xml:lang="lat">Saturae </title>,
+        <biblScope unit="ref">1.3.135</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1276.phi001.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1276.phi001.perseus-lat2:1.3.135">
+    <w ref="1.3.135" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1.3.135" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="1.3.135" lemma="uestio" pos="VER" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">vestiti</w>
+    <w ref="1.3.135" lemma="facies" pos="NOMcom" msd="Case=Nom|Numb=Sing">facies</w>
+    <w ref="1.3.135" lemma="scortum" pos="NOMcom" msd="Case=Gen|Numb=Sing" ana="#adams1983">scorti</w>
+    <w ref="1.3.135" lemma="placeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">placet</w>
+    <w ref="1.3.135" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.3.135" lemma="haereo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">haeres</w>
+  </quote>
+</div>

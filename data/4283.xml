@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">91, 257</biblScope>
+    </bibl>
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">351</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Augustus / Octavius Augustus Caesar</title>,
+        <biblScope unit="ref">67.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo012.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo012.perseus-lat2:67.2">
+    <w ref="67.2" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idem</w>
+    <w ref="67.2" lemma="polus" pos="NOMcom" msd="Case=Acc|Numb=Sing">Polum</w>
+    <w ref="67.2" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="67.2" lemma="acceptus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Sup">acceptissimis</w>
+    <w ref="67.2" lemma="libertus" pos="NOMcom" msd="Case=Abl|Numb=Plur">libertis</w>
+    <w ref="67.2" lemma="morior" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">mori</w>
+    <w ref="67.2" lemma="cogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">coegit</w>
+    <w ref="67.2" lemma="comperio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">compertum</w>
+    <w ref="67.2" lemma="adultero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#adams1983">adulterare</w>
+    <w ref="67.2" lemma="matrona" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#adams1983">matronas</w>
+    <w ref="67.2" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,22 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">83</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">1441</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-01400.01441.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-01400.01441.manfred-lat1">
+    <w ref="1441" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">Me</w>
+    <w ref="1441" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">Me</w>
+    <w ref="1441" lemma="mentula" pos="NOMcom" msd="Case=Acc|Numb=Sing" ana="#richlin">mentulam</w>
+    <w ref="1441" lemma="lingo" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2" ana="#richlin">linge</w>
+  </quote>
+</div>

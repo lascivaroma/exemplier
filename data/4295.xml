@@ -1,0 +1,60 @@
+<div type="fragment" ana="">
+    <bibl ref="#adams1983">
+        <author>J. N. Adams</author>,
+        <title xml:lang="eng">Words for ‘prostitute’ in Latin</title>
+        (Rheinisches Museum für Philologie 126, 1983, 321-358),
+        <biblScope unit="page">344</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Suétone</persName> [<persName xml:lang="eng">Suetonius, ca. 69-ca. 122</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/89599270/</idno>
+            <idno type="LC">n50-53072</idno>
+        </author>,
+        <title xml:lang="lat">Vitellius</title>,
+        <biblScope unit="ref">2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1348.abo019.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1348.abo019.perseus-lat2:2">
+    <w ref="2" lemma="contra1" pos="ADV" msd="Deg=Pos">contra</w>
+    <w ref="2" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Comp">plures</w>
+    <w ref="2" lemma="auctor" pos="NOMcom" msd="Case=Acc|Numb=Sing">auctorem</w>
+    <w ref="2" lemma="genus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">generis</w>
+    <w ref="2" lemma="libertinus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">libertinum</w>
+    <w ref="2" lemma="prodo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">prodiderunt</w>
+    <w ref="2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2" lemma="Cassius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Cassius</w>
+    <w ref="2" lemma="Seuerus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Seuerus</w>
+    <w ref="2" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="2" lemma="parum2" pos="ADV" msd="Deg=Comp">minus</w>
+    <w ref="2" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">alii</w>
+    <w ref="2" lemma="idem" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eundem</w>
+    <w ref="2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2" lemma="sutor" pos="NOMcom" msd="Case=Acc|Numb=Sing">sutorem</w>
+    <w ref="2" lemma="ueteramentarius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">ueteramentarium</w>
+    <w ref="2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="2" lemma="filius" pos="NOMcom" msd="Case=Nom|Numb=Sing">filius</w>
+    <w ref="2" lemma="sectio" pos="NOMcom" msd="Case=Abl|Numb=Plur">sectionibus</w>
+    <w ref="2" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2" lemma="cognitura" pos="NOMcom" msd="Case=Abl|Numb=Plur">cognituris</w>
+    <w ref="2" lemma="uber2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Comp">uberius</w>
+    <w ref="2" lemma="compendium" pos="NOMcom" msd="Case=Acc|Numb=Sing">compendium</w>
+    <w ref="2" lemma="nanciscor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">nanctus</w>
+    <w ref="2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="2" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Sing">muliere</w>
+    <w ref="2" lemma="uulgaris" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos" ana="#adams1983">uulgari</w>
+    <w ref="2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2" lemma="Antiochus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Antiochi</w>
+    <w ref="2" lemma="quidam" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">cuiusdam</w>
+    <w ref="2" lemma="furnarius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">furnariam</w>
+    <w ref="2" lemma="exerceo" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">exercentis</w>
+    <w ref="2" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2" lemma="eques" pos="NOMcom" msd="Case=Acc|Numb=Sing">equitem</w>
+    <w ref="2" lemma="Romanus" pos="ADJqua" msd="Case=Abl|Deg=Pos">R.</w>
+    <w ref="2" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">genuerit</w>
+    <w ref="2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+    <bibl ref="#richlin">
+        <author>A. Richlin</author>,
+        <title xml:lang="eng">The Garden of Priapus: Sexuality and Aggression in Roman Humor</title>
+        (rev. ed., New York and Oxford, 1992),
+        <biblScope unit="page">242</biblScope>
+    </bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno>
+            <idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">In Catilinam / Orationes in Catilinam</title>,
+        <biblScope unit="ref">1.29</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi013.perseus-lat2</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi013.perseus-lat2:1.29">
+    <w ref="1.29" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="1.29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.29" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1.29" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="1.29" lemma="bonus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Sup">optimum</w>
+    <w ref="1.29" lemma="facio" pos="VER" msd="Mood=SupUm|Voice=Act">factu</w>
+    <w ref="1.29" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">iudicarem</w>
+    <w ref="1.29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.29" lemma="pater" pos="NOMcom" msd="Case=Voc|Numb=Plur">patres</w>
+    <w ref="1.29" lemma="conscribo" pos="VER" msd="Case=Voc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">conscripti</w>
+    <w ref="1.29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.29" lemma="Catilina" pos="NOMpro" msd="Case=Acc|Numb=Sing">Catilinam</w>
+    <w ref="1.29" lemma="mors" pos="NOMcom" msd="Case=Abl|Numb=Sing">morte</w>
+    <w ref="1.29" lemma="multo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">multari</w>
+    <w ref="1.29" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1.29" lemma="unus" pos="ADJcar" msd="Case=Gen|Numb=Sing|Gend=Com">unius</w>
+    <w ref="1.29" lemma="usura" pos="NOMcom" msd="Case=Acc|Numb=Sing">usuram</w>
+    <w ref="1.29" lemma="hora" pos="NOMcom" msd="Case=Dat|Numb=Sing">horae</w>
+    <w ref="1.29" lemma="gladiator" pos="NOMcom" msd="Case=Dat|Numb=Sing" ana="#richlin">gladiatori</w>
+    <w ref="1.29" lemma="iste" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">isti</w>
+    <w ref="1.29" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1.29" lemma="uiuo" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Ger|Voice=Act">vivendum</w>
+    <w ref="1.29" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1.29" lemma="do" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=1">dedissem</w>
+    <w ref="1.29" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>
