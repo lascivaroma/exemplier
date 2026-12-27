@@ -723,6 +723,8 @@ def build(data_dir, out_dir, annotations_file=ANNOTATIONS):
         shutil.rmtree(out)
     shutil.copytree(SITE_DIR / "static", out / "static")
     shutil.copytree(data_dir, out / "xml", ignore=shutil.ignore_patterns(".*"))  # the sources, for corrections
+    if (ROOT_DIR / "dictionary").is_dir():  # written by tools/dictionary.py
+        shutil.copytree(ROOT_DIR / "dictionary", out / "dict")
     for lang in LANGUAGES:
         render_language(env, out, lang, excerpts)
 

@@ -66,8 +66,105 @@
       a.href = root + "search.html?" + l[1];
       links.append(a);
     });
+    var more = node("button", "btn btn-sm btn-outline-dark mt-1", G.ui.dictionary);
+    more.type = "button";
+    more.addEventListener("click", function () { close(); dictionary(lemma, more); });
+    links.prepend(more);
     parts.push(links);
     pop.replaceChildren.apply(pop, parts);
+  }
+
+  // ---- Lewis and Short, one file per letter, fetched when a word of that letter is first asked for
+  var shards = {}, panel = null;
+
+  function fold(lemma) {
+    return lemma.toLowerCase().normalize("NFD").replace(/æ/g, "ae").replace(/œ/g, "oe")
+      .replace(/v/g, "u").replace(/j/g, "i").replace(/[^a-z]/g, "");
+  }
+
+  var DICTIONARIES = { gaffiot: "Gaffiot", ls: "Lewis & Short" };
+
+  function chosen() {
+    var saved = localStorage.getItem("dictionary");
+    return DICTIONARIES[saved] ? saved : document.documentElement.lang === "fr" ? "gaffiot" : "ls";
+  }
+
+  function shard(name) {
+    if (!shards[name]) {
+      shards[name] = fetch(new URL("../dict/" + name + ".json", script.src)).then(function (response) {
+        if (!response.ok) throw new Error(response.status);
+        return response.json();
+      });
+      shards[name].catch(function () { delete shards[name]; });
+    }
+    return shards[name];
+  }
+
+  function closePanel() {
+    if (panel) panel.hidden = true;
+  }
+
+  function dictionary(lemma) {
+    if (!panel) {
+      panel = node("aside", "dict-panel");
+      panel.id = "dict-panel";
+      panel.setAttribute("aria-label", G.ui.dictionary);
+      document.body.append(panel);
+    }
+    var head = node("div", "d-flex justify-content-between align-items-start");
+    var title = node("h2", "h4", lemmaLabel(lemma));
+    title.lang = "la";
+    var shut = node("button", "btn-close");
+    shut.type = "button";
+    shut.setAttribute("aria-label", G.ui.close);
+    shut.addEventListener("click", closePanel);
+    head.append(title, shut);
+    var which = chosen();
+    var choice = node("div", "btn-group btn-group-sm mb-3");
+    Object.keys(DICTIONARIES).forEach(function (name) {
+      var button = node("button", "btn btn-outline-dark" + (name === which ? " active" : ""), DICTIONARIES[name]);
+      button.type = "button";
+      button.dataset.dictionary = name;
+      button.setAttribute("aria-pressed", name === which);
+      button.addEventListener("click", function () {
+        localStorage.setItem("dictionary", name);
+        dictionary(lemma);
+        panel.querySelector('[data-dictionary="' + name + '"]').focus();
+      });
+      choice.append(button);
+    });
+    var body = node("div", "dict-body", G.ui.loading);
+    var foot = node("p", "small text-muted border-top pt-2 mt-3");
+    var licence = node("a", "", G.ui.licence);
+    licence.href = root + "about.html#dictionaries";
+    var elsewhere = node("a", "", G.ui.elsewhere);
+    elsewhere.href = "https://logeion.uchicago.edu/" + encodeURIComponent(lemma.replace(/\d+$/, ""));
+    elsewhere.target = "_blank";
+    elsewhere.rel = "noopener";
+    foot.append(G.ui[which + "_credit"] + " ", licence, " · ", elsewhere);
+    panel.replaceChildren(head, choice, body, foot);
+    panel.hidden = false;
+    panel.dataset.lemma = lemma;
+    panel.dataset.dictionary = which;
+    shut.focus();
+
+    var key = fold(lemma);
+    var stale = function () { return panel.dataset.lemma !== lemma || panel.dataset.dictionary !== which; };
+    shard(which + "/" + key.charAt(0)).then(function (data) {
+      if (stale()) return;
+      var hit = data.lemmas[key];
+      if (!hit) { body.textContent = G.ui.no_entry; return; }
+      body.textContent = "";
+      if (!hit[1]) body.append(node("p", "alert alert-warning small", G.ui.approximate));
+      data.entries[hit[0]].forEach(function (entry) {
+        var article = node("article", "dict-entry");
+        article.lang = which === "gaffiot" ? "fr" : "en";
+        article.innerHTML = entry[1];  // built by tools/dictionary.py: text escaped, a few elements only
+        body.append(article);
+      });
+    }, function () {
+      if (!stale()) body.textContent = G.ui.no_entry;
+    });
   }
 
   function place(word) {
@@ -136,7 +233,7 @@
     if (pointer !== "mouse" || current !== word) e.preventDefault();
     open(word);
   });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { close(); closePanel(); } });
 
   var toggle = document.getElementById("show-lemmas");
   if (toggle) {
