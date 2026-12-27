@@ -77,7 +77,7 @@ before(async () => {
 
   const profile = join(folder, "profile");
   chrome = spawn(BROWSER, ["--headless", "--no-sandbox", "--remote-debugging-port=0", `--user-data-dir=${profile}`, "about:blank"],
-    { stdio: ["ignore", "ignore", "pipe"] });
+    { stdio: ["ignore", "ignore", "pipe"], detached: true });  // its own process group, stopped as a whole
   const port = await new Promise((resolve, reject) => {
     let said = "";
     chrome.stderr.on("data", (chunk) => {
@@ -106,14 +106,22 @@ before(async () => {
 after(async () => {
   socket?.close();
   if (chrome && chrome.exitCode === null) {
-    // Wait for it to stop writing to its profile before removing the folder.
     const gone = new Promise((resolve) => chrome.once("exit", resolve));
-    chrome.kill();
+    // Renderers and helpers write to the profile too: stop the whole group, not the main process only.
+    process.kill(-chrome.pid, "SIGKILL");
     await gone;
   }
   server?.close();
   server?.closeAllConnections();
-  if (folder) rmSync(folder, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+  // A helper can still be dying: retry, and never fail the tests over a temporary folder.
+  for (let attempt = 0; folder && attempt < 20; attempt++) {
+    try {
+      rmSync(folder, { recursive: true, force: true });
+      break;
+    } catch {
+      await sleep(250);
+    }
+  }
 });
 
 test("all the chunks are loaded and listed", { skip }, async () => {
