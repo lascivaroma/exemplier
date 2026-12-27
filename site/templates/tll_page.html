@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% set section_of_site = "scholarship" %}
 {% from "macros.html" import card %}
 {% block title %}TLL {{ reference.volume }}, {{ reference.column }}, {{ reference.line }} – Lasciva Roma{% endblock %}
 {% macro nav() %}
@@ -8,6 +9,7 @@
 </nav>
 {% endmacro %}
 {% block body %}
+<p class="small mb-2"><a href="{{ root }}scholarship.html">← {{ t("scholarship") }}</a></p>
 <div class="row justify-content-center">
   <div class="col-md-9">
     <p class="small"><a href="index.html">{{ t("tll_title") }}</a> › {{ reference.volume }}</p>

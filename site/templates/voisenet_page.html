@@ -1,7 +1,9 @@
 {% extends "base.html" %}
+{% set section_of_site = "scholarship" %}
 {% from "macros.html" import card, adams_nav %}
 {% block title %}Voisenet, p. {{ number }} – Lasciva Roma{% endblock %}
 {% block body %}
+<p class="small mb-2"><a href="{{ root }}scholarship.html">← {{ t("scholarship") }}</a></p>
 <div class="row justify-content-center">
   <div class="col-md-9">
     <p class="small"><a href="index.html">{{ t("voisenet_title") }}</a> › <span lang="fr">{{ chapter }}{% if section %} › {{ section }}{% endif %}</span></p>

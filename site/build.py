@@ -444,6 +444,22 @@ def montero_pages(excerpts, lang):
     return sections, {w: words[w] for w in sorted(words, key=fold)}
 
 
+# The studies, by date of publication: reference, year, and the page that follows the book's own order, if any
+WORKS = [("ErnoutVenus", 1956, None), ("voisenet", 1978, "voisenet/index.html"), ("adams", 1982, "adams/index.html"), ("adams1983", 1983, None),
+         ("montero", 1991, "montero/index.html"), ("richlin", 1992, None)]
+SHORT_NAMES = {"voisenet": "Voisenet", "adams": "Adams 1982", "adams1983": "Adams 1983", "montero": "Montero Cartelle",
+               "richlin": "Richlin", "ErnoutVenus": "Ernout"}
+
+
+def scholarship(excerpts):
+    """Each study with the number of passages it cites, and the passages any two have in common."""
+    cited = {ref: {e["id"] for e in excerpts if ref in e["bibliography"]} for ref, _, _ in WORKS}
+    works = [{"ref": ref, "year": year, "view": view, "count": len(cited[ref]),
+              "only": len(cited[ref] - set().union(*(cited[o] for o, _, _ in WORKS if o != ref)))}
+             for ref, year, view in WORKS if cited[ref]]
+    return works, {a: {b: len(cited[a] & cited[b]) for b in cited} for a in cited}
+
+
 def load_corpus(data_dir):
     excerpts = [parse_excerpt(p) for p in Path(data_dir).glob("*.xml")]
     set_authors(excerpts)
@@ -599,6 +615,9 @@ def render_language(env, out, lang, excerpts):
         "window.VOCABULARY = " + json.dumps(vocabulary(translations, excerpts), ensure_ascii=False) + ";\n", encoding="utf-8")
 
     render("index.html", "index.html", total=len(excerpts))
+    works, shared = scholarship(excerpts)
+    render("scholarship.html", "scholarship.html", works=works, shared=shared,
+           dated=[w for w in works if w["year"]], short=SHORT_NAMES)
     # Excerpts not taken from Montero Cartelle's quotations are those of the thesis.
     # Each excerpt is counted once, with the first of these that brought it in: thesis, Montero Cartelle,
     # Voisenet, then the later books.

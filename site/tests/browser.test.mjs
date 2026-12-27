@@ -189,8 +189,12 @@ test("every entry of the menu leads to a page with a title", { skip }, async () 
     await open(`${language}index.html`);
     await onPage(`${language}index.html`);
     const links = await evaluate("[...document.querySelectorAll('.navbar .nav-link:not(.language)')].map((a) => a.pathname.slice(1))");
-    assert.equal(links.length, 7);
-    for (const path of links) {
+    assert.equal(links.length, 4);
+    await open(`${language}scholarship.html`);
+    await onPage(`${language}scholarship.html`);
+    const works = await evaluate("[...document.querySelectorAll('.work-links .btn-outline-dark, main > p a')].map((a) => a.pathname.slice(1))");
+    assert.equal(works.length, 4);  // three books with their own order, and the TLL
+    for (const path of [...links, ...works]) {
       await open(path);
       await onPage(path);
       assert.ok(await text("main h2, #status"), path);
@@ -340,6 +344,15 @@ test("a word opens its dictionary entry", { skip }, async () => {
   await evaluate("localStorage.removeItem('dictionary')");
   await evaluate("document.querySelector('#dict-panel .btn-close').click()");
   assert.ok(await evaluate("document.querySelector('#dict-panel').hidden"));
+});
+
+test("the header leads to the studies, and each study to its passages", { skip }, async () => {
+  await open("scholarship.html");
+  await onPage("scholarship.html");
+  assert.equal(await evaluate("document.querySelector('.navbar .nav-link.active').getAttribute('href')"), "scholarship.html");
+  const works = await evaluate("[...document.querySelectorAll('.work-list > li')].map((li) => li.id)");
+  assert.deepEqual(works.slice(0, 3), ["work-ErnoutVenus", "work-voisenet", "work-adams"]);
+  assert.match(await evaluate("document.querySelector('#work-richlin .work-links a').href"), /search\.html\?bibliography=richlin/);
 });
 
 test("if the data cannot be fetched, the page says so", { skip }, async () => {

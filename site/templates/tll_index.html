@@ -1,6 +1,8 @@
 {% extends "base.html" %}
+{% set section_of_site = "scholarship" %}
 {% block title %}{{ t('tll_title') }} – Lasciva Roma{% endblock %}
 {% block body %}
+<p class="small mb-2"><a href="{{ root }}scholarship.html">← {{ t("scholarship") }}</a></p>
 <div class="row justify-content-center">
   <div class="col-md-9">
     <h2>{{ t('tll_title') }}</h2>

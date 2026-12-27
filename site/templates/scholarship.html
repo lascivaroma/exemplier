@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% set section_of_site = "scholarship" %}
+{% block title %}{{ t("scholarship") }} – Lasciva Roma{% endblock %}
+{% block body %}
+<h1 class="h2">{{ t("scholarship") }}</h1>
+<p>{{ t("scholarship_intro") }}</p>
+<ol class="work-list">
+  {% for work in works %}
+  <li id="work-{{ work.ref }}">
+    <span class="work-year">{{ work.year or "" }}</span>
+    <div>
+      <div class="bibl-ref">{{ label("bibliography", work.ref) }}</div>
+      <div class="small text-muted">{{ work.count }} {{ t("excerpt_many") }}{% if work.only %} · {{ work.only }} {{ t("cited_only_here") }}{% endif %}</div>
+    </div>
+    <div class="work-links">
+      {% if work.view %}<a class="btn btn-sm btn-outline-dark" href="{{ root }}{{ work.view }}">{{ t("read_work") }}</a>{% endif %}
+      <a class="btn btn-sm btn-link" href="{{ root }}{{ search_url(bibliography=work.ref) }}">{{ t("browse_passages") }}</a>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+
+<h2 class="h4 mt-4">{{ t("shared_passages") }}</h2>
+<div class="table-responsive">
+  <table class="table table-sm w-auto text-end">
+    <thead><tr><td></td>{% for work in dated %}<th scope="col">{{ short[work.ref] }}</th>{% endfor %}</tr></thead>
+    <tbody>
+      {% for row in dated %}
+      <tr><th scope="row" class="text-start">{{ short[row.ref] }}</th>{% for work in dated %}<td>{{ "—" if row.ref == work.ref else shared[row.ref][work.ref] }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<h2 class="h4 mt-4">{{ t("reference_works") }}</h2>
+<p><a href="{{ root }}tll/index.html">Thesaurus linguae Latinae</a> · {{ t("tll_by") }}</p>
+{% endblock %}
