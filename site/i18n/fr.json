@@ -1,6 +1,37 @@
 {
   "ui": {
     "html_lang": "fr",
+    "correct_pos": "Nature",
+    "correct_kind": "Être",
+    "correct_sex": "Sexe",
+    "correct_add_tag": "Ajouter une étiquette…",
+    "correct_participants": "Qui est concerné",
+    "correct_add_participant": "Ajouter un participant",
+    "correct_send": "Proposer ces corrections d'annotation sur GitHub",
+    "correct_send_note": "Un clic sur « Propose changes » y ouvre la pull request : rien à copier.",
+    "correct_again": "Cet extrait a déjà une correction : remplacez-la par le texte ci-dessous.",
+    "review_human": "Corrigé par un lecteur.",
+    "correct_text": "Le passage",
+    "correct_highlight": "Cliquez sur un mot pour le surligner ou retirer le surlignage",
+    "correct_advanced": "Analyse grammaticale (facultatif)",
+    "correct_changes": "Vos modifications :",
+    "correct_file": "Voir le fichier",
+    "correct_open": "Corriger ce passage",
+    "correct_error": "Le passage n'a pas pu être chargé.",
+    "correct_intro": "Corrigez le texte ou la référence. Rien n'est envoyé depuis cette page : vous proposez ensuite la modification sur GitHub (un compte gratuit est nécessaire).",
+    "correct_ref": "Référence",
+    "correct_form": "Mot",
+    "correct_lemma": "Lemme",
+    "correct_msd": "Morphologie",
+    "correct_analysed": "Analysé",
+    "correct_insert": "Ajouter un mot après celui-ci",
+    "correct_remove": "Retirer ce mot",
+    "correct_prepare": "Préparer la correction",
+    "correct_nothing": "Rien n'a été modifié.",
+    "correct_copy": "Copier le fichier corrigé",
+    "correct_copied": "Copié.",
+    "correct_github": "Ouvrir le fichier sur GitHub",
+    "correct_paste": ", tout sélectionner, coller, puis « Propose changes ».",
     "language_name": "Français",
     "browse": "Parcourir",
     "adams_nav": "Pages d'Adams",
@@ -194,6 +225,7 @@
       "help": "Mot pour lequel le passage est cité"
     }
   },
+  "choices": {"person": "Personne", "animal": "Animal", "deity": "Divinité", "unknown": "Inconnu", "male": "Masculin", "female": "Féminin", "agent": "Actif", "recipient": "Réceptif", "both": "Mutuel ou solitaire", "unclear": "Incertain", "none": "Sans rôle", "other": "Autre", "excitement": "Excitation seule", "unspecified": "Rapport, type non précisé", "not_applicable": "Sans objet"},
   "values": {
     "tags": {
       "abstracts": "Noms abstraits",
@@ -492,6 +524,8 @@
     }
   },
   "grammar": {
+    "punctuation": "ponctuation",
+    "features": {"Mood": "mode", "Tense": "temps", "Voice": "voix", "Person": "personne", "Numb": "nombre", "Case": "cas", "Gend": "genre", "Deg": "degré"},
     "pos": {
       "NOMcom": "nom commun",
       "NOMpro": "nom propre",
