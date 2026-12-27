@@ -122,3 +122,20 @@ h2.src-heading { border-left: 5px solid var(--c); padding-left: .6rem; }
 @keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
 @media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
 #progress { height: .4rem; accent-color: var(--thesis); }
+
+.dict-panel { position: fixed; top: 0; right: 0; bottom: 0; z-index: 30; width: min(30rem, 100%); overflow-y: auto;
+  padding: 1rem 1.25rem; background: #fff; border-left: 1px solid #adb5bd; box-shadow: -.4rem 0 1.5rem rgba(0, 0, 0, .15); }
+.dict-panel[hidden] { display: none; }
+.dict-entry { margin-bottom: 1rem; }
+.dict-entry .sense { display: block; margin-top: .4rem; }
+.dict-entry .level-2 { margin-left: .75rem; }
+.dict-entry .level-3 { margin-left: 1.5rem; }
+.dict-entry .level-4, .dict-entry .level-5 { margin-left: 2.25rem; }
+.dict-entry .sense-n { font-weight: 600; }
+.dict-entry q { quotes: none; font-weight: 500; }
+.dict-entry .rub, .dict-entry .pp, .dict-entry .qq { font-weight: 700; }
+.dict-entry .qq { margin-left: 1rem; }
+.dict-entry:lang(fr) q { font-weight: 600; }
+.dict-entry .aut { font-variant: small-caps; }
+.dict-entry .etym { color: #5c636a; }
+.dict-entry .overline { text-decoration: overline; }

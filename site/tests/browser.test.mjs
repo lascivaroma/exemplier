@@ -325,6 +325,23 @@ test("grammar is chosen by name and only the chosen feature changes", { skip }, 
   assert.doesNotMatch(before[3], /^[A-Z]{3}/);
 });
 
+test("a word opens its dictionary entry", { skip }, async () => {
+  await open("excerpts/100.html");
+  await onPage("excerpts/100.html");
+  await evaluate("document.querySelector('.w[data-l=mentula]').dispatchEvent(new PointerEvent('pointerover', { bubbles: true, pointerType: 'mouse' }))");
+  await until("document.querySelector('#word-pop button')", "the popover");
+  await evaluate("document.querySelector('#word-pop button').click()");
+  await until("document.querySelector('#dict-panel .dict-entry')", "the entry");
+  assert.match(await evaluate("document.querySelector('#dict-panel .dict-entry').textContent"), /membrum virile/);
+  assert.match(await evaluate("document.querySelector('#dict-panel').textContent"), /CC BY-SA/);
+  await evaluate("document.querySelector('#dict-panel [data-dictionary=gaffiot]').click()");
+  await until("document.querySelector('#dict-panel article[lang=fr]')", "the Gaffiot entry");
+  assert.match(await evaluate("document.querySelector('#dict-panel').textContent"), /mentŭla.*CC BY-NC-ND/s);
+  await evaluate("localStorage.removeItem('dictionary')");
+  await evaluate("document.querySelector('#dict-panel .btn-close').click()");
+  assert.ok(await evaluate("document.querySelector('#dict-panel').hidden"));
+});
+
 test("if the data cannot be fetched, the page says so", { skip }, async () => {
   await send("Network.enable");
   await send("Network.setBlockedURLs", { urls: ["*search-index.json*"] });

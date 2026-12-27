@@ -51,3 +51,11 @@ Excerpts 3753 and above were added for passages quoted or cited by A. Richlin, *
 (rev. ed., 1992), and J. N. Adams, “Words for ‘prostitute’ in Latin” (1983). `richlin/index.json` and
 `adams1983/index.json` record the page and the words; each `unresolved.csv` lists the citations that
 were not used. The extraction was made by a language model and has not been proofread by a person.
+
+## Dictionaries
+
+`dictionary/` holds the entries of Lewis and Short and of Gaffiot for the lemmas of the corpus, written by
+`tools/dictionary.py` from [PerseusDL/lexica](https://github.com/PerseusDL/lexica) (`lat.ls.perseus-eng2.xml`, CC BY-SA 4.0)
+and [Gaffiot/digital-gaffiot-json](https://github.com/Gaffiot/digital-gaffiot-json) (`gaffiot.json`). **These files are not
+under the licence of the data.** Gaffiot is CC BY-NC-ND 4.0: the site must stay non-commercial and the text of the entries
+must not be edited. Run the script again when excerpts bring new lemmas.
