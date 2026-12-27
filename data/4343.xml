@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Pline l'Ancien</persName> [<persName xml:lang="eng">Pliny the Elder</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/100219162/</idno><idno type="LC">n79-42075</idno>
+        </author>,
+        <title xml:lang="lat">Naturalis Historia / Historia Naturalis</title>,
+        <biblScope unit="ref">22.22</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0978.phi001.perseus-lat2</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>15</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0978.phi001.perseus-lat2:22.22">
+    <w ref="22.22" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing" ana="#ErnoutVenus">venerem</w>
+    <w ref="22.22" lemma="stimulo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">stimulare</w>
+    <w ref="22.22" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="22.22" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="22.22" lemma="Hesiodus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Hesiodo</w>
+    <w ref="22.22" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="22.22" lemma="Alcaeus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Alcaeo</w>
+    <w ref="22.22" lemma="testis1" pos="NOMcom" msd="Case=Abl|Numb=Plur">testibus</w>
+    <w ref="22.22" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="22.22" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="22.22" lemma="floreo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">florente</w>
+    <w ref="22.22" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">ea</w>
+    <w ref="22.22" lemma="cicada" pos="NOMcom" msd="Case=Acc|Numb=Plur">cicadas</w>
+    <w ref="22.22" lemma="acerriinus" pos="ADJqua" msd="Case=Nom|Numb=Plur">acerriini</w>
+    <w ref="22.22" lemma="cantus" pos="NOMcom" msd="Case=Acc|Numb=Plur">cantus</w>
+    <w ref="22.22" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="22.22" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="22.22" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Plur">mulieres</w>
+    <w ref="22.22" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing">libidinis</w>
+    <w ref="22.22" lemma="auidus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Sup">avidissimas</w>
+    <w ref="22.22" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Plur">virosque</w>
+    <w ref="22.22" lemma="que" pos="CON" msd="MORPH=empty">{virosque}</w>
+    <w ref="22.22" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="22.22" lemma="coitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">coitum</w>
+    <w ref="22.22" lemma="piger" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">pigerrimos</w>
+    <w ref="22.22" lemma="scribo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">scripsere</w>
+    <w ref="22.22" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="22.22" lemma="uelut1" pos="ADVrel" msd="MORPH=empty">velut</w>
+    <w ref="22.22" lemma="prouidentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">providentia</w>
+    <w ref="22.22" lemma="natura" pos="NOMcom" msd="Case=Gen|Numb=Sing">naturae</w>
+    <w ref="22.22" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">hoc</w>
+    <w ref="22.22" lemma="adiumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">adiumento</w>
+    <w ref="22.22" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="22.22" lemma="ualens" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=MascNeut|Deg=Sup">valentissimo</w>
+    <w ref="22.22" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

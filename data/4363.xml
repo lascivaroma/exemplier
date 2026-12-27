@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Cicéron</persName> [<persName xml:lang="eng">Cicero, Marcus Tullius</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/78769600/</idno><idno type="LC">n79-32166</idno>
+        </author>,
+        <title xml:lang="lat">Cato maior de senectute</title>,
+        <biblScope unit="ref">47</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0474.phi051.perseus-lat1</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>23</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0474.phi051.perseus-lat1:47">
+    <w ref="47" lemma="bene" pos="ADV" msd="Deg=Pos">bene</w>
+    <w ref="47" lemma="Sophocles" pos="NOMpro" msd="Case=Nom|Numb=Sing">Sophocles</w>
+    <w ref="47" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="47" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="47" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="47" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="47" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quidam</w>
+    <w ref="47" lemma="iam" pos="ADV" msd="Deg=Pos">iam</w>
+    <w ref="47" lemma="afficio" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">affecto</w>
+    <w ref="47" lemma="aetas" pos="NOMcom" msd="Case=Abl|Numb=Sing">aetate</w>
+    <w ref="47" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">quaereret</w>
+    <w ref="47" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="47" lemma="utor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">utereturne</w>
+    <w ref="47" lemma="ne2" pos="ADV" msd="MORPH=empty">{utereturne}</w>
+    <w ref="47" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Plur">rebus</w>
+    <w ref="47" lemma="Uenereus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos" ana="#ErnoutVenus">veneriis</w>
+    <w ref="47" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="47" lemma="deus" pos="NOMcom" msd="Case=Nom|Numb=Plur">di</w>
+    <w ref="47" lemma="bonus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Comp">meliora</w>
+    <w ref="47" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+    <w ref="47" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="47" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+    <w ref="47" lemma="ego" pos="PROper" msd="Case=Nom|Numb=Sing">ego</w>
+    <w ref="47" lemma="uero3" pos="ADV" msd="Deg=Pos">vero</w>
+    <w ref="47" lemma="istinc" pos="ADV" msd="Deg=Pos">istinc</w>
+    <w ref="47" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="47" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="47" lemma="dominus" pos="NOMcom" msd="Case=Abl|Numb=Sing">domino</w>
+    <w ref="47" lemma="agrestis2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">agresti</w>
+    <w ref="47" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="47" lemma="furiosus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">furioso</w>
+    <w ref="47" lemma="profugio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">profugi</w>
+    <w ref="47" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+    <bibl ref="#levinrichardson"><author>S. Levin-Richardson</author>, <title xml:lang="eng">Facilis hic futuit: Graffiti and Masculinity in Pompeii’s ‘Purpose-Built’ Brothel</title> (Helios 38.1, 2011), <biblScope unit="page">64</biblScope></bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">2192</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-02100.02192.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-02100.02192.manfred-lat1">
+    <w ref="2192" lemma="17" pos="ADJcar" msd="MORPH=empty">XVII</w>
+    <w ref="2192" lemma="kalendae" pos="NOMcom" msd="Case=Acc|Numb=Plur">Kalendas</w>
+    <w ref="2192" lemma="Iulius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">Iulias</w>
+    <w ref="2192" lemma="Hermerus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Hermeros</w>
+    <w ref="2192" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="2192" lemma="Phile" pos="NOMpro" msd="Case=Voc|Numb=Sing">Phile</w>
+    <w ref="2192" lemma="tero" pos="NOMcom" msd="Case=Abl|Numb=Sing">tero</w>
+    <w ref="2192" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="2192" lemma="Caphus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Caphi</w>
+    <w ref="2192" lemma="so" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">so</w>
+    <w ref="2192" lemma="hic2" pos="ADV" msd="Deg=Pos">hic</w>
+    <w ref="2192" lemma="futus" pos="NOMcom" msd="Case=Abl" ana="#levinrichardson">futu</w>
+    <w ref="2192" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erunt</w>
+  </quote>
+</div>

@@ -28,7 +28,7 @@
     <w ref="9251" lemma="flatus" pos="NOMcom" msd="Case=Gen|Numb=Plur|Gend=Masc">flatus</w>
     <w ref="9251" lemma="renes" pos="NOMcom" msd="Case=Acc|Numb=Plur">renes</w>
     <w ref="9251" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
-    <w ref="9251" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">illaeI</w>
+    <w ref="9251" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Fem">illai</w>
     <w ref="9251" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
     <w ref="9251" lemma="succedo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">succedat</w>
     <w ref="9251" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
@@ -37,15 +37,15 @@
     <w ref="9251" lemma="odium" pos="NOMcom" msd="Case=Acc|Numb=Sing">odium</w>
     <w ref="9251" lemma="uir" pos="NOMcom" msd="MORPH=empty">v</w>
     <w ref="9251" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
-    <w ref="9251" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">illeIC</w>
-    <w ref="9251" lemma="illic1" pos="PROdem" msd="Case=Nom|Numb=Sing">illamC</w>
-    <w ref="9251" lemma="oderio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">odeIriat</w>
-    <w ref="9251" lemma="uCuomodo" pos="ADVrel" msd="MORPH=empty">qCuomodo</w>
+    <w ref="9251" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">illic</w>
+    <w ref="9251" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illac</w>
+    <w ref="9251" lemma="odi" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">odiriat</w>
+    <w ref="9251" lemma="quomodo1" pos="ADVrel" msd="MORPH=empty">cuomodo</w>
     <w ref="9251" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
     <w ref="9251" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
     <w ref="9251" lemma="ago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">agere</w>
     <w ref="9251" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
-    <w ref="9251" lemma="illic2" pos="ADV" msd="Case=Acc|Deg=Pos">illaeIc</w>
+    <w ref="9251" lemma="illic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illaic</w>
     <w ref="9251" lemma="quisquam" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">quicquam</w>
     <w ref="9251" lemma="ago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act" ana="#montero">agere</w>
     <w ref="9251" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">possit</w>
@@ -67,7 +67,7 @@
     <w ref="9251" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
     <w ref="9251" lemma="ullus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">ullo</w>
     <w ref="9251" lemma="humanus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=MascNeut|Deg=Pos">humano</w>
-    <w ref="9251" lemma="uCuomodo" pos="ADVint" msd="MORPH=empty">qCuomodo</w>
+    <w ref="9251" lemma="quomodo1" pos="ADVrel" msd="MORPH=empty">cuomodo</w>
     <w ref="9251" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
     <w ref="9251" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Plur|Gend=Com">eis</w>
     <w ref="9251" lemma="desero2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">desertus</w>
@@ -78,9 +78,9 @@
     <w ref="9251" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
     <w ref="9251" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Sing">diem</w>
     <w ref="9251" lemma="nonus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">Nonum</w>
-    <w ref="9251" lemma="KCalendes" pos="NOMpro" msd="Case=Acc|Numb=Plur">KCalendas</w>
+    <w ref="9251" lemma="kalendae" pos="NOMcom" msd="Case=Acc|Numb=Plur">calendas</w>
     <w ref="9251" lemma="Nouember" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">Novembres</w>
-    <w ref="9251" lemma="deIfixCDus" pos="NOMcom" msd="Case=Acc|Numb=Plur">deIfixCDos</w>
+    <w ref="9251" lemma="defigo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">dificdos</w>
     <w ref="9251" lemma="ab" pos="INJ" msd="MORPH=empty">a</w>
     <w ref="9251" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Imp|Tense=Pres|Voice=Act|Person=2">dic</w>
     <w ref="9251" lemma="illic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illaec</w>

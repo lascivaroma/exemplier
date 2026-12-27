@@ -15,6 +15,7 @@ from urllib.parse import urlencode
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 from lxml import etree as ET
+from markupsafe import Markup, escape
 
 SITE_DIR = Path(__file__).resolve().parent
 ROOT_DIR = SITE_DIR.parent
@@ -93,6 +94,27 @@ def parse_tokens(quote):
     return tokens
 
 
+def rich_text(node):
+    """The text of a commentary paragraph as HTML, keeping only italics and small capitals."""
+    out = [str(escape(node.text or ""))]
+    for child in node:
+        inner = rich_text(child)
+        if child.tag == "i":
+            inner = f"<i>{inner}</i>"
+        elif child.tag == "hi":
+            inner = f'<span class="small-caps">{inner}</span>'
+        out.append(str(inner) + str(escape(child.tail or "")))
+    return Markup("".join(out))
+
+
+def parse_commentary(node):
+    """A scholar's own words on the passage: <commentary ref lang> with a translation and paragraphs."""
+    translation = node.find("translation")
+    return {"ref": node.get("ref", "").lstrip("#"), "lang": node.get(XML_LANG),
+            "translation": None if translation is None else rich_text(translation),
+            "paragraphs": [rich_text(p) for p in node.findall("p")]}
+
+
 def parse_excerpt(path):
     root = ET.parse(str(path)).getroot()
     source = root.find("bibl[@type='source']")
@@ -132,6 +154,7 @@ def parse_excerpt(path):
         "bibls": others,
         "bibliography": [b["ref"] for b in others],
         "tokens": parse_tokens(root.find("quote")),
+        "commentaries": [parse_commentary(c) for c in root.findall("commentary")],
         "notes": [n for n in (clean("".join(x.itertext())) for x in root.iter("note")) if n],
     }
 
@@ -420,7 +443,9 @@ def set_montero(excerpts):
                        (("adams", e["adamsPage"] is not None), ("montero", bool(e["montero"])),
                         ("voisenet", "voisenet" in e["bibliography"]),
                         ("adams1983", "adams1983" in e["bibliography"]), ("richlin", "richlin" in e["bibliography"]),
-                        ("ernout", "ErnoutVenus" in e["bibliography"])) if cited]
+                        ("ernout", "ErnoutVenus" in e["bibliography"]),
+                        ("levinrichardson", "levinrichardson" in e["bibliography"]),
+                        ("clerice", "clerice" in e["bibliography"])) if cited]
         e["section"] = list(dict.fromkeys(s for m in e["montero"] for s in m["lineage"]))
         e["term"] = sorted({w for m in e["montero"] for w in m["words"]})
         e["monteroPages"] = sorted({m["page"] for m in e["montero"]})
@@ -446,18 +471,36 @@ def montero_pages(excerpts, lang):
 
 # The studies, by date of publication: reference, year, and the page that follows the book's own order, if any
 WORKS = [("ErnoutVenus", 1956, None), ("voisenet", 1978, "voisenet/index.html"), ("adams", 1982, "adams/index.html"), ("adams1983", 1983, None),
-         ("montero", 1991, "montero/index.html"), ("richlin", 1992, None)]
+         ("montero", 1991, "montero/index.html"), ("richlin", 1992, None),
+         ("levinrichardson", 2011, None), ("clerice", 2022, None)]
 SHORT_NAMES = {"voisenet": "Voisenet", "adams": "Adams 1982", "adams1983": "Adams 1983", "montero": "Montero Cartelle",
-               "richlin": "Richlin", "ErnoutVenus": "Ernout"}
+               "richlin": "Richlin", "ErnoutVenus": "Ernout", "levinrichardson": "Levin-Richardson", "clerice": "Clérice"}
+# Where each study can be found online, when it can
+LINKS = {
+    "adams": "https://www.press.jhu.edu/books/title/2690/latin-sexual-vocabulary",
+    "adams1983": "https://journals.ub.uni-koeln.de/index.php/rhm/article/view/10296",
+    "montero": "https://zenon.dainst.org/Record/000160684",
+    "richlin": "https://doi.org/10.1093/oso/9780195068733.001.0001",
+    "clerice": "https://www.theses.fr/2022LYSE3007",
+    "levinrichardson": "https://classics.washington.edu/research/publications/facilis-hic-futuitgraffiti-and-masculinity-pompeiis-purpose-built-brothel",
+}
 
 
 def scholarship(excerpts):
     """Each study with the number of passages it cites, and the passages any two have in common."""
     cited = {ref: {e["id"] for e in excerpts if ref in e["bibliography"]} for ref, _, _ in WORKS}
-    works = [{"ref": ref, "year": year, "view": view, "count": len(cited[ref]),
+    works = [{"ref": ref, "year": year, "view": view, "url": LINKS.get(ref), "count": len(cited[ref]),
               "only": len(cited[ref] - set().union(*(cited[o] for o, _, _ in WORKS if o != ref)))}
              for ref, year, view in WORKS if cited[ref]]
     return works, {a: {b: len(cited[a] & cited[b]) for b in cited} for a in cited}
+
+
+def set_editions(excerpts):
+    """The printed edition of each excerpt's text, from editions.json (written by tools/editions.py)."""
+    path = ROOT_DIR / "editions.json"
+    editions = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    for e in excerpts:
+        e["edition"] = editions.get(str(e["id"]))
 
 
 def load_corpus(data_dir):
@@ -465,6 +508,7 @@ def load_corpus(data_dir):
     set_authors(excerpts)
     set_centuries(excerpts)
     set_montero(excerpts)
+    set_editions(excerpts)
     # Adams' order first, then what only Montero Cartelle cites, by author.
     excerpts.sort(key=lambda e: (e["adamsPage"] is None, e["adamsPage"] or 0,
                                  fold(e["author"]) if e["adamsPage"] is None else "", e["id"]))
@@ -621,7 +665,7 @@ def render_language(env, out, lang, excerpts):
     # Excerpts not taken from Montero Cartelle's quotations are those of the thesis.
     # Each excerpt is counted once, with the first of these that brought it in: thesis, Montero Cartelle,
     # Voisenet, then the later books.
-    books = {"montero", "voisenet", "adams1983", "richlin"}
+    books = {"montero", "voisenet", "adams1983", "richlin", "ErnoutVenus", "levinrichardson", "clerice"}
     later = [e for e in excerpts if "adams" not in e["bibliography"] and books & set(e["bibliography"])]
     montero = sum(1 for e in later if "montero" in e["bibliography"])
     voisenet = sum(1 for e in later if "montero" not in e["bibliography"] and "voisenet" in e["bibliography"])

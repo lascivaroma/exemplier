@@ -12,9 +12,10 @@
         <biblScope unit="ref">2187</biblScope>
         <idno type="CTS_URN">urn:cts:pompei:cil004-02100.02187.manfred-lat1</idno>
     </bibl>
+    <bibl ref="#levinrichardson"><author>S. Levin-Richardson</author>, <title xml:lang="eng">Facilis hic futuit: Graffiti and Masculinity in Pompeii’s ‘Purpose-Built’ Brothel</title> (Helios 38.1, 2011), <biblScope unit="page">65</biblScope></bibl>
   <quote xml:lang="lat" source="urn:cts:pompei:cil004-02100.02187.manfred-lat1">
     <w ref="2187" lemma="uitalia" pos="NOMcom" msd="Case=Abl|Numb=Sing">Vitalio</w>
     <w ref="2187" lemma="bene" pos="ADV" msd="Deg=Pos">bene</w>
-    <w ref="2187" lemma="futuiEs" pos="VER" msd="Numb=Sing" ana="#montero">futuiEs</w>
+    <w ref="2187" lemma="futuo" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos" ana="#montero">futues</w>
   </quote>
 </div>

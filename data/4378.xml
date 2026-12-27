@@ -1,0 +1,15 @@
+<div type="fragment" ana="">
+    <bibl ref="#levinrichardson"><author>S. Levin-Richardson</author>, <title xml:lang="eng">Facilis hic futuit: Graffiti and Masculinity in Pompeii’s ‘Purpose-Built’ Brothel</title> (Helios 38.1, 2011), <biblScope unit="page">63</biblScope></bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Inscriptions de Pompéi</persName> [<persName xml:lang="eng">Pompeian inscriptions</persName>]
+        </author>,
+        <title xml:lang="lat">CIL IV</title>,
+        <biblScope unit="ref">2194</biblScope>
+        <idno type="CTS_URN">urn:cts:pompei:cil004-02100.02194.manfred-lat1</idno>
+    </bibl>
+  <quote xml:lang="lat" source="urn:cts:pompei:cil004-02100.02194.manfred-lat1">
+    <w ref="2194" lemma="Phoebus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Phoebus</w>
+    <w ref="2194" lemma="paedico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1" ana="#levinrichardson">pedico</w>
+  </quote>
+</div>

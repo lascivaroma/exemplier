@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Virgile</persName> [<persName xml:lang="eng">Vergil/Virgil</persName>]
+            <idno type="VIAF">https://viaf.org/viaf/8194433/</idno><idno type="LC">n79-14062</idno>
+        </author>,
+        <title xml:lang="lat">Aeneis  / Aeneid</title>,
+        <biblScope unit="ref">8.405-8.406</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi0690.phi003.perseus-lat2</idno>
+    </bibl>
+    <bibl ref="#ErnoutVenus"><author>A. Ernout</author>, <title>Venus, venia, Cupido</title>, <biblscope>20</biblscope></bibl>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi0690.phi003.perseus-lat2:8.405-8.406">
+    <w ref="8.405-8.406" lemma="opto" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">optatos</w>
+    <w ref="8.405-8.406" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dedit</w>
+    <w ref="8.405-8.406" lemma="amplexus" pos="NOMcom" msd="Case=Acc|Numb=Plur" ana="#ErnoutVenus">amplexus</w>
+    <w ref="8.405-8.406" lemma="placidus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">placidumque</w>
+    <w ref="8.405-8.406" lemma="que" pos="CON" msd="MORPH=empty">{placidumque}</w>
+    <w ref="8.405-8.406" lemma="peto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">petivit</w>
+    <w ref="8.405-8.406" lemma="coniux" pos="NOMcom" msd="Case=Gen|Numb=Sing">coniugis</w>
+    <w ref="8.405-8.406" lemma="infundo2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">infusus</w>
+    <w ref="8.405-8.406" lemma="gremium" pos="NOMcom" msd="Case=Abl|Numb=Sing">gremio</w>
+    <w ref="8.405-8.406" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="8.405-8.406" lemma="membrum" pos="NOMcom" msd="Case=Acc|Numb=Plur">membra</w>
+    <w ref="8.405-8.406" lemma="sopor" pos="NOMcom" msd="Case=Acc|Numb=Sing">soporem</w>
+    <w ref="8.405-8.406" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

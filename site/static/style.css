@@ -173,3 +173,9 @@ h2.src-heading { border-left: 5px solid var(--c); padding-left: .6rem; }
   border-bottom: 1px solid #dee2e6; }
 .work-year { font-size: 1.2rem; color: #6c757d; font-variant-numeric: tabular-nums; align-self: start; }
 @media (max-width: 40em) { .work-links { grid-column: 2; } }
+.excerpt-edition { font-size: .85rem; color: #495057; margin: .25rem 0 .5rem; }
+
+/* A scholar's commentary on the passage */
+.excerpt-commentary { border-left: 3px solid #282d32; padding-left: 1.25rem; margin-bottom: 2rem; max-width: 46rem; }
+.commentary-translation { font-style: italic; color: #555; margin: 0 0 1rem; }
+.small-caps { font-variant: small-caps; }

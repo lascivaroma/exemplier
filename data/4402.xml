@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+    <bibl ref="#clerice"><author>T. Clérice</author>, <title xml:lang="fra">Détection d’isotopies par apprentissage profond : l’exemple de la sexualité en latin classique et tardif</title> (thèse, Université Lyon 3, 2022), <biblScope unit="chapter">ch. 4, « Attention et faux positifs »</biblScope></bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Priapées</persName> [<persName xml:lang="eng">Priapea</persName>]
+        </author>,
+        <title xml:lang="lat">Priapea</title>,
+        <biblScope unit="ref">31.1-31.2</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1</idno>
+    </bibl>
+    <commentary ref="#clerice" xml:lang="fr">
+        <translation>Tant que tu ne cueilles rien chez moi d’une main effrontée,  /  Tu pourras être plus pudique que Vesta elle-même.</translation>
+        <p>Ici, <i>pudicior</i> reçoit l'attention du modèle et donne une phrase positive 25 % du temps sur 20 modèles. Et le modèle a raison: on est face ici à une traditionnelle menace sexuelle de Priape, gardien des jardins et vergers (visible dans d'autres priapées telles que les 13, 17 – avec la même idée « d'élargissement de l'anus »–, 22, etc.). Par implication, on comprend qu'il y a une punition en cas de vol. La force de l'adynaton formé par le comparatif et le comparé – on ne peut pas être plus pudique que Vesta – ne laissent cependant que peu de doutes sur ce qui sera réservé au porteur d'une main voleuse. L'alternative sous-entendue en opposition à <i>pudicior</i> est celle d'une <i>pedicatio</i>, confirmée par les vers suivants. L'usage des adjectifs moraux tels que <i>pudicus</i>, en hyperbole ou non, sont un des angles morts du corpus de J. N. Adams.</p>
+    </commentary>
+  <quote xml:lang="lat" source="urn:cts:latinLit:phi1103.phi001.lascivaroma-lat1:31.1-31.2">
+    <w ref="31.1-31.2" lemma="donec" pos="CONsub" msd="MORPH=empty">Donec</w>
+    <w ref="31.1-31.2" lemma="proteruus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">proterua</w>
+    <w ref="31.1-31.2" lemma="nihil" pos="PROind" msd="Case=Ind">nil</w>
+    <w ref="31.1-31.2" lemma="ego" pos="PROper" msd="Case=Gen|Numb=Sing">mei</w>
+    <w ref="31.1-31.2" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">manu</w>
+    <w ref="31.1-31.2" lemma="carpo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">carpes</w>
+    <w ref="31.1-31.2" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="31.1-31.2" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">licebit</w>
+    <w ref="31.1-31.2" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="31.1-31.2" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">sis</w>
+    <w ref="31.1-31.2" lemma="pudicus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp" ana="#clerice">pudicior</w>
+    <w ref="31.1-31.2" lemma="Uesta" pos="NOMpro" msd="Case=Nom|Numb=Sing">Vesta</w>
+    <w ref="31.1-31.2" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

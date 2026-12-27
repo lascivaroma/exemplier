@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+    <bibl ref="#clerice"><author>T. Clérice</author>, <title xml:lang="fra">Détection d’isotopies par apprentissage profond : l’exemple de la sexualité en latin classique et tardif</title> (thèse, Université Lyon 3, 2022), <biblScope unit="chapter">ch. 4, « Attention et faux positifs »</biblScope></bibl>
+    <bibl type="source">
+        <author>
+            <persName xml:lang="fr">Vindicianus</persName> [<persName xml:lang="eng">Vindicianus</persName>]
+        </author>,
+        <title xml:lang="lat">Epitome anonyma (quae gynaecia uocatur), recensio Li</title>,
+        <biblScope unit="ref">12</biblScope>
+        <idno type="CTS_URN">urn:cts:latinLit:stoa0293b.stoa003.digilibLT-lat1</idno>
+    </bibl>
+    <commentary ref="#clerice" xml:lang="fr">
+        <translation>Et l'uterus est musclé par l'extérieur, son cou est aligné avec ce lieu, son cou s'étend jusqu'au lieu, dans lequel les choses de Venus sont accomplies et où le sperme se mélange et où la conception, si la nature le veut, se fait du sang de l'homme et de la femme.</translation>
+        <p>Il s'agit encore de faux positifs « vrais positifs », donc des données d'entraînement mal classées et non répertoriées par J. N. Adams et le LLT, de données présentant des problèmes de lemmatisation qui ont empêché le recensement, ou enfin de données qui étaient absentes du corpus au moment de la compilation du catalogue d'exemples.</p>
+        <p>Ces quatre extraits de trois auteurs différents sont tous tardifs et proposent tous une analyse des corps, qu'il s'agisse de discours médicalisant chez Caelius Aurelianus et Vindicianus Afer, ou d'interprétation du rôle de chaque partie du corps dans une exégèse chez Eucher. Les mots qui y retiennent l'attention sont majoritairement connus du corpus d'Adams du lexique médical de la sexualité (<i>vulva, genitalia, genitalium, seminis</i>). Pour <i>corruptus</i>, précédé de <i>seminis</i> (fr. semence), on se trouve face à deux tropes classiques de l'expression de la sexualité en latin: d'une part, la corruption (notamment des moeurs en latin tardif; d'autre part, d'un sperme ou d'une relation sexuelle corrompue par les règles. Particularité du premier extrait de Vindicianus, d'après le commentaire de Louise Cilliers sur une recension différente (Cilliers, <i>The Journal of Medieval Latin</i> 15, 2005, p. 236), l'alternance <i>collum</i>/<i>ceruix</i> servirait à éviter une répétition et désignerait <i>in extenso</i> le vagin (<i>cuius collum</i>: le cou de la matrice), là où <i>vulva</i> désignerait l'utérus et non ce que l'on appelle aujourd'hui la vulve.</p>
+    </commentary>
+  <quote xml:lang="lat" source="urn:cts:latinLit:stoa0293b.stoa003.digilibLT-lat1:12">
+    <w ref="12" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="12" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="12" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="12" lemma="foris2" pos="ADV" msd="Deg=Pos">foris</w>
+    <w ref="12" lemma="neruosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">neruosa</w>
+    <w ref="12" lemma="uulua" pos="NOMcom" msd="Case=Nom|Numb=Sing" ana="#clerice">uulua</w>
+    <w ref="12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="12" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="12" lemma="collum" pos="NOMcom" msd="Case=Nom|Numb=Sing">collum</w>
+    <w ref="12" lemma="directus" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">directum</w>
+    <w ref="12" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="12" lemma="pono" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">positum</w>
+    <w ref="12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="12" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="12" lemma="ceruix" pos="NOMcom" msd="Case=Nom|Numb=Sing">ceruix</w>
+    <w ref="12" lemma="erigo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">erigitur</w>
+    <w ref="12" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="12" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="12" lemma="locus" pos="NOMcom" msd="Case=Acc|Numb=Sing">locum</w>
+    <w ref="12" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="12" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="12" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="12" lemma="res" pos="NOMcom" msd="Case=Nom|Numb=Plur">res</w>
+    <w ref="12" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing" ana="#clerice">Veneris</w>
+    <w ref="12" lemma="perficio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">perficiuntur</w>
+    <w ref="12" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="12" lemma="sperma" pos="NOMcom" msd="Case=Nom|Numb=Sing">sperma</w>
+    <w ref="12" lemma="misceo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">miscetur</w>
+    <w ref="12" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="12" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fit</w>
+    <w ref="12" lemma="conceptio" pos="NOMcom" msd="Case=Nom|Numb=Sing">conceptio</w>
+    <w ref="12" lemma="natura" pos="NOMcom" msd="Case=Abl|Numb=Sing">natura</w>
+    <w ref="12" lemma="uolo3" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">uolente</w>
+    <w ref="12" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="12" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">uiri</w>
+    <w ref="12" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="12" lemma="mulier" pos="NOMcom" msd="Case=Gen|Numb=Sing">mulieris</w>
+    <w ref="12" lemma="sanguis" pos="NOMcom" msd="Case=Abl|Numb=Sing">sanguine</w>
+    <w ref="12" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>
