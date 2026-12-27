@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 169D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169D">
+    <w ref="169D" lemma="igitur" pos="CONcoo" msd="MORPH=empty">Igitur</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="169D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="169D" lemma="principium" pos="NOMcom" msd="Case=Acc|Numb=Sing">principium</w>
+    <w ref="169D" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">hujus</w>
+    <w ref="169D" lemma="captiosus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">captiosi</w>
+    <w ref="169D" lemma="capitulum" pos="NOMcom" msd="Case=Gen|Numb=Sing">capituli</w>
+    <w ref="169D" lemma="redeo1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=1">redeamus</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicitur</w>
+    <w ref="169D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="169D" lemma="quia" pos="CONsub" msd="MORPH=empty">Quia</w>
+    <w ref="169D" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="169D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="169D" lemma="profero" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">prolato</w>
+    <w ref="169D" lemma="monachus" pos="NOMcom" msd="Case=Gen|Numb=Sing">monachi</w>
+    <w ref="169D" lemma="uotum" pos="NOMcom" msd="Case=Abl|Numb=Sing">voto</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="169D" lemma="puella" pos="NOMcom" msd="Case=Abl|Numb=Sing">puella</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="169D" lemma="meretrix" pos="NOMcom" msd="Case=Abl|Numb=Sing">meretrice</w>
+    <w ref="169D" lemma="pecco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">peccans</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="169D" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Masc">duos</w>
+    <w ref="169D" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="169D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

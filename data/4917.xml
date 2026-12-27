@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">Canones editi sub Edgardo rege</title>
+    <biblScope unit="ref">PL 138, 508C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.canones-editi-sub-edgardo-rege:508C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.canones-editi-sub-edgardo-rege:508C">
+    <w ref="508C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="508C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="508C" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">velit</w>
+    <w ref="508C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="508C" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="508C" lemma="iniuste" pos="ADV" msd="Deg=Pos">injuste</w>
+    <w ref="508C" lemma="coeo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">coire</w>
+    <w ref="508C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="508C" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="508C" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="508C" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="508C" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="508C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="508C" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="508C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

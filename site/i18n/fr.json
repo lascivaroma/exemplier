@@ -1,5 +1,16 @@
 {
   "ui": {
+    "correct_language": "Langue",
+    "correct_source": "Source de la traduction",
+    "correct_translation_help": "Ajoutez, corrigez ou retirez une traduction. Indiquez sa provenance (traducteur, ouvrage, année), ou qu’elle est de vous, auquel cas elle est partagée sous CC BY 4.0.",
+    "correct_need_source": "Indiquez la source de la traduction.",
+    "detector_tag": "Détecteur",
+    "detector_title": "Repéré par un classifieur",
+    "detector_note": "Un classifieur a repéré ce passage et deux modèles de langue l’ont jugé sexuel ; personne ne l’a vérifié",
+    "zone_translation": "Traduction",
+    "translation_source": "Source",
+    "translation_passage": "Associée automatiquement d’après la référence : elle peut couvrir plus ou moins que le latin ci-dessus.",
+    "translation_canon": "Associée automatiquement : le canon le plus proche de cet ouvrage, qui peut traduire un pénitentiel parallèle, avec d’autres mots ou d’autres peines.",
     "html_lang": "fr",
     "edition": "Édition",
     "edition_unknown": "non renseignée",
@@ -521,6 +532,7 @@
       "undeterminable": "Indéterminable"
     },
     "bibliography": {
+      "detector": "Repéré par un classifieur",
       "adams": "Adams, The Latin Sexual Vocabulary",
       "TLL": "Thesaurus linguae Latinae",
       "ErnoutVenus": "Ernout, « Venus, venia, Cupido »",
@@ -540,7 +552,8 @@
       "richlin": "Richlin",
       "ernout": "Ernout",
       "levinrichardson": "Levin-Richardson",
-      "clerice": "Clérice"
+      "clerice": "Clérice",
+      "detector": "Repéré par un classifieur"
     }
   },
   "grammar": {

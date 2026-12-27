@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ratherius Veronensis</persName>
+      <persName xml:lang="eng">Ratherius Veronensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100197987</idno>
+    </author>
+    <title xml:lang="lat">De contemptu canonum</title>
+    <biblScope unit="ref">PL 136, 507C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ratherius-veronensis.de-contemptu-canonum:507C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ratherius-veronensis.de-contemptu-canonum:507C">
+    <w ref="507C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="507C" lemma="genitalis" pos="NOMcom" msd="Case=Gen|Numb=Plur">genitalium</w>
+    <w ref="507C" lemma="adeo2" pos="ADV" msd="Deg=Pos">adeo</w>
+    <w ref="507C" lemma="deuastor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">devastetur</w>
+    <w ref="507C" lemma="lasciuia" pos="NOMcom" msd="Case=Nom|Numb=Sing">lascivia</w>
+    <w ref="507C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507C" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="507C" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="507C" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="507C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="507C" lemma="exerceo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">exercet</w>
+    <w ref="507C" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illam</w>
+    <w ref="507C" lemma="opus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">opere</w>
+    <w ref="507C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507C" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="507C" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">hac</w>
+    <w ref="507C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="507C" lemma="recedo1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">recedens</w>
+    <w ref="507C" lemma="cogitatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">cogitatione</w>
+    <w ref="507C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507C" lemma="ponderosus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">ponderosi</w>
+    <w ref="507C" lemma="numquam" pos="ADVneg" msd="MORPH=empty">nunquam</w>
+    <w ref="507C" lemma="ritus" pos="NOMcom" msd="Case=Abl|Numb=Sing">ritu</w>
+    <w ref="507C" lemma="quiesco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">quiescat</w>
+    <w ref="507C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Jérôme</persName>
+      <persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147024</idno>
+    </author>
+    <title xml:lang="lat">Commentaria in Osee</title>
+    <biblScope unit="ref">PL 25, 851B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-stridonensis-879.commentaria-in-osee:851B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-stridonensis-879.commentaria-in-osee:851B">
+    <w ref="851B" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="851B" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">aliis</w>
+    <w ref="851B" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="851B" lemma="locus" pos="NOMcom" msd="Case=Abl|Numb=Plur">locis</w>
+    <w ref="851B" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Plur">viros</w>
+    <w ref="851B" lemma="exseco" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">exsectos</w>
+    <w ref="851B" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="851B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="851B" lemma="cADEs" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">CADESIM</w>
+    <w ref="851B" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="851B" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+  </quote>
+</div>

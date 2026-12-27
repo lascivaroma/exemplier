@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Alcuinus</persName>
+      <persName xml:lang="eng">Alcuinus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/96533523</idno>
+    </author>
+    <title xml:lang="lat">Interrogationes et responsiones in Genesin</title>
+    <biblScope unit="ref">PL 100, 550B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:alcuinus.interrogationes-et-responsiones-in-genesin:550B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:alcuinus.interrogationes-et-responsiones-in-genesin:550B">
+    <w ref="550B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="550B" lemma="exter" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">extremo</w>
+    <w ref="550B" lemma="uoluptas" pos="NOMcom" msd="Case=Gen|Numb=Sing">voluptatis</w>
+    <w ref="550B" lemma="aestus" pos="NOMcom" msd="Case=Abl|Numb=Sing">aestu</w>
+    <w ref="550B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="550B" lemma="quo1" pos="ADVrel" msd="MORPH=empty">quo</w>
+    <w ref="550B" lemma="concipio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">concipiunt</w>
+    <w ref="550B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="550B" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascFem">talem</w>
+    <w ref="550B" lemma="suboles" pos="NOMcom" msd="Case=Acc|Numb=Sing">sobolem</w>
+    <w ref="550B" lemma="procreo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">procreent</w>
+    <w ref="550B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="550B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="550B" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="550B" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">ipsum</w>
+    <w ref="550B" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="550B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="550B" lemma="equa" pos="NOMcom" msd="Case=Gen|Numb=Plur">equarum</w>
+    <w ref="550B" lemma="grex" pos="NOMcom" msd="Case=Abl|Numb=Plur">gregibus</w>
+    <w ref="550B" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="550B" lemma="Hispani" pos="NOMpro" msd="Case=Acc|Numb=Plur">Hispanos</w>
+    <w ref="550B" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">dicatur</w>
+    <w ref="550B" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fieri</w>
+    <w ref="550B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

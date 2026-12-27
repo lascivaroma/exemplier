@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 430D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:430D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:430D">
+    <w ref="430D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="430D" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="430D" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">fornicatur</w>
+    <w ref="430D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="430D" lemma="primus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Sup">primus</w>
+    <w ref="430D" lemma="cano" pos="NOMcom" msd="Case=Abl|Numb=Sing">canon</w>
+    <w ref="430D" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">judicat</w>
+    <w ref="430D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="430D" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="430D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="430D" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="430D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

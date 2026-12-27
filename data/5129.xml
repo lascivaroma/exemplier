@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">Judicium poenitentis</title>
+    <biblScope unit="ref">PL 138, 980B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.judicium-poenitentis:980B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.judicium-poenitentis:980B">
+    <w ref="980B" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">Nubsisti</w>
+    <w ref="980B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="980B" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="980B" lemma="tuus" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=Fem">tua</w>
+    <w ref="980B" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="980B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="980B" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">alia</w>
+    <w ref="980B" lemma="foemina" pos="NOMcom" msd="Case=Abl|Numb=Sing">foemina</w>
+    <w ref="980B" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="980B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="980B" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="980B" lemma="pario2" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">partum</w>
+    <w ref="980B" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="980B" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="980B" lemma="pario2" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Par|Tense=Perf|Voice=Pass">partum</w>
+    <w ref="980B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="980B" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="980B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="980B" lemma="poeniteus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">poeniteas</w>
+    <w ref="980B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

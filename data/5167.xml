@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Regino Prumiensis</persName>
+      <persName xml:lang="eng">Regino Prumiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/62341245</idno>
+    </author>
+    <title xml:lang="lat">De ecclesiasticis disciplinis</title>
+    <biblScope unit="ref">PL 132, 331C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:331C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:331C">
+    <w ref="331C" lemma="monachus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Monachi</w>
+    <w ref="331C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="331C" lemma="gradus" pos="NOMcom" msd="Case=Abl|Numb=Sing">gradu</w>
+    <w ref="331C" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicationem</w>
+    <w ref="331C" lemma="facio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">facientes</w>
+    <w ref="331C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="331C" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="331C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="331C" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="331C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

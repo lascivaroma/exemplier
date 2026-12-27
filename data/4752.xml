@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Fragmenta ex collectoribus canonum</title>
+    <biblScope unit="ref">PL 99, 970D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:970D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:970D">
+    <w ref="970D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="970D" lemma="adolescens1" pos="NOMcom" msd="Case=Nom|Numb=Sing">adolescens</w>
+    <w ref="970D" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Sing">sororem</w>
+    <w ref="970D" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="970D" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">duxerit</w>
+    <w ref="970D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="970D" lemma="quinque" pos="ADJcar" msd="Case=Ind">quinque</w>
+    <w ref="970D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="970D" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="970D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

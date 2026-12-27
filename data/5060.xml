@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gratianus</persName>
+      <persName xml:lang="eng">Gratianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33242385</idno>
+    </author>
+    <title xml:lang="lat">Concordia discordantium canonum</title>
+    <biblScope unit="ref">PL 187, 1502C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1502C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1502C">
+    <w ref="1502C" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Sing">Sororem</w>
+    <w ref="1502C" lemma="uxor" pos="NOMcom" msd="Case=Gen|Numb=Sing">uxoris</w>
+    <w ref="1502C" lemma="polluens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">polluens</w>
+    <w ref="1502C" lemma="neuter" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">neutram</w>
+    <w ref="1502C" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">habere</w>
+    <w ref="1502C" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="1502C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

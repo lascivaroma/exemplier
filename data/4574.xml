@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Eadmerus Cantuariensis</persName>
+      <persName xml:lang="eng">Eadmerus Cantuariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/12442856</idno>
+    </author>
+    <title xml:lang="lat">De S. Anselmi similitudinibus</title>
+    <biblScope unit="ref">PL 159, 619C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:eadmerus-cantuariensis.de-s-anselmi-similitudinibus:619C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:eadmerus-cantuariensis.de-s-anselmi-similitudinibus:619C">
+    <w ref="619C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="619C" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="619C" lemma="adultero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">adulteratur</w>
+    <w ref="619C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="619C" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="619C" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">ea</w>
+    <w ref="619C" lemma="solus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascNeut">solum</w>
+    <w ref="619C" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">facit</w>
+    <w ref="619C" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="619C" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="619C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="619C" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="619C" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="619C" lemma="uitium" pos="NOMcom" msd="Case=Nom|Numb=Sing">vitium</w>
+    <w ref="619C" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipsum</w>
+    <w ref="619C" lemma="delecto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">delectat</w>
+    <w ref="619C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

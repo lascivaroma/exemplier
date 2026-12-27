@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Tertullien</persName>
+      <persName xml:lang="eng">Tertullian, ca. 160-ca. 230</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100226395</idno>
+    </author>
+    <title xml:lang="lat">De resurrectione carnis</title>
+    <biblScope unit="ref">PL 2, 883B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:tertullianus.de-resurrectione-carnis:883B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:tertullianus.de-resurrectione-carnis:883B">
+    <w ref="883B" lemma="quot2" pos="PROint" msd="Case=Ind">quot</w>
+    <w ref="883B" lemma="sterilis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">steriles</w>
+    <w ref="883B" lemma="uterque" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">utriusque</w>
+    <w ref="883B" lemma="natura" pos="NOMcom" msd="Case=Gen|Numb=Sing">naturae</w>
+    <w ref="883B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="883B" lemma="infructuosus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">infructuosis</w>
+    <w ref="883B" lemma="genitalis" pos="NOMcom" msd="Case=Abl|Numb=Plur|Deg=Pos">genitalibus</w>
+    <w ref="883B" lemma="struo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">structi</w>
+    <w ref="883B" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

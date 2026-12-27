@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 926A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:926A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:926A">
+    <w ref="926A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="926A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="926A" lemma="quilibet" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Masc">cujuslibet</w>
+    <w ref="926A" lemma="animal" pos="NOMcom" msd="Case=Gen|Numb=Sing">animalis</w>
+    <w ref="926A" lemma="commixtio" pos="NOMcom" msd="Case=Abl|Numb=Sing">commixtione</w>
+    <w ref="926A" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">peccaverit</w>
+    <w ref="926A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="926A" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="926A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="926A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="926A" lemma="humilitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">humilitate</w>
+    <w ref="926A" lemma="subiaceo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">subjaceat</w>
+    <w ref="926A" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="926A" lemma="Ecclesia" pos="NOMpro" msd="Case=Gen|Numb=Sing">Ecclesiae</w>
+    <w ref="926A" lemma="ianua" pos="NOMcom" msd="Case=Acc|Numb=Sing">januam</w>
+    <w ref="926A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

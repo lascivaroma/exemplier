@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gregorius Turonensis</persName>
+      <persName xml:lang="eng">Gregorius Turonensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95289837</idno>
+    </author>
+    <title xml:lang="lat">Historia Francorum</title>
+    <biblScope unit="ref">PL 71, 475C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gregorius-turonensis.historia-francorum:475C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gregorius-turonensis.historia-francorum:475C">
+    <w ref="475C" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="475C" lemma="saepe" pos="ADV" msd="Deg=Comp">saepius</w>
+    <w ref="475C" lemma="uir" pos="NOMcom" msd="Case=Dat|Numb=Plur">viris</w>
+    <w ref="475C" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="475C" lemma="pudendus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">pudenda</w>
+    <w ref="475C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="475C" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">ipsis</w>
+    <w ref="475C" lemma="uenter" pos="NOMcom" msd="Case=Gen|Numb=Sing">ventris</w>
+    <w ref="475C" lemma="pellis" pos="NOMcom" msd="Case=Abl|Numb=Plur">pellibus</w>
+    <w ref="475C" lemma="incido1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">incidit</w>
+    <w ref="475C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="475C" lemma="femina" pos="NOMcom" msd="Case=Dat|Numb=Plur">feminis</w>
+    <w ref="475C" lemma="secretus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Comp">secretiora</w>
+    <w ref="475C" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="475C" lemma="locus" pos="NOMcom" msd="Case=Acc|Numb=Plur">loca</w>
+    <w ref="475C" lemma="lamina" pos="NOMcom" msd="Case=Abl|Numb=Plur">laminis</w>
+    <w ref="475C" lemma="candeo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">candentibus</w>
+    <w ref="475C" lemma="peruro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">perussit</w>
+    <w ref="475C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="475C" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="475C" lemma="et1" pos="ADV" msd="MORPH=empty">et</w>
+    <w ref="475C" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">multa</w>
+    <w ref="475C" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">alia</w>
+    <w ref="475C" lemma="inique" pos="ADV" msd="Deg=Pos">inique</w>
+    <w ref="475C" lemma="gero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">gessit</w>
+    <w ref="475C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="475C" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="475C" lemma="taceo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">tacere</w>
+    <w ref="475C" lemma="bene" pos="ADV" msd="Deg=Comp">melius</w>
+    <w ref="475C" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">putavi</w>
+    <w ref="475C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

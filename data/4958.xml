@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Palladius</persName>
+      <persName xml:lang="eng">Palladius Bishop of Aspuna ca. 430</persName>
+      <idno type="VIAF">https://viaf.org/viaf/61550437</idno>
+    </author>
+    <title xml:lang="lat">Historia Lausiaca</title>
+    <biblScope unit="ref">PL 73, 1130A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:palladius-helenopolitanus.historia-lausiaca:1130A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:palladius-helenopolitanus.historia-lausiaca:1130A">
+    <w ref="1130A" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">meque</w>
+    <w ref="1130A" lemma="que" pos="CON" msd="MORPH=empty">{meque}</w>
+    <w ref="1130A" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="1130A" lemma="adeo2" pos="ADV" msd="Deg=Pos">adeo</w>
+    <w ref="1130A" lemma="commoueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">commovit</w>
+    <w ref="1130A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1130A" lemma="puto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=1">putarem</w>
+    <w ref="1130A" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="1130A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1130A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="1130A" lemma="coeo1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">coivisse</w>
+    <w ref="1130A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

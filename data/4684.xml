@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Willelmus Pictavensis</persName>
+      <persName xml:lang="eng">Willelmus Pictavensis</persName>
+    </author>
+    <title xml:lang="lat">Gesta Willelmi Conquestoris</title>
+    <biblScope unit="ref">PL 149, 1261D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:willelmus-pictavensis.gesta-willelmi-conquestoris:1261D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:willelmus-pictavensis.gesta-willelmi-conquestoris:1261D">
+    <w ref="1261D" lemma="tutus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">Tutae</w>
+    <w ref="1261D" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erant</w>
+    <w ref="1261D" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1261D" lemma="uis" pos="NOMcom" msd="Case=Abl|Numb=Sing">vi</w>
+    <w ref="1261D" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Plur">mulieres</w>
+    <w ref="1261D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1261D" lemma="quam1" pos="PROrel" msd="MORPH=empty">quam</w>
+    <w ref="1261D" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="1261D" lemma="amator" pos="NOMcom" msd="Case=Nom|Numb=Plur">amatores</w>
+    <w ref="1261D" lemma="infero" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inferunt</w>
+    <w ref="1261D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

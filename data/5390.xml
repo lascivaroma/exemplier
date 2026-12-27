@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Angelramnus Metensis</persName>
+      <persName xml:lang="eng">Angelramnus Metensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/286961554</idno>
+    </author>
+    <title xml:lang="lat">Collectio canonum</title>
+    <biblScope unit="ref">PL 96, 1037C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:angelramnus-metensis.collectio-canonum:1037C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:angelramnus-metensis.collectio-canonum:1037C">
+    <w ref="1037C" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="1037C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1037C" lemma="ut4" pos="CONsub" msd="MORPH=empty">Ut</w>
+    <w ref="1037C" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Plur">feminae</w>
+    <w ref="1037C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="1037C" lemma="partus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">partus</w>
+    <w ref="1037C" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Masc">suos</w>
+    <w ref="1037C" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="1037C" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">fornicatione</w>
+    <w ref="1037C" lemma="neco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">necant</w>
+    <w ref="1037C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1037C" lemma="decinnius" pos="NOMcom" msd="Case=Abl|Numb=Sing">decennio</w>
+    <w ref="1037C" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="1037C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

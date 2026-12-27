@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Lactance</persName>
+      <persName xml:lang="eng">Lactantius, ca. 240-ca. 320.</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100198064</idno>
+    </author>
+    <title xml:lang="lat">Liber de mortibus persecutorum</title>
+    <biblScope unit="ref">PL 7, 246A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:lactantius.liber-de-mortibus-persecutorum:246A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:lactantius.liber-de-mortibus-persecutorum:246A">
+    <w ref="246A" lemma="nascor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">Nascitur</w>
+    <w ref="246A" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="246A" lemma="ulcus" pos="NOMcom" msd="Case=Nom|Numb=Sing">ulcus</w>
+    <w ref="246A" lemma="malum1" pos="NOMcom" msd="Case=Nom|Numb=Sing">malum</w>
+    <w ref="246A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="246A" lemma="inferus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Comp">inferiori</w>
+    <w ref="246A" lemma="pars" pos="NOMcom" msd="Case=Abl|Numb=Sing">parte</w>
+    <w ref="246A" lemma="genitalis" pos="NOMcom" msd="Case=Gen|Numb=Plur">genitalium</w>
+    <w ref="246A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="246A" lemma="serpo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">serpitque</w>
+    <w ref="246A" lemma="que" pos="CON" msd="MORPH=empty">{serpitque}</w>
+    <w ref="246A" lemma="late" pos="ADV" msd="Deg=Comp">latius</w>
+    <w ref="246A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,70 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rabanus Maurus</persName>
+      <persName xml:lang="eng">Rabanus Maurus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147534</idno>
+    </author>
+    <title xml:lang="lat">De universo</title>
+    <biblScope unit="ref">PL 111, 431D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rabanus-maurus.de-universo:431D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rabanus-maurus.de-universo:431D">
+    <w ref="431D" lemma="Pilosii" pos="NOMpro" msd="Case=Nom|Numb=Plur">Pilosi</w>
+    <w ref="431D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="431D" lemma="graece" pos="ADV" msd="Deg=Pos">Graece</w>
+    <w ref="431D" lemma="Panita" pos="NOMpro" msd="Case=Nom|Numb=Plur">Panitae</w>
+    <w ref="431D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431D" lemma="latine" pos="ADV" msd="Deg=Pos">Latine</w>
+    <w ref="431D" lemma="incubium" pos="NOMcom" msd="Case=Nom">Incubi</w>
+    <w ref="431D" lemma="appello1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">appellantur</w>
+    <w ref="431D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431D" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="431D" lemma="inuus" pos="ADJqua" msd="Deg=Pos">Invi</w>
+    <w ref="431D" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="431D" lemma="ineo1" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">ineundo</w>
+    <w ref="431D" lemma="passim" pos="ADV" msd="Deg=Pos">passim</w>
+    <w ref="431D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="431D" lemma="animal" pos="NOMcom" msd="Case=Abl|Numb=Plur">animalibus</w>
+    <w ref="431D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431D" lemma="unde1" pos="ADVrel" msd="MORPH=empty">unde</w>
+    <w ref="431D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="431D" lemma="incubo2" pos="NOMcom" msd="Case=Nom">Incubi</w>
+    <w ref="431D" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicuntur</w>
+    <w ref="431D" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="431D" lemma="incumbo" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">incumbendo</w>
+    <w ref="431D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431D" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="431D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="431D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431D" lemma="stupro" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">stuprando</w>
+    <w ref="431D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="431D" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="431D" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="431D" lemma="improbus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">improbi</w>
+    <w ref="431D" lemma="exsisto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">existunt</w>
+    <w ref="431D" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="431D" lemma="mulier" pos="NOMcom" msd="Case=Dat|Numb=Plur">mulieribus</w>
+    <w ref="431D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="431D" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Fem">earum</w>
+    <w ref="431D" lemma="perago" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">peragunt</w>
+    <w ref="431D" lemma="concubitus" pos="NOMcom" msd="Case=Acc">concubitum</w>
+    <w ref="431D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431D" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Masc">quos</w>
+    <w ref="431D" lemma="daemon" pos="NOMcom" msd="Case=Acc|Numb=Plur">daemones</w>
+    <w ref="431D" lemma="Galli" pos="NOMpro" msd="Case=Nom|Numb=Plur">Galli</w>
+    <w ref="431D" lemma="Dusio" pos="NOMpro" msd="Case=Acc|Numb=Plur">Dusios</w>
+    <w ref="431D" lemma="nuncupo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">nuncupant</w>
+    <w ref="431D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431D" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="431D" lemma="assidue" pos="ADV" msd="Deg=Pos">assidue</w>
+    <w ref="431D" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="431D" lemma="immunditia" pos="NOMcom" msd="Case=Acc|Numb=Sing">immunditiam</w>
+    <w ref="431D" lemma="perago" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">peragunt</w>
+    <w ref="431D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Regino Prumiensis</persName>
+      <persName xml:lang="eng">Regino Prumiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/62341245</idno>
+    </author>
+    <title xml:lang="lat">De ecclesiasticis disciplinis</title>
+    <biblScope unit="ref">PL 132, 328B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:328B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:328B">
+    <w ref="328B" lemma="similiter" pos="ADV" msd="Deg=Pos">Similiter</w>
+    <w ref="328B" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="328B" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Plur">mulieribus</w>
+    <w ref="328B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="328B" lemma="pater" pos="NOMcom" msd="Case=Dat|Numb=Sing">patri</w>
+    <w ref="328B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="328B" lemma="clanculum" pos="ADJqua" msd="Case=Abl|Numb=Sing">clanculo</w>
+    <w ref="328B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="328B" lemma="concubitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">concubitu</w>
+    <w ref="328B" lemma="prosterno" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">prostraverunt</w>
+    <w ref="328B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="328B" lemma="filius" pos="NOMcom" msd="Case=Dat|Numb=Sing">filio</w>
+    <w ref="328B" lemma="obseruo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">observandum</w>
+    <w ref="328B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="328B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="328B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="328B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="328B" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Fem">duabus</w>
+    <w ref="328B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="328B" lemma="absconse" pos="ADV" msd="MORPH=empty">absconse</w>
+    <w ref="328B" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Plur">sororibus</w>
+    <w ref="328B" lemma="polluo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">pollutos</w>
+    <w ref="328B" lemma="cognosco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">cognoscunt</w>
+    <w ref="328B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

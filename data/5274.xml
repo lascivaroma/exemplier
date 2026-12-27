@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Prudentius</persName>
+      <persName xml:lang="eng">Prudentius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/2485460</idno>
+    </author>
+    <title xml:lang="lat">Contra Symmachum</title>
+    <biblScope unit="ref">PL 60, 131B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:prudentius.contra-symmachum:131B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:prudentius.contra-symmachum:131B">
+    <w ref="131B" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="131B" lemma="furtiuus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">furtivus</w>
+    <w ref="131B" lemma="amor" pos="NOMcom" msd="Case=Nom|Numb=Sing">amor</w>
+    <w ref="131B" lemma="iuuenis1" pos="NOMcom" msd="Case=Gen|Numb=Plur">juvenum</w>
+    <w ref="131B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="131B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="131B" lemma="deprehendo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">deprensa</w>
+    <w ref="131B" lemma="iugalis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">jugalis</w>
+  </quote>
+</div>

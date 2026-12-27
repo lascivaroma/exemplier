@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Jérôme</persName>
+      <persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147024</idno>
+    </author>
+    <title xml:lang="lat">Liber Levitici</title>
+    <biblScope unit="ref">PL 28, 325A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-stridonensis-879.liber-levitici:325A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-stridonensis-879.liber-levitici:325A">
+    <w ref="325A" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="325A" lemma="caisus" pos="ADJord" msd="Case=Acc|Numb=Sing">C.</w>
+    <w ref="325A" lemma="66" pos="ADJcar" msd="MORPH=empty">LXVI</w>
+    <w ref="325A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="325A" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="325A" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="325A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="325A" lemma="succumbo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">succubuerit</w>
+    <w ref="325A" lemma="quilibet" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">cuilibet</w>
+    <w ref="325A" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">jumento</w>
+    <w ref="325A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="325A" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="325A" lemma="interficio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">interficietur</w>
+    <w ref="325A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="325A" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Masc">eo</w>
+    <w ref="325A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="325A" lemma="sanguis" pos="NOMcom" msd="Case=Nom|Numb=Sing">sanguis</w>
+    <w ref="325A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Masc">eorum</w>
+    <w ref="325A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="325A" lemma="super2" pos="PRE" msd="MORPH=empty">super</w>
+    <w ref="325A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="325A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

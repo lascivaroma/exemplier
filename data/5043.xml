@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Anselmus Cantuariensis</persName>
+      <persName xml:lang="eng">Anselmus Cantuariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100187025</idno>
+    </author>
+    <title xml:lang="lat">Carmen de contemptu mundi</title>
+    <biblScope unit="ref">PL 158, 697C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:anselmus-cantuariensis.carmen-de-contemptu-mundi:697C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:anselmus-cantuariensis.carmen-de-contemptu-mundi:697C">
+    <w ref="697C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="697C" lemma="pulcher" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">pulchram</w>
+    <w ref="697C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="697C" lemma="moechus" pos="NOMcom" msd="Case=Acc|Numb=Plur">moechos</w>
+    <w ref="697C" lemma="anxius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">anxius</w>
+    <w ref="697C" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="697C" lemma="timeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">timet</w>
+    <w ref="697C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

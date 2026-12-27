@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Heterius Uxamensis</persName>
+      <persName xml:lang="eng">Heterius Uxamensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/64346408</idno>
+    </author>
+    <title xml:lang="lat">Epistola</title>
+    <biblScope unit="ref">PL 96, 912B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:heterius-uxamensis.epistola:912B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:heterius-uxamensis.epistola:912B">
+    <w ref="912B" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="912B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="912B" lemma="recta" pos="ADJqua" msd="Case=Acc|Numb=Plur|Deg=Pos">recta</w>
+    <w ref="912B" lemma="tracto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">tractamus</w>
+    <w ref="912B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="912B" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="912B" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Plur">mulieres</w>
+    <w ref="912B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="912B" lemma="primus" pos="ADJord" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">primos</w>
+    <w ref="912B" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Plur">filios</w>
+    <w ref="912B" lemma="masculus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">masculos</w>
+    <w ref="912B" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">habuerunt</w>
+    <w ref="912B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="912B" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Plur">viri</w>
+    <w ref="912B" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="912B" lemma="aperio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">aperiunt</w>
+    <w ref="912B" lemma="uulua" pos="NOMcom" msd="Case=Acc|Numb=Sing">vulvam</w>
+    <w ref="912B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="912B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="912B" lemma="solus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">sola</w>
+    <w ref="912B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="912B" lemma="uterus" pos="NOMcom" msd="Case=Abl|Numb=Sing">utero</w>
+    <w ref="912B" lemma="concipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">concepit</w>
+    <w ref="912B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

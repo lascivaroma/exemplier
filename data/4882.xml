@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Venantius Fortunatus</persName>
+      <persName xml:lang="eng">Venantius Fortunatus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/220004375</idno>
+    </author>
+    <title xml:lang="lat">Vita S. Martini</title>
+    <biblScope unit="ref">PL 88, 420A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:venantius-fortunatus.vita-s-martini:420A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:venantius-fortunatus.vita-s-martini:420A">
+    <w ref="420A" lemma="corpus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Corpore</w>
+    <w ref="420A" lemma="detego" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">detecto</w>
+    <w ref="420A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="420A" lemma="purus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">puro</w>
+    <w ref="420A" lemma="genu" pos="NOMcom" msd="Case=Abl|Numb=Sing">genu</w>
+    <w ref="420A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="420A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="420A" lemma="inguen" pos="NOMcom" msd="Case=Abl|Numb=Sing">inguine</w>
+    <w ref="420A" lemma="nudus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">nudo</w>
+    <w ref="420A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

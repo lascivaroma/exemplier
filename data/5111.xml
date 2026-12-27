@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rabanus Maurus</persName>
+      <persName xml:lang="eng">Rabanus Maurus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147534</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 110, 487D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rabanus-maurus.poenitentiale:487D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rabanus-maurus.poenitentiale:487D">
+    <w ref="487D" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="487D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="487D" lemma="concilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">concilio</w>
+    <w ref="487D" lemma="Ancyranus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Ancyrano</w>
+    <w ref="487D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="487D" lemma="capio2" pos="VER" msd="Numb=Sing">cap</w>
+    <w ref="487D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="487D" lemma="3" pos="ADJcar" msd="MORPH=empty">17</w>
+    <w ref="487D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="487D" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="487D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="487D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="487D" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="487D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="487D" lemma="quis2" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">cujus</w>
+    <w ref="487D" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="487D" lemma="adulteratus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">adulterata</w>
+    <w ref="487D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="487D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="487D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="487D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="487D" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="487D" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="487D" lemma="committo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">commiserit</w>
+    <w ref="487D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="487D" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="487D" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="487D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="487D" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="487D" lemma="compleo" pos="VER" msd="Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">completis</w>
+    <w ref="487D" lemma="oportet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">oportet</w>
+    <w ref="487D" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="487D" lemma="perfectio" pos="NOMcom" msd="Case=Acc|Numb=Sing">perfectionem</w>
+    <w ref="487D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="487D" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="487D" lemma="pristinus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">pristinos</w>
+    <w ref="487D" lemma="gradus" pos="NOMcom" msd="Case=Acc|Numb=Plur">gradus</w>
+    <w ref="487D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="487D" lemma="consequor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">consequi</w>
+    <w ref="487D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

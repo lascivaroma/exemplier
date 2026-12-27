@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Origenes</persName>
+      <persName xml:lang="eng">Origenes</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95155322</idno>
+    </author>
+    <title xml:lang="lat">Interpretatio homiliarum Origenis in Canticum canticorum</title>
+    <biblScope unit="ref">PL 23, 1131B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:origenes.interpretatio-homiliarum-origenis-in-canticum-canticorum:1131B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:origenes.interpretatio-homiliarum-origenis-in-canticum-canticorum:1131B">
+    <w ref="1131B" lemma="casta" pos="NOMcom" msd="Case=Gen|Numb=Plur">Castarum</w>
+    <w ref="1131B" lemma="uber1" pos="NOMcom" msd="Case=Nom|Numb=Plur">ubera</w>
+    <w ref="1131B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1131B" lemma="frango" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">franguntur</w>
+    <w ref="1131B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1131B" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="1131B" lemma="meretrix" pos="NOMcom" msd="Case=Gen|Numb=Plur">meretricum</w>
+    <w ref="1131B" lemma="uber1" pos="NOMcom" msd="Case=Nom|Numb=Plur">ubera</w>
+    <w ref="1131B" lemma="laxus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">laxis</w>
+    <w ref="1131B" lemma="pellis" pos="NOMcom" msd="Case=Abl|Numb=Plur">pellibus</w>
+    <w ref="1131B" lemma="irrugo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">irrugantur</w>
+    <w ref="1131B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

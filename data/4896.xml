@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gerhohus Reicherspergensis</persName>
+      <persName xml:lang="eng">Gerhohus Reicherspergensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/21134221</idno>
+    </author>
+    <title xml:lang="lat">Commentarius aureus in Psalmos et cantica ferialia continuatio</title>
+    <biblScope unit="ref">PL 194, 617B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gerhohus-reicherspergensis.commentarius-aureus-in-psalmos-et-cantica-ferialia-continuat:617B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gerhohus-reicherspergensis.commentarius-aureus-in-psalmos-et-cantica-ferialia-continuat:617B">
+    <w ref="617B" lemma="singulus" pos="ADJdis" msd="Case=Nom|Numb=Plur|Gend=Masc">Singuli</w>
+    <w ref="617B" lemma="grex" pos="NOMcom" msd="Case=Dat|Numb=Plur">gregibus</w>
+    <w ref="617B" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Plur">feminarum</w>
+    <w ref="617B" lemma="praesum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">praesunt</w>
+    <w ref="617B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="617B" lemma="aemulus1" pos="NOMcom" msd="Case=Nom|Numb=Plur">aemuli</w>
+    <w ref="617B" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing">libidinis</w>
+    <w ref="617B" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="617B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="617B" lemma="pullus1" pos="NOMcom" msd="Case=Dat|Numb=Plur">pullis</w>
+    <w ref="617B" lemma="fetus2" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">fetis</w>
+    <w ref="617B" lemma="mordicus2" pos="ADV" msd="Deg=Pos">mordicus</w>
+    <w ref="617B" lemma="uirilis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">virilia</w>
+    <w ref="617B" lemma="abscindo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">abscindunt</w>
+    <w ref="617B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="617B" lemma="unde1" pos="ADVrel" msd="MORPH=empty">unde</w>
+    <w ref="617B" lemma="mater" pos="NOMcom" msd="Case=Nom|Numb=Plur">matres</w>
+    <w ref="617B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="617B" lemma="custodio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">custodiunt</w>
+    <w ref="617B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

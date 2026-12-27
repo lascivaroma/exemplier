@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Herbertus Turrium in Sardinia</persName>
+      <persName xml:lang="eng">Herbertus Turrium in Sardinia</persName>
+    </author>
+    <title xml:lang="lat">De miraculis</title>
+    <biblScope unit="ref">PL 185, 1377C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:herbertus-turrium-in-sardinia.de-miraculis:1377C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:herbertus-turrium-in-sardinia.de-miraculis:1377C">
+    <w ref="1377C" lemma="aut" pos="CONcoo" msd="MORPH=empty">Aut</w>
+    <w ref="1377C" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="1377C" lemma="scortum" pos="NOMcom" msd="Case=Dat|Numb=Sing">scorto</w>
+    <w ref="1377C" lemma="abutor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">abuti</w>
+    <w ref="1377C" lemma="ego" pos="PROper" msd="Case=Acc|Numb=Sing">me</w>
+    <w ref="1377C" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">quaeris</w>
+    <w ref="1377C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

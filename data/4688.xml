@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Pirminius abbas</persName>
+      <persName xml:lang="eng">Pirminius abbas</persName>
+    </author>
+    <title xml:lang="lat">Scarapsus de singulis libris canonicis</title>
+    <biblScope unit="ref">PL 89, 1036C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:pirminius-abbas.scarapsus-de-singulis-libris-canonicis:1036C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:pirminius-abbas.scarapsus-de-singulis-libris-canonicis:1036C">
+    <w ref="1036C" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="1036C" lemma="filia" pos="NOMcom" msd="Case=Dat|Numb=Sing">filiae</w>
+    <w ref="1036C" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Fem">ejus</w>
+    <w ref="1036C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1036C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1036C" lemma="filia" pos="NOMcom" msd="Case=Dat|Numb=Sing">filiae</w>
+    <w ref="1036C" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">ejus</w>
+    <w ref="1036C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1036C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1036C" lemma="sumo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">sumes</w>
+    <w ref="1036C" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1036C" lemma="reuelo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">reveles</w>
+    <w ref="1036C" lemma="ignominia" pos="NOMcom" msd="Case=Acc|Numb=Sing">ignominiam</w>
+    <w ref="1036C" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">ejus</w>
+    <w ref="1036C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1036C" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="1036C" lemma="caro1" pos="NOMcom" msd="Case=Nom|Numb=Sing">caro</w>
+    <w ref="1036C" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">illius</w>
+    <w ref="1036C" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="1036C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1036C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1036C" lemma="talis" pos="PROdem" msd="Case=Nom|Numb=Sing">talis</w>
+    <w ref="1036C" lemma="coitus" pos="NOMcom" msd="Case=Nom|Numb=Sing">coitus</w>
+    <w ref="1036C" lemma="incestus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">incestus</w>
+    <w ref="1036C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1036C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

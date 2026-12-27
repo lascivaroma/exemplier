@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ivo Carnotensis</persName>
+      <persName xml:lang="eng">Ivo Carnotensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84971682</idno>
+    </author>
+    <title xml:lang="lat">Decretum</title>
+    <biblScope unit="ref">PL 161, 958B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ivo-carnotensis.decretum:958B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ivo-carnotensis.decretum:958B">
+    <w ref="958B" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="958B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="958B" lemma="seduco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">seduxerit</w>
+    <w ref="958B" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="958B" lemma="desponso" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">desponsatam</w>
+    <w ref="958B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="958B" lemma="uel2" pos="CONcoo" msd="Deg=Pos">vel</w>
+    <w ref="958B" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="958B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="958B" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="958B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="958B" lemma="capio2" pos="NOMcom" msd="Numb=Sing">cap</w>
+    <w ref="958B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="958B" lemma="3" pos="ADJcar" msd="MORPH=empty">24</w>
+    <w ref="958B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

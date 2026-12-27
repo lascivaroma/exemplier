@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 405A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405A">
+    <w ref="405A" lemma="quilibet" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">Quilibet</w>
+    <w ref="405A" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="405A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="405A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="405A" lemma="uerna" pos="NOMcom" msd="Case=Abl|Numb=Sing">verna</w>
+    <w ref="405A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="405A" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="405A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="405A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405A" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="405A" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=Fem">unam</w>
+    <w ref="405A" lemma="hiems" pos="NOMcom" msd="Case=Acc|Numb=Sing">hiemem</w>
+    <w ref="405A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

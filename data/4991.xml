@@ -1,0 +1,104 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gratianus</persName>
+      <persName xml:lang="eng">Gratianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33242385</idno>
+    </author>
+    <title xml:lang="lat">Concordia discordantium canonum</title>
+    <biblScope unit="ref">PL 187, 398C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gratianus.concordia-discordantium-canonum:398C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gratianus.concordia-discordantium-canonum:398C">
+    <w ref="398C" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">Presbyter</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="398C" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicationem</w>
+    <w ref="398C" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fecerit</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="quanquam" pos="CONsub" msd="MORPH=empty">quanquam</w>
+    <w ref="398C" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="398C" lemma="cano" pos="NOMcom" msd="Case=Acc|Numb=Plur">canones</w>
+    <w ref="398C" lemma="apostolus" pos="NOMpro" msd="Case=Gen|Numb=Plur">Apostolorum</w>
+    <w ref="398C" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">debeat</w>
+    <w ref="398C" lemma="depono" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">deponi</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="398C" lemma="iuxta2" pos="PRE" msd="MORPH=empty">juxta</w>
+    <w ref="398C" lemma="auctoritas" pos="NOMcom" msd="Case=Acc|Numb=Sing">auctoritatem</w>
+    <w ref="398C" lemma="sebtius" pos="NOMcom" msd="Case=Acc|Numb=Sing">B</w>
+    <w ref="398C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="398C" lemma="papae" pos="INJ" msd="MORPH=empty">Papae</w>
+    <w ref="398C" lemma="Siluester" pos="NOMpro" msd="Case=Voc|Numb=Sing">Silvestri</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="398C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="398C" lemma="uitium" pos="NOMcom" msd="Case=Abl|Numb=Sing">vitio</w>
+    <w ref="398C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="398C" lemma="perduro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">perduraverit</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="398C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="398C" lemma="spons" pos="NOMcom" msd="Case=Abl|Numb=Sing">sponte</w>
+    <w ref="398C" lemma="confiteor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">confessus</w>
+    <w ref="398C" lemma="adicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">adjecit</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="398C" lemma="resurgo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">resurgat</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="398C" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="398C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="398C" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">hunc</w>
+    <w ref="398C" lemma="modus" pos="NOMcom" msd="Case=Acc|Numb=Sing">modum</w>
+    <w ref="398C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="398C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="398C" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="398C" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="398C" lemma="mensis" pos="NOMcom" msd="Case=Abl|Numb=Plur">mensibus</w>
+    <w ref="398C" lemma="*" pos="PUNC" msd="MORPH=empty">*</w>
+    <w ref="398C" lemma="priuatus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">privato</w>
+    <w ref="398C" lemma="locus" pos="NOMcom" msd="Case=Abl|Numb=Sing">loco</w>
+    <w ref="398C" lemma="*" pos="PUNC" msd="MORPH=empty">*</w>
+    <w ref="398C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="398C" lemma="ceterus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Deg=Pos">ceteris</w>
+    <w ref="398C" lemma="remoueo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">remotus</w>
+    <w ref="398C" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="398C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="398C" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="398C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="398C" lemma="uespera" pos="NOMcom" msd="Case=Abl|Numb=Sing">vespera</w>
+    <w ref="398C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="398C" lemma="uespera" pos="NOMcom" msd="Case=Acc|Numb=Sing">vesperam</w>
+    <w ref="398C" lemma="utor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">utatur</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="398C" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="398C" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="398C" lemma="dominicus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">dominicis</w>
+    <w ref="398C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="398C" lemma="praecipuus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">praecipuis</w>
+    <w ref="398C" lemma="festum" pos="NOMcom" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">festis</w>
+    <w ref="398C" lemma="modicus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">modico</w>
+    <w ref="398C" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="398C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="398C" lemma="pisciculus" pos="NOMcom" msd="Case=Abl|Numb=Plur">pisciculis</w>
+    <w ref="398C" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="398C" lemma="legumen" pos="NOMcom" msd="Case=Abl|Numb=Plur">leguminibus</w>
+    <w ref="398C" lemma="recreo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">recreetur</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="398C" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Sing">carne</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="398C" lemma="sagimen" pos="NOMcom" msd="Case=Abl|Numb=Sing">sagimine</w>
+    <w ref="398C" lemma="ouis" pos="NOMcom" msd="Case=Gen|Numb=Sing">ovis</w>
+    <w ref="398C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="398C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="398C" lemma="caseus" pos="NOMcom" msd="Case=Abl|Numb=Sing">caseo</w>
+    <w ref="398C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

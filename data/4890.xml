@@ -1,0 +1,41 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ethelbertus Anglorum</persName>
+      <persName xml:lang="eng">Ethelbertus Anglorum</persName>
+      <idno type="VIAF">https://viaf.org/viaf/24991076</idno>
+    </author>
+    <title xml:lang="lat">Decretum</title>
+    <biblScope unit="ref">PL 80, 349A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ethelbertus-anglorum.decretum:349A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ethelbertus-anglorum.decretum:349A">
+    <w ref="349A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="349A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="349A" lemma="plebeius1" pos="NOMcom" msd="Case=Gen|Numb=Sing">plebeii</w>
+    <w ref="349A" lemma="pocillex" pos="NOMcom" msd="Case=Abl|Numb=Sing">pocillatrice</w>
+    <w ref="349A" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="349A" lemma="concumbo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">concubuerit</w>
+    <w ref="349A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="349A" lemma="6" pos="ADJcar" msd="MORPH=empty">VI</w>
+    <w ref="349A" lemma="solidum1" pos="NOMcom" msd="Case=Abl|Numb=Plur|Gend=Com">solidis</w>
+    <w ref="349A" lemma="emendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">emendet</w>
+    <w ref="349A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="349A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="349A" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Neut">alia</w>
+    <w ref="349A" lemma="serua" pos="NOMcom" msd="Case=Acc|Numb=Plur">serva</w>
+    <w ref="349A" lemma="50" pos="ADJcar" msd="MORPH=empty">L</w>
+    <w ref="349A" lemma="scaetta" pos="NOMcom" msd="Case=Acc|Numb=Plur">scaettas</w>
+    <w ref="349A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="349A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="349A" lemma="tertius" pos="ADJord" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">tertiae</w>
+    <w ref="349A" lemma="sors" pos="NOMcom" msd="Case=Acc|Numb=Plur">sortis</w>
+    <w ref="349A" lemma="30" pos="ADJcar" msd="MORPH=empty">XXX</w>
+    <w ref="349A" lemma="scaeta" pos="NOMcom" msd="Case=Acc|Numb=Plur">scaettas</w>
+    <w ref="349A" lemma="soluo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">solvat</w>
+    <w ref="349A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

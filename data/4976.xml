@@ -1,0 +1,70 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Benedictus Nursiae</persName>
+      <persName xml:lang="eng">Benedictus Nursiae</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100179656</idno>
+    </author>
+    <title xml:lang="lat">Regula cum commentariis</title>
+    <biblScope unit="ref">PL 66, 302D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:benedictus-nursiae.regula-cum-commentariis:302D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:benedictus-nursiae.regula-cum-commentariis:302D">
+    <w ref="302D" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="302D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="302D" lemma="numus" pos="NOMcom" msd="MORPH=empty">n</w>
+    <w ref="302D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="302D" lemma="3" pos="ADJcar" msd="MORPH=empty">31</w>
+    <w ref="302D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="302D" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="302D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="302D" lemma="missalis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">missalis</w>
+    <w ref="302D" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Sing">sacerdos</w>
+    <w ref="302D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="302D" lemma="siue2" pos="CONsub" msd="MORPH=empty">sive</w>
+    <w ref="302D" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="302D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="302D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="302D" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="302D" lemma="legitimus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">legitimam</w>
+    <w ref="302D" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="302D" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">habuit</w>
+    <w ref="302D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="302D" lemma="priusquam" pos="CONsub" msd="MORPH=empty">priusquam</w>
+    <w ref="302D" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Sing">ordinem</w>
+    <w ref="302D" lemma="induo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">induerat</w>
+    <w ref="302D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="302D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="302D" lemma="relinquo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">relicta</w>
+    <w ref="302D" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="302D" lemma="sacer" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">sacros</w>
+    <w ref="302D" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Plur">ordines</w>
+    <w ref="302D" lemma="ingredior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">ingrediatur</w>
+    <w ref="302D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="302D" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="302D" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="302D" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="302D" lemma="prurio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">pruriens</w>
+    <w ref="302D" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="302D" lemma="denuo2" pos="ADV" msd="Deg=Pos">denuo</w>
+    <w ref="302D" lemma="clam1" pos="ADV" msd="Deg=Pos">clam</w>
+    <w ref="302D" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">susceperit</w>
+    <w ref="302D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="302D" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="302D" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=MascNeut">eorum</w>
+    <w ref="302D" lemma="quilibet" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quilibet</w>
+    <w ref="302D" lemma="ta" pos="ADV" msd="MORPH=empty">ta</w>
+    <w ref="302D" lemma="quam1" pos="ADVrel" msd="Gend=Fem">quam</w>
+    <w ref="302D" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="302D" lemma="homicidium" pos="NOMcom" msd="Case=Abl|Numb=Sing">homicidio</w>
+    <w ref="302D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="302D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="302D" lemma="lugeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">lugeat</w>
+    <w ref="302D" lemma="insuper1" pos="ADV" msd="Deg=Pos">insuper</w>
+    <w ref="302D" lemma="uehementer" pos="ADV" msd="Deg=Comp">vehementius</w>
+    <w ref="302D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

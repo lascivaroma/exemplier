@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Aquilinus Juvencus?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Aquilinus Juvencus?)</persName>
+    </author>
+    <title xml:lang="lat">In Genesin</title>
+    <biblScope unit="ref">PL 19, 362C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-aquilinus-juvencus.in-genesin:362C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-aquilinus-juvencus.in-genesin:362C">
+    <w ref="362C" lemma="ex" pos="PRE" msd="MORPH=empty">E</w>
+    <w ref="362C" lemma="ueretrum" pos="NOMcom" msd="Case=Abl|Numb=Sing">veretro</w>
+    <w ref="362C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="362C" lemma="stabilis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">stabilesque</w>
+    <w ref="362C" lemma="que" pos="CON" msd="MORPH=empty">{stabilesque}</w>
+    <w ref="362C" lemma="uideo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">videns</w>
+    <w ref="362C" lemma="iam" pos="ADV" msd="Deg=Pos">jam</w>
+    <w ref="362C" lemma="promo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">promere</w>
+    <w ref="362C" lemma="gressus" pos="NOMcom" msd="Case=Acc|Numb=Plur">gressus</w>
+    <w ref="362C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

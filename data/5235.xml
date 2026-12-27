@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 958C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:958C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:958C">
+    <w ref="958C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="958C" lemma="corrumpo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">corrupisti</w>
+    <w ref="958C" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="958C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="958C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="958C" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="958C" lemma="idem" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eamdem</w>
+    <w ref="958C" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">suscepisti</w>
+    <w ref="958C" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="958C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="958C" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="958C" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="958C" lemma="solus" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Fem">solas</w>
+    <w ref="958C" lemma="nuptiae" pos="NOMcom" msd="Case=Acc|Numb=Plur">nuptias</w>
+    <w ref="958C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="958C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="958C" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Sup">maximum</w>
+    <w ref="958C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="958C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="958C" lemma="uiolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">violasti</w>
+    <w ref="958C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="958C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="958C" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="958C" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="958C" lemma="legitimus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">legitimas</w>
+    <w ref="958C" lemma="feriae" pos="NOMcom" msd="Case=Acc|Numb=Plur">ferias</w>
+    <w ref="958C" lemma="poeniteus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">poeniteas</w>
+    <w ref="958C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ivo Carnotensis</persName>
+      <persName xml:lang="eng">Ivo Carnotensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84971682</idno>
+    </author>
+    <title xml:lang="lat">Decretum</title>
+    <biblScope unit="ref">PL 161, 626D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ivo-carnotensis.decretum:626D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ivo-carnotensis.decretum:626D">
+    <w ref="626D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="626D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="626D" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="626D" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="626D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="626D" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="626D" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="626D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="626D" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="626D" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="626D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="626D" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="626D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="626D" lemma="foedus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">foedus</w>
+    <w ref="626D" lemma="uiolo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">violavit</w>
+    <w ref="626D" lemma="coniugium" pos="NOMcom" msd="Case=Gen|Numb=Sing">conjugii</w>
+    <w ref="626D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="626D" lemma="3" pos="ADJcar" msd="MORPH=empty">7</w>
+    <w ref="626D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="626D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="626D" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="626D" lemma="supradico" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">supradictum</w>
+    <w ref="626D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="626D" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="626D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

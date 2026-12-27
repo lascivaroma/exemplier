@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 171B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:171B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:171B">
+    <w ref="171B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="171B" lemma="prius" pos="ADJadv.ord" msd="Deg=Comp">prius</w>
+    <w ref="171B" lemma="absolute" pos="ADV" msd="Deg=Pos">absolute</w>
+    <w ref="171B" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">dicat</w>
+    <w ref="171B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="171B" lemma="quia" pos="CONsub" msd="MORPH=empty">Quia</w>
+    <w ref="171B" lemma="quicumque2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quicunque</w>
+    <w ref="171B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="171B" lemma="pecus2" pos="NOMcom" msd="Case=Abl|Numb=Sing">pecude</w>
+    <w ref="171B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="171B" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">jumento</w>
+    <w ref="171B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="171B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="171B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="171B" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="171B" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+    <w ref="171B" lemma="satisfactio" pos="NOMcom" msd="Case=Abl|Numb=Sing">satisfactione</w>
+    <w ref="171B" lemma="multo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">multabitur</w>
+    <w ref="171B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

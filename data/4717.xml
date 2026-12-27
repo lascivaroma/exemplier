@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Presbyteres Northumbrenium</persName>
+      <persName xml:lang="eng">Presbyteres Northumbrenium</persName>
+    </author>
+    <title xml:lang="lat">Leges ad mores corrigendos</title>
+    <biblScope unit="ref">PL 138, 524D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:presbyteres-northumbrenium.leges-ad-mores-corrigendos:524D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:presbyteres-northumbrenium.leges-ad-mores-corrigendos:524D">
+    <w ref="524D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="524D" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="524D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="524D" lemma="monialis" pos="NOMcom" msd="Case=Abl|Numb=Sing">moniali</w>
+    <w ref="524D" lemma="concumbo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">concubuerit</w>
+    <w ref="524D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="524D" lemma="uterque" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">uterque</w>
+    <w ref="524D" lemma="pendo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">pendat</w>
+    <w ref="524D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=1">weram</w>
+    <w ref="524D" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="524D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="524D" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="524D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="524D" lemma="caput" pos="NOMcom" msd="Case=Gen|Numb=Sing">capitis</w>
+    <w ref="524D" lemma="aestimatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">aestimationem</w>
+    <w ref="524D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="524D" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="524D" lemma="scilicet" pos="ADV" msd="Deg=Pos">scilicet</w>
+    <w ref="524D" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="524D" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="524D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Alanus de Insulis</persName>
+      <persName xml:lang="eng">Alanus de Insulis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/72187470</idno>
+    </author>
+    <title xml:lang="lat">De planctu naturae</title>
+    <biblScope unit="ref">PL 210, 431A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:alanus-de-insulis.de-planctu-naturae:431A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:alanus-de-insulis.de-planctu-naturae:431A">
+    <w ref="431A" lemma="cum3" pos="CONsub" msd="MORPH=empty">Cum</w>
+    <w ref="431A" lemma="Uenus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Venus</w>
+    <w ref="431A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="431A" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Venerem</w>
+    <w ref="431A" lemma="pugno" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">pugnans</w>
+    <w ref="431A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431A" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">illos</w>
+    <w ref="431A" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">facit</w>
+    <w ref="431A" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">illas</w>
+    <w ref="431A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+  </quote>
+</div>

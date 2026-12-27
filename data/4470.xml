@@ -1,0 +1,22 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Prudentius</persName>
+      <persName xml:lang="eng">Prudentius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/2485460</idno>
+    </author>
+    <title xml:lang="lat">Psychomachia</title>
+    <biblScope unit="ref">PL 60, 25A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:prudentius.psychomachia:25A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:prudentius.psychomachia:25A">
+    <w ref="25A" lemma="tunc" pos="ADV" msd="Deg=Pos">Tunc</w>
+    <w ref="25A" lemma="exarmo" pos="VER" msd="Case=Gen|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">exarmatae</w>
+    <w ref="25A" lemma="iugulum" pos="NOMcom" msd="Case=Acc|Numb=Sing">jugulum</w>
+    <w ref="25A" lemma="meretrix" pos="NOMcom" msd="Case=Gen|Numb=Sing">meretricis</w>
+    <w ref="25A" lemma="adigo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">adacto</w>
+  </quote>
+</div>

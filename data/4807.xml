@@ -1,0 +1,53 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">De civitate Dei</title>
+    <biblScope unit="ref">PL 41, 187</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.de-civitate-dei:187</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.de-civitate-dei:187">
+    <w ref="187" lemma="liber2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Deg=Pos">Liberum</w>
+    <w ref="187" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="187" lemma="liberamentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">liberamento</w>
+    <w ref="187" lemma="appello1" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">appellatum</w>
+    <w ref="187" lemma="uolo3" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">volunt</w>
+    <w ref="187" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="187" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="187" lemma="mas" pos="NOMcom" msd="Case=Nom|Numb=Plur">mares</w>
+    <w ref="187" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="187" lemma="coeo1" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">coeundo</w>
+    <w ref="187" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="187" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="187" lemma="beneficium" pos="NOMcom" msd="Case=Acc|Numb=Sing">beneficium</w>
+    <w ref="187" lemma="emitto" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">emissis</w>
+    <w ref="187" lemma="semen1" pos="NOMcom" msd="Case=Abl|Numb=Plur">seminibus</w>
+    <w ref="187" lemma="libero" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">liberentur</w>
+    <w ref="187" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="187" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="187" lemma="idem" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">idem</w>
+    <w ref="187" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="187" lemma="femina" pos="NOMcom" msd="Case=Abl|Numb=Plur">feminis</w>
+    <w ref="187" lemma="ago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">agere</w>
+    <w ref="187" lemma="Libera" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">Liberam</w>
+    <w ref="187" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="187" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="187" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="187" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Venerem</w>
+    <w ref="187" lemma="puto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">putant</w>
+    <w ref="187" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="187" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="187" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="187" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">ipsas</w>
+    <w ref="187" lemma="perhibeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">perhibeant</w>
+    <w ref="187" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Plur">semina</w>
+    <w ref="187" lemma="emitto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">emittere</w>
+    <w ref="187" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

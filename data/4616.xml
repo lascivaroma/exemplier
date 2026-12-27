@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Leo I</persName>
+      <persName xml:lang="eng">Leo I</persName>
+      <idno type="VIAF">https://viaf.org/viaf/9875336</idno>
+    </author>
+    <title xml:lang="lat">Epistolae</title>
+    <biblScope unit="ref">PL 54, 648A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:leo-i.epistolae:648A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:leo-i.epistolae:648A">
+    <w ref="648A" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="648A" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="648A" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="648A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="648A" lemma="priusquam" pos="CONsub" msd="MORPH=empty">priusquam</w>
+    <w ref="648A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="648A" lemma="matrimonium" pos="NOMcom" msd="Case=Acc|Numb=Sing">matrimonium</w>
+    <w ref="648A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="648A" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">veniret</w>
+    <w ref="648A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="648A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="648A" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">aliam</w>
+    <w ref="648A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="648A" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">habuisset</w>
+    <w ref="648A" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="648A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="648A" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="648A" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="648A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="648A" lemma="experior" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep">experta</w>
+    <w ref="648A" lemma="coniugium" pos="NOMcom" msd="Case=Acc|Numb=Sing">conjugium</w>
+    <w ref="648A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

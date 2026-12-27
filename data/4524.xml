@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ambroise</persName>
+      <persName xml:lang="eng">Ambrose, Saint, Bishop of Milan, d. 397</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100227669</idno>
+    </author>
+    <title xml:lang="lat">De obitu Theodosii oratio</title>
+    <biblScope unit="ref">PL 16, 1403B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ambrosius-mediolanensis.de-obitu-theodosii-oratio:1403B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ambrosius-mediolanensis.de-obitu-theodosii-oratio:1403B">
+    <w ref="1403B" lemma="pronus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">Prona</w>
+    <w ref="1403B" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1403B" lemma="potestas" pos="NOMcom" msd="Case=Nom|Numb=Sing">potestas</w>
+    <w ref="1403B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1403B" lemma="uitium" pos="NOMcom" msd="Case=Acc|Numb=Sing">vitium</w>
+    <w ref="1403B" lemma="fero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">ferebatur</w>
+    <w ref="1403B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1403B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1403B" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing">more</w>
+    <w ref="1403B" lemma="pecus2" pos="NOMcom" msd="Case=Gen|Numb=Plur">pecudum</w>
+    <w ref="1403B" lemma="uagus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">vaga</w>
+    <w ref="1403B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">sese</w>
+    <w ref="1403B" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="1403B" lemma="polluo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">polluebant</w>
+    <w ref="1403B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

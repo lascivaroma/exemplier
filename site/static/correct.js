@@ -101,6 +101,43 @@
   form.elements.text.addEventListener("input", function () { retype(this.value); draw(); });
   rows.addEventListener("change", function () { form.elements.text.value = sentence(); draw(); });
 
+  // ---- Translation (in the XML, where it overrides the one matched automatically)
+  var TRANSLATION = ["translation", "translation_lang", "translation_source"];
+  var was = box.dataset.translation ? JSON.parse(box.dataset.translation) : { lang: "en", text: "", source: "" };
+
+  function fillTranslation() {
+    form.elements.translation.value = was.text;
+    form.elements.translation_lang.value = was.lang;
+    form.elements.translation_source.value = was.source;
+  }
+
+  function translation() {
+    var now = TRANSLATION.map(function (name) { return form.elements[name].value.trim(); });
+    return { text: now[0], lang: now[1], source: now[2] };
+  }
+
+  function translationChanged() {
+    var now = translation();
+    if (!now.text) return !!was.text;  // removed
+    return now.text !== was.text || now.lang !== was.lang || now.source !== was.source;
+  }
+
+  function writeTranslation(copy) {
+    var now = translation(), root = copy.documentElement;
+    var element = root.querySelector(":scope > translation");
+    if (!element) {
+      element = copy.createElement("translation");
+      var next = root.querySelector(":scope > quote").nextSibling;
+      root.insertBefore(copy.createTextNode("\n  "), next);
+      root.insertBefore(element, next);
+    }
+    element.textContent = now.text;  // left empty, it hides a translation that was wrong
+    if (now.text) {
+      element.setAttributeNS("http://www.w3.org/XML/1998/namespace", "xml:lang", now.lang);
+      element.setAttribute("source", now.source);
+    }
+  }
+
   // ---- Tags of the excerpt (in the XML)
   var tags = [], tagBox = document.getElementById("correct-tags"), tagInput = document.getElementById("correct-tag");
   var V = window.VOCABULARY;
@@ -354,6 +391,7 @@
       drawTags();
       listTags();
       fillAnnotation();
+      fillTranslation();
       box.hidden = false;
       open.hidden = true;
     }).catch(function () { document.getElementById("correct-error").hidden = false; });
@@ -404,11 +442,16 @@
     if (tags.join(" ") !== original_tags().join(" ")) { copy.documentElement.setAttribute("ana", tags.join(" ")); changes++; }
     var scope = copy.querySelector('bibl[type="source"] biblScope'), ref = form.elements.ref.value.trim();
     if (scope && text(scope) !== ref) { scope.textContent = ref; changes++; }
+    if (translationChanged()) { writeTranslation(copy); changes++; }
     return changes ? new XMLSerializer().serializeToString(copy).replace(/\n?$/, "\n") : "";
   }
 
   form.addEventListener("submit", function (event) {
     event.preventDefault();
+    // a translation is only published with its source
+    var missing = translationChanged() && translation().text && !translation().source;
+    document.getElementById("correct-need-source").hidden = !missing;
+    if (missing) { result.hidden = true; form.elements.translation_source.focus(); return; }
     var file = corrected();
     result.hidden = false;
     var proposed = proposeAnnotation();
@@ -440,6 +483,7 @@
     had.forEach(function (tag) { if (tags.indexOf(tag) < 0) line("− # " + tagName(tag)); });
     var ref = form.elements.ref.value.trim(), old = refElement() ? text(refElement()) : "";
     if (ref !== old) line(old + " → " + ref);
+    if (translationChanged()) line(box.dataset.labelTranslation + ": " + (translation().text || "−") + (translation().text ? " (" + translation().source + ")" : ""));
   }
 
   document.getElementById("correct-copy").addEventListener("click", function () {

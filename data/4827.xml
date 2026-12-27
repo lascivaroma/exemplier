@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Quaestiones in Heptateuchum</title>
+    <biblScope unit="ref">PL 34, 709</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.quaestiones-in-heptateuchum:709</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.quaestiones-in-heptateuchum:709">
+    <w ref="709" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="709" lemma="is" pos="PRE" msd="MORPH=empty">Ib</w>
+    <w ref="709" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="709" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="709" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="709" lemma="3" pos="ADJcar" msd="MORPH=empty">20</w>
+    <w ref="709" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="709" lemma="3" pos="ADJcar" msd="MORPH=empty">25</w>
+    <w ref="709" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="709" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="709" lemma="quicumque1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Quicumque</w>
+    <w ref="709" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="709" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="709" lemma="cognatus2" pos="ADJqua" msd="Case=Acc|Numb=Plur">cognata</w>
+    <w ref="709" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Neut">sua</w>
+    <w ref="709" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="709" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpitudinem</w>
+    <w ref="709" lemma="cognatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">cognationis</w>
+    <w ref="709" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="709" lemma="reuelo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">revelavit</w>
+    <w ref="709" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="709" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="709" lemma="filius" pos="NOMcom" msd="Case=Abl|Numb=Plur">filiis</w>
+    <w ref="709" lemma="morior" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Dep|Person=3">morientur</w>
+    <w ref="709" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

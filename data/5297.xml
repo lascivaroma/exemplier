@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Hieronymus Stridonensis?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Hieronymus Stridonensis?)</persName>
+    </author>
+    <title xml:lang="lat">Canones poenitentiales</title>
+    <biblScope unit="ref">PL 30, 431B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-hieronymus-stridonensis.canones-poenitentiales:431B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-hieronymus-stridonensis.canones-poenitentiales:431B">
+    <w ref="431B" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="431B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="431B" lemma="osculor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">osculatus</w>
+    <w ref="431B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="431B" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Sing">feminam</w>
+    <w ref="431B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="431B" lemma="desiderium" pos="NOMcom" msd="Case=Acc|Numb=Sing">desiderium</w>
+    <w ref="431B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="431B" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="431B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="431B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="431B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

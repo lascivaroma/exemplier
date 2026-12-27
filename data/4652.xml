@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isidore de Séville</persName>
+      <persName xml:lang="eng">Isidore, of Seville, Saint, d. 636</persName>
+      <idno type="VIAF">https://viaf.org/viaf/803890</idno>
+    </author>
+    <title xml:lang="lat">Liber numerorum qui in sanctis Scripturis occurrunt</title>
+    <biblScope unit="ref">PL 83, 199C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isidorus-hispalensis.liber-numerorum-qui-in-sanctis-scripturis-occurrunt:199C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isidorus-hispalensis.liber-numerorum-qui-in-sanctis-scripturis-occurrunt:199C">
+    <w ref="199C" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="199C" lemma="idcirco" pos="ADV" msd="Deg=Pos">idcirco</w>
+    <w ref="199C" lemma="sexagenarius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">sexagenarium</w>
+    <w ref="199C" lemma="percipio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">percipiunt</w>
+    <w ref="199C" lemma="fructus" pos="NOMcom" msd="Case=Acc|Numb=Sing">fructum</w>
+    <w ref="199C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="199C" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="199C" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="199C" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="199C" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="199C" lemma="aetas" pos="NOMcom" msd="Case=Acc|Numb=Sing">aetatem</w>
+    <w ref="199C" lemma="congressio" pos="NOMcom" msd="Case=Nom|Numb=Sing">congressio</w>
+    <w ref="199C" lemma="exalto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">exaltat</w>
+    <w ref="199C" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="199C" lemma="forte" pos="ADV" msd="Deg=Pos">Forte</w>
+    <w ref="199C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="199C" lemma="exsulto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">exsultat</w>
+    <w ref="199C" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="199C" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Plur">libidinum</w>
+    <w ref="199C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

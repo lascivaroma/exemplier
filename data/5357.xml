@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Bruno Astensis</persName>
+      <persName xml:lang="eng">Bruno Astensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/17378860</idno>
+    </author>
+    <title xml:lang="lat">Expositio in Pentateuchum</title>
+    <biblScope unit="ref">PL 164, 526B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:bruno-astensis.expositio-in-pentateuchum:526B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:bruno-astensis.expositio-in-pentateuchum:526B">
+    <w ref="526B" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="526B" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="526B" lemma="intro1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">intrabit</w>
+    <w ref="526B" lemma="eunuchus" pos="NOMcom" msd="Case=Nom|Numb=Sing">eunuchus</w>
+    <w ref="526B" lemma="attero" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">attritis</w>
+    <w ref="526B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="526B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="526B" lemma="amputo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass|Person=2">amputatis</w>
+    <w ref="526B" lemma="testicula" pos="NOMcom" msd="Case=Abl|Numb=Plur">testiculis</w>
+    <w ref="526B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="526B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="526B" lemma="abscindo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">abscisso</w>
+    <w ref="526B" lemma="uereor" pos="NOMcom" msd="Case=Abl|Numb=Sing">veretro</w>
+    <w ref="526B" lemma="Ecclesia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Ecclesiam</w>
+    <w ref="526B" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="526B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

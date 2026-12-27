@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 169B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169B">
+    <w ref="169B" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">Dicitur</w>
+    <w ref="169B" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="169B" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="169B" lemma="caetera" pos="NOMcom" msd="Case=Acc|Numb=Plur">caetera</w>
+    <w ref="169B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="169B" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">Presbyter</w>
+    <w ref="169B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="169B" lemma="profero" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">prolato</w>
+    <w ref="169B" lemma="monachus" pos="NOMcom" msd="Case=Gen|Numb=Sing">monachi</w>
+    <w ref="169B" lemma="uotum" pos="NOMcom" msd="Case=Abl|Numb=Sing">voto</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="169B" lemma="puella" pos="NOMcom" msd="Case=Abl|Numb=Sing">puella</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="169B" lemma="meretrix" pos="NOMcom" msd="Case=Abl|Numb=Sing">meretrice</w>
+    <w ref="169B" lemma="pecco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">peccans</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="169B" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Masc">duos</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="169B" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="169B" lemma="quadragesimus" pos="ADJord" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">quadragesimis</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="secundus2" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">secunda</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="quartus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">quarta</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="169B" lemma="sextus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">sexta</w>
+    <w ref="169B" lemma="feriae" pos="NOMcom" msd="Case=Abl|Numb=Sing">feria</w>
+    <w ref="169B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="169B" lemma="sabbatum" pos="NOMcom" msd="Case=Abl|Numb=Sing">Sabbato</w>
+    <w ref="169B" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="169B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="169B" lemma="siccus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">sicco</w>
+    <w ref="169B" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="169B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="169B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

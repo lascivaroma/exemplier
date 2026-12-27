@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ordericus Vitalis</persName>
+      <persName xml:lang="eng">Ordericus Vitalis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/51662110</idno>
+    </author>
+    <title xml:lang="lat">Historia ecclesiastica</title>
+    <biblScope unit="ref">PL 188, 384C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ordericus-vitalis.historia-ecclesiastica:384C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ordericus-vitalis.historia-ecclesiastica:384C">
+    <w ref="384C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="384C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="384C" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="384C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="384C" lemma="incestum" pos="NOMcom" msd="Case=Acc|Numb=Sing">incestum</w>
+    <w ref="384C" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fecerit</w>
+    <w ref="384C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="384C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="384C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="384C" lemma="matrina" pos="NOMcom" msd="Case=Abl|Numb=Sing">matrina</w>
+    <w ref="384C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="384C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="384C" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="384C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="384C" lemma="filiola" pos="NOMcom" msd="Case=Abl|Numb=Sing">filiola</w>
+    <w ref="384C" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">coierit</w>
+    <w ref="384C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="384C" lemma="similiter" pos="ADV" msd="Deg=Pos">similiter</w>
+    <w ref="384C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

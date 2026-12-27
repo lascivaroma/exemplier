@@ -1,0 +1,84 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 425C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:425C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:425C">
+    <w ref="425C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="425C" lemma="aliquis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Masc">aliquem</w>
+    <w ref="425C" lemma="diabolus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diabolus</w>
+    <w ref="425C" lemma="adeo2" pos="ADV" msd="Deg=Pos">adeo</w>
+    <w ref="425C" lemma="obsideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">obsederit</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="425C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="425C" lemma="mutus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">mutis</w>
+    <w ref="425C" lemma="bestia" pos="NOMcom" msd="Case=Abl|Numb=Plur">bestiis</w>
+    <w ref="425C" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">coeat</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="confiteor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">confiteatur</w>
+    <w ref="425C" lemma="confessarius" pos="NOMcom" msd="Case=Abl|Numb=Sing">confessario</w>
+    <w ref="425C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425C" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="425C" lemma="quindecim" pos="ADJcar" msd="Case=Ind">quindecim</w>
+    <w ref="425C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="425C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="425C" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="425C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425C" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425C" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="425C" lemma="quilibet" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quolibet</w>
+    <w ref="425C" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="425C" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="425C" lemma="quadragesimus" pos="ADJord" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">quadragesimas</w>
+    <w ref="425C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="425C" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="425C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425C" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=Fem">unam</w>
+    <w ref="425C" lemma="quadragesimus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">quadragesimam</w>
+    <w ref="425C" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="425C" lemma="pascha" pos="NOMcom" msd="Case=Ind">Pascha</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425C" lemma="secundus2" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">secundam</w>
+    <w ref="425C" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="425C" lemma="Pentecostes" pos="NOMpro" msd="Case=Acc|Numb=Sing">Pentecostem</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425C" lemma="tertius" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">tertiam</w>
+    <w ref="425C" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="425C" lemma="Natalis" pos="NOMpro" msd="Case=Acc|Numb=Sing">Natale</w>
+    <w ref="425C" lemma="dominus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Domini</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425C" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="425C" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="425C" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="425C" lemma="Mercurius" pos="NOMpro" msd="Case=Gen|Numb=Sing">Mercurii</w>
+    <w ref="425C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425C" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Veneris</w>
+    <w ref="425C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425C" lemma="quandius" pos="ADVrel" msd="MORPH=empty">quandiu</w>
+    <w ref="425C" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">vixerit</w>
+    <w ref="425C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

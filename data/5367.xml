@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 408C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:408C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:408C">
+    <w ref="408C" lemma="quicumque1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Quicunque</w>
+    <w ref="408C" lemma="maritus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">maritus</w>
+    <w ref="408C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="408C" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="408C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="408C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="408C" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">illo</w>
+    <w ref="408C" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="408C" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">coeat</w>
+    <w ref="408C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="408C" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="408C" lemma="uiginti" pos="ADJcar" msd="Case=Ind">viginti</w>
+    <w ref="408C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="408C" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="408C" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="408C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Anselmus Cantuariensis</persName>
+      <persName xml:lang="eng">Anselmus Cantuariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100187025</idno>
+    </author>
+    <title xml:lang="lat">De nuptiis consanguineorum</title>
+    <biblScope unit="ref">PL 158, 558D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:anselmus-cantuariensis.de-nuptiis-consanguineorum:558D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:anselmus-cantuariensis.de-nuptiis-consanguineorum:558D">
+    <w ref="558D" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">Quod</w>
+    <w ref="558D" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="558D" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="558D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="558D" lemma="puer" pos="NOMcom" msd="Case=Abl|Numb=Plur">pueris</w>
+    <w ref="558D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="558D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="558D" lemma="infans1" pos="NOMcom" msd="Case=Abl|Numb=Plur">infantibus</w>
+    <w ref="558D" lemma="uideo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">videre</w>
+    <w ref="558D" lemma="promptus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">promptum</w>
+    <w ref="558D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="558D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="558D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="558D" lemma="quandius" pos="ADVrel" msd="MORPH=empty">quandiu</w>
+    <w ref="558D" lemma="concupiscentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">concupiscentiam</w>
+    <w ref="558D" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="558D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="558D" lemma="sentio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sentiunt</w>
+    <w ref="558D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="558D" lemma="pudendus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut">pudenda</w>
+    <w ref="558D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="558D" lemma="habeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habent</w>
+    <w ref="558D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="558D" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="558D" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="558D" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">aliqua</w>
+    <w ref="558D" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="558D" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="558D" lemma="pars" pos="NOMcom" msd="Case=Abl|Numb=Sing">parte</w>
+    <w ref="558D" lemma="erubesco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">erubescere</w>
+    <w ref="558D" lemma="nescio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">nesciunt</w>
+    <w ref="558D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

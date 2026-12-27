@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 169D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169D">
+    <w ref="169D" lemma="deinde" pos="ADV" msd="Deg=Pos">Deinde</w>
+    <w ref="169D" lemma="addo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">additur</w>
+    <w ref="169D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="169D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="169D" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="169D" lemma="ancilla" pos="NOMcom" msd="Case=Nom|Numb=Sing">ancilla</w>
+    <w ref="169D" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="169D" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">masculo</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="subaudo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">subauditur</w>
+    <w ref="169D" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">peccaverit</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="addo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">addatur</w>
+    <w ref="169D" lemma="ieiunium" pos="NOMcom" msd="Case=Nom|Numb=Sing">jejunium</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="169D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="quinque" pos="ADJcar" msd="Case=Ind">quinque</w>
+    <w ref="169D" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="169D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="169D" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing">consuetudine</w>
+    <w ref="169D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="169D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="169D" lemma="similiter" pos="ADV" msd="Deg=Pos">similiter</w>
+    <w ref="169D" lemma="diaconus" pos="NOMcom" msd="Case=Gen|Numb=Sing">diaconi</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="169D" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Plur">monachi</w>
+    <w ref="169D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="169D" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=MascNeut">duobus</w>
+    <w ref="169D" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="169D" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="169D" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Plur">monachi</w>
+    <w ref="169D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="169D" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="169D" lemma="gradus" pos="NOMcom" msd="Case=Abl|Numb=Sing">gradu</w>
+    <w ref="169D" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="169D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

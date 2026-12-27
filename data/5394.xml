@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Angelramnus Metensis</persName>
+      <persName xml:lang="eng">Angelramnus Metensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/286961554</idno>
+    </author>
+    <title xml:lang="lat">Collectio canonum</title>
+    <biblScope unit="ref">PL 96, 1037C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:angelramnus-metensis.collectio-canonum:1037C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:angelramnus-metensis.collectio-canonum:1037C">
+    <w ref="1037C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1037C" lemma="quis2" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Masc">cujus</w>
+    <w ref="1037C" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="1037C" lemma="adultera" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Fem">adultera</w>
+    <w ref="1037C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="1037C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1037C" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="1037C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1037C" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="1037C" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="1037C" lemma="committo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">commiserit</w>
+    <w ref="1037C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1037C" lemma="septennium" pos="NOMcom" msd="Case=Dat|Numb=Sing">septennio</w>
+    <w ref="1037C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="1037C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

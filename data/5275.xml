@@ -1,0 +1,50 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 405C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405C">
+    <w ref="405C" lemma="quilibet" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">Quilibet</w>
+    <w ref="405C" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="405C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="405C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="405C" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="405C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="405C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="405C" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing">consuetudine</w>
+    <w ref="405C" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="405C" lemma="menstruus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">menstrua</w>
+    <w ref="405C" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Sing">rem</w>
+    <w ref="405C" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">habuerit</w>
+    <w ref="405C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405C" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="405C" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="405C" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="405C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="405C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="405C" lemma="quilibet" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quilibet</w>
+    <w ref="405C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="405C" lemma="sanguis" pos="NOMcom" msd="Case=Acc|Numb=Sing">sanguinem</w>
+    <w ref="405C" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="405C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="405C" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="405C" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing">semen</w>
+    <w ref="405C" lemma="bibo2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">biberit</w>
+    <w ref="405C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405C" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="405C" lemma="quinque" pos="ADJcar" msd="Case=Ind">quinque</w>
+    <w ref="405C" lemma="hiems" pos="NOMcom" msd="Case=Acc|Numb=Plur">hiemes</w>
+    <w ref="405C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

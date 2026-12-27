@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Novatianus</persName>
+      <persName xml:lang="eng">Novatianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/262938015</idno>
+    </author>
+    <title xml:lang="lat">De cibis Judaicis</title>
+    <biblScope unit="ref">PL 3, 956C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:novatianus.de-cibis-judaicis:956C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:novatianus.de-cibis-judaicis:956C">
+    <w ref="956C" lemma="accuso" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Accusat</w>
+    <w ref="956C" lemma="deformo2" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">deformatos</w>
+    <w ref="956C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="956C" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Sing">feminam</w>
+    <w ref="956C" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Plur">viros</w>
+    <w ref="956C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

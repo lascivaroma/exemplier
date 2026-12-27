@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 405A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405A">
+    <w ref="405A" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">Laicus</w>
+    <w ref="405A" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="405A" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="405A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="405A" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="405A" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="405A" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Sing">feminam</w>
+    <w ref="405A" lemma="foedo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">foedet</w>
+    <w ref="405A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405A" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="405A" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="405A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405A" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="405A" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=Fem">unam</w>
+    <w ref="405A" lemma="hiems" pos="NOMcom" msd="Case=Acc|Numb=Sing">hiemem</w>
+    <w ref="405A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

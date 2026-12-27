@@ -367,3 +367,18 @@ test("if the data cannot be fetched, the page says so", { skip }, async () => {
 test("no script error on the way", { skip }, () => {
   assert.deepEqual(errors, []);
 });
+
+test("a translation can be added, only with its source", { skip }, async () => {
+  await open("excerpts/0.html");
+  await onPage("excerpts/0.html");
+  await evaluate("document.querySelector('#correct-open').click()");
+  await until("!document.querySelector('#correct').hidden", "the form");
+  const submit = "document.querySelector('#correct form').requestSubmit()";
+  await evaluate("document.querySelector('#correct [name=translation]').value = 'A new translation'");
+  await evaluate(submit);
+  assert.equal(await evaluate("document.querySelector('#correct-need-source').hidden"), false);
+  await evaluate("document.querySelector('#correct [name=translation_source]').value = 'mine'");
+  await evaluate(submit);
+  assert.match(await evaluate("document.querySelector('#correct-output').value"),
+    /<translation [^>]*source="mine"[^>]*>A new translation<\/translation>/);
+});

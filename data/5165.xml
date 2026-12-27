@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Jérôme</persName>
+      <persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147024</idno>
+    </author>
+    <title xml:lang="lat">Commentaria in Epistolam ad Titum</title>
+    <biblScope unit="ref">PL 26, 580A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-stridonensis-879.commentaria-in-epistolam-ad-titum:580A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-stridonensis-879.commentaria-in-epistolam-ad-titum:580A">
+    <w ref="580A" lemma="soleo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">Solent</w>
+    <w ref="580A" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Fem">hae</w>
+    <w ref="580A" lemma="aetas" pos="NOMcom" msd="Case=Nom|Numb=Plur">aetates</w>
+    <w ref="580A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="580A" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="580A" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="580A" lemma="frango" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">frixere</w>
+    <w ref="580A" lemma="luxuria" pos="NOMcom" msd="Case=Nom|Numb=Sing">luxuria</w>
+    <w ref="580A" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="580A" lemma="al" pos="ADVint" msd="MORPH=empty">Al</w>
+    <w ref="580A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="580A" lemma="luxuria" pos="NOMcom" msd="Case=Acc|Numb=Sing">luxuriam</w>
+    <w ref="580A" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="580A" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="580A" lemma="licet3" pos="CONsub" msd="MORPH=empty">licet</w>
+    <w ref="580A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sint</w>
+    <w ref="580A" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Sup">plurimae</w>
+    <w ref="580A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="580A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="580A" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="580A" lemma="cani" pos="NOMcom" msd="Case=Acc|Numb=Plur">canos</w>
+    <w ref="580A" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Masc">suos</w>
+    <w ref="580A" lemma="erubesco" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">erubescant</w>
+    <w ref="580A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="580A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="580A" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="580A" lemma="grex" pos="NOMcom" msd="Case=Acc|Numb=Sing">gregem</w>
+    <w ref="580A" lemma="nepos1" pos="NOMcom" msd="Case=Gen|Numb=Plur">nepotum</w>
+    <w ref="580A" lemma="tremo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">trementes</w>
+    <w ref="580A" lemma="uirguncula" pos="NOMcom" msd="Case=Nom|Numb=Plur">virgunculae</w>
+    <w ref="580A" lemma="compono" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">componantur</w>
+    <w ref="580A" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+    <w ref="580A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="580A" lemma="uinum" pos="NOMcom" msd="Case=Dat|Numb=Sing">vino</w>
+    <w ref="580A" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="580A" lemma="dedo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act">dedere</w>
+    <w ref="580A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="580A" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="580A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

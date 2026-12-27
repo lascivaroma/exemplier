@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">Canones editi sub Edgardo rege</title>
+    <biblScope unit="ref">PL 138, 508B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.canones-editi-sub-edgardo-rege:508B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.canones-editi-sub-edgardo-rege:508B">
+    <w ref="508B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="508B" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="508B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="508B" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="508B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="508B" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Deg=Pos">diaconus</w>
+    <w ref="508B" lemma="legitimus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">legitimam</w>
+    <w ref="508B" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="508B" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="508B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="508B" lemma="antequam1" pos="CONsub" msd="MORPH=empty">antequam</w>
+    <w ref="508B" lemma="consecro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">consecratus</w>
+    <w ref="508B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="508B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="508B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="508B" lemma="desero2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">deserat</w>
+    <w ref="508B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="508B" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Plur">ordines</w>
+    <w ref="508B" lemma="recipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">recipiat</w>
+    <w ref="508B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="508B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="508B" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="508B" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="508B" lemma="concubitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">concubitum</w>
+    <w ref="508B" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illam</w>
+    <w ref="508B" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="508B" lemma="recipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">recipiat</w>
+    <w ref="508B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="508B" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="508B" lemma="quilibet" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">quilibet</w>
+    <w ref="508B" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=MascNeut">eorum</w>
+    <w ref="508B" lemma="tamquam1" pos="ADVrel" msd="MORPH=empty">tanquam</w>
+    <w ref="508B" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="508B" lemma="homicidium" pos="NOMcom" msd="Case=Abl|Numb=Sing">homicidio</w>
+    <w ref="508B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="508B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="508B" lemma="ualde" pos="ADV" msd="Deg=Pos">valde</w>
+    <w ref="508B" lemma="lugeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">lugeant</w>
+    <w ref="508B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

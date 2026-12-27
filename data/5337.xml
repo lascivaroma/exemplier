@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Fragmenta ex collectoribus canonum</title>
+    <biblScope unit="ref">PL 99, 976A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:976A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:976A">
+    <w ref="976A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="976A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="976A" lemma="pontifex" pos="NOMcom" msd="Case=Nom|Numb=Sing">pontifex</w>
+    <w ref="976A" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicationem</w>
+    <w ref="976A" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fecerit</w>
+    <w ref="976A" lemma="naturalis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">naturalem</w>
+    <w ref="976A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="976A" lemma="synodus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Masc">synodus</w>
+    <w ref="976A" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">judicavit</w>
+    <w ref="976A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="976A" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="976A" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="976A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="976A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="976A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="976A" lemma="multus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">multis</w>
+    <w ref="976A" lemma="lacrima" pos="NOMcom" msd="Case=Abl|Numb=Plur">lacrymis</w>
+    <w ref="976A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="976A" lemma="eleemosyna" pos="NOMcom" msd="Case=Abl|Numb=Plur">eleemosynis</w>
+    <w ref="976A" lemma="uenia" pos="NOMcom" msd="Case=Acc|Numb=Sing">veniam</w>
+    <w ref="976A" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="976A" lemma="dominus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Domino</w>
+    <w ref="976A" lemma="peto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">petat</w>
+    <w ref="976A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

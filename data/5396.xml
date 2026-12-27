@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 425A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:425A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:425A">
+    <w ref="425A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="425A" lemma="aliquis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">aliquis</w>
+    <w ref="425A" lemma="ordino" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">ordinatus</w>
+    <w ref="425A" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopus</w>
+    <w ref="425A" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="425A" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="425A" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="425A" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="425A" lemma="consors" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">consortem</w>
+    <w ref="425A" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="425A" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">habuerit</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="antequam1" pos="CONsub" msd="MORPH=empty">antequam</w>
+    <w ref="425A" lemma="ordino" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">ordinatus</w>
+    <w ref="425A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="425A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="425A" lemma="amor" pos="NOMcom" msd="Case=Abl|Numb=Sing">amore</w>
+    <w ref="425A" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="425A" lemma="desero2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">deserat</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425A" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Sing">ordinem</w>
+    <w ref="425A" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">suscipiat</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425A" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="425A" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="425A" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicationem</w>
+    <w ref="425A" lemma="inuicem" pos="ADV" msd="Deg=Pos">invicem</w>
+    <w ref="425A" lemma="coniungo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">conjungantur</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="quilibet" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quilibet</w>
+    <w ref="425A" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="425A" lemma="iuxta2" pos="PRE" msd="MORPH=empty">juxta</w>
+    <w ref="425A" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Sing">ordinem</w>
+    <w ref="425A" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="ut1" pos="ADVrel" msd="MORPH=empty">uti</w>
+    <w ref="425A" lemma="supra1" pos="ADV" msd="Deg=Pos">supra</w>
+    <w ref="425A" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="425A" lemma="homicidium" pos="NOMcom" msd="Case=Abl|Numb=Sing">homicidio</w>
+    <w ref="425A" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="425A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="425A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

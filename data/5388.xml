@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Cummianus Hibernus</persName>
+      <persName xml:lang="eng">Cummianus Hibernus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/79058708</idno>
+    </author>
+    <title xml:lang="lat">De mensura poenitentiarum</title>
+    <biblScope unit="ref">PL 87, 986B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:986B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:986B">
+    <w ref="986B" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Sing">Sacerdos</w>
+    <w ref="986B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="986B" lemma="osculor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">osculatus</w>
+    <w ref="986B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="986B" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Sing">feminam</w>
+    <w ref="986B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="986B" lemma="desiderium" pos="NOMcom" msd="Case=Acc|Numb=Sing">desiderium</w>
+    <w ref="986B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="986B" lemma="uiginti" pos="ADJcar" msd="Case=Ind">viginti</w>
+    <w ref="986B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="986B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="986B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

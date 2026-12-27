@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 404D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:404D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:404D">
+    <w ref="404D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="404D" lemma="infans1" pos="NOMcom" msd="Case=Acc|Numb=Sing">infantem</w>
+    <w ref="404D" lemma="gigno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">genuerit</w>
+    <w ref="404D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="404D" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="404D" lemma="magis2" pos="ADV" msd="Deg=Comp">magis</w>
+    <w ref="404D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="404D" lemma="proutus" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">prouti</w>
+    <w ref="404D" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopus</w>
+    <w ref="404D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="404D" lemma="ius1" pos="NOMcom" msd="Case=Acc|Numb=Plur">jura</w>
+    <w ref="404D" lemma="adiudico" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">adjudicaverint</w>
+    <w ref="404D" lemma="ipse" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Masc">ipsi</w>
+    <w ref="404D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="404D" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="404D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="404D" lemma="ordino" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">ordinatus</w>
+    <w ref="404D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="404D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="404D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="404D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="404D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="404D" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="404D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="404D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="404D" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="404D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="404D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="404D" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="404D" lemma="duodecim" pos="ADJcar" msd="Case=Ind">duodecim</w>
+    <w ref="404D" lemma="mensis" pos="NOMcom" msd="Case=Acc|Numb=Plur">menses</w>
+    <w ref="404D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

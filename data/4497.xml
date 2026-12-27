@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Arnobe</persName>
+      <persName xml:lang="eng">Arnobius, of Sicca</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100902203</idno>
+    </author>
+    <title xml:lang="lat">Disputationes adversus gentes</title>
+    <biblScope unit="ref">PL 5, 948A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:948A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:948A">
+    <w ref="948A" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="948A" lemma="ergo2" pos="CONcoo" msd="MORPH=empty">ergo</w>
+    <w ref="948A" lemma="iam" pos="ADV" msd="Deg=Pos">jam</w>
+    <w ref="948A" lemma="supersum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">superest</w>
+    <w ref="948A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="948A" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="948A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="948A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="948A" lemma="credo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=1">credamus</w>
+    <w ref="948A" lemma="immundus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">immundorum</w>
+    <w ref="948A" lemma="quadrupes1" pos="NOMcom" msd="Case=Gen|Numb=Plur">quadrupedum</w>
+    <w ref="948A" lemma="ritus" pos="NOMcom" msd="Case=Abl|Numb=Sing">ritu</w>
+    <w ref="948A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="948A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="948A" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Plur">libidinum</w>
+    <w ref="948A" lemma="furia" pos="NOMcom" msd="Case=Acc|Numb=Plur">furias</w>
+    <w ref="948A" lemma="gestio2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">gestire</w>
+    <w ref="948A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="948A" lemma="cupiditas" pos="NOMcom" msd="Case=Dat|Numb=Plur">cupiditatibus</w>
+    <w ref="948A" lemma="rabidus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">rabidis</w>
+    <w ref="948A" lemma="eo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ire</w>
+    <w ref="948A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="948A" lemma="mutuus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">mutuas</w>
+    <w ref="948A" lemma="complexio" pos="NOMcom" msd="Case=Acc|Numb=Plur">complexiones</w>
+    <w ref="948A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="948A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="948A" lemma="posterius" pos="ADV" msd="Case=Acc|Deg=Sup">postremum</w>
+    <w ref="948A" lemma="frango" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">fractis</w>
+    <w ref="948A" lemma="dissoluo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">dissolutisque</w>
+    <w ref="948A" lemma="que" pos="CON" msd="MORPH=empty">{dissolutisque}</w>
+    <w ref="948A" lemma="corpus" pos="NOMcom" msd="Case=Abl|Numb=Plur">corporibus</w>
+    <w ref="948A" lemma="uoluptas" pos="NOMcom" msd="Case=Gen|Numb=Sing">voluptatis</w>
+    <w ref="948A" lemma="eneruatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">enervatione</w>
+    <w ref="948A" lemma="languesco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">languescere</w>
+    <w ref="948A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

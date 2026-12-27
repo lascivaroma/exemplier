@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ratramnus Corbeiensis</persName>
+      <persName xml:lang="eng">Ratramnus Corbeiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/267795205</idno>
+    </author>
+    <title xml:lang="lat">De nativitate Christi</title>
+    <biblScope unit="ref">PL 121, 101D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ratramnus-corbeiensis.de-nativitate-christi:101D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ratramnus-corbeiensis.de-nativitate-christi:101D">
+    <w ref="101D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="101D" lemma="aperio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">aperuit</w>
+    <w ref="101D" lemma="uulua" pos="NOMcom" msd="Case=Acc|Numb=Sing">vulvam</w>
+    <w ref="101D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="101D" lemma="corrumpo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">corrupit</w>
+    <w ref="101D" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

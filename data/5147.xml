@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 409A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:409A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:409A">
+    <w ref="409A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="409A" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="409A" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">aliqua</w>
+    <w ref="409A" lemma="ars" pos="NOMcom" msd="Case=Abl|Numb=Sing">arte</w>
+    <w ref="409A" lemma="coitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">coitum</w>
+    <w ref="409A" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="409A" lemma="adiuuo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">adjuvat</w>
+    <w ref="409A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="409A" lemma="ut1" pos="ADVrel" msd="MORPH=empty">uti</w>
+    <w ref="409A" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="409A" lemma="nosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">novit</w>
+    <w ref="409A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="409A" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="409A" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Masc">duos</w>
+    <w ref="409A" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="409A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="409A" lemma="quoniam" pos="CONsub" msd="MORPH=empty">quoniam</w>
+    <w ref="409A" lemma="ipse" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ipsius</w>
+    <w ref="409A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="409A" lemma="pollutio" pos="NOMcom" msd="Case=Nom|Numb=Sing">pollutio</w>
+    <w ref="409A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

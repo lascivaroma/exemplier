@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Halitgarius Cameracensis</persName>
+      <persName xml:lang="eng">Halitgarius Cameracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/6476208</idno>
+    </author>
+    <title xml:lang="lat">De vitiis et virtutibus</title>
+    <biblScope unit="ref">PL 105, 683B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:halitgarius-cameracensis.de-vitiis-et-virtutibus:683B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:halitgarius-cameracensis.de-vitiis-et-virtutibus:683B">
+    <w ref="683B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="683B" lemma="quis2" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Masc">cujus</w>
+    <w ref="683B" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="683B" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="683B" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fecerit</w>
+    <w ref="683B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="683B" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="683B" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="683B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="683B" lemma="alienus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">alienam</w>
+    <w ref="683B" lemma="irruo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">irruerit</w>
+    <w ref="683B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="683B" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="683B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="683B" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="683B" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">agat</w>
+    <w ref="683B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

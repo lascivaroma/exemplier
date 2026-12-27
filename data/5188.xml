@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">Canones editi sub Edgardo rege</title>
+    <biblScope unit="ref">PL 138, 507C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.canones-editi-sub-edgardo-rege:507C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.canones-editi-sub-edgardo-rege:507C">
+    <w ref="507C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="507C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="507C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="507C" lemma="fraus" pos="NOMcom" msd="Case=Abl|Numb=Sing">fraude</w>
+    <w ref="507C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="507C" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="507C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="507C" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="507C" lemma="inuitus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">invitam</w>
+    <w ref="507C" lemma="rapio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">rapuerit</w>
+    <w ref="507C" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="507C" lemma="illicitus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut">illicitum</w>
+    <w ref="507C" lemma="concubitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">concubitum</w>
+    <w ref="507C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="507C" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="507C" lemma="excommunico" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">excommunicatus</w>
+    <w ref="507C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

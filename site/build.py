@@ -115,6 +115,14 @@ def parse_commentary(node):
             "paragraphs": [rich_text(p) for p in node.findall("p")]}
 
 
+def parse_translation(node):
+    """A translation written into the excerpt's own file: <translation xml:lang source>. None if there is none."""
+    if node is None:
+        return None
+    return {"lang": node.get(XML_LANG) or "en", "text": clean("".join(node.itertext())),
+            "source": node.get("source", ""), "scope": "", "via": "", "licence": ""}
+
+
 def parse_excerpt(path):
     root = ET.parse(str(path)).getroot()
     source = root.find("bibl[@type='source']")
@@ -156,6 +164,7 @@ def parse_excerpt(path):
         "tokens": parse_tokens(root.find("quote")),
         "commentaries": [parse_commentary(c) for c in root.findall("commentary")],
         "notes": [n for n in (clean("".join(x.itertext())) for x in root.iter("note")) if n],
+        "own_translation": parse_translation(root.find("translation")),
     }
 
 
@@ -445,7 +454,8 @@ def set_montero(excerpts):
                         ("adams1983", "adams1983" in e["bibliography"]), ("richlin", "richlin" in e["bibliography"]),
                         ("ernout", "ErnoutVenus" in e["bibliography"]),
                         ("levinrichardson", "levinrichardson" in e["bibliography"]),
-                        ("clerice", "clerice" in e["bibliography"])) if cited]
+                        ("clerice", "clerice" in e["bibliography"]),
+                        ("detector", "detector" in e["bibliography"])) if cited]
         e["section"] = list(dict.fromkeys(s for m in e["montero"] for s in m["lineage"]))
         e["term"] = sorted({w for m in e["montero"] for w in m["words"]})
         e["monteroPages"] = sorted({m["page"] for m in e["montero"]})
@@ -503,12 +513,33 @@ def set_editions(excerpts):
         e["edition"] = editions.get(str(e["id"]))
 
 
+def set_translations(excerpts):
+    """The translation of each excerpt that has one: the one in its own file, else the one matched automatically
+    in translations.json. An empty <translation/> in the file says that the automatic one was wrong."""
+    path = ROOT_DIR / "translations.json"
+    translations = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    for e in excerpts:
+        own = e["own_translation"]
+        found = translations.get(str(e["id"])) if own is None else own
+        e["translation"] = found if found and found["text"] else None
+
+
+def set_detector(excerpts):
+    """What the model annotators said of the passages found by the classifiers, from detector/index.json."""
+    path = ROOT_DIR / "detector" / "index.json"
+    index = json.loads(path.read_text(encoding="utf-8"))["excerpts"] if path.exists() else {}
+    for e in excerpts:
+        e["detector"] = index.get(str(e["id"]))
+
+
 def load_corpus(data_dir):
     excerpts = [parse_excerpt(p) for p in Path(data_dir).glob("*.xml")]
     set_authors(excerpts)
     set_centuries(excerpts)
     set_montero(excerpts)
     set_editions(excerpts)
+    set_translations(excerpts)
+    set_detector(excerpts)
     # Adams' order first, then what only Montero Cartelle cites, by author.
     excerpts.sort(key=lambda e: (e["adamsPage"] is None, e["adamsPage"] or 0,
                                  fold(e["author"]) if e["adamsPage"] is None else "", e["id"]))
@@ -665,12 +696,13 @@ def render_language(env, out, lang, excerpts):
     # Excerpts not taken from Montero Cartelle's quotations are those of the thesis.
     # Each excerpt is counted once, with the first of these that brought it in: thesis, Montero Cartelle,
     # Voisenet, then the later books.
-    books = {"montero", "voisenet", "adams1983", "richlin", "ErnoutVenus", "levinrichardson", "clerice"}
+    books = {"detector", "montero", "voisenet", "adams1983", "richlin", "ErnoutVenus", "levinrichardson", "clerice"}
     later = [e for e in excerpts if "adams" not in e["bibliography"] and books & set(e["bibliography"])]
     montero = sum(1 for e in later if "montero" in e["bibliography"])
     voisenet = sum(1 for e in later if "montero" not in e["bibliography"] and "voisenet" in e["bibliography"])
+    detected = sum(1 for e in later if "detector" in e["bibliography"])
     render(f"about_{lang}.html", "about.html", total=len(excerpts), thesis=len(excerpts) - len(later),
-           montero=montero, voisenet=voisenet, recent=len(later) - montero - voisenet)
+           montero=montero, voisenet=voisenet, detected=detected, recent=len(later) - montero - voisenet - detected)
     render("search.html", "search.html", config={
         "lang": lang,
         "assets": "../" * prefix.count("/"),
@@ -772,6 +804,10 @@ def build(data_dir, out_dir, annotations_file=ANNOTATIONS):
         e["annotation"] = annotations.get(e["id"])
         e["corrected"] = e["id"] in corrected
         e["auto"] = auto_facets(e["annotation"]) if e["annotation"] else {}
+        if e["detector"]:  # acts and tone, only where two annotators agreed
+            found = e["detector"]
+            values = {"act": sorted({WORDS.get(a, a) for a in found.get("acts", [])}), "tone": [WORDS.get(found["tone"], found["tone"])] if found.get("tone") else []}
+            e["auto"] = {k: v for k, v in values.items() if v}
 
     env = Environment(
         loader=FileSystemLoader(SITE_DIR / "templates"),

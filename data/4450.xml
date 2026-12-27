@@ -1,0 +1,104 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 168A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:168A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:168A">
+    <w ref="168A" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">Hac</w>
+    <w ref="168A" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="168A" lemma="dico2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">dictum</w>
+    <w ref="168A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="diuersitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">diversitate</w>
+    <w ref="168A" lemma="seruo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">servata</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="168A" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">hoc</w>
+    <w ref="168A" lemma="tanto" pos="ADV" msd="Case=Abl|Deg=Pos">tanto</w>
+    <w ref="168A" lemma="perpendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">perpenditur</w>
+    <w ref="168A" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="168A" lemma="deterior" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">deterius</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="quanto1" pos="ADVrel" msd="MORPH=empty">quanto</w>
+    <w ref="168A" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="168A" lemma="identitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">identitatem</w>
+    <w ref="168A" lemma="sexuus" pos="NOMcom" msd="Case=Nom|Numb=Sing">sexuum</w>
+    <w ref="168A" lemma="natura" pos="NOMcom" msd="Case=Gen|Numb=Sing">naturae</w>
+    <w ref="168A" lemma="probo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">probatur</w>
+    <w ref="168A" lemma="aduersus1" pos="ADJqua" msd="Gend=Neut|Deg=Pos">adversum</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="168A" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="168A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="168A" lemma="iudico" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Adj|Voice=Pass">judicandis</w>
+    <w ref="168A" lemma="excessus" pos="NOMcom" msd="Case=Abl|Numb=Plur">excessibus</w>
+    <w ref="168A" lemma="ius1" pos="NOMcom" msd="Case=Abl|Numb=Sing">jure</w>
+    <w ref="168A" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="168A" lemma="delinquo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">delinquentis</w>
+    <w ref="168A" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="168A" lemma="recurro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">recurratur</w>
+    <w ref="168A" lemma="arbitrium" pos="NOMcom" msd="Case=Acc|Numb=Sing">arbitrium</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="168A" lemma="masculina" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Neut|Deg=Pos">masculina</w>
+    <w ref="168A" lemma="femura" pos="NOMcom" msd="Case=Acc|Numb=Plur">femora</w>
+    <w ref="168A" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">polluit</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="168A" lemma="natura" pos="NOMcom" msd="Case=Nom|Numb=Sing">natura</w>
+    <w ref="168A" lemma="permitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">permitteret</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="quisquis1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quidquid</w>
+    <w ref="168A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="168A" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Plur">mulieribus</w>
+    <w ref="168A" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">agitur</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="totus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascNeut">totum</w>
+    <w ref="168A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="168A" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">masculo</w>
+    <w ref="168A" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="168A" lemma="effrenatus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">effrenatae</w>
+    <w ref="168A" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing">libidinis</w>
+    <w ref="168A" lemma="insania" pos="NOMcom" msd="Case=Acc|Numb=Sing">insaniam</w>
+    <w ref="168A" lemma="perpetro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">perpetraret</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fecit</w>
+    <w ref="168A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="168A" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">potuit</w>
+    <w ref="168A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="168A" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="168A" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">haec</w>
+    <w ref="168A" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="168A" lemma="peruenio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">perveniens</w>
+    <w ref="168A" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="168A" lemma="natura" pos="NOMcom" msd="Case=Nom|Numb=Sing">natura</w>
+    <w ref="168A" lemma="nego" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">negavit</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="168A" lemma="illic2" pos="ADV" msd="Deg=Pos">illic</w>
+    <w ref="168A" lemma="inuitus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">invitus</w>
+    <w ref="168A" lemma="meta" pos="NOMcom" msd="Case=Acc|Numb=Sing">metam</w>
+    <w ref="168A" lemma="crimen" pos="NOMcom" msd="Case=Gen|Numb=Sing">criminis</w>
+    <w ref="168A" lemma="figo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fixit</w>
+    <w ref="168A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168A" lemma="ubi3" pos="CONsub" msd="MORPH=empty">ubi</w>
+    <w ref="168A" lemma="natura" pos="NOMcom" msd="Case=Gen|Numb=Sing">naturae</w>
+    <w ref="168A" lemma="necessitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">necessitas</w>
+    <w ref="168A" lemma="intransmeabilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">intransmeabilem</w>
+    <w ref="168A" lemma="facultas" pos="NOMcom" msd="Case=Gen|Numb=Sing">facultatis</w>
+    <w ref="168A" lemma="terminus" pos="NOMcom" msd="Case=Acc|Numb=Sing">terminum</w>
+    <w ref="168A" lemma="colloco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">collocavit</w>
+    <w ref="168A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,54 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Guillelmus abbas</persName>
+      <persName xml:lang="eng">Guillelmus abbas</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100227023</idno>
+    </author>
+    <title xml:lang="lat">Expositio in Epistolam ad Romanos</title>
+    <biblScope unit="ref">PL 180, 612C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:guillelmus-abbas.expositio-in-epistolam-ad-romanos:612C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:guillelmus-abbas.expositio-in-epistolam-ad-romanos:612C">
+    <w ref="612C" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">Alii</w>
+    <w ref="612C" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing">mulierem</w>
+    <w ref="612C" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="612C" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="612C" lemma="homo" pos="NOMcom" msd="Case=Acc|Numb=Sing">hominem</w>
+    <w ref="612C" lemma="interpretor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">interpretantur</w>
+    <w ref="612C" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="612C" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="612C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="612C" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="612C" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="612C" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="612C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="612C" lemma="uiuo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">vivente</w>
+    <w ref="612C" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="612C" lemma="alter" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">alteri</w>
+    <w ref="612C" lemma="adhaereo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">adhaeserit</w>
+    <w ref="612C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="612C" lemma="adulter2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">adultera</w>
+    <w ref="612C" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">judicabitur</w>
+    <w ref="612C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="612C" lemma="morior" pos="VER" msd="Case=Dat|Numb=Sing|Gend=MascNeut|Deg=Pos|Mood=Par|Tense=Perf|Voice=Dep">mortuo</w>
+    <w ref="612C" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="612C" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="612C" lemma="soluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">soluta</w>
+    <w ref="612C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="612C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="612C" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="612C" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="612C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="612C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="612C" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="612C" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vult</w>
+    <w ref="612C" lemma="nubo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">nubere</w>
+    <w ref="612C" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">habet</w>
+    <w ref="612C" lemma="potestas" pos="NOMcom" msd="Case=Acc|Numb=Sing">potestatem</w>
+    <w ref="612C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

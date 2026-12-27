@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isaacus Lingonensis</persName>
+      <persName xml:lang="eng">Isaacus Lingonensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/260489307</idno>
+    </author>
+    <title xml:lang="lat">Canones</title>
+    <biblScope unit="ref">PL 124, 1091D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isaacus-lingonensis.canones:1091D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isaacus-lingonensis.canones:1091D">
+    <w ref="1091D" lemma="cAPentum" pos="NOMcom" msd="Case=Ind">CAP.</w>
+    <w ref="1091D" lemma="mille" pos="UNK" msd="MORPH=empty">{CAP.}</w>
+    <w ref="1091D" lemma="11" pos="ADJcar" msd="MORPH=empty">XI</w>
+    <w ref="1091D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1091D" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
+    <w ref="1091D" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="1091D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1091D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1091D" lemma="pecus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">pecoribus</w>
+    <w ref="1091D" lemma="coitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">coitu</w>
+    <w ref="1091D" lemma="mitto" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">misti</w>
+    <w ref="1091D" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="1091D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1091D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1091D" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing">more</w>
+    <w ref="1091D" lemma="pecus2" pos="NOMcom" msd="Case=Gen|Numb=Plur">pecudum</w>
+    <w ref="1091D" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="1091D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1091D" lemma="affinitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">affinitatis</w>
+    <w ref="1091D" lemma="linea" pos="NOMcom" msd="Case=Acc|Numb=Sing">lineam</w>
+    <w ref="1091D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1091D" lemma="consanguineus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">consanguineis</w>
+    <w ref="1091D" lemma="incestum" pos="NOMcom" msd="Case=Acc|Numb=Sing">incestum</w>
+    <w ref="1091D" lemma="committo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">commiserunt</w>
+    <w ref="1091D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1091D" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="1091D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1091D" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com">masculis</w>
+    <w ref="1091D" lemma="concumbo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">concubuerunt</w>
+    <w ref="1091D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

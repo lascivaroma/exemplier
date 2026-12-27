@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Speculum de Scriptura sacra</title>
+    <biblScope unit="ref">PL 34, 893</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:893</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:893">
+    <w ref="893" lemma="ne4" pos="CONsub" msd="MORPH=empty">Ne</w>
+    <w ref="893" lemma="prostituo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">prostituas</w>
+    <w ref="893" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="893" lemma="tuus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=Fem">tuam</w>
+    <w ref="893" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="893" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="893" lemma="contamino" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">contaminetur</w>
+    <w ref="893" lemma="terra" pos="NOMcom" msd="Case=Nom|Numb=Sing">terra</w>
+    <w ref="893" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="893" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="893" lemma="impleo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">impleatur</w>
+    <w ref="893" lemma="piaculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">piaculo</w>
+    <w ref="893" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Julianus Toletanus</persName>
+      <persName xml:lang="eng">Julianus Toletanus</persName>
+    </author>
+    <title xml:lang="lat">Historia rebellionis Pauli</title>
+    <biblScope unit="ref">PL 96, 798B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:julianus-toletanus.historia-rebellionis-pauli:798B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:julianus-toletanus.historia-rebellionis-pauli:798B">
+    <w ref="798B" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Fem">Quae</w>
+    <w ref="798B" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="798B" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="798B" lemma="femina" pos="NOMcom" msd="Case=Abl|Numb=Plur">feminis</w>
+    <w ref="798B" lemma="aliquando" pos="ADV" msd="Deg=Pos">aliquando</w>
+    <w ref="798B" lemma="reperio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">reperta</w>
+    <w ref="798B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="798B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="798B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="798B" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="798B" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="798B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="798B" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="798B" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="798B" lemma="consortium" pos="NOMcom" msd="Case=Acc|Numb=Plur|Deg=Pos">consortia</w>
+    <w ref="798B" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="798B" lemma="sui1" pos="PROref" msd="Case=Gen|Numb=Sing">sui</w>
+    <w ref="798B" lemma="periculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">periculo</w>
+    <w ref="798B" lemma="concupisco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">concupiscat</w>
+    <w ref="798B" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

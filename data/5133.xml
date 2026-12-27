@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Cummianus Hibernus</persName>
+      <persName xml:lang="eng">Cummianus Hibernus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/79058708</idno>
+    </author>
+    <title xml:lang="lat">De mensura poenitentiarum</title>
+    <biblScope unit="ref">PL 87, 985A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:985A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:985A">
+    <w ref="985A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="985A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="985A" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="985A" lemma="committo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">commiserit</w>
+    <w ref="985A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="985A" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="985A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="985A" lemma="poenitentia" pos="NOMcom" msd="Case=Dat|Numb=Sing">poenitentiae</w>
+    <w ref="985A" lemma="compleo" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">completis</w>
+    <w ref="985A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="985A" lemma="perfectio" pos="NOMcom" msd="Case=Dat|Numb=Sing">perfectioni</w>
+    <w ref="985A" lemma="reddo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">reddatur</w>
+    <w ref="985A" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="985A" lemma="pristinus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">pristinos</w>
+    <w ref="985A" lemma="gradus" pos="NOMcom" msd="Case=Acc|Numb=Plur">gradus</w>
+    <w ref="985A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 171B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:171B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:171B">
+    <w ref="171B" lemma="quomodo2" pos="ADVint" msd="MORPH=empty">quomodo</w>
+    <w ref="171B" lemma="consequens2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">consequens</w>
+    <w ref="171B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="171B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="171B" lemma="qui2" pos="CONsub" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="171B" lemma="subiungo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">subjungitur</w>
+    <w ref="171B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="171B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="171B" lemma="presbyter" pos="VER" msd="Case=Abl|Numb=Sing|Person=1">presbytero</w>
+    <w ref="171B" lemma="quinque" pos="ADJcar" msd="Case=Ind">quinque</w>
+    <w ref="171B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="171B" lemma="diaconus" pos="NOMcom" msd="Case=Abl|Numb=Sing">diacono</w>
+    <w ref="171B" lemma="tres" pos="ADJcar" msd="Case=Gen|Numb=Plur|Gend=Com">trium</w>
+    <w ref="171B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="171B" lemma="clericus" pos="NOMcom" msd="Case=Abl|Numb=Sing">clerico</w>
+    <w ref="171B" lemma="duo" pos="ADJcar" msd="Case=Gen|Numb=Plur|Gend=MascNeut">duorum</w>
+    <w ref="171B" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+    <w ref="171B" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="171B" lemma="pecualis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">pecuali</w>
+    <w ref="171B" lemma="concubitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">concubitu</w>
+    <w ref="171B" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="171B" lemma="indico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">indicetur</w>
+    <w ref="171B" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Speculum de Scriptura sacra</title>
+    <biblScope unit="ref">PL 34, 892</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:892</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:892">
+    <w ref="892" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Sing">Sororem</w>
+    <w ref="892" lemma="uxor" pos="NOMcom" msd="Case=Gen|Numb=Sing">uxoris</w>
+    <w ref="892" lemma="tuus" pos="PROpos" msd="Case=Gen|Numb=Sing|Gend=Fem">tuae</w>
+    <w ref="892" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="892" lemma="pellicatus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">pellicatum</w>
+    <w ref="892" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">illius</w>
+    <w ref="892" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="892" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">accipies</w>
+    <w ref="892" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="892" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="892" lemma="reuelo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">revelabis</w>
+    <w ref="892" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpitudinem</w>
+    <w ref="892" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="892" lemma="adhuc" pos="ADV" msd="Deg=Pos">adhuc</w>
+    <w ref="892" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="892" lemma="uiuo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">vivente</w>
+    <w ref="892" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

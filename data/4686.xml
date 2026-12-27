@@ -1,0 +1,61 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rabanus Maurus</persName>
+      <persName xml:lang="eng">Rabanus Maurus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147534</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 110, 489B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rabanus-maurus.poenitentiale:489B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rabanus-maurus.poenitentiale:489B">
+    <w ref="489B" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="489B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="489B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="489B" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eodem</w>
+    <w ref="489B" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="489B" lemma="uirgo" pos="NOMcom" msd="Case=Abl|Numb=Plur">virginibus</w>
+    <w ref="489B" lemma="saecularis" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">saecularibus</w>
+    <w ref="489B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="489B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="489B" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">moechatae</w>
+    <w ref="489B" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerint</w>
+    <w ref="489B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="489B" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="489B" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Plur">Virgines</w>
+    <w ref="489B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="489B" lemma="uirginitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginitatem</w>
+    <w ref="489B" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="489B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="489B" lemma="custodio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">custodierint</w>
+    <w ref="489B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="489B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="489B" lemma="idem" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eosdem</w>
+    <w ref="489B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="489B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">eas</w>
+    <w ref="489B" lemma="uiolo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">violaverunt</w>
+    <w ref="489B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="489B" lemma="duco" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">duxerint</w>
+    <w ref="489B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="489B" lemma="teneo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">tenuerint</w>
+    <w ref="489B" lemma="maritus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">maritos</w>
+    <w ref="489B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="489B" lemma="eo3" pos="ADV" msd="Deg=Pos">eo</w>
+    <w ref="489B" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="489B" lemma="solus" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Fem">solas</w>
+    <w ref="489B" lemma="nuptiae" pos="NOMcom" msd="Case=Acc|Numb=Plur">nuptias</w>
+    <w ref="489B" lemma="uiolo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">violaverunt</w>
+    <w ref="489B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="489B" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="489B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="489B" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="489B" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="489B" lemma="reconcilio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">reconciliari</w>
+    <w ref="489B" lemma="debeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">debebunt</w>
+    <w ref="489B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

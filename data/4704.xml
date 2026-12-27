@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Joannes Saresberiensis</persName>
+      <persName xml:lang="eng">Joannes Saresberiensis</persName>
+    </author>
+    <title xml:lang="lat">Entheticus de dogmate philosophorum</title>
+    <biblScope unit="ref">PL 199, 969D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:joannes-saresberiensis-2360.entheticus-de-dogmate-philosophorum:969D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:joannes-saresberiensis-2360.entheticus-de-dogmate-philosophorum:969D">
+    <w ref="969D" lemma="ut4" pos="CONsub" msd="MORPH=empty">Ut</w>
+    <w ref="969D" lemma="queo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">queat</w>
+    <w ref="969D" lemma="obscenus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">obscoenas</w>
+    <w ref="969D" lemma="uix" pos="ADV" msd="Deg=Pos">vix</w>
+    <w ref="969D" lemma="operio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">operire</w>
+    <w ref="969D" lemma="nates" pos="NOMcom" msd="Case=Acc|Numb=Plur">nates</w>
+    <w ref="969D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

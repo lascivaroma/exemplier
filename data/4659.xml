@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Bernoldus presbyter</persName>
+      <persName xml:lang="eng">Bernoldus presbyter</persName>
+      <idno type="VIAF">https://viaf.org/viaf/19852471</idno>
+    </author>
+    <title xml:lang="lat">Utilis altercatio duorum de incontentia sacerdotum</title>
+    <biblScope unit="ref">PL 148, 1080C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:bernoldus-presbyter.utilis-altercatio-duorum-de-incontentia-sacerdotum:1080C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:bernoldus-presbyter.utilis-altercatio-duorum-de-incontentia-sacerdotum:1080C">
+    <w ref="1080C" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="1080C" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="1080C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1080C" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">inquam</w>
+    <w ref="1080C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1080C" lemma="exemplares" pos="NOMcom" msd="Case=Abl|Numb=Plur">exemplaribus</w>
+    <w ref="1080C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1080C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1080C" lemma="lego2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">legere</w>
+    <w ref="1080C" lemma="dignor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=2">digneris</w>
+    <w ref="1080C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1080C" lemma="praedico2" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">praedictum</w>
+    <w ref="1080C" lemma="inuenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">invenies</w>
+    <w ref="1080C" lemma="concilium" pos="NOMcom" msd="Case=Acc|Numb=Sing">concilium</w>
+    <w ref="1080C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1080C" lemma="3" pos="ADJcar" msd="MORPH=empty">3</w>
+    <w ref="1080C" lemma="caput" pos="NOMcom" msd="Case=Abl|Numb=Sing">capite</w>
+    <w ref="1080C" lemma="clerica" pos="NOMcom" msd="Case=Gen|Numb=Sing">clericis</w>
+    <w ref="1080C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1080C" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="1080C" lemma="coitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">coitum</w>
+    <w ref="1080C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1080C" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="1080C" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="1080C" lemma="cohabitatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">cohabitationem</w>
+    <w ref="1080C" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="1080C" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="1080C" lemma="interdico2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">interdicere</w>
+    <w ref="1080C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1080C" lemma="femina" pos="NOMcom" msd="Case=Abl|Numb=Plur">feminis</w>
+    <w ref="1080C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Haymo Halberstatensis</persName>
+      <persName xml:lang="eng">Haymo Halberstatensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/49149353</idno>
+    </author>
+    <title xml:lang="lat">Commentaria in Isaiam</title>
+    <biblScope unit="ref">PL 116, 1062D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:haymo-halberstatensis.commentaria-in-isaiam:1062D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:haymo-halberstatensis.commentaria-in-isaiam:1062D">
+    <w ref="1062D" lemma="ex" pos="PRE" msd="MORPH=empty">Ex</w>
+    <w ref="1062D" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">illo</w>
+    <w ref="1062D" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1062D" lemma="concubitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">concubitu</w>
+    <w ref="1062D" lemma="plerumque" pos="ADV" msd="Deg=Pos">plerumque</w>
+    <w ref="1062D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1062D" lemma="deus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Deo</w>
+    <w ref="1062D" lemma="permitto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">permittente</w>
+    <w ref="1062D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1062D" lemma="nascor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">nascuntur</w>
+    <w ref="1062D" lemma="paruulus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">parvuli</w>
+    <w ref="1062D" lemma="debilis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">debiles</w>
+    <w ref="1062D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1062D" lemma="membrum" pos="NOMcom" msd="Case=Abl|Numb=Plur">membris</w>
+    <w ref="1062D" lemma="contraho" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">contracti</w>
+    <w ref="1062D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1062D" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1062D" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="1062D" lemma="pater" pos="NOMcom" msd="Case=Dat|Numb=Sing">patri</w>
+    <w ref="1062D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1062D" lemma="mater" pos="NOMcom" msd="Case=Dat|Numb=Sing">matri</w>
+    <w ref="1062D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1062D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="1062D" lemma="uerecundia" pos="NOMcom" msd="Case=Nom|Numb=Sing">verecundia</w>
+    <w ref="1062D" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="1062D" lemma="menstruus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">menstruo</w>
+    <w ref="1062D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1062D" lemma="concubitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">concubitum</w>
+    <w ref="1062D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1062D" lemma="conclaue" pos="NOMcom" msd="Case=Abl|Numb=Sing">conclavi</w>
+    <w ref="1062D" lemma="misceo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">misceri</w>
+    <w ref="1062D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1062D" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="1062D" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">ipsi</w>
+    <w ref="1062D" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="1062D" lemma="uerecundia" pos="NOMcom" msd="Case=Acc|Numb=Sing">verecundiam</w>
+    <w ref="1062D" lemma="palam1" pos="ADV" msd="Deg=Pos">palam</w>
+    <w ref="1062D" lemma="omnis" pos="PROind" msd="Case=Dat|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="1062D" lemma="uideo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">videant</w>
+    <w ref="1062D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

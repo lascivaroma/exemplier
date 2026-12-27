@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Fragmenta ex collectoribus canonum</title>
+    <biblScope unit="ref">PL 99, 970B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:970B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:970B">
+    <w ref="970B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="970B" lemma="uxoro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">uxoratus</w>
+    <w ref="970B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="970B" lemma="uirgo" pos="NOMcom" msd="Case=Abl|Numb=Sing">virgine</w>
+    <w ref="970B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="970B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="970B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="970B" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Masc">duos</w>
+    <w ref="970B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="970B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="970B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="970B" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="970B" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="970B" lemma="omnis" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">omnium</w>
+    <w ref="970B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="970B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="970B" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="970B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="970B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="970B" lemma="contineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">contineat</w>
+    <w ref="970B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

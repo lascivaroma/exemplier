@@ -1,0 +1,82 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">De civitate Dei</title>
+    <biblScope unit="ref">PL 41, 194sq</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.de-civitate-dei:194sq</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.de-civitate-dei:194sq">
+    <w ref="194sq" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="194sq" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="194sq" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="194sq" lemma="Ianus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Janus</w>
+    <w ref="194sq" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="194sq" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="194sq" lemma="puerperium" pos="NOMcom" msd="Case=Nom|Numb=Sing">puerperium</w>
+    <w ref="194sq" lemma="concipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">concipitur</w>
+    <w ref="194sq" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="194sq" lemma="unde1" pos="ADVrel" msd="MORPH=empty">unde</w>
+    <w ref="194sq" lemma="cunctus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">cuncta</w>
+    <w ref="194sq" lemma="opus1" pos="NOMcom" msd="Case=Nom|Numb=Plur">opera</w>
+    <w ref="194sq" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">illa</w>
+    <w ref="194sq" lemma="sumo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sumunt</w>
+    <w ref="194sq" lemma="exordium" pos="NOMcom" msd="Case=Nom|Numb=Sing">exordium</w>
+    <w ref="194sq" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="194sq" lemma="minutatim" pos="ADV" msd="Deg=Pos">minutatim</w>
+    <w ref="194sq" lemma="minutus2" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">minutis</w>
+    <w ref="194sq" lemma="distribuo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">distributa</w>
+    <w ref="194sq" lemma="numen" pos="NOMcom" msd="Case=Dat|Numb=Plur">numinibus</w>
+    <w ref="194sq" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="194sq" lemma="aditus" pos="NOMcom" msd="Case=Acc|Numb=Sing">aditum</w>
+    <w ref="194sq" lemma="aperio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">aperit</w>
+    <w ref="194sq" lemma="recipio" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Adj|Voice=Pass">recipiendo</w>
+    <w ref="194sq" lemma="semen1" pos="NOMcom" msd="Case=Dat|Numb=Sing">semini</w>
+    <w ref="194sq" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="194sq" lemma="ibi" pos="ADV" msd="Deg=Pos">ibi</w>
+    <w ref="194sq" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="194sq" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="194sq" lemma="Saturnus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Saturnus</w>
+    <w ref="194sq" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="194sq" lemma="ipse" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=MascNeut">ipsum</w>
+    <w ref="194sq" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing">semen</w>
+    <w ref="194sq" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="194sq" lemma="ibi" pos="ADV" msd="Deg=Pos">ibi</w>
+    <w ref="194sq" lemma="Liber" pos="NOMpro" msd="Case=Nom|Numb=Sing">Liber</w>
+    <w ref="194sq" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="194sq" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="194sq" lemma="mas" pos="NOMcom" msd="Case=Acc|Numb=Sing">marem</w>
+    <w ref="194sq" lemma="effusus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">effuso</w>
+    <w ref="194sq" lemma="semen1" pos="NOMcom" msd="Case=Abl|Numb=Sing">semine</w>
+    <w ref="194sq" lemma="libero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">liberat</w>
+    <w ref="194sq" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="194sq" lemma="ibi" pos="ADV" msd="Deg=Pos">ibi</w>
+    <w ref="194sq" lemma="liber2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Deg=Pos">Libera</w>
+    <w ref="194sq" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="194sq" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="194sq" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="194sq" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Venerem</w>
+    <w ref="194sq" lemma="uolo3" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">volunt</w>
+    <w ref="194sq" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="194sq" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="194sq" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="194sq" lemma="idem" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">idem</w>
+    <w ref="194sq" lemma="beneficium" pos="NOMcom" msd="Case=Acc|Numb=Sing">beneficium</w>
+    <w ref="194sq" lemma="confero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">conferat</w>
+    <w ref="194sq" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Sing">feminae</w>
+    <w ref="194sq" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="194sq" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="194sq" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="194sq" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="194sq" lemma="emitto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">emisso</w>
+    <w ref="194sq" lemma="semen1" pos="NOMcom" msd="Case=Abl|Numb=Sing">semine</w>
+    <w ref="194sq" lemma="libero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">liberetur</w>
+    <w ref="194sq" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">De promissionibus et praedictionibus Dei</title>
+    <biblScope unit="ref">PL 51, 798D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.de-promissionibus-et-praedictionibus-dei:798D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.de-promissionibus-et-praedictionibus-dei:798D">
+    <w ref="798D" lemma="unus" pos="ADJcar" msd="Case=Nom|Numb=Sing|Gend=Masc">Unus</w>
+    <w ref="798D" lemma="ex" pos="PRE" msd="MORPH=empty">e</w>
+    <w ref="798D" lemma="filius" pos="NOMcom" msd="Case=Abl|Numb=Plur">filiis</w>
+    <w ref="798D" lemma="ipse" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ipsius</w>
+    <w ref="798D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="798D" lemma="soror" pos="NOMcom" msd="Case=Gen|Numb=Sing">sororis</w>
+    <w ref="798D" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="798D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="798D" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="798D" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">alia</w>
+    <w ref="798D" lemma="licet1" pos="VER" msd="Numb=Sing|Person=3">licet</w>
+    <w ref="798D" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="798D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="798D" lemma="turpis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">turpi</w>
+    <w ref="798D" lemma="concupisco" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Neut|Mood=Par|Tense=Pres|Voice=Act">concupiscentia</w>
+    <w ref="798D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="798D" lemma="capio2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">captus</w>
+    <w ref="798D" lemma="clam1" pos="ADV" msd="Deg=Pos">clam</w>
+    <w ref="798D" lemma="opprimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">oppressit</w>
+    <w ref="798D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="798D" lemma="uitio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">vitiavitque</w>
+    <w ref="798D" lemma="que" pos="CON" msd="MORPH=empty">{vitiavitque}</w>
+    <w ref="798D" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="798D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

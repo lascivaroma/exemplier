@@ -1,0 +1,46 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Orosius</persName>
+      <persName xml:lang="eng">Orosius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/2479624</idno>
+    </author>
+    <title xml:lang="lat">Historiae</title>
+    <biblScope unit="ref">PL 31, 1070B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:orosius.historiae:1070B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:orosius.historiae:1070B">
+    <w ref="1070B" lemma="Caius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Caius</w>
+    <w ref="1070B" lemma="Caligula" pos="NOMpro" msd="Case=Nom|Numb=Sing">Caligula</w>
+    <w ref="1070B" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Plur">libidinibus</w>
+    <w ref="1070B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="1070B" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="1070B" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">illud</w>
+    <w ref="1070B" lemma="scelus" pos="NOMcom" msd="Case=Gen|Numb=Sing">sceleris</w>
+    <w ref="1070B" lemma="adicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">adjecit</w>
+    <w ref="1070B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1070B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1070B" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Plur">sorores</w>
+    <w ref="1070B" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Fem">suas</w>
+    <w ref="1070B" lemma="primum" pos="ADJadv.ord" msd="Deg=Sup">primum</w>
+    <w ref="1070B" lemma="stuprum" pos="NOMcom" msd="Case=Abl|Numb=Sing">stupro</w>
+    <w ref="1070B" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">pollueret</w>
+    <w ref="1070B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1070B" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="1070B" lemma="exsilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">exsilio</w>
+    <w ref="1070B" lemma="damno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">damnaret</w>
+    <w ref="1070B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1070B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="1070B" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="1070B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1070B" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="1070B" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="1070B" lemma="exsul" pos="NOMcom" msd="Case=Acc|Numb=Plur">exsules</w>
+    <w ref="1070B" lemma="iubeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">jussit</w>
+    <w ref="1070B" lemma="occido2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">occidi</w>
+    <w ref="1070B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

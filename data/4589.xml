@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Jérôme</persName>
+      <persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147024</idno>
+    </author>
+    <title xml:lang="lat">Commentaria in Naum</title>
+    <biblScope unit="ref">PL 25, 1257B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-stridonensis-879.commentaria-in-naum:1257B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-stridonensis-879.commentaria-in-naum:1257B">
+    <w ref="1257B" lemma="discooperia" pos="NOMcom" msd="Case=Acc|Numb=Sing">Discooperiam</w>
+    <w ref="1257B" lemma="pudendus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">pudenda</w>
+    <w ref="1257B" lemma="tuus" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=Fem">tua</w>
+    <w ref="1257B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1257B" lemma="facies" pos="NOMcom" msd="Case=Abl|Numb=Sing">facie</w>
+    <w ref="1257B" lemma="tuus" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=Fem">tua</w>
+    <w ref="1257B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1257B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1257B" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="1257B" lemma="prius" pos="ADJadv.ord" msd="Deg=Comp">prius</w>
+    <w ref="1257B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1257B" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=2">videbas</w>
+    <w ref="1257B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1257B" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="1257B" lemma="tuus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=MascNeut">tuum</w>
+    <w ref="1257B" lemma="pono" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">ponantur</w>
+    <w ref="1257B" lemma="aspectus" pos="NOMcom" msd="Case=Acc|Numb=Sing">aspectum</w>
+    <w ref="1257B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

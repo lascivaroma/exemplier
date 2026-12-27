@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Helinandus Frigidi Montis</persName>
+      <persName xml:lang="eng">Helinandus Frigidi Montis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/88969751</idno>
+    </author>
+    <title xml:lang="lat">Sermones</title>
+    <biblScope unit="ref">PL 212, 492C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:helinandus-frigidi-montis.sermones:492C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:helinandus-frigidi-montis.sermones:492C">
+    <w ref="492C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="492C" lemma="mox" pos="ADV" msd="Deg=Pos">mox</w>
+    <w ref="492C" lemma="tantus" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">tantam</w>
+    <w ref="492C" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing">libidinis</w>
+    <w ref="492C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="492C" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Sing">carne</w>
+    <w ref="492C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="492C" lemma="sentio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">sensit</w>
+    <w ref="492C" lemma="prurigo" pos="NOMcom" msd="Case=Acc|Numb=Sing">pruriginem</w>
+    <w ref="492C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="492C" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="492C" lemma="quoniam" pos="CONsub" msd="MORPH=empty">quoniam</w>
+    <w ref="492C" lemma="aliter" pos="ADV" msd="Deg=Pos">aliter</w>
+    <w ref="492C" lemma="desiderium" pos="NOMcom" msd="Case=Nom|Numb=Sing">desiderium</w>
+    <w ref="492C" lemma="sordidus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">sordidum</w>
+    <w ref="492C" lemma="impleo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">implere</w>
+    <w ref="492C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="492C" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">poterat</w>
+    <w ref="492C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="492C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="492C" lemma="dico2" pos="VER" msd="Mood=SupUm|Voice=Act">dictu</w>
+    <w ref="492C" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="492C" lemma="nefas" pos="NOMcom" msd="Case=Ind">nefas</w>
+    <w ref="492C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="492C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="492C" lemma="manualis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">manuali</w>
+    <w ref="492C" lemma="actus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">actu</w>
+    <w ref="492C" lemma="genitalis" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos">genitalium</w>
+    <w ref="492C" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing">semen</w>
+    <w ref="492C" lemma="effundo2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">effunderet</w>
+    <w ref="492C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

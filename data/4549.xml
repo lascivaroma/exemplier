@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Abedoc</persName>
+      <persName xml:lang="eng">Abedoc</persName>
+      <idno type="VIAF">https://viaf.org/viaf/39767331</idno>
+    </author>
+    <title xml:lang="lat">Canones Hibernenses</title>
+    <biblScope unit="ref">PL 96, 1316C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:abedoc.canones-hibernenses:1316C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:abedoc.canones-hibernenses:1316C">
+    <w ref="1316C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="1316C" lemma="uoluntas" pos="NOMcom" msd="Case=Abl|Numb=Sing">voluntate</w>
+    <w ref="1316C" lemma="obscenus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">obsceno</w>
+    <w ref="1316C" lemma="liquor1" pos="NOMcom" msd="Case=Abl|Numb=Sing">liquore</w>
+    <w ref="1316C" lemma="maculo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">maculatus</w>
+    <w ref="1316C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="1316C" lemma="dormio" pos="VER" msd="Case=Abl|Numb=Sing|Mood=Ger|Voice=Act">dormiendo</w>
+    <w ref="1316C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

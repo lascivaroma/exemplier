@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Thietmarus Merseburgensis</persName>
+      <persName xml:lang="eng">Thietmarus Merseburgensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/32792310</idno>
+    </author>
+    <title xml:lang="lat">Chronicon</title>
+    <biblScope unit="ref">PL 139, 1196C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:thietmarus-merseburgensis.chronicon:1196C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:thietmarus-merseburgensis.chronicon:1196C">
+    <w ref="1196C" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="1196C" lemma="cena" pos="NOMcom" msd="Case=Abl|Numb=Sing">cena</w>
+    <w ref="1196C" lemma="dominus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Domini</w>
+    <w ref="1196C" lemma="nimis" pos="ADV" msd="Deg=Pos">nimis</w>
+    <w ref="1196C" lemma="inebrio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">inebriatus</w>
+    <w ref="1196C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1196C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1196C" lemma="sequens" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">sequenti</w>
+    <w ref="1196C" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="1196C" lemma="uxor" pos="NOMcom" msd="Case=Dat|Numb=Sing">uxori</w>
+    <w ref="1196C" lemma="suus" pos="PROpos.ref" msd="Case=Dat|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="1196C" lemma="multum2" pos="ADV" msd="Deg=Pos">multum</w>
+    <w ref="1196C" lemma="repugno" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">repugnanti</w>
+    <w ref="1196C" lemma="diabolicus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">diabolico</w>
+    <w ref="1196C" lemma="instinctus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">instinctu</w>
+    <w ref="1196C" lemma="illicite" pos="ADV" msd="Deg=Pos">inlicite</w>
+    <w ref="1196C" lemma="coniunctus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">conjunctus</w>
+    <w ref="1196C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1196C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

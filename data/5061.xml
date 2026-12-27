@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Hieronymus Stridonensis?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Hieronymus Stridonensis?)</persName>
+    </author>
+    <title xml:lang="lat">Canones poenitentiales</title>
+    <biblScope unit="ref">PL 30, 428C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-hieronymus-stridonensis.canones-poenitentiales:428C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-hieronymus-stridonensis.canones-poenitentiales:428C">
+    <w ref="428C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="428C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="428C" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing">more</w>
+    <w ref="428C" lemma="peccatum" pos="NOMcom" msd="Case=Gen|Numb=Plur">peccatorum</w>
+    <w ref="428C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="428C" lemma="propinquus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Neut|Deg=Pos">propinqua</w>
+    <w ref="428C" lemma="sanguis" pos="NOMcom" msd="Case=Gen|Numb=Sing">sanguinis</w>
+    <w ref="428C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="428C" lemma="incoepiscor" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com">incoeptis</w>
+    <w ref="428C" lemma="nuptiae" pos="NOMcom" msd="Case=Abl|Numb=Plur">nuptiis</w>
+    <w ref="428C" lemma="coniunctus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">conjuncti</w>
+    <w ref="428C" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="428C" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="428C" lemma="uigesimus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">vigesimum</w>
+    <w ref="428C" lemma="aetas" pos="NOMcom" msd="Case=Gen|Numb=Sing">aetatis</w>
+    <w ref="428C" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="428C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="428C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="428C" lemma="10" pos="ADJcar" msd="MORPH=empty">X</w>
+    <w ref="428C" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="428C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="428C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

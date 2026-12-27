@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ambroise</persName>
+      <persName xml:lang="eng">Ambrose, Saint, Bishop of Milan, d. 397</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100227669</idno>
+    </author>
+    <title xml:lang="lat">Epistolarum classis I</title>
+    <biblScope unit="ref">PL 16, 1069B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ambrosius-mediolanensis.epistolarum-classis-i:1069B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ambrosius-mediolanensis.epistolarum-classis-i:1069B">
+    <w ref="1069B" lemma="fero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">Fertur</w>
+    <w ref="1069B" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="1069B" lemma="promiscuus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">promiscuae</w>
+    <w ref="1069B" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="1069B" lemma="permixtio" pos="NOMcom" msd="Case=Gen|Numb=Sing">permixtionis</w>
+    <w ref="1069B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1069B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1069B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1069B" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Plur">feminas</w>
+    <w ref="1069B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1069B" lemma="superus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">summo</w>
+    <w ref="1069B" lemma="certamen" pos="NOMcom" msd="Case=Abl|Numb=Sing">certamine</w>
+    <w ref="1069B" lemma="mas" pos="NOMcom" msd="Case=Nom|Numb=Plur">mares</w>
+    <w ref="1069B" lemma="irruo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">irruant</w>
+    <w ref="1069B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1069B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1069B" lemma="uagus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">vaga</w>
+    <w ref="1069B" lemma="calesco" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">calescant</w>
+    <w ref="1069B" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="1069B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Prudentius</persName>
+      <persName xml:lang="eng">Prudentius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/2485460</idno>
+    </author>
+    <title xml:lang="lat">Contra Symmachum</title>
+    <biblScope unit="ref">PL 60, 185A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:prudentius.contra-symmachum:185A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:prudentius.contra-symmachum:185A">
+    <w ref="185A" lemma="3" pos="ADJcar" msd="MORPH=empty">769</w>
+    <w ref="185A" lemma="inguen" pos="NOMcom" msd="Case=Acc|Numb=Plur">Inguina</w>
+    <w ref="185A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="185A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="185A" lemma="pulcher" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascNeut|Deg=Pos">pulchrum</w>
+    <w ref="185A" lemma="poesis" pos="NOMcom" msd="Case=Abl|Numb=Plur">poesis</w>
+    <w ref="185A" lemma="castro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">castraverit</w>
+    <w ref="185A" lemma="Attis" pos="NOMpro" msd="Case=Acc|Numb=Sing">Attin</w>
+    <w ref="185A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

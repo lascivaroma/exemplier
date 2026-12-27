@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Godefridus Viterbiensis</persName>
+      <persName xml:lang="eng">Godefridus Viterbiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84755541</idno>
+    </author>
+    <title xml:lang="lat">Pantheon</title>
+    <biblScope unit="ref">PL 198, 962B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:godefridus-viterbiensis.pantheon:962B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:godefridus-viterbiensis.pantheon:962B">
+    <w ref="962B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">Se</w>
+    <w ref="962B" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="962B" lemma="prostituo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">prostituit</w>
+    <w ref="962B" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="962B" lemma="dignus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">digna</w>
+    <w ref="962B" lemma="morior" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">mori</w>
+    <w ref="962B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

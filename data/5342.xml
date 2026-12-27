@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gregorius III</persName>
+      <persName xml:lang="eng">Gregorius III</persName>
+      <idno type="VIAF">https://viaf.org/viaf/14299404</idno>
+    </author>
+    <title xml:lang="lat">De diversis criminibus</title>
+    <biblScope unit="ref">PL 89, 594B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gregorius-iii.de-diversis-criminibus:594B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gregorius-iii.de-diversis-criminibus:594B">
+    <w ref="594B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="594B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="594B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="594B" lemma="impugnatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">impugnationem</w>
+    <w ref="594B" lemma="mens" pos="NOMcom" msd="Case=Gen|Numb=Sing">mentis</w>
+    <w ref="594B" lemma="uiolenter" pos="ADV" msd="Deg=Pos">violenter</w>
+    <w ref="594B" lemma="coinquino" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">coinquinatus</w>
+    <w ref="594B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="594B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="594B" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="594B" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="594B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="594B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="594B" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="594B" lemma="quousque2" pos="ADVint" msd="MORPH=empty">quousque</w>
+    <w ref="594B" lemma="cogitatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">cogitatio</w>
+    <w ref="594B" lemma="uinco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">vincatur</w>
+    <w ref="594B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

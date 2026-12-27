@@ -1,0 +1,50 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 425A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:425A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:425A">
+    <w ref="425A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="425A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="425A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="425A" lemma="monialis" pos="NOMcom" msd="Case=Abl|Numb=Sing">moniali</w>
+    <w ref="425A" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">fornicetur</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="425A" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Deo</w>
+    <w ref="425A" lemma="ipse" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ipsi</w>
+    <w ref="425A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="425A" lemma="sponsum" pos="NOMcom" msd="Case=Acc|Numb=Sing">sponsum</w>
+    <w ref="425A" lemma="desponso" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">desponsata</w>
+    <w ref="425A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="425A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="425A" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopus</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="425A" lemma="duodecim" pos="ADJcar" msd="Case=Ind">duodecim</w>
+    <w ref="425A" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="425A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="425A" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="425A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425A" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="425A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425A" lemma="quinque" pos="ADJcar" msd="Case=Ind">quinque</w>
+    <w ref="425A" lemma="(" pos="PUNC" msd="MORPH=empty">(</w>
+    <w ref="425A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="425A" lemma=")" pos="PUNC" msd="MORPH=empty">)</w>
+  </quote>
+</div>

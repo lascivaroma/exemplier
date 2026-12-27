@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ambroise</persName>
+      <persName xml:lang="eng">Ambrose, Saint, Bishop of Milan, d. 397</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100227669</idno>
+    </author>
+    <title xml:lang="lat">De excidio urbis Hierosolymitanae</title>
+    <biblScope unit="ref">PL 15, 2003A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ambrosius-mediolanensis.de-excidio-urbis-hierosolymitanae:2003A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ambrosius-mediolanensis.de-excidio-urbis-hierosolymitanae:2003A">
+    <w ref="2003A" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="2003A" lemma="quo5" pos="CONsub" msd="MORPH=empty">quo</w>
+    <w ref="2003A" lemma="cooperio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">cooperire</w>
+    <w ref="2003A" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Plur">libidines</w>
+    <w ref="2003A" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Fem">suas</w>
+    <w ref="2003A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2003A" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="2003A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="2003A" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="2003A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="2003A" lemma="nupta" pos="NOMcom" msd="Case=Nom|Numb=Plur">nuptae</w>
+    <w ref="2003A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">essent</w>
+    <w ref="2003A" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="2003A" lemma="maritus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">maritos</w>
+    <w ref="2003A" lemma="soleo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=SemDep|Person=3">soleret</w>
+    <w ref="2003A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2003A" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="2003A" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="2003A" lemma="periculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">periculo</w>
+    <w ref="2003A" lemma="utor" pos="VER" msd="Case=Nom|Numb=Sing|Mood=Par|Tense=Perf|Voice=Dep">usus</w>
+    <w ref="2003A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Par|Tense=Fut|Voice=Act">foret</w>
+    <w ref="2003A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2003A" lemma="flagitium" pos="NOMcom" msd="Case=Nom|Numb=Sing">flagitium</w>
+    <w ref="2003A" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="2003A" lemma="pudor" pos="NOMcom" msd="Case=Abl|Numb=Sing">pudore</w>
+    <w ref="2003A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rupertus Tuitiensis</persName>
+      <persName xml:lang="eng">Rupertus Tuitiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/200687519</idno>
+    </author>
+    <title xml:lang="lat">De Trinitate et operibus ejus</title>
+    <biblScope unit="ref">PL 167, 977A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rupertus-tuitiensis.de-trinitate-et-operibus-ejus:977A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rupertus-tuitiensis.de-trinitate-et-operibus-ejus:977A">
+    <w ref="977A" lemma="obscenus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">Obscaenoque</w>
+    <w ref="977A" lemma="que" pos="CON" msd="MORPH=empty">{Obscaenoque}</w>
+    <w ref="977A" lemma="ruber" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">ruber</w>
+    <w ref="977A" lemma="proicio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">projectus</w>
+    <w ref="977A" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="977A" lemma="inguen" pos="NOMcom" msd="Case=Abl|Numb=Sing">inguine</w>
+    <w ref="977A" lemma="palus2" pos="NOMcom" msd="Case=Nom|Numb=Sing">palus</w>
+    <w ref="977A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

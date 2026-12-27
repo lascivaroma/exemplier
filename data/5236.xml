@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Canones selecti</title>
+    <biblScope unit="ref">PL 99, 1059C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.canones-selecti:1059C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.canones-selecti:1059C">
+    <w ref="1059C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1059C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1059C" lemma="sponsa" pos="NOMcom" msd="Case=Acc|Numb=Sing">sponsam</w>
+    <w ref="1059C" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="1059C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1059C" lemma="soror" pos="NOMcom" msd="Case=Dat|Numb=Sing">sorori</w>
+    <w ref="1059C" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="1059C" lemma="infero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">intulerit</w>
+    <w ref="1059C" lemma="uitium" pos="NOMcom" msd="Case=Acc|Numb=Sing">vitium</w>
+    <w ref="1059C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1059C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1059C" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="1059C" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="1059C" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">duxerit</w>
+    <w ref="1059C" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="1059C" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="1059C" lemma="desponso" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">desponsaverat</w>
+    <w ref="1059C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1059C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1059C" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="1059C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1059C" lemma="uitium" pos="NOMcom" msd="Case=Acc|Numb=Sing">vitium</w>
+    <w ref="1059C" lemma="perfero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">pertulerit</w>
+    <w ref="1059C" lemma="laqueus" pos="NOMcom" msd="Case=Abl|Numb=Sing">laqueo</w>
+    <w ref="1059C" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="1059C" lemma="perimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">peremerit</w>
+    <w ref="1059C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1059C" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="1059C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1059C" lemma="factum" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">facti</w>
+    <w ref="1059C" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">hujus</w>
+    <w ref="1059C" lemma="consilium" pos="NOMcom" msd="Case=Gen|Numb=Sing">consilii</w>
+    <w ref="1059C" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="1059C" lemma="3" pos="ADJcar" msd="MORPH=empty">10</w>
+    <w ref="1059C" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="1059C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1059C" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="1059C" lemma="redigo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">redigantur</w>
+    <w ref="1059C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

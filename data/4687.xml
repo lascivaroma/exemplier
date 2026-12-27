@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isidore de Séville</persName>
+      <persName xml:lang="eng">Isidore, of Seville, Saint, d. 636</persName>
+      <idno type="VIAF">https://viaf.org/viaf/803890</idno>
+    </author>
+    <title xml:lang="lat">Differentiae</title>
+    <biblScope unit="ref">PL 83, 44B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isidorus-hispalensis.differentiae:44B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isidorus-hispalensis.differentiae:44B">
+    <w ref="44B" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="44B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="44B" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sint</w>
+    <w ref="44B" lemma="multus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Fem|Deg=Pos">multarum</w>
+    <w ref="44B" lemma="libido" pos="NOMcom" msd="Case=Nom|Numb=Plur">libidines</w>
+    <w ref="44B" lemma="res" pos="NOMcom" msd="Case=Gen|Numb=Plur">rerum</w>
+    <w ref="44B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="44B" lemma="3" pos="ADJcar" msd="MORPH=empty">44</w>
+    <w ref="44B" lemma="neque" pos="CONcoo" msd="MORPH=empty">neque</w>
+    <w ref="44B" lemma="quis1" pos="PROint" msd="Case=Gen|Numb=Sing|Gend=Com">cujus</w>
+    <w ref="44B" lemma="res" pos="NOMcom" msd="Case=Gen|Numb=Sing">rei</w>
+    <w ref="44B" lemma="libido" pos="NOMcom" msd="Case=Nom|Numb=Sing">libido</w>
+    <w ref="44B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="44B" lemma="adicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">adjicitur</w>
+    <w ref="44B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="44B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="44B" lemma="soleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">solet</w>
+    <w ref="44B" lemma="animus" pos="NOMcom" msd="Case=Abl|Numb=Sing">animo</w>
+    <w ref="44B" lemma="occurro" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">occurrere</w>
+    <w ref="44B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="44B" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="44B" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">illa</w>
+    <w ref="44B" lemma="tantum2" pos="ADV" msd="Deg=Pos">tantum</w>
+    <w ref="44B" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="44B" lemma="obscenus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">obscenae</w>
+    <w ref="44B" lemma="pars" pos="NOMcom" msd="Case=Nom|Numb=Plur">partes</w>
+    <w ref="44B" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="44B" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="44B" lemma="flagitium" pos="NOMcom" msd="Case=Gen|Numb=Plur">flagitiorum</w>
+    <w ref="44B" lemma="immunditia" pos="NOMcom" msd="Case=Acc|Numb=Plur">immunditias</w>
+    <w ref="44B" lemma="excito1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">excitantur</w>
+    <w ref="44B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

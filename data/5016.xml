@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 430D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:430D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:430D">
+    <w ref="430D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="430D" lemma="delicatus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">delicatus</w>
+    <w ref="430D" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="430D" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="430D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="430D" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="430D" lemma="incaute" pos="ADV" msd="Deg=Pos">incaute</w>
+    <w ref="430D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="430D" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="430D" lemma="quatuor" pos="ADJcar" msd="Case=Ind">quatuor</w>
+    <w ref="430D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="430D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="430D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="430D" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="430D" lemma="consuetudo" pos="NOMcom" msd="Case=Abl|Numb=Sing">consuetudine</w>
+    <w ref="430D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="430D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="430D" lemma="utor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">uti</w>
+    <w ref="430D" lemma="Basilius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Basilius</w>
+    <w ref="430D" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">dicebat</w>
+    <w ref="430D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="430D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="430D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="430D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="430D" lemma="ordino" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">ordinatus</w>
+    <w ref="430D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="430D" lemma="quindecim" pos="ADJcar" msd="Case=Ind">quindecim</w>
+    <w ref="430D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="430D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="430D" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="430D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="430D" lemma="omnino" pos="ADV" msd="Deg=Pos">omnino</w>
+    <w ref="430D" lemma="utor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">uti</w>
+    <w ref="430D" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="430D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

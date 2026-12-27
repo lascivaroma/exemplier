@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Joannes II?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Joannes II?)</persName>
+    </author>
+    <title xml:lang="lat">Appendix</title>
+    <biblScope unit="ref">PL 66, 29A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-joannes-ii.appendix:29A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-joannes-ii.appendix:29A">
+    <w ref="29A" lemma="ex" pos="PRE" msd="MORPH=empty">Ex</w>
+    <w ref="29A" lemma="cano" pos="NOMcom" msd="Case=Abl|Numb=Plur">canonibus</w>
+    <w ref="29A" lemma="Neocaesarienses" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">Neocaesariensibus</w>
+    <w ref="29A" lemma="95" pos="ADJcar" msd="MORPH=empty">XCV</w>
+    <w ref="29A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="29A" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="29A" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="29A" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
+    <w ref="29A" lemma="presbytera" pos="NOMcom" msd="Case=Abl|Numb=Sing|Person=2">presbyteris</w>
+    <w ref="29A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="29A" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicati</w>
+    <w ref="29A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="29A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="29A" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="29A" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="29A" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">Presbyter</w>
+    <w ref="29A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="29A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="29A" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="29A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="29A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="29A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="29A" lemma="adulierium" pos="NOMcom" msd="Case=Nom|Numb=Sing">adulierium</w>
+    <w ref="29A" lemma="perpetro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">perpetraverit</w>
+    <w ref="29A" lemma="ample" pos="ADV" msd="Deg=Comp">amplius</w>
+    <w ref="29A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="29A" lemma="pello" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">pelli</w>
+    <w ref="29A" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debet</w>
+    <w ref="29A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="29A" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="29A" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="29A" lemma="redigo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">redigi</w>
+    <w ref="29A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

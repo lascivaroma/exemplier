@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Bruno Astensis</persName>
+      <persName xml:lang="eng">Bruno Astensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/17378860</idno>
+    </author>
+    <title xml:lang="lat">Sententiae</title>
+    <biblScope unit="ref">PL 165, 929B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:bruno-astensis.sententiae:929B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:bruno-astensis.sententiae:929B">
+    <w ref="929B" lemma="castus2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Sup">Castissima</w>
+    <w ref="929B" lemma="animal" pos="NOMcom" msd="Case=Nom|Numb=Plur">animalia</w>
+    <w ref="929B" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="929B" lemma="elephas" pos="NOMcom" msd="Case=Nom|Numb=Plur">elephantes</w>
+    <w ref="929B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="929B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="929B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="929B" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="929B" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="929B" lemma="coeo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">coire</w>
+    <w ref="929B" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicuntur</w>
+    <w ref="929B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

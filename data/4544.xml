@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Abedoc</persName>
+      <persName xml:lang="eng">Abedoc</persName>
+      <idno type="VIAF">https://viaf.org/viaf/39767331</idno>
+    </author>
+    <title xml:lang="lat">Canones Hibernenses</title>
+    <biblScope unit="ref">PL 96, 1318C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:abedoc.canones-hibernenses:1318C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:abedoc.canones-hibernenses:1318C">
+    <w ref="1318C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1318C" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="1318C" lemma="uoluntas" pos="NOMcom" msd="Case=Abl|Numb=Sing">voluntate</w>
+    <w ref="1318C" lemma="polluo" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">pollutus</w>
+    <w ref="1318C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1318C" lemma="15" pos="ADJcar" msd="MORPH=empty">XV</w>
+    <w ref="1318C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

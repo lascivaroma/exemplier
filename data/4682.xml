@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ivo Carnotensis</persName>
+      <persName xml:lang="eng">Ivo Carnotensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84971682</idno>
+    </author>
+    <title xml:lang="lat">Decretum</title>
+    <biblScope unit="ref">PL 161, 897B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ivo-carnotensis.decretum:897B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ivo-carnotensis.decretum:897B">
+    <w ref="897B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="897B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="897B" lemma="Sodomitice" pos="ADV" msd="Deg=Pos">Sodomitice</w>
+    <w ref="897B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="897B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="897B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="897B" lemma="pecus2" pos="NOMcom" msd="Case=Abl|Numb=Sing">pecude</w>
+    <w ref="897B" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="897B" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">peccaverit</w>
+    <w ref="897B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="897B" lemma="3" pos="ADJcar" msd="MORPH=empty">7</w>
+    <w ref="897B" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="897B" lemma="duodecim" pos="ADJcar" msd="Case=Ind">duodecim</w>
+    <w ref="897B" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="897B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="897B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="897B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

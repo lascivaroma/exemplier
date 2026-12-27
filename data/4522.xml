@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Speculum de Scriptura sacra</title>
+    <biblScope unit="ref">PL 34, 894</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:894</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:894">
+    <w ref="894" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="894" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">moechatus</w>
+    <w ref="894" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="894" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="894" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="894" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="894" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="894" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="894" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="894" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="894" lemma="perpetro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">perpetraverit</w>
+    <w ref="894" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="894" lemma="coniux" pos="NOMcom" msd="Case=Abl|Numb=Sing">conjuge</w>
+    <w ref="894" lemma="propior" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Masc|Deg=Pos">proximi</w>
+    <w ref="894" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Masc">sui</w>
+    <w ref="894" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

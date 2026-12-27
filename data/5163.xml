@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Sextus Pompeius Festus</persName>
+      <persName xml:lang="eng">Festus, Sextus Pompeius, 2nd cent.</persName>
+      <idno type="VIAF">https://viaf.org/viaf/89123645</idno>
+    </author>
+    <title xml:lang="lat">Fragmentum de significatione verborum</title>
+    <biblScope unit="ref">PL 95, 1643D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:sextus-pompeius-festus.fragmentum-de-significatione-verborum:1643D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:sextus-pompeius-festus.fragmentum-de-significatione-verborum:1643D">
+    <w ref="1643D" lemma="nauis" pos="NOMcom" msd="Case=Nom|Numb=Sing">Navius</w>
+    <w ref="1643D" lemma="obscenus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">obscenam</w>
+    <w ref="1643D" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="1643D" lemma="pars" pos="NOMcom" msd="Case=Acc|Numb=Sing">partem</w>
+    <w ref="1643D" lemma="describo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">describens</w>
+    <w ref="1643D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1643D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">Vel</w>
+    <w ref="1643D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1643D" lemma="spero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sperat</w>
+    <w ref="1643D" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="1643D" lemma="nubo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Fut|Voice=Act">nupturam</w>
+    <w ref="1643D" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="1643D" lemma="adolescentulus" pos="NOMcom" msd="Case=Acc|Numb=Plur">adolescentulos</w>
+    <w ref="1643D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1643D" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="1643D" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="1643D" lemma="senilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos">senile</w>
+    <w ref="1643D" lemma="tracto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">tractet</w>
+    <w ref="1643D" lemma="retero" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">retritum</w>
+    <w ref="1643D" lemma="rutabulum" pos="NOMcom" msd="Case=Acc|Numb=Sing">rutabulum</w>
+    <w ref="1643D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

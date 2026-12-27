@@ -1,0 +1,60 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ekkehardus Uraugiensis</persName>
+      <persName xml:lang="eng">Ekkehardus Uraugiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/288066149</idno>
+    </author>
+    <title xml:lang="lat">Chronicon universale</title>
+    <biblScope unit="ref">PL 154, 689C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ekkehardus-uraugiensis.chronicon-universale:689C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ekkehardus-uraugiensis.chronicon-universale:689C">
+    <w ref="689C" lemma="unde1" pos="ADVrel" msd="MORPH=empty">Unde</w>
+    <w ref="689C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="689C" lemma="cupiditas" pos="NOMcom" msd="Case=Acc|Numb=Sing">cupiditatem</w>
+    <w ref="689C" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="689C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="689C" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="689C" lemma="natura" pos="NOMcom" msd="Case=Gen|Numb=Sing">naturae</w>
+    <w ref="689C" lemma="defectus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">defectu</w>
+    <w ref="689C" lemma="assequor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">assequi</w>
+    <w ref="689C" lemma="nondum" pos="ADVneg" msd="MORPH=empty">nondum</w>
+    <w ref="689C" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">poterat</w>
+    <w ref="689C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="689C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="689C" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="689C" lemma="transfero" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">transferens</w>
+    <w ref="689C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="689C" lemma="muliebris" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">muliebri</w>
+    <w ref="689C" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="689C" lemma="Basianus" pos="NOMpro" msd="Case=Acc|Numb=Sing|Gend=Fem">Basianam</w>
+    <w ref="689C" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="689C" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="689C" lemma="Basianum" pos="NOMpro" msd="Case=Abl|Numb=Sing">Basiano</w>
+    <w ref="689C" lemma="iubeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">jussit</w>
+    <w ref="689C" lemma="appello1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">appellari</w>
+    <w ref="689C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="689C" lemma="Uestalis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">Vestalem</w>
+    <w ref="689C" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="689C" lemma="quidam" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">quandam</w>
+    <w ref="689C" lemma="quasi1" pos="ADVrel" msd="MORPH=empty">quasi</w>
+    <w ref="689C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="689C" lemma="matrimonium" pos="NOMcom" msd="Case=Abl|Numb=Sing">matrimonio</w>
+    <w ref="689C" lemma="iungo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">jungens</w>
+    <w ref="689C" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="689C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="689C" lemma="abscido" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">abscisisque</w>
+    <w ref="689C" lemma="que" pos="CON" msd="MORPH=empty">{abscisisque}</w>
+    <w ref="689C" lemma="genitalis" pos="ADJqua" msd="Case=Dat|Numb=Plur|Deg=Pos">genitalibus</w>
+    <w ref="689C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="689C" lemma="Mater" pos="NOMpro" msd="Case=Dat|Numb=Sing">Matri</w>
+    <w ref="689C" lemma="magnus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Fem|Deg=Pos">Magnae</w>
+    <w ref="689C" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="689C" lemma="consecro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">consecravit</w>
+    <w ref="689C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

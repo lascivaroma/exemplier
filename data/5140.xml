@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Isidorus Hispalensis?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Isidorus Hispalensis?)</persName>
+    </author>
+    <title xml:lang="lat">Liber canonum</title>
+    <biblScope unit="ref">PL 84, 73D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-isidorus-hispalensis.liber-canonum:73D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-isidorus-hispalensis.liber-canonum:73D">
+    <w ref="73D" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
+    <w ref="73D" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="73D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="73D" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Sing">sororem</w>
+    <w ref="73D" lemma="sponsa" pos="NOMcom" msd="Case=Gen|Numb=Sing">sponsae</w>
+    <w ref="73D" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="73D" lemma="uitio1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">vitiaverit</w>
+    <w ref="73D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

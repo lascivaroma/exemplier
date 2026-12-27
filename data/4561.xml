@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Boetius</persName>
+      <persName xml:lang="eng">Boetius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100218964</idno>
+    </author>
+    <title xml:lang="lat">De consolatione philosophiae</title>
+    <biblScope unit="ref">PL 63, 797A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:boetius.de-consolatione-philosophiae:797A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:boetius.de-consolatione-philosophiae:797A">
+    <w ref="797A" lemma="foedus2" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">Foedis</w>
+    <w ref="797A" lemma="immundus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">immundisque</w>
+    <w ref="797A" lemma="que" pos="CON" msd="MORPH=empty">{immundisque}</w>
+    <w ref="797A" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Plur">libidinibus</w>
+    <w ref="797A" lemma="immergo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">immergitur</w>
+    <w ref="797A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

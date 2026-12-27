@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Eusebius Pamphilus</persName>
+      <persName xml:lang="eng">Eusebius Pamphilus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/29403098</idno>
+    </author>
+    <title xml:lang="lat">Vita Constantini</title>
+    <biblScope unit="ref">PL 8, 24A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:eusebius-pamphilus.vita-constantini:24A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:eusebius-pamphilus.vita-constantini:24A">
+    <w ref="24A" lemma="caetus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascNeut|Deg=Pos">Caeterum</w>
+    <w ref="24A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="24A" lemma="innumerus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">innumeras</w>
+    <w ref="24A" lemma="fere" pos="ADV" msd="Deg=Pos">fere</w>
+    <w ref="24A" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Plur">mulieres</w>
+    <w ref="24A" lemma="ingenuus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">ingenuas</w>
+    <w ref="24A" lemma="foede" pos="ADV" msd="Deg=Pos">foede</w>
+    <w ref="24A" lemma="uiolo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">violaret</w>
+    <w ref="24A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="24A" lemma="immoderatus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">immoderatam</w>
+    <w ref="24A" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="24A" lemma="animus" pos="NOMcom" msd="Case=Gen|Numb=Sing">animi</w>
+    <w ref="24A" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="24A" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing">libidinem</w>
+    <w ref="24A" lemma="nullaenus" pos="ADV" msd="Case=Nom|Numb=Sing|Deg=Pos">nullatenus</w>
+    <w ref="24A" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">poterat</w>
+    <w ref="24A" lemma="expleo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">explere</w>
+    <w ref="24A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

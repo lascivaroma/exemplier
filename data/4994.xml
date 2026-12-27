@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Hieronymus Stridonensis?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Hieronymus Stridonensis?)</persName>
+    </author>
+    <title xml:lang="lat">Canones poenitentiales</title>
+    <biblScope unit="ref">PL 30, 428C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-hieronymus-stridonensis.canones-poenitentiales:428C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-hieronymus-stridonensis.canones-poenitentiales:428C">
+    <w ref="428C" lemma="post2" pos="PRE" msd="MORPH=empty">Post</w>
+    <w ref="428C" lemma="partus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">partum</w>
+    <w ref="428C" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="428C" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="428C" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="428C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="428C" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">nupserit</w>
+    <w ref="428C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="428C" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="428C" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="428C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="428C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

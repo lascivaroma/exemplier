@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Abedoc</persName>
+      <persName xml:lang="eng">Abedoc</persName>
+      <idno type="VIAF">https://viaf.org/viaf/39767331</idno>
+    </author>
+    <title xml:lang="lat">Canones Hibernenses</title>
+    <biblScope unit="ref">PL 96, 1319A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:abedoc.canones-hibernenses:1319A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:abedoc.canones-hibernenses:1319A">
+    <w ref="1319A" lemma="uirgo" pos="NOMcom" msd="Case=Dat|Numb=Sing">Virgini</w>
+    <w ref="1319A" lemma="osculum" pos="NOMcom" msd="Case=Acc|Numb=Sing">osculum</w>
+    <w ref="1319A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1319A" lemma="secretum" pos="NOMcom" msd="Case=Abl|Numb=Sing">secreto</w>
+    <w ref="1319A" lemma="praebeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">praebens</w>
+    <w ref="1319A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1319A" lemma="triduanus" pos="NOMcom" msd="Case=Acc|Numb=Sing">triduanum</w>
+    <w ref="1319A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="1319A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

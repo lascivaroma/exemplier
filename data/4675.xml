@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Beda?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Beda?)</persName>
+    </author>
+    <title xml:lang="lat">De remediis peccatorum</title>
+    <biblScope unit="ref">PL 94, 572C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-beda.de-remediis-peccatorum:572C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-beda.de-remediis-peccatorum:572C">
+    <w ref="572C" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="572C" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="572C" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="572C" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">faciens</w>
+    <w ref="572C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="572C" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="572C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="572C" lemma="6" pos="ADJcar" msd="MORPH=empty">VI</w>
+    <w ref="572C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="572C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="572C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

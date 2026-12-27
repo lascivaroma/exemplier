@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Walafridus Strabo</persName>
+      <persName xml:lang="eng">Walafridus Strabo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/47555113</idno>
+    </author>
+    <title xml:lang="lat">De visionibus Wettini</title>
+    <biblScope unit="ref">PL 114, 1076D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:walafridus-strabo.de-visionibus-wettini:1076D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:walafridus-strabo.de-visionibus-wettini:1076D">
+    <w ref="1076D" lemma="coniux" pos="NOMcom" msd="Case=Abl|Numb=Plur">Conjugibus</w>
+    <w ref="1076D" lemma="luxus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">luxu</w>
+    <w ref="1076D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1076D" lemma="licet" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">licitumque</w>
+    <w ref="1076D" lemma="que" pos="CON" msd="MORPH=empty">{licitumque}</w>
+    <w ref="1076D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1076D" lemma="stuprum" pos="NOMcom" msd="Case=Acc|Numb=Plur">stupra</w>
+    <w ref="1076D" lemma="calor" pos="NOMcom" msd="Case=Acc|Numb=Sing">calorem</w>
+  </quote>
+</div>

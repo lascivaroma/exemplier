@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Benedictus diaconus</persName>
+      <persName xml:lang="eng">Benedictus diaconus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/310675940</idno>
+    </author>
+    <title xml:lang="lat">Collectio capitularium</title>
+    <biblScope unit="ref">PL 97, 757B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:benedictus-diaconus.collectio-capitularium:757B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:benedictus-diaconus.collectio-capitularium:757B">
+    <w ref="757B" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="757B" lemma="intro1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">intrabit</w>
+    <w ref="757B" lemma="eunuchus" pos="NOMcom" msd="Case=Nom|Numb=Sing">eunuchus</w>
+    <w ref="757B" lemma="attero" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">attritis</w>
+    <w ref="757B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="757B" lemma="amputo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">amputatis</w>
+    <w ref="757B" lemma="testicula" pos="NOMcom" msd="Case=Abl|Numb=Plur">testiculis</w>
+    <w ref="757B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="757B" lemma="abscido2" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">absciso</w>
+    <w ref="757B" lemma="uereor" pos="NOMcom" msd="Case=Abl|Numb=Sing">veretro</w>
+    <w ref="757B" lemma="ecclesia" pos="NOMcom" msd="Case=Acc|Numb=Sing">ecclesiam</w>
+    <w ref="757B" lemma="dominus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Domini</w>
+    <w ref="757B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

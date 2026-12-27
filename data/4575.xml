@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gregorius I</persName>
+      <persName xml:lang="eng">Gregorius I</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100184667</idno>
+    </author>
+    <title xml:lang="lat">Dialogi</title>
+    <biblScope unit="ref">PL 77, 200B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gregorius-i.dialogi:200B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gregorius-i.dialogi:200B">
+    <w ref="200B" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">Nocte</w>
+    <w ref="200B" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="200B" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">eadem</w>
+    <w ref="200B" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="200B" lemma="subsequor" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">subsequente</w>
+    <w ref="200B" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="200B" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="200B" lemma="dedicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">dedicationem</w>
+    <w ref="200B" lemma="praedico1" pos="VER" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">praedicti</w>
+    <w ref="200B" lemma="oratorius" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">oratorii</w>
+    <w ref="200B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">fuerat</w>
+    <w ref="200B" lemma="procedo1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Fut|Voice=Act">processura</w>
+    <w ref="200B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="200B" lemma="uoluptas" pos="NOMcom" msd="Case=Abl|Numb=Sing">voluptate</w>
+    <w ref="200B" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing">carnis</w>
+    <w ref="200B" lemma="deuinco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">devicta</w>
+    <w ref="200B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="200B" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="200B" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="200B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="200B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">sese</w>
+    <w ref="200B" lemma="abstineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">abstinere</w>
+    <w ref="200B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="200B" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">potuit</w>
+    <w ref="200B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

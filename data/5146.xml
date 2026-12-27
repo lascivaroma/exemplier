@@ -1,0 +1,67 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Nicolaus I</persName>
+      <persName xml:lang="eng">Nicolaus I</persName>
+      <idno type="VIAF">https://viaf.org/viaf/142608</idno>
+    </author>
+    <title xml:lang="lat">Epistolae et decreta</title>
+    <biblScope unit="ref">PL 119, 1133A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:nicolaus-i.epistolae-et-decreta:1133A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:nicolaus-i.epistolae-et-decreta:1133A">
+    <w ref="1133A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1133A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1133A" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="1133A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="1133A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1133A" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="1133A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="1133A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1133A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1133A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1133A" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Sing">sorore</w>
+    <w ref="1133A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="1133A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1133A" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="1133A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1133A" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="1133A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="1133A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1133A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1133A" lemma="primus" pos="ADJord" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Sup">primis</w>
+    <w ref="1133A" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="1133A" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="1133A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1133A" lemma="solum1" pos="NOMcom" msd="Case=Abl|Numb=Sing">solo</w>
+    <w ref="1133A" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="1133A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1133A" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="1133A" lemma="uiuo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">vivat</w>
+    <w ref="1133A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1133A" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="1133A" lemma="supra2" pos="PRE" msd="Deg=Pos">supra</w>
+    <w ref="1133A" lemma="dico2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">dictum</w>
+    <w ref="1133A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1133A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1133A" lemma="excipio" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">exceptis</w>
+    <w ref="1133A" lemma="dominicus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">Dominicis</w>
+    <w ref="1133A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1133A" lemma="festus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">festis</w>
+    <w ref="1133A" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="1133A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1133A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1133A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1133A" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">eisdem</w>
+    <w ref="1133A" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="1133A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="1133A" lemma="domus" pos="NOMcom" msd="Case=Acc|Numb=Sing">domum</w>
+    <w ref="1133A" lemma="dominus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Domini</w>
+    <w ref="1133A" lemma="parum2" pos="ADV" msd="Deg=Sup">minime</w>
+    <w ref="1133A" lemma="ingredior" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">ingrediatur</w>
+    <w ref="1133A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

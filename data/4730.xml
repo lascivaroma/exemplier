@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gregorius III</persName>
+      <persName xml:lang="eng">Gregorius III</persName>
+      <idno type="VIAF">https://viaf.org/viaf/14299404</idno>
+    </author>
+    <title xml:lang="lat">De diversis criminibus</title>
+    <biblScope unit="ref">PL 89, 590C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gregorius-iii.de-diversis-criminibus:590C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gregorius-iii.de-diversis-criminibus:590C">
+    <w ref="590C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">Qui</w>
+    <w ref="590C" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="590C" lemma="facio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">faciunt</w>
+    <w ref="590C" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicationem</w>
+    <w ref="590C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="590C" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="590C" lemma="clericum" pos="NOMcom" msd="Case=Gen|Numb=Sing">clerici</w>
+    <w ref="590C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="590C" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="590C" lemma="laix" pos="NOMcom" msd="Case=Gen|Numb=Sing">laici</w>
+    <w ref="590C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="590C" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="590C" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="590C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="590C" lemma="primus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Sup">primus</w>
+    <w ref="590C" lemma="cano" pos="NOMcom" msd="Case=Nom|Numb=Sing">canon</w>
+    <w ref="590C" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">judicavit</w>
+    <w ref="590C" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="590C" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="590C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="590C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="590C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Benedictus diaconus</persName>
+      <persName xml:lang="eng">Benedictus diaconus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/310675940</idno>
+    </author>
+    <title xml:lang="lat">Collectio capitularium</title>
+    <biblScope unit="ref">PL 97, 773B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:benedictus-diaconus.collectio-capitularium:773B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:benedictus-diaconus.collectio-capitularium:773B">
+    <w ref="773B" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="773B" lemma="quartus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">quarta</w>
+    <w ref="773B" lemma="propinquitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">propinquitate</w>
+    <w ref="773B" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing">carnis</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="quintus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">quinta</w>
+    <w ref="773B" lemma="sextus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">sextaque</w>
+    <w ref="773B" lemma="que" pos="CON" msd="MORPH=empty">{sextaque}</w>
+    <w ref="773B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="773B" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="773B" lemma="nubo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">nubere</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="773B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="773B" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="773B" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="773B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="773B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="773B" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">Omnis</w>
+    <w ref="773B" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="773B" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="773B" lemma="propinquus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">propinquam</w>
+    <w ref="773B" lemma="sanguis" pos="NOMcom" msd="Case=Gen|Numb=Sing">sanguinis</w>
+    <w ref="773B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="773B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="773B" lemma="accedo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">accedat</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="773B" lemma="reuelo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">revelet</w>
+    <w ref="773B" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpitudinem</w>
+    <w ref="773B" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">eius</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="773B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="773B" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="773B" lemma="septimus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">septimum</w>
+    <w ref="773B" lemma="gradus" pos="NOMcom" msd="Case=Acc|Numb=Sing">gradum</w>
+    <w ref="773B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

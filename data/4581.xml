@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Valerianus Cemeliensis</persName>
+      <persName xml:lang="eng">Valerianus Cemeliensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/250929936</idno>
+    </author>
+    <title xml:lang="lat">Homiliae</title>
+    <biblScope unit="ref">PL 52, 709C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:valerianus-cemeliensis.homiliae:709C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:valerianus-cemeliensis.homiliae:709C">
+    <w ref="709C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="709C" lemma="quidam" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quodam</w>
+    <w ref="709C" lemma="commercium" pos="NOMcom" msd="Case=Abl|Numb=Sing">commercio</w>
+    <w ref="709C" lemma="foeditas" pos="NOMcom" msd="Case=Gen|Numb=Sing">foeditatis</w>
+    <w ref="709C" lemma="furtiuus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=MascNeut|Deg=Pos">furtivo</w>
+    <w ref="709C" lemma="amor" pos="NOMcom" msd="Case=Dat|Numb=Sing">amori</w>
+    <w ref="709C" lemma="merces" pos="NOMcom" msd="Case=Acc|Numb=Sing">mercedem</w>
+    <w ref="709C" lemma="suggero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">suggerit</w>
+    <w ref="709C" lemma="cupiditas" pos="NOMcom" msd="Case=Nom|Numb=Sing">cupiditas</w>
+    <w ref="709C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="709C" lemma="occasio" pos="NOMcom" msd="Case=Acc|Numb=Sing">occasionem</w>
+    <w ref="709C" lemma="praesto1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">praestat</w>
+    <w ref="709C" lemma="ebrietas" pos="NOMcom" msd="Case=Nom|Numb=Sing">ebrietas</w>
+    <w ref="709C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Dissertationes de historia Pelagiana</title>
+    <biblScope unit="ref">PL 48, 470B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.dissertationes-de-historia-pelagiana:470B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.dissertationes-de-historia-pelagiana:470B">
+    <w ref="470B" lemma="erubesco" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">erubuisse</w>
+    <w ref="470B" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="470B" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="470B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="470B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="470B" lemma="natura" pos="NOMcom" msd="Case=Abl|Numb=Sing">natura</w>
+    <w ref="470B" lemma="coeo1" pos="VER" msd="Case=Gen|Numb=Sing|Mood=Ger|Voice=Act">coeundi</w>
+    <w ref="470B" lemma="cupiditas" pos="NOMcom" msd="Case=Acc|Numb=Sing">cupiditatem</w>
+    <w ref="470B" lemma="adultus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Comp">adultioribus</w>
+    <w ref="470B" lemma="indo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">indidit</w>
+    <w ref="470B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

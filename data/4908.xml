@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Fragmenta ex collectoribus canonum</title>
+    <biblScope unit="ref">PL 99, 978A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:978A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:978A">
+    <w ref="978A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="978A" lemma="adultera" pos="NOMcom" msd="Case=Dat|Numb=Sing">adulterae</w>
+    <w ref="978A" lemma="debitum" pos="NOMcom" msd="Case=Acc|Numb=Sing">debitum</w>
+    <w ref="978A" lemma="reddo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">reddit</w>
+    <w ref="978A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="978A" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="978A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="978A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="978A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

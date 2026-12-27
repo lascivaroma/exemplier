@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Concilia Hispaniae</title>
+    <biblScope unit="ref">PL 84, 308D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.concilia-hispaniae:308D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.concilia-hispaniae:308D">
+    <w ref="308D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="308D" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="308D" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="308D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="308D" lemma="finis" pos="NOMcom" msd="Case=Acc|Numb=Sing">finem</w>
+    <w ref="308D" lemma="mors" pos="NOMcom" msd="Case=Gen|Numb=Sing">mortis</w>
+    <w ref="308D" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="308D" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="308D" lemma="alienus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">alieno</w>
+    <w ref="308D" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="308D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="308D" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep">moechata</w>
+    <w ref="308D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="308D" lemma="placeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">placuit</w>
+    <w ref="308D" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="308D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="308D" lemma="finis" pos="NOMcom" msd="Case=Acc|Numb=Sing">finem</w>
+    <w ref="308D" lemma="do" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">dandam</w>
+    <w ref="308D" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="308D" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="308D" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="308D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="308D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="308D" lemma="uero3" pos="ADV" msd="MORPH=empty">vero</w>
+    <w ref="308D" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="308D" lemma="relinquo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">reliquerit</w>
+    <w ref="308D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="308D" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="308D" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="308D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="308D" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">accipiat</w>
+    <w ref="308D" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="308D" lemma="ago" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">acta</w>
+    <w ref="308D" lemma="legitimus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">legitima</w>
+    <w ref="308D" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="308D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

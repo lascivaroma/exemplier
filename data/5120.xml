@@ -1,0 +1,66 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isaacus Lingonensis</persName>
+      <persName xml:lang="eng">Isaacus Lingonensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/260489307</idno>
+    </author>
+    <title xml:lang="lat">Canones</title>
+    <biblScope unit="ref">PL 124, 1089C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isaacus-lingonensis.canones:1089C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isaacus-lingonensis.canones:1089C">
+    <w ref="1089C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1089C" lemma="quis2" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">cujus</w>
+    <w ref="1089C" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="1089C" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="1089C" lemma="perpetro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">perpetraverit</w>
+    <w ref="1089C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1089C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1089C" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="1089C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1089C" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="1089C" lemma="deprehendo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">deprehensum</w>
+    <w ref="1089C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="1089C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1089C" lemma="publico" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">publicatum</w>
+    <w ref="1089C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1089C" lemma="dimitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">dimittat</w>
+    <w ref="1089C" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="1089C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1089C" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">voluerit</w>
+    <w ref="1089C" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="1089C" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicationem</w>
+    <w ref="1089C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1089C" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="1089C" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="1089C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1089C" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="1089C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="1089C" lemma="superus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">superius</w>
+    <w ref="1089C" lemma="insero2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">insertum</w>
+    <w ref="1089C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1089C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1089C" lemma="publice" pos="ADV" msd="Deg=Pos">publice</w>
+    <w ref="1089C" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">agat</w>
+    <w ref="1089C" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="1089C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1089C" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="1089C" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="1089C" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="1089C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1089C" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="1089C" lemma="uiuo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">vivente</w>
+    <w ref="1089C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1089C" lemma="nullatenus" pos="ADV" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">nullatenus</w>
+    <w ref="1089C" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">habeat</w>
+    <w ref="1089C" lemma="licentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">licentiam</w>
+    <w ref="1089C" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">aliam</w>
+    <w ref="1089C" lemma="duco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ducere</w>
+    <w ref="1089C" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="1089C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

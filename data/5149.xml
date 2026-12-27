@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">Sermo de decem virginibus</title>
+    <biblScope unit="ref">PL 88, 1071D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.sermo-de-decem-virginibus:1071D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.sermo-de-decem-virginibus:1071D">
+    <w ref="1071D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1071D" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="1071D" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">manibus</w>
+    <w ref="1071D" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="1071D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1071D" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Plur">filios</w>
+    <w ref="1071D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1071D" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Plur">filias</w>
+    <w ref="1071D" lemma="alienus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">alienas</w>
+    <w ref="1071D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1071D" lemma="delectatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">delectatione</w>
+    <w ref="1071D" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="1071D" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing">libidinem</w>
+    <w ref="1071D" lemma="tango" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">tangere</w>
+    <w ref="1071D" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">voluerit</w>
+    <w ref="1071D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1071D" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="1071D" lemma="uestimentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">vestimenta</w>
+    <w ref="1071D" lemma="nimis" pos="ADV" msd="Deg=Pos">nimis</w>
+    <w ref="1071D" lemma="mollis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">mollia</w>
+    <w ref="1071D" lemma="animus" pos="NOMcom" msd="Case=Abl|Numb=Sing">animo</w>
+    <w ref="1071D" lemma="uoluptuosus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">voluptuoso</w>
+    <w ref="1071D" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">quaesierit</w>
+    <w ref="1071D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1071D" lemma="iam" pos="ADV" msd="Deg=Pos">jam</w>
+    <w ref="1071D" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="1071D" lemma="quintus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">quinta</w>
+    <w ref="1071D" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Sing">virgo</w>
+    <w ref="1071D" lemma="corrumpo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">corrupta</w>
+    <w ref="1071D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1071D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

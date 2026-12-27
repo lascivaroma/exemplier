@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Tertullien</persName>
+      <persName xml:lang="eng">Tertullian, ca. 160-ca. 230</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100226395</idno>
+    </author>
+    <title xml:lang="lat">De resurrectione carnis</title>
+    <biblScope unit="ref">PL 2, 882A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:tertullianus.de-resurrectione-carnis:882A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:tertullianus.de-resurrectione-carnis:882A">
+    <w ref="882A" lemma="qui1" pos="PROrel" msd="MORPH=empty">quo</w>
+    <w ref="882A" lemma="renes" pos="NOMcom" msd="Case=Nom|Numb=Plur">renes</w>
+    <w ref="882A" lemma="conscius" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Masc|Deg=Pos">conscii</w>
+    <w ref="882A" lemma="semen1" pos="NOMcom" msd="Case=Gen|Numb=Plur">seminum</w>
+    <w ref="882A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="882A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="882A" lemma="reliquus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">reliqua</w>
+    <w ref="882A" lemma="genitalis" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos">genitalium</w>
+    <w ref="882A" lemma="uterque" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">utriusque</w>
+    <w ref="882A" lemma="sexus" pos="NOMcom" msd="Case=Gen|Numb=Sing">sexus</w>
+    <w ref="882A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="882A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="882A" lemma="conceptus1" pos="NOMcom" msd="Case=Gen|Numb=Plur">conceptuum</w>
+    <w ref="882A" lemma="stabulum" pos="NOMcom" msd="Case=Nom|Numb=Plur">stabula</w>
+    <w ref="882A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="882A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="882A" lemma="uber1" pos="NOMcom" msd="Case=Gen|Numb=Plur">uberum</w>
+    <w ref="882A" lemma="fons" pos="NOMcom" msd="Case=Acc|Numb=Plur">fontes</w>
+    <w ref="882A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="882A" lemma="decedo1" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Fut|Voice=Act">decessuro</w>
+    <w ref="882A" lemma="concubitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">concubitu</w>
+    <w ref="882A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="882A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="882A" lemma="foetus" pos="NOMcom" msd="Case=Abl|Numb=Sing">foetu</w>
+    <w ref="882A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="882A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="882A" lemma="educatus" pos="NOMcom" msd="Case=Abl|Numb=Sing">educatu</w>
+    <w ref="882A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Boetius</persName>
+      <persName xml:lang="eng">Boetius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100218964</idno>
+    </author>
+    <title xml:lang="lat">De diffinitione</title>
+    <biblScope unit="ref">PL 64, 891B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:boetius.de-diffinitione:891B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:boetius.de-diffinitione:891B">
+    <w ref="891B" lemma="turpis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">Turpis</w>
+    <w ref="891B" lemma="translatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">translatio</w>
+    <w ref="891B" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fit</w>
+    <w ref="891B" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=MascNeut">duobus</w>
+    <w ref="891B" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Plur">modis</w>
+    <w ref="891B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="891B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="891B" lemma="honestus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">honesta</w>
+    <w ref="891B" lemma="turpe?" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com">turpibus</w>
+    <w ref="891B" lemma="diffindo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">diffinimus</w>
+    <w ref="891B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="891B" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="891B" lemma="turpis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">turpia</w>
+    <w ref="891B" lemma="honestum" pos="NOMcom" msd="Case=Dat|Numb=Plur">honestis</w>
+    <w ref="891B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="891B" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="891B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="891B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="891B" lemma="patratio" pos="NOMcom" msd="Case=Acc|Numb=Sing">patrationem</w>
+    <w ref="891B" lemma="diffinio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">diffiniens</w>
+    <w ref="891B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="891B" lemma="lacryma" pos="NOMcom" msd="Case=Acc|Numb=Plur">lacrymas</w>
+    <w ref="891B" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">dicat</w>
+    <w ref="891B" lemma="Uenus" pos="NOMpro" msd="Case=Gen|Numb=Sing">veneris</w>
+    <w ref="891B" lemma="fatigo" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">fatigatae</w>
+    <w ref="891B" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="891B" lemma="sudor" pos="NOMcom" msd="Case=Acc|Numb=Sing">sudorem</w>
+    <w ref="891B" lemma="bene" pos="ADV" msd="Deg=Comp">melius</w>
+    <w ref="891B" lemma="nomino" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">nominaret</w>
+    <w ref="891B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

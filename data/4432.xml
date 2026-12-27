@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Fulgentius Ruspensis</persName>
+      <persName xml:lang="eng">Fulgentius Ruspensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/102324857</idno>
+    </author>
+    <title xml:lang="lat">Contra sermonem Fastidiosi Ariani</title>
+    <biblScope unit="ref">PL 65, 527A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:fulgentius-ruspensis.contra-sermonem-fastidiosi-ariani:527A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:fulgentius-ruspensis.contra-sermonem-fastidiosi-ariani:527A">
+    <w ref="527A" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">Qua</w>
+    <w ref="527A" lemma="desperatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">desperatione</w>
+    <w ref="527A" lemma="possideo" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">possessus</w>
+    <w ref="527A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="527A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="527A" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="527A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="527A" lemma="aufero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">auferret</w>
+    <w ref="527A" lemma="spes" pos="NOMcom" msd="Case=Acc|Numb=Sing">spem</w>
+    <w ref="527A" lemma="remissio" pos="NOMcom" msd="Case=Gen|Numb=Sing">remissionis</w>
+    <w ref="527A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="527A" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">voluit</w>
+    <w ref="527A" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="527A" lemma="licentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">licentiam</w>
+    <w ref="527A" lemma="impleo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">implere</w>
+    <w ref="527A" lemma="delectamentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">delectamenta</w>
+    <w ref="527A" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing">libidinis</w>
+    <w ref="527A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

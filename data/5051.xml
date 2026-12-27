@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Guibertus S. Mariae de Novigento</persName>
+      <persName xml:lang="eng">Guibertus S. Mariae de Novigento</persName>
+      <idno type="VIAF">https://viaf.org/viaf/31966381</idno>
+    </author>
+    <title xml:lang="lat">De vita sua</title>
+    <biblScope unit="ref">PL 156, 956A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:guibertus-s-mariae-de-novigento.de-vita-sua:956A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:guibertus-s-mariae-de-novigento.de-vita-sua:956A">
+    <w ref="956A" lemma="dormio" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">Dormientibus</w>
+    <w ref="956A" lemma="itaque" pos="CONcoo" msd="MORPH=empty">itaque</w>
+    <w ref="956A" lemma="socius1" pos="NOMcom" msd="Case=Dat|Numb=Plur">sociis</w>
+    <w ref="956A" lemma="mentula" pos="NOMcom" msd="Case=Acc|Numb=Sing">mentulam</w>
+    <w ref="956A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="956A" lemma="primo" pos="ADJadv.ord" msd="Deg=Sup">primo</w>
+    <w ref="956A" lemma="praecido2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">praecidit</w>
+    <w ref="956A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="956A" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="956A" lemma="culter" pos="NOMcom" msd="Case=Acc|Numb=Sing">cultrum</w>
+    <w ref="956A" lemma="guttur" pos="NOMcom" msd="Case=Dat|Numb=Sing">gutturi</w>
+    <w ref="956A" lemma="immergo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">immergit</w>
+    <w ref="956A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

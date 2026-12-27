@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 183A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:183A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:183A">
+    <w ref="183A" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="183A" lemma="potius" pos="ADV" msd="Deg=Comp">potius</w>
+    <w ref="183A" lemma="credo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">credendum</w>
+    <w ref="183A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="183A" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="183A" lemma="iuxta2" pos="PRE" msd="Deg=Pos">juxta</w>
+    <w ref="183A" lemma="effrenatus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">effrenatae</w>
+    <w ref="183A" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing">libidinis</w>
+    <w ref="183A" lemma="impetus" pos="NOMcom" msd="Case=Acc|Numb=Sing">impetum</w>
+    <w ref="183A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="183A" lemma="diuersus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">diversis</w>
+    <w ref="183A" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Plur">modis</w>
+    <w ref="183A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sint</w>
+    <w ref="183A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="183A" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="183A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="183A" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="183A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="183A" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Masc">alios</w>
+    <w ref="183A" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpitudinem</w>
+    <w ref="183A" lemma="operor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">operati</w>
+    <w ref="183A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

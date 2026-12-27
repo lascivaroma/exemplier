@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gratianus</persName>
+      <persName xml:lang="eng">Gratianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33242385</idno>
+    </author>
+    <title xml:lang="lat">Concordia discordantium canonum</title>
+    <biblScope unit="ref">PL 187, 1660B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1660B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1660B">
+    <w ref="1660B" lemma="hinc" pos="ADV" msd="Deg=Pos">Hinc</w>
+    <w ref="1660B" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="1660B" lemma="ignorantia" pos="NOMcom" msd="Case=Nom|Numb=Sing">ignorantia</w>
+    <w ref="1660B" lemma="excuso" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">excusat</w>
+    <w ref="1660B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="1660B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1660B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="1660B" lemma="nescio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">nesciens</w>
+    <w ref="1660B" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dormivit</w>
+    <w ref="1660B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1660B" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Sing">sorore</w>
+    <w ref="1660B" lemma="uxor" pos="NOMcom" msd="Case=Gen|Numb=Sing">uxoris</w>
+    <w ref="1660B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="1660B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

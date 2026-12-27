@@ -1,6 +1,6 @@
 # Database of Latin Sexual Discourses
 
-The Database of Latin Sexual Discourses contains 2500 excerpts of Latin Literature where sexual content is discussed (e.g. reproduction, medical approach) or used (e.g. aggressive use of sexuality). All excerpts were annotated manually (see below for source) and contain a single analysis of a specific sense of a word or group of words. Each excerpt is identified through the original CTS URN of the excerpt as well as the version and source of the text. All excerpt are automatically annotated regarding linguistic features (lemma, POS, morphology).
+The Database of Latin Sexual Discourses contains over 5000 excerpts of Latin Literature where sexual content is discussed (e.g. reproduction, medical approach) or used (e.g. aggressive use of sexuality). The excerpts from the thesis were annotated manually (see below for source) and contain a single analysis of a specific sense of a word or group of words. Each excerpt is identified through the original CTS URN of the excerpt as well as the version and source of the text. All excerpt are automatically annotated regarding linguistic features (lemma, POS, morphology).
 
 It is originally based on the work of James Noel Adams, The Latin Sexual Vocabulary (it can actually be used as a companion app when reading the latest).
 
@@ -51,6 +51,19 @@ Excerpts 3753 and above were added for passages quoted or cited by A. Richlin, *
 (rev. ed., 1992), and J. N. Adams, “Words for ‘prostitute’ in Latin” (1983). `richlin/index.json` and
 `adams1983/index.json` record the page and the words; each `unresolved.csv` lists the citations that
 were not used. The extraction was made by a language model and has not been proofread by a person.
+
+## Passages found by a classifier
+
+Excerpts 4409 and above are sentences of the Patrologia Latina that classifiers trained on this corpus picked out and
+language models judged sexual; no person has checked them. `detector/index.json` records the round, the classifier and,
+where two annotators agreed, the acts, tone, stance and figurative use. `tools/detector.py` wrote them. Their URNs
+(`urn:cts:patrologia:…`) are local identifiers. **Do not use these excerpts as test data for the classifiers.**
+
+## Translations
+
+`translations.json` holds translations matched automatically (Perseus Digital Library, CC BY-SA 4.0; Smithers and
+Burton for the Priapea; McNeill and Gamer 1938 for penitential canons). **They are not under the licence of the data.**
+A `<translation xml:lang source>` element in an excerpt's own file replaces the automatic one; left empty, it removes it.
 
 ## Dictionaries
 

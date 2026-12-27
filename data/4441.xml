@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 181C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:181C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:181C">
+    <w ref="181C" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">Sicut</w>
+    <w ref="181C" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="181C" lemma="agitatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">agitatione</w>
+    <w ref="181C" lemma="uentus" pos="NOMcom" msd="Case=Gen|Numb=Plur">ventorum</w>
+    <w ref="181C" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="181C" lemma="mare" pos="NOMcom" msd="Case=Gen|Numb=Sing">maris</w>
+    <w ref="181C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="181C" lemma="spuma" pos="NOMcom" msd="Case=Acc|Numb=Sing">spumam</w>
+    <w ref="181C" lemma="conuerto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">convertitur</w>
+    <w ref="181C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="181C" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="181C" lemma="contrectatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">contrectatione</w>
+    <w ref="181C" lemma="genitalis" pos="NOMcom" msd="Case=Gen|Numb=Plur|Deg=Pos">genitalium</w>
+    <w ref="181C" lemma="sanguis" pos="NOMcom" msd="Case=Nom|Numb=Sing">sanguis</w>
+    <w ref="181C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="181C" lemma="humor" pos="NOMcom" msd="Case=Acc|Numb=Sing">humorem</w>
+    <w ref="181C" lemma="semen1" pos="NOMcom" msd="Case=Gen|Numb=Sing">seminis</w>
+    <w ref="181C" lemma="excito1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">excitatur</w>
+    <w ref="181C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

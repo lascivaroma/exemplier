@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ambroise</persName>
+      <persName xml:lang="eng">Ambrose, Saint, Bishop of Milan, d. 397</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100227669</idno>
+    </author>
+    <title xml:lang="lat">Exhortatio virginitatis</title>
+    <biblScope unit="ref">PL 16, 341B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ambrosius-mediolanensis.exhortatio-virginitatis:341B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ambrosius-mediolanensis.exhortatio-virginitatis:341B">
+    <w ref="341B" lemma="hic1" pos="PROdem" msd="Case=Dat|Numb=Plur|Gend=Com">his</w>
+    <w ref="341B" lemma="uidelicet" pos="ADV" msd="Deg=Pos">videlicet</w>
+    <w ref="341B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="341B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="341B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="341B" lemma="reseco" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">resecta</w>
+    <w ref="341B" lemma="genitalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">genitali</w>
+    <w ref="341B" lemma="pars" pos="NOMcom" msd="Case=Abl|Numb=Sing">parte</w>
+    <w ref="341B" lemma="abscido2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">absciderint</w>
+    <w ref="341B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

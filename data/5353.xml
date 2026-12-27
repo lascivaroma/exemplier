@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Herveus Burgidolensis</persName>
+      <persName xml:lang="eng">Herveus Burgidolensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/54383507</idno>
+    </author>
+    <title xml:lang="lat">Commentaria in epistolas Pauli</title>
+    <biblScope unit="ref">PL 181, 1490A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:herveus-burgidolensis.commentaria-in-epistolas-pauli:1490A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:herveus-burgidolensis.commentaria-in-epistolas-pauli:1490A">
+    <w ref="1490A" lemma="soleo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">Solent</w>
+    <w ref="1490A" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="1490A" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Fem">hae</w>
+    <w ref="1490A" lemma="aetas" pos="NOMcom" msd="Case=Nom|Numb=Plur">aetates</w>
+    <w ref="1490A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1490A" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="1490A" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="1490A" lemma="frango" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">frixere</w>
+    <w ref="1490A" lemma="luxuria" pos="NOMcom" msd="Case=Nom|Numb=Sing">luxuria</w>
+    <w ref="1490A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1490A" lemma="licet3" pos="CONsub" msd="Person=3">licet</w>
+    <w ref="1490A" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Fem">quaedam</w>
+    <w ref="1490A" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="1490A" lemma="pudicus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">pudicae</w>
+    <w ref="1490A" lemma="fio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">fiant</w>
+    <w ref="1490A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1490A" lemma="uinum" pos="NOMcom" msd="Case=Dat|Numb=Sing">vino</w>
+    <w ref="1490A" lemma="sedo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">sedare</w>
+    <w ref="1490A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="1490A" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="1490A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

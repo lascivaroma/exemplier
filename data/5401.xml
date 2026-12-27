@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Augustinus Hipponensis?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Augustinus Hipponensis?)</persName>
+    </author>
+    <title xml:lang="lat">Sermones suppositii de Sanctis</title>
+    <biblScope unit="ref">PL 39, 2165</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-augustinus-hipponensis.sermones-suppositii-de-sanctis:2165</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-augustinus-hipponensis.sermones-suppositii-de-sanctis:2165">
+    <w ref="2165" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="2165" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="2165" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">manibus</w>
+    <w ref="2165" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="2165" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="2165" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Plur">filios</w>
+    <w ref="2165" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="2165" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Plur">filias</w>
+    <w ref="2165" lemma="alienus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">alienas</w>
+    <w ref="2165" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="2165" lemma="delectatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">delectatione</w>
+    <w ref="2165" lemma="propter2" pos="PRE" msd="MORPH=empty">propter</w>
+    <w ref="2165" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing">libidinem</w>
+    <w ref="2165" lemma="tango" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">tangere</w>
+    <w ref="2165" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">voluerit</w>
+    <w ref="2165" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="2165" lemma="et2" pos="CONcoo" msd="Deg=Pos">et</w>
+    <w ref="2165" lemma="uestimentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">vestimenta</w>
+    <w ref="2165" lemma="nimis" pos="ADV" msd="Deg=Pos">nimis</w>
+    <w ref="2165" lemma="mollis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">mollia</w>
+    <w ref="2165" lemma="animus" pos="NOMcom" msd="Case=Abl|Numb=Sing">animo</w>
+    <w ref="2165" lemma="uoluptuosus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">voluptuoso</w>
+    <w ref="2165" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">quaesierit</w>
+    <w ref="2165" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

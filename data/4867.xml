@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Comestor</persName>
+      <persName xml:lang="eng">Petrus Comestor</persName>
+      <idno type="VIAF">https://viaf.org/viaf/40175167</idno>
+    </author>
+    <title xml:lang="lat">Historia scholastica</title>
+    <biblScope unit="ref">PL 198, 1118C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-comestor.historia-scholastica:1118C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-comestor.historia-scholastica:1118C">
+    <w ref="1118C" lemma="signo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Signant</w>
+    <w ref="1118C" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1118C" lemma="totus" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">totius</w>
+    <w ref="1118C" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="1118C" lemma="exter" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Sup">extremam</w>
+    <w ref="1118C" lemma="concussio" pos="NOMcom" msd="Case=Acc|Numb=Sing">concussionem</w>
+    <w ref="1118C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1118C" lemma="feruor" pos="NOMcom" msd="Case=Abl|Numb=Sing">fervore</w>
+    <w ref="1118C" lemma="coitus" pos="NOMcom" msd="Case=Gen|Numb=Sing">coitus</w>
+    <w ref="1118C" lemma="exter" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Sup">extremo</w>
+    <w ref="1118C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Joannes Saresberiensis</persName>
+      <persName xml:lang="eng">Joannes Saresberiensis</persName>
+    </author>
+    <title xml:lang="lat">Polycraticus</title>
+    <biblScope unit="ref">PL 199, 760A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:joannes-saresberiensis-2360.polycraticus:760A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:joannes-saresberiensis-2360.polycraticus:760A">
+    <w ref="760A" lemma="inguen" pos="NOMcom" msd="Case=Nom|Numb=Sing">Inguen</w>
+    <w ref="760A" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="760A" lemma="obscenus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">obscenum</w>
+    <w ref="760A" lemma="demitto" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">demissis</w>
+    <w ref="760A" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="760A" lemma="facetus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">facetus</w>
+    <w ref="760A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

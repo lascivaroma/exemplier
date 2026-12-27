@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isidorus Mercator</persName>
+      <persName xml:lang="eng">Isidorus Mercator</persName>
+      <idno type="VIAF">https://viaf.org/viaf/306342567</idno>
+    </author>
+    <title xml:lang="lat">Collectio decretalium</title>
+    <biblScope unit="ref">PL 130, 419D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isidorus-mercator.collectio-decretalium:419D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isidorus-mercator.collectio-decretalium:419D">
+    <w ref="419D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="419D" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="419D" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="419D" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="419D" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="419D" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="419D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="419D" lemma="labor2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">lapsus</w>
+    <w ref="419D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="419D" lemma="placeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">placuit</w>
+    <w ref="419D" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="419D" lemma="quinquennium" pos="NOMcom" msd="Case=Abl|Numb=Sing">quinquennio</w>
+    <w ref="419D" lemma="ago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">agere</w>
+    <w ref="419D" lemma="debeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">debere</w>
+    <w ref="419D" lemma="poenirentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenirentiam</w>
+    <w ref="419D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="419D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="419D" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="419D" lemma="reconcilio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">reconciliari</w>
+    <w ref="419D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="419D" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="419D" lemma="necessitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">necessitatis</w>
+    <w ref="419D" lemma="cogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">coegerit</w>
+    <w ref="419D" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="419D" lemma="tempus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">tempus</w>
+    <w ref="419D" lemma="do" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">dare</w>
+    <w ref="419D" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="419D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

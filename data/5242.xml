@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rabanus Maurus</persName>
+      <persName xml:lang="eng">Rabanus Maurus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147534</idno>
+    </author>
+    <title xml:lang="lat">De universo</title>
+    <biblScope unit="ref">PL 111, 139A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rabanus-maurus.de-universo:139A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rabanus-maurus.de-universo:139A">
+    <w ref="139A" lemma="tenuis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">Tenue</w>
+    <w ref="139A" lemma="semen1" pos="NOMcom" msd="Case=Nom|Numb=Sing">semen</w>
+    <w ref="139A" lemma="locus" pos="NOMcom" msd="Case=Abl|Numb=Plur">locis</w>
+    <w ref="139A" lemma="muliebris" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">muliebribus</w>
+    <w ref="139A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="139A" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="139A" lemma="adhaereo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">adhaerere</w>
+    <w ref="139A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

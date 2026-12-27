@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Speculum de Scriptura sacra</title>
+    <biblScope unit="ref">PL 34, 899</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:899</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:899">
+    <w ref="899" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="899" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Sing">puellam</w>
+    <w ref="899" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="899" lemma="despondeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">desponderit</w>
+    <w ref="899" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="899" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="899" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="899" lemma="inuenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">invenerit</w>
+    <w ref="899" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="899" lemma="aliquis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">aliquis</w>
+    <w ref="899" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="899" lemma="ciuitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">civitate</w>
+    <w ref="899" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="899" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="899" lemma="concumbo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">concubuerit</w>
+    <w ref="899" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="899" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="899" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

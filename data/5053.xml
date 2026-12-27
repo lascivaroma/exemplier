@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Sermones de Scripturis</title>
+    <biblScope unit="ref">PL 38, 828</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.sermones-de-scripturis:828</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.sermones-de-scripturis:828">
+    <w ref="828" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">Quis</w>
+    <w ref="828" lemma="aliquando" pos="ADV" msd="Deg=Pos">aliquando</w>
+    <w ref="828" lemma="habeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habens</w>
+    <w ref="828" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="828" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="828" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="828" lemma="ancilla" pos="NOMcom" msd="Case=Acc|Numb=Sing">ancillam</w>
+    <w ref="828" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="828" lemma="uitio1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">vitiavit</w>
+    <w ref="828" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="828" lemma="crimen" pos="NOMcom" msd="Case=Acc|Numb=Sing">crimen</w>
+    <w ref="828" lemma="inuenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">invenit</w>
+    <w ref="828" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 169D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169D">
+    <w ref="169D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="169D" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="169D" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="169D" lemma="quantuluscumque1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">quantulamcunque</w>
+    <w ref="169D" lemma="scientia" pos="NOMcom" msd="Case=Acc|Numb=Sing">scientiam</w>
+    <w ref="169D" lemma="canonicus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">canonicae</w>
+    <w ref="169D" lemma="auctoritas" pos="NOMcom" msd="Case=Gen|Numb=Sing">auctoritatis</w>
+    <w ref="169D" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="169D" lemma="submotenus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">summotenus</w>
+    <w ref="169D" lemma="attingo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">attigit</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="169D" lemma="districtus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Comp">districtiora</w>
+    <w ref="169D" lemma="iudicium" pos="NOMcom" msd="Case=Acc|Numb=Plur">judicia</w>
+    <w ref="169D" lemma="taceo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=1">taceamus</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="169D" lemma="labor2" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Dep">lapso</w>
+    <w ref="169D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="169D" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">fornicatione</w>
+    <w ref="169D" lemma="presbyter" pos="VER" msd="Case=Abl|Numb=Sing">presbytero</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="saltem" pos="ADV" msd="Deg=Pos">saltem</w>
+    <w ref="169D" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="169D" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+    <w ref="169D" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="169D" lemma="decerno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">decernatur</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="patenter" pos="ADV" msd="Deg=Pos">patenter</w>
+    <w ref="169D" lemma="agnosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">agnoscit</w>
+    <w ref="169D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Cummianus Hibernus</persName>
+      <persName xml:lang="eng">Cummianus Hibernus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/79058708</idno>
+    </author>
+    <title xml:lang="lat">De mensura poenitentiarum</title>
+    <biblScope unit="ref">PL 87, 983B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:983B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:983B">
+    <w ref="983B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="983B" lemma="concupisco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">concupiscit</w>
+    <w ref="983B" lemma="mens" pos="NOMcom" msd="Case=Abl|Numb=Sing">mente</w>
+    <w ref="983B" lemma="fornicor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">fornicari</w>
+    <w ref="983B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="983B" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="983B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="983B" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">potuit</w>
+    <w ref="983B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="983B" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="983B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="983B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="983B" lemma="magis2" pos="ADV" msd="Deg=Sup">maxime</w>
+    <w ref="983B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="983B" lemma="quadragesimus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">Quadragesima</w>
+    <w ref="983B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

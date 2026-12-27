@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Cummianus Hibernus</persName>
+      <persName xml:lang="eng">Cummianus Hibernus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/79058708</idno>
+    </author>
+    <title xml:lang="lat">De mensura poenitentiarum</title>
+    <biblScope unit="ref">PL 87, 983B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:983B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:983B">
+    <w ref="983B" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">Vir</w>
+    <w ref="983B" lemma="sui" pos="PROref" msd="Case=Acc|Numb=Sing">semetipsum</w>
+    <w ref="983B" lemma="ipse" pos="PROdem" msd="MORPH=empty">{semetipsum}</w>
+    <w ref="983B" lemma="coinquino" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">coinquinans</w>
+    <w ref="983B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="983B" lemma="primus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=MascNeut">primo</w>
+    <w ref="983B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="983B" lemma="centum" pos="ADJcar" msd="Case=Ind">centum</w>
+    <w ref="983B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="983B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="983B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="983B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="983B" lemma="itero" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">iterans</w>
+    <w ref="983B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="983B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="983B" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="983B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

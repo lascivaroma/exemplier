@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Alulfus Tornacensis</persName>
+      <persName xml:lang="eng">Alulfus Tornacensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/17561765</idno>
+    </author>
+    <title xml:lang="lat">Expositio Novi Testamenti</title>
+    <biblScope unit="ref">PL 79, 1185B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:alulfus-tornacensis.expositio-novi-testamenti:1185B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:alulfus-tornacensis.expositio-novi-testamenti:1185B">
+    <w ref="1185B" lemma="cum3" pos="CONsub" msd="MORPH=empty">Cum</w>
+    <w ref="1185B" lemma="cognatus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">cognata</w>
+    <w ref="1185B" lemma="misceo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">misceri</w>
+    <w ref="1185B" lemma="prohibeo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">prohibitum</w>
+    <w ref="1185B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1185B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1185B" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="1185B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="1185B" lemma="coniunctio" pos="NOMcom" msd="Case=Acc|Numb=Sing">conjunctionem</w>
+    <w ref="1185B" lemma="prior" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Comp">priorem</w>
+    <w ref="1185B" lemma="caro1" pos="NOMcom" msd="Case=Nom|Numb=Sing">caro</w>
+    <w ref="1185B" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing">fratris</w>
+    <w ref="1185B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="1185B" lemma="facio" pos="VER" msd="Numb=Plur|Mood=Par|Tense=Perf|Voice=Pass">facta</w>
+    <w ref="1185B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

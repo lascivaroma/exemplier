@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Beda?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Beda?)</persName>
+    </author>
+    <title xml:lang="lat">De remediis peccatorum</title>
+    <biblScope unit="ref">PL 94, 569D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-beda.de-remediis-peccatorum:569D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-beda.de-remediis-peccatorum:569D">
+    <w ref="569D" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">Pueri</w>
+    <w ref="569D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="569D" lemma="inuicem" pos="ADV" msd="Deg=Pos">invicem</w>
+    <w ref="569D" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">manibus</w>
+    <w ref="569D" lemma="inquino" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">inquinantes</w>
+    <w ref="569D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="569D" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="569D" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="569D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="569D" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem">majores</w>
+    <w ref="569D" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="569D" lemma="Gaius" pos="NOMpro" msd="Case=Gen|Numb=Sing">C.</w>
+    <w ref="569D" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">Pueri</w>
+    <w ref="569D" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">sese</w>
+    <w ref="569D" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="569D" lemma="femur" pos="NOMcom" msd="Case=Acc|Numb=Plur">femora</w>
+    <w ref="569D" lemma="sordidans" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">sordidantes</w>
+    <w ref="569D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="569D" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="569D" lemma="100" pos="ADJcar" msd="MORPH=empty">C</w>
+    <w ref="569D" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="569D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

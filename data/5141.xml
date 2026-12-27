@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isidorus Mercator</persName>
+      <persName xml:lang="eng">Isidorus Mercator</persName>
+      <idno type="VIAF">https://viaf.org/viaf/306342567</idno>
+    </author>
+    <title xml:lang="lat">Collectio decretalium</title>
+    <biblScope unit="ref">PL 130, 434A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isidorus-mercator.collectio-decretalium:434A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isidorus-mercator.collectio-decretalium:434A">
+    <w ref="434A" lemma="ut4" pos="CONsub" msd="MORPH=empty">Ut</w>
+    <w ref="434A" lemma="deuotus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">devota</w>
+    <w ref="434A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="434A" lemma="adultero" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">adulterata</w>
+    <w ref="434A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="434A" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="434A" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="434A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="434A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

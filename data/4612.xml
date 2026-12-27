@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Abedoc</persName>
+      <persName xml:lang="eng">Abedoc</persName>
+      <idno type="VIAF">https://viaf.org/viaf/39767331</idno>
+    </author>
+    <title xml:lang="lat">Canones Hibernenses</title>
+    <biblScope unit="ref">PL 96, 1316B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:abedoc.canones-hibernenses:1316B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:abedoc.canones-hibernenses:1316B">
+    <w ref="1316B" lemma="pecco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">Peccans</w>
+    <w ref="1316B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1316B" lemma="pecodus" pos="NOMcom" msd="Case=Abl|Numb=Sing">pecode</w>
+    <w ref="1316B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1316B" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="1316B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

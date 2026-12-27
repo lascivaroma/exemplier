@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Concilia Hispaniae</title>
+    <biblScope unit="ref">PL 84, 323D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.concilia-hispaniae:323D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.concilia-hispaniae:323D">
+    <w ref="323D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="323D" lemma="poeniteo" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com">poenitenti</w>
+    <w ref="323D" lemma="uidua" pos="NOMcom" msd="Case=Dat|Numb=Sing|Gend=Fem|Deg=Pos">viduae</w>
+    <w ref="323D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="323D" lemma="uirgo" pos="NOMcom" msd="Case=Dat|Numb=Sing">virgini</w>
+    <w ref="323D" lemma="religiosus" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Fem|Deg=Pos">religiosae</w>
+    <w ref="323D" lemma="uis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vim</w>
+    <w ref="323D" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="323D" lemma="infero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">intulerit</w>
+    <w ref="323D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="323D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="323D" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="323D" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="323D" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="323D" lemma="sequestor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">sequestrare</w>
+    <w ref="323D" lemma="nolo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">noluerit</w>
+    <w ref="323D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="323D" lemma="pariter" pos="ADV" msd="Deg=Pos">pariter</w>
+    <w ref="323D" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="323D" lemma="communio1" pos="NOMcom" msd="Case=Abl|Numb=Sing">communione</w>
+    <w ref="323D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="323D" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="323D" lemma="Christianus" pos="NOMpro" msd="Case=Gen|Numb=Plur">Christianorum</w>
+    <w ref="323D" lemma="consortio" pos="NOMcom" msd="Case=Abl|Numb=Sing">consortio</w>
+    <w ref="323D" lemma="segrego" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=3">segregetur</w>
+    <w ref="323D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="323D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="323D" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="323D" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="323D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="323D" lemma="uis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vim</w>
+    <w ref="323D" lemma="perfero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">pertulit</w>
+    <w ref="323D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="323D" lemma="sanctus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">sanctam</w>
+    <w ref="323D" lemma="religio" pos="NOMcom" msd="Case=Acc|Numb=Sing">religionem</w>
+    <w ref="323D" lemma="redeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">redierit</w>
+    <w ref="323D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="323D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="323D" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">illo</w>
+    <w ref="323D" lemma="solum1" pos="NOMcom" msd="Case=Abl|Numb=Sing">solo</w>
+    <w ref="323D" lemma="quoadusque" pos="CONsub" msd="MORPH=empty">quoadusque</w>
+    <w ref="323D" lemma="publice" pos="ADV" msd="Deg=Pos">publice</w>
+    <w ref="323D" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="323D" lemma="do" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">data</w>
+    <w ref="323D" lemma="sententia" pos="NOMcom" msd="Case=Nom|Numb=Sing">sententia</w>
+    <w ref="323D" lemma="perseuero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">perseveret</w>
+    <w ref="323D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

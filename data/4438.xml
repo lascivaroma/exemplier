@@ -1,0 +1,62 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 182C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:182C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:182C">
+    <w ref="182C" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="182C" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">Hoc</w>
+    <w ref="182C" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="182C" lemma="eremo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">eremita</w>
+    <w ref="182C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="182C" lemma="factum" pos="NOMcom" msd="Case=Abl|Numb=Sing">facto</w>
+    <w ref="182C" lemma="probo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">probat</w>
+    <w ref="182C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="182C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="182C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="182C" lemma="multus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">multis</w>
+    <w ref="182C" lemma="uirtus" pos="NOMcom" msd="Case=Abl|Numb=Plur">virtutibus</w>
+    <w ref="182C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="182C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="182C" lemma="quidam" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quodam</w>
+    <w ref="182C" lemma="collega" pos="NOMcom" msd="Case=Abl|Numb=Sing">collega</w>
+    <w ref="182C" lemma="desero2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">deservisset</w>
+    <w ref="182C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="182C" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">haec</w>
+    <w ref="182C" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">illi</w>
+    <w ref="182C" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="182C" lemma="diabolus" pos="NOMcom" msd="Case=Acc|Numb=Sing">diabolum</w>
+    <w ref="182C" lemma="inicio" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">injecta</w>
+    <w ref="182C" lemma="cogitatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">cogitatio</w>
+    <w ref="182C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="182C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="182C" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="182C" lemma="quandocumque1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quandocunque</w>
+    <w ref="182C" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="182C" lemma="titillo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">titillaretur</w>
+    <w ref="182C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="182C" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="182C" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing">semen</w>
+    <w ref="182C" lemma="detritus" pos="NOMcom" msd="Case=Abl|Numb=Sing">detritu</w>
+    <w ref="182C" lemma="genitalis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">genitalis</w>
+    <w ref="182C" lemma="membrum" pos="NOMcom" msd="Case=Gen|Numb=Sing">membri</w>
+    <w ref="182C" lemma="egero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">egerere</w>
+    <w ref="182C" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">deberet</w>
+    <w ref="182C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="182C" lemma="tamquam2" pos="CONsub" msd="MORPH=empty">tanquam</w>
+    <w ref="182C" lemma="phlega" pos="NOMcom" msd="Case=Nom|Numb=Sing">phlegma</w>
+    <w ref="182C" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="182C" lemma="naris" pos="NOMcom" msd="Case=Abl|Numb=Plur">naribus</w>
+    <w ref="182C" lemma="proiicio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">projiceret</w>
+    <w ref="182C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

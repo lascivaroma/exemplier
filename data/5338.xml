@@ -1,0 +1,60 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 921D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:921D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:921D">
+    <w ref="921D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="921D" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="921D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="921D" lemma="nouerca" pos="NOMcom" msd="Case=Abl|Numb=Sing">noverca</w>
+    <w ref="921D" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="921D" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="921D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="921D" lemma="neuter" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">neuter</w>
+    <w ref="921D" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">possunt</w>
+    <w ref="921D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="921D" lemma="coniugium" pos="NOMcom" msd="Case=Acc|Numb=Sing">conjugium</w>
+    <w ref="921D" lemma="peruenio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">pervenire</w>
+    <w ref="921D" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="921D" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="921D" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="921D" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="921D" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="921D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="921D" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vult</w>
+    <w ref="921D" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">aliam</w>
+    <w ref="921D" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">accipere</w>
+    <w ref="921D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="921D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="921D" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="921D" lemma="contineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">continere</w>
+    <w ref="921D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="921D" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="921D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="921D" lemma="similiter" pos="ADV" msd="Deg=Pos">similiter</w>
+    <w ref="921D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="921D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="921D" lemma="filiastra" pos="NOMcom" msd="Case=Abl|Numb=Sing">filiastra</w>
+    <w ref="921D" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="921D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="921D" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="921D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="921D" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Sing">sorore</w>
+    <w ref="921D" lemma="uxor" pos="NOMcom" msd="Case=Gen|Numb=Sing">uxoris</w>
+    <w ref="921D" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="921D" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="921D" lemma="sto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">stare</w>
+    <w ref="921D" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="921D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

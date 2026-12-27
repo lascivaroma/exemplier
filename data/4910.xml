@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Arnobe</persName>
+      <persName xml:lang="eng">Arnobius, of Sicca</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100902203</idno>
+    </author>
+    <title xml:lang="lat">Disputationes adversus gentes</title>
+    <biblScope unit="ref">PL 5, 1136A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:1136A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:1136A">
+    <w ref="1136A" lemma="obicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">Objecitque</w>
+    <w ref="1136A" lemma="que" pos="CON" msd="MORPH=empty">{Objecitque}</w>
+    <w ref="1136A" lemma="oculus" pos="NOMcom" msd="Case=Dat|Numb=Plur">oculis</w>
+    <w ref="1136A" lemma="formo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">formatas</w>
+    <w ref="1136A" lemma="inguen" pos="NOMcom" msd="Case=Abl|Numb=Plur">inguinibus</w>
+    <w ref="1136A" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Plur">res</w>
+    <w ref="1136A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

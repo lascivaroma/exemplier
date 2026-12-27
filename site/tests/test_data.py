@@ -31,13 +31,15 @@ def test_every_excerpt_has_a_passage_and_a_source(excerpts):
 
 
 def test_every_author_has_a_century(excerpts):
-    assert {e["author"] for e in excerpts.values() if e["century"] is None} <= {"Anonyme"}
+    # the corpus behind the classifiers' finds does not date every author
+    assert {e["author"] for e in excerpts.values() if e["century"] is None and not e["detector"]} <= {"Anonyme"}
 
 
 def test_annotations_are_complete_and_valid(excerpts):
     lines = (ROOT / "annotations" / "machine.jsonl").read_text(encoding="utf-8").splitlines()
     records = [json.loads(line) for line in lines]
-    assert sorted(r["id"] for r in records) == sorted(excerpts)
+    # what the classifiers found has its own index instead: see below
+    assert sorted(r["id"] for r in records) == sorted(i for i, e in excerpts.items() if not e["detector"])
     bad = {}
     for record in records:
         found = tools.problems({k: v for k, v in record.items() if k not in ("model", "date", "review")},
@@ -62,7 +64,7 @@ def test_montero_index_matches_the_bibliographies(excerpts, montero):
     cited = {i for i, e in excerpts.items() if "montero" in e["bibliography"]}
     assert indexed == cited
     assert not [i for i, e in excerpts.items()
-                if i >= FIRST_MONTERO_ONLY and not {"montero", "voisenet", "adams1983", "richlin", "ErnoutVenus", "levinrichardson", "clerice"} & set(e["bibliography"])]
+                if i >= FIRST_MONTERO_ONLY and not {"montero", "voisenet", "adams1983", "richlin", "ErnoutVenus", "levinrichardson", "clerice", "detector"} & set(e["bibliography"])]
     for entries in montero["excerpts"].values():
         for entry in entries:
             assert isinstance(entry["words"], list) and 0 <= entry["section"] < len(montero["headings"])
@@ -72,6 +74,18 @@ def test_montero_index_matches_the_bibliographies(excerpts, montero):
 def test_later_book_indexes_match_the_bibliographies(excerpts, book):
     index = json.loads((ROOT / book / "index.json").read_text(encoding="utf-8"))
     assert {int(i) for i in index["excerpts"]} == {i for i, e in excerpts.items() if book in e["bibliography"]}
+
+
+def test_detector_index_matches_the_bibliographies(excerpts):
+    index = json.loads((ROOT / "detector" / "index.json").read_text(encoding="utf-8"))["excerpts"]
+    assert {int(i) for i in index} == {i for i, e in excerpts.items() if "detector" in e["bibliography"]}
+    assert all(set(found.get("acts", [])) <= tools.ACTS for found in index.values())
+
+
+def test_translations_have_a_text_and_a_source(excerpts):
+    matched = json.loads((ROOT / "translations.json").read_text(encoding="utf-8"))
+    assert {int(i) for i in matched} <= set(excerpts)
+    assert not [i for i, e in excerpts.items() if e["translation"] and not (e["translation"]["text"] and e["translation"]["source"])]
 
 
 def test_adams_pages_belong_to_the_thesis(excerpts):

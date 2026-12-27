@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Speculum de Scriptura sacra</title>
+    <biblScope unit="ref">PL 34, 899</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:899</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:899">
+    <w ref="899" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="899" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">accipiet</w>
+    <w ref="899" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="899" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="899" lemma="pater" pos="NOMcom" msd="Case=Gen|Numb=Sing">patris</w>
+    <w ref="899" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="899" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="899" lemma="nec1" pos="ADVneg" msd="MORPH=empty">nec</w>
+    <w ref="899" lemma="reuelo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">revelabit</w>
+    <w ref="899" lemma="operimentum" pos="NOMcom" msd="Case=Acc|Numb=Sing">operimentum</w>
+    <w ref="899" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">ejus</w>
+    <w ref="899" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Thietmarus Merseburgensis</persName>
+      <persName xml:lang="eng">Thietmarus Merseburgensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/32792310</idno>
+    </author>
+    <title xml:lang="lat">Chronicon</title>
+    <biblScope unit="ref">PL 139, 1194A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:thietmarus-merseburgensis.chronicon:1194A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:thietmarus-merseburgensis.chronicon:1194A">
+    <w ref="1194A" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1194A" lemma="immundus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">immundo</w>
+    <w ref="1194A" lemma="semen1" pos="NOMcom" msd="Case=Abl|Numb=Sing">semine</w>
+    <w ref="1194A" lemma="concipio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">conceptus</w>
+    <w ref="1194A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1194A" lemma="uoluto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Pass|Person=1">volutabar</w>
+    <w ref="1194A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1194A" lemma="lutum1" pos="NOMcom" msd="Case=Abl|Numb=Sing">luto</w>
+    <w ref="1194A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1194A" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="1194A" lemma="immundus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">immunda</w>
+    <w ref="1194A" lemma="sus" pos="NOMcom" msd="Case=Nom|Numb=Sing">sus</w>
+    <w ref="1194A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Eugenius III Toletanus</persName>
+      <persName xml:lang="eng">Eugenius III Toletanus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/64225586</idno>
+    </author>
+    <title xml:lang="lat">Hexameron Dracontii</title>
+    <biblScope unit="ref">PL 87, 387C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:eugenius-iii-toletanus.hexameron-dracontii:387C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:eugenius-iii-toletanus.hexameron-dracontii:387C">
+    <w ref="387C" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="387C" lemma="furo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">furit</w>
+    <w ref="387C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="387C" lemma="uenus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">Venerem</w>
+    <w ref="387C" lemma="nondum" pos="ADVneg" msd="MORPH=empty">nondum</w>
+    <w ref="387C" lemma="pubeo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">pubentibus</w>
+    <w ref="387C" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="387C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Alcuinus</persName>
+      <persName xml:lang="eng">Alcuinus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/96533523</idno>
+    </author>
+    <title xml:lang="lat">Interrogationes et responsiones in Genesin</title>
+    <biblScope unit="ref">PL 100, 568D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:alcuinus.interrogationes-et-responsiones-in-genesin:568D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:alcuinus.interrogationes-et-responsiones-in-genesin:568D">
+    <w ref="568D" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="568D" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Neut">aliud</w>
+    <w ref="568D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="568D" lemma="facio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">facere</w>
+    <w ref="568D" lemma="aliquis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">aliquid</w>
+    <w ref="568D" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">tale</w>
+    <w ref="568D" lemma="praeter2" pos="PRE" msd="MORPH=empty">praeter</w>
+    <w ref="568D" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="568D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="568D" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">aliud</w>
+    <w ref="568D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="568D" lemma="appeto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">appetere</w>
+    <w ref="568D" lemma="alienus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">alienam</w>
+    <w ref="568D" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="568D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

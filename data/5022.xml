@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Cummianus Hibernus</persName>
+      <persName xml:lang="eng">Cummianus Hibernus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/79058708</idno>
+    </author>
+    <title xml:lang="lat">De mensura poenitentiarum</title>
+    <biblScope unit="ref">PL 87, 985A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:985A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:985A">
+    <w ref="985A" lemma="primo" pos="ADJadv.ord" msd="Deg=Sup">primo</w>
+    <w ref="985A" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="985A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="985A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="985A" lemma="tergum" pos="NOMcom" msd="Case=Acc|Numb=Plur">terga</w>
+    <w ref="985A" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">nupserit</w>
+    <w ref="985A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="985A" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="985A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="985A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="985A" lemma="quomodo2" pos="ADVint" msd="MORPH=empty">quomodo</w>
+    <w ref="985A" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="985A" lemma="animal" pos="NOMcom" msd="Case=Abl|Numb=Sing">animali</w>
+    <w ref="985A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -175,6 +175,13 @@ h2.src-heading { border-left: 5px solid var(--c); padding-left: .6rem; }
 @media (max-width: 40em) { .work-links { grid-column: 2; } }
 .excerpt-edition { font-size: .85rem; color: #495057; margin: .25rem 0 .5rem; }
 
+/* A published translation of the passage, set apart from the Latin and from our own words */
+.excerpt-translation { background: #f4f1ea; border-radius: .5rem; padding: 1rem 1.5rem; margin: -1rem 0 2rem; }
+.excerpt-translation blockquote { font-family: "EB Garamond", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  font-size: 1.25rem; line-height: 1.6; max-width: 42em; margin: .5rem 0 .75rem; max-height: 14.5em; overflow-y: auto; }
+.translation-source { font-size: .85rem; margin: 0; border-top: 1px solid #d8d2c4; padding-top: .5rem; }
+.translation-caveat { font-size: .8rem; color: #6c6453; margin: .15rem 0 0; }
+
 /* A scholar's commentary on the passage */
 .excerpt-commentary { border-left: 3px solid #282d32; padding-left: 1.25rem; margin-bottom: 2rem; max-width: 46rem; }
 .commentary-translation { font-style: italic; color: #555; margin: 0 0 1rem; }

@@ -1,0 +1,90 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isidorus Mercator</persName>
+      <persName xml:lang="eng">Isidorus Mercator</persName>
+      <idno type="VIAF">https://viaf.org/viaf/306342567</idno>
+    </author>
+    <title xml:lang="lat">Collectio decretalium</title>
+    <biblScope unit="ref">PL 130, 587A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isidorus-mercator.collectio-decretalium:587A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isidorus-mercator.collectio-decretalium:587A">
+    <w ref="587A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="587A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="587A" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="587A" lemma="fornicatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem">fornicata</w>
+    <w ref="587A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="587A" lemma="infans2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem">infantem</w>
+    <w ref="587A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="587A" lemma="exinde" pos="ADV" msd="Deg=Pos">exinde</w>
+    <w ref="587A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="587A" lemma="nascor" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">natus</w>
+    <w ref="587A" lemma="occido2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">occiderit</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="587A" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="587A" lemma="studeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">studuerit</w>
+    <w ref="587A" lemma="aborsum" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Par|Tense=Perf|Voice=Dep">aborsum</w>
+    <w ref="587A" lemma="facio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">facere</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="587A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="587A" lemma="concipio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">conceptum</w>
+    <w ref="587A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="587A" lemma="neco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">necare</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="587A" lemma="certe" pos="ADV" msd="Deg=Pos">certe</w>
+    <w ref="587A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="587A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="587A" lemma="concipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">concipiat</w>
+    <w ref="587A" lemma="elaboro" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">elaborare</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="587A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="587A" lemma="adulterium" pos="NOMcom" msd="Case=Abl|Numb=Sing">adulterio</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="587A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="587A" lemma="legitimus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">legitimo</w>
+    <w ref="587A" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing">conjugio</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">has</w>
+    <w ref="587A" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=MascFem">tales</w>
+    <w ref="587A" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Plur">mulieres</w>
+    <w ref="587A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="587A" lemma="mors" pos="NOMcom" msd="Case=Abl|Numb=Sing">morte</w>
+    <w ref="587A" lemma="recipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">recipere</w>
+    <w ref="587A" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="587A" lemma="prior" pos="ADJord" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Comp">priores</w>
+    <w ref="587A" lemma="cano" pos="NOMcom" msd="Case=Acc|Numb=Plur">canones</w>
+    <w ref="587A" lemma="decerno" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">decreverunt</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="nos" pos="PROper" msd="Case=Nom|Numb=Plur">nos</w>
+    <w ref="587A" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="587A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="587A" lemma="misericordia" pos="NOMcom" msd="Case=Abl|Numb=Sing">misericordia</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="siue2" pos="CONsub" msd="MORPH=empty">sive</w>
+    <w ref="587A" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=MascFem">tales</w>
+    <w ref="587A" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Plur">mulieres</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="587A" lemma="conscius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">conscias</w>
+    <w ref="587A" lemma="scelus" pos="NOMcom" msd="Case=Gen|Numb=Plur">scelerum</w>
+    <w ref="587A" lemma="ipse" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Fem">ipsarum</w>
+    <w ref="587A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="587A" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="587A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="587A" lemma="ago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">agere</w>
+    <w ref="587A" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="587A" lemma="iudico" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">judicamus</w>
+    <w ref="587A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,56 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Canones selecti</title>
+    <biblScope unit="ref">PL 99, 1059A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.canones-selecti:1059A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.canones-selecti:1059A">
+    <w ref="1059A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">Qui</w>
+    <w ref="1059A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1059A" lemma="pecus2" pos="NOMcom" msd="Case=Abl|Numb=Plur">pecudibus</w>
+    <w ref="1059A" lemma="coitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">coitu</w>
+    <w ref="1059A" lemma="mitto" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">misti</w>
+    <w ref="1059A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="1059A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1059A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1059A" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing">more</w>
+    <w ref="1059A" lemma="pecus2" pos="NOMcom" msd="Case=Gen|Numb=Plur">pecudum</w>
+    <w ref="1059A" lemma="incestum" pos="NOMcom" msd="Case=Acc|Numb=Plur|Deg=Pos">incesta</w>
+    <w ref="1059A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1059A" lemma="consanguineus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">consanguineis</w>
+    <w ref="1059A" lemma="committo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">commiserunt</w>
+    <w ref="1059A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1059A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1059A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1059A" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com">masculis</w>
+    <w ref="1059A" lemma="concumbo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">concubuerunt</w>
+    <w ref="1059A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1059A" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="1059A" lemma="3" pos="ADJcar" msd="MORPH=empty">20</w>
+    <w ref="1059A" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="1059A" lemma="aetas" pos="NOMcom" msd="Case=Gen|Numb=Sing">aetatis</w>
+    <w ref="1059A" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="1059A" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">tale</w>
+    <w ref="1059A" lemma="crimen" pos="NOMcom" msd="Case=Acc|Numb=Sing">crimen</w>
+    <w ref="1059A" lemma="admitto" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">admiserint</w>
+    <w ref="1059A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1059A" lemma="3" pos="ADJcar" msd="MORPH=empty">15</w>
+    <w ref="1059A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="1059A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1059A" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="1059A" lemma="exigo" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">exactis</w>
+    <w ref="1059A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1059A" lemma="oratio" pos="NOMcom" msd="Case=Dat|Numb=Sing">orationi</w>
+    <w ref="1059A" lemma="tantum2" pos="ADV" msd="Gend=MascNeut|Deg=Pos">tantum</w>
+    <w ref="1059A" lemma="incipio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">incipiant</w>
+    <w ref="1059A" lemma="participo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">participare</w>
+    <w ref="1059A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

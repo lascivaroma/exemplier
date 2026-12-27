@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Historica</title>
+    <biblScope unit="ref">PL 101, 1369A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.historica:1369A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.historica:1369A">
+    <w ref="1369A" lemma="uos" pos="PROper" msd="Case=Acc|Numb=Plur">vos</w>
+    <w ref="1369A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1369A" lemma="maternus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">maternum</w>
+    <w ref="1369A" lemma="concubitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">concubitum</w>
+    <w ref="1369A" lemma="uerecundus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">verecundos</w>
+    <w ref="1369A" lemma="iuuenis1" pos="NOMcom" msd="Case=Voc|Numb=Plur">juvenes</w>
+    <w ref="1369A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1369A" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Masc">ipso</w>
+    <w ref="1369A" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="1369A" lemma="edo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Edit</w>
+    <w ref="1369A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1369A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1369A" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="1369A" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="1369A" lemma="cupido" pos="NOMcom" msd="Case=Abl|Numb=Sing">cupidine</w>
+    <w ref="1369A" lemma="stupeo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">stupente</w>
+    <w ref="1369A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1369A" lemma="duco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=2">duxistis</w>
+    <w ref="1369A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

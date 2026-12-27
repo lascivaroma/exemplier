@@ -1,0 +1,61 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Jérôme</persName>
+      <persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147024</idno>
+    </author>
+    <title xml:lang="lat">Adversus Jovinianum</title>
+    <biblScope unit="ref">PL 23, 259B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-stridonensis-879.adversus-jovinianum:259B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-stridonensis-879.adversus-jovinianum:259B">
+    <w ref="259B" lemma="sed" pos="CONcoo" msd="MORPH=empty">Sed</w>
+    <w ref="259B" lemma="quoniam" pos="CONsub" msd="MORPH=empty">quoniam</w>
+    <w ref="259B" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">ipsa</w>
+    <w ref="259B" lemma="organum" pos="NOMcom" msd="Case=Nom|Numb=Plur">organa</w>
+    <w ref="259B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="259B" lemma="genitalis" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos">genitalium</w>
+    <w ref="259B" lemma="fabrica" pos="NOMcom" msd="Case=Nom|Numb=Plur">fabrica</w>
+    <w ref="259B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="259B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="259B" lemma="noster" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Fem">nostra</w>
+    <w ref="259B" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Plur">feminarumque</w>
+    <w ref="259B" lemma="que" pos="CON" msd="MORPH=empty">{feminarumque}</w>
+    <w ref="259B" lemma="discretio" pos="NOMcom" msd="Case=Nom|Numb=Sing">discretio</w>
+    <w ref="259B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="259B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="259B" lemma="receptaculum" pos="NOMcom" msd="Case=Nom|Numb=Plur">receptacula</w>
+    <w ref="259B" lemma="uulua" pos="NOMcom" msd="Case=Nom|Numb=Plur">vulvae</w>
+    <w ref="259B" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="259B" lemma="suscipio" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Adj|Voice=Pass">suscipiendos</w>
+    <w ref="259B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="259B" lemma="coalecto" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Adj|Voice=Pass">coalendos</w>
+    <w ref="259B" lemma="fetus1" pos="NOMcom" msd="Case=Acc|Numb=Plur">fetus</w>
+    <w ref="259B" lemma="condo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">condita</w>
+    <w ref="259B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="259B" lemma="sexus" pos="NOMcom" msd="Case=Gen|Numb=Sing">sexus</w>
+    <w ref="259B" lemma="differentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">differentiam</w>
+    <w ref="259B" lemma="praedico1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">praedicant</w>
+    <w ref="259B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="259B" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="259B" lemma="breuiter" pos="ADV" msd="Deg=Pos">breviter</w>
+    <w ref="259B" lemma="respondeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">respondebo</w>
+    <w ref="259B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="259B" lemma="numquam" pos="ADVneg" msd="MORPH=empty">Numquam</w>
+    <w ref="259B" lemma="ergo2" pos="CONcoo" msd="MORPH=empty">ergo</w>
+    <w ref="259B" lemma="cesso" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=1">cessemus</w>
+    <w ref="259B" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="259B" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="259B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="259B" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="259B" lemma="frustra" pos="ADV" msd="Deg=Pos">frustra</w>
+    <w ref="259B" lemma="huiusmodi" pos="ADV" msd="Deg=Pos">hujuscemodi</w>
+    <w ref="259B" lemma="membrum" pos="NOMcom" msd="Case=Acc|Numb=Plur">membra</w>
+    <w ref="259B" lemma="porto" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=1">portemus</w>
+    <w ref="259B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

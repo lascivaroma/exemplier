@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ivo Carnotensis</persName>
+      <persName xml:lang="eng">Ivo Carnotensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84971682</idno>
+    </author>
+    <title xml:lang="lat">Decretum</title>
+    <biblScope unit="ref">PL 161, 629A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ivo-carnotensis.decretum:629A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ivo-carnotensis.decretum:629A">
+    <w ref="629A" lemma="ab" pos="PRE" msd="MORPH=empty">Ab</w>
+    <w ref="629A" lemma="iste" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">isto</w>
+    <w ref="629A" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="629A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="629A" lemma="antea" pos="ADV" msd="Numb=Sing|Deg=Pos">antea</w>
+    <w ref="629A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="629A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="629A" lemma="iste" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ista</w>
+    <w ref="629A" lemma="femina" pos="NOMcom" msd="Case=Abl|Numb=Sing">femina</w>
+    <w ref="629A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="629A" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="629A" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="629A" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="629A" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicationem</w>
+    <w ref="629A" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">fecisti</w>
+    <w ref="629A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="629A" lemma="unde2" pos="ADVint" msd="MORPH=empty">unde</w>
+    <w ref="629A" lemma="disciplina" pos="NOMcom" msd="Case=Acc|Numb=Sing">disciplinam</w>
+    <w ref="629A" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="629A" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="629A" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">suscepisti</w>
+    <w ref="629A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="629A" lemma="ample" pos="ADV" msd="Deg=Comp">amplius</w>
+    <w ref="629A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="629A" lemma="adultero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">adulterabis</w>
+    <w ref="629A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="629A" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="629A" lemma="fornicor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=2">fornicaberis</w>
+    <w ref="629A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="629A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="629A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="629A" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="629A" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">aliam</w>
+    <w ref="629A" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="629A" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">accipies</w>
+    <w ref="629A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="629A" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="629A" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="629A" lemma="perago" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">peractam</w>
+    <w ref="629A" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="629A" lemma="tu" pos="PROper" msd="Case=Dat|Numb=Sing">tibi</w>
+    <w ref="629A" lemma="licentia" pos="NOMcom" msd="Case=Nom|Numb=Sing">licentia</w>
+    <w ref="629A" lemma="do" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">data</w>
+    <w ref="629A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="629A" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="629A" lemma="episcopus" pos="NOMcom" msd="Case=Abl|Numb=Sing">episcopo</w>
+    <w ref="629A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="629A" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="629A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="629A" lemma="mitto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">misso</w>
+    <w ref="629A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

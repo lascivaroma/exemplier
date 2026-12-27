@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 169D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169D">
+    <w ref="169D" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">Haec</w>
+    <w ref="169D" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="169D" lemma="duo" pos="ADJcar" msd="Case=Gen|Numb=Plur|Gend=MascNeut">duorum</w>
+    <w ref="169D" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">annorum</w>
+    <w ref="169D" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="169D" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">fornicatione</w>
+    <w ref="169D" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="169D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="169D" lemma="modo1" pos="ADV" msd="Deg=Pos">modo</w>
+    <w ref="169D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="169D" lemma="sacerdos" pos="NOMcom" msd="Case=Gen|Numb=Plur">sacerdotum</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="169D" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="169D" lemma="laicus" pos="NOMcom" msd="Case=Gen|Numb=Plur">laicorum</w>
+    <w ref="169D" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="169D" lemma="perpendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">perpenditur</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="169D" lemma="nimirum" pos="ADV" msd="Deg=Pos">nimirum</w>
+    <w ref="169D" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="169D" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">hac</w>
+    <w ref="169D" lemma="ruina" pos="NOMcom" msd="Case=Abl|Numb=Sing">ruina</w>
+    <w ref="169D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="169D" lemma="satisfactio" pos="NOMcom" msd="Case=Acc|Numb=Sing">satisfactionem</w>
+    <w ref="169D" lemma="curro" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">currentibus</w>
+    <w ref="169D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169D" lemma="triennium" pos="NOMcom" msd="Case=Acc|Numb=Sing">triennium</w>
+    <w ref="169D" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">judicatur</w>
+    <w ref="169D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

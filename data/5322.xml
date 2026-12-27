@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gregorius I</persName>
+      <persName xml:lang="eng">Gregorius I</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100184667</idno>
+    </author>
+    <title xml:lang="lat">Expositio in psalmos poenitentiales</title>
+    <biblScope unit="ref">PL 79, 583C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gregorius-i.expositio-in-psalmos-poenitentiales:583C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gregorius-i.expositio-in-psalmos-poenitentiales:583C">
+    <w ref="583C" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">Quid</w>
+    <w ref="583C" lemma="iniquus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">iniquius</w>
+    <w ref="583C" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="583C" lemma="alienus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">alienam</w>
+    <w ref="583C" lemma="contrecto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">contrectare</w>
+    <w ref="583C" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="583C" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

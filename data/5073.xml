@@ -1,0 +1,65 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Orosius</persName>
+      <persName xml:lang="eng">Orosius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/2479624</idno>
+    </author>
+    <title xml:lang="lat">Historiae</title>
+    <biblScope unit="ref">PL 31, 699A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:orosius.historiae:699A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:orosius.historiae:699A">
+    <w ref="699A" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">Haec</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="699A" lemma="ardeo" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos|Mood=Par|Tense=Pres|Voice=Act">ardens</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="sanguis" pos="NOMcom" msd="Case=Acc|Numb=Sing">sanguinem</w>
+    <w ref="699A" lemma="sitio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">sitiens</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="3" pos="ADJcar" msd="MORPH=empty">39</w>
+    <w ref="699A" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="699A" lemma="incessabilis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">incessabilia</w>
+    <w ref="699A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="699A" lemma="stuprum" pos="NOMcom" msd="Case=Acc|Numb=Plur">stupra</w>
+    <w ref="699A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="699A" lemma="homicidium" pos="NOMcom" msd="Case=Acc|Numb=Plur">homicidia</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="699A" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Masc">quos</w>
+    <w ref="699A" lemma="regie" pos="ADV" msd="Deg=Pos">regie</w>
+    <w ref="699A" lemma="arcesso" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">arcessitos</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="meretrix" pos="NOMcom" msd="Case=Abl|Numb=Sing">meretricie</w>
+    <w ref="699A" lemma="habeo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">habitos</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="concubitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">concubitu</w>
+    <w ref="699A" lemma="oblecto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">oblectasset</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="occido2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">occideret</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="tandem" pos="ADV" msd="Deg=Pos">tandem</w>
+    <w ref="699A" lemma="filius" pos="NOMcom" msd="Case=Abl|Numb=Sing">filio</w>
+    <w ref="699A" lemma="flagitiose" pos="ADV" msd="Deg=Pos">flagitiose</w>
+    <w ref="699A" lemma="concipio" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">concepto</w>
+    <w ref="699A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="699A" lemma="impie" pos="ADV" msd="Deg=Pos">impie</w>
+    <w ref="699A" lemma="expono" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">exposito</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="inceste" pos="ADV" msd="Deg=Pos">inceste</w>
+    <w ref="699A" lemma="cognosco" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">cognito</w>
+    <w ref="699A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="699A" lemma="priuatus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">privatam</w>
+    <w ref="699A" lemma="ignominia" pos="NOMcom" msd="Case=Acc|Numb=Sing">ignominiam</w>
+    <w ref="699A" lemma="publicus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">publico</w>
+    <w ref="699A" lemma="scelus" pos="NOMcom" msd="Case=Abl|Numb=Sing">scelere</w>
+    <w ref="699A" lemma="obtego" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">obtexit</w>
+    <w ref="699A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 171B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:171B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:171B">
+    <w ref="171B" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Plur|Gend=Com">Quibus</w>
+    <w ref="171B" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="171B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="171B" lemma="error" pos="NOMcom" msd="Case=Abl|Numb=Sing">errore</w>
+    <w ref="171B" lemma="similis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">similia</w>
+    <w ref="171B" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="171B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="171B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="171B" lemma="sequor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">sequuntur</w>
+    <w ref="171B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="171B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="171B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="171B" lemma="pecus2" pos="NOMcom" msd="Case=Abl|Numb=Sing">pecude</w>
+    <w ref="171B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="171B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="171B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="171B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="171B" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">jumento</w>
+    <w ref="171B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="171B" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="171B" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="171B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="171B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

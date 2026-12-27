@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ambroise</persName>
+      <persName xml:lang="eng">Ambrose, Saint, Bishop of Milan, d. 397</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100227669</idno>
+    </author>
+    <title xml:lang="lat">Enarrationes in XII psalmos Davidicos</title>
+    <biblScope unit="ref">PL 14, 1012C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ambrosius-mediolanensis.enarrationes-in-xii-psalmos-davidicos:1012C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ambrosius-mediolanensis.enarrationes-in-xii-psalmos-davidicos:1012C">
+    <w ref="1012C" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illam</w>
+    <w ref="1012C" lemma="proprius" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">propriae</w>
+    <w ref="1012C" lemma="consulo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">consulentem</w>
+    <w ref="1012C" lemma="salus" pos="NOMcom" msd="Case=Dat|Numb=Sing">saluti</w>
+    <w ref="1012C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1012C" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="1012C" lemma="spondeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">spondere</w>
+    <w ref="1012C" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="1012C" lemma="peto" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">petitos</w>
+    <w ref="1012C" lemma="coitus" pos="NOMcom" msd="Case=Gen|Numb=Sing">coitus</w>
+    <w ref="1012C" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="1012C" lemma="usus" pos="NOMcom" msd="Case=Nom|Numb=Sing">usus</w>
+    <w ref="1012C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1012C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1012C" lemma="serpens" pos="NOMcom" msd="Case=Nom|Numb=Sing">serpens</w>
+    <w ref="1012C" lemma="uenenum" pos="NOMcom" msd="Case=Acc|Numb=Sing">venenum</w>
+    <w ref="1012C" lemma="euomo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">evomat</w>
+    <w ref="1012C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

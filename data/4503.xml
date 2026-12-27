@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Aimoinus Floriacensis</persName>
+      <persName xml:lang="eng">Aimoinus Floriacensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/264880813</idno>
+    </author>
+    <title xml:lang="lat">Historia Francorum</title>
+    <biblScope unit="ref">PL 139, 643A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:aimoinus-floriacensis.historia-francorum:643A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:aimoinus-floriacensis.historia-francorum:643A">
+    <w ref="643A" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Pass|Person=3">Dicebatur</w>
+    <w ref="643A" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="643A" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=MascNeut">idem</w>
+    <w ref="643A" lemma="princeps1" pos="NOMcom" msd="Case=Nom|Numb=Sing">princeps</w>
+    <w ref="643A" lemma="consuetudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">consuetudinem</w>
+    <w ref="643A" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="643A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="643A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">ea</w>
+    <w ref="643A" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">habuisse</w>
+    <w ref="643A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="643A" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="643A" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="643A" lemma="praefor" pos="VER" msd="Case=Acc|Numb=Sing">praefatum</w>
+    <w ref="643A" lemma="exsulo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">exsularet</w>
+    <w ref="643A" lemma="rex" pos="NOMcom" msd="Case=Acc|Numb=Sing">regem</w>
+    <w ref="643A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

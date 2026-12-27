@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Regino Prumiensis</persName>
+      <persName xml:lang="eng">Regino Prumiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/62341245</idno>
+    </author>
+    <title xml:lang="lat">De ecclesiasticis disciplinis</title>
+    <biblScope unit="ref">PL 132, 331D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:331D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:331D">
+    <w ref="331D" lemma="Episcopus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Episcopus</w>
+    <w ref="331D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="331D" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="331D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="331D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="331D" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="331D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="331D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="331D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="331D" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">fornicatione</w>
+    <w ref="331D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="331D" lemma="periurium" pos="NOMcom" msd="Case=Abl|Numb=Sing">perjurio</w>
+    <w ref="331D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="331D" lemma="furtum" pos="NOMcom" msd="Case=Abl|Numb=Sing">furto</w>
+    <w ref="331D" lemma="capio2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">captus</w>
+    <w ref="331D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="331D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="331D" lemma="depono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">deponatur</w>
+    <w ref="331D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Abedoc</persName>
+      <persName xml:lang="eng">Abedoc</persName>
+      <idno type="VIAF">https://viaf.org/viaf/39767331</idno>
+    </author>
+    <title xml:lang="lat">Canones Hibernenses</title>
+    <biblScope unit="ref">PL 96, 1324C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:abedoc.canones-hibernenses:1324C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:abedoc.canones-hibernenses:1324C">
+    <w ref="1324C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1324C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1324C" lemma="legitimus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">legitimae</w>
+    <w ref="1324C" lemma="lex" pos="NOMcom" msd="Case=Gen|Numb=Sing">legis</w>
+    <w ref="1324C" lemma="uoluntas" pos="NOMcom" msd="Case=Abl|Numb=Sing">voluntate</w>
+    <w ref="1324C" lemma="pater" pos="NOMcom" msd="Case=Gen|Numb=Plur">patrum</w>
+    <w ref="1324C" lemma="nubo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem">nuptam</w>
+    <w ref="1324C" lemma="filius" pos="NOMcom" msd="Case=Dat|Numb=Sing">filio</w>
+    <w ref="1324C" lemma="iungo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">junxerit</w>
+    <w ref="1324C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1324C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1324C" lemma="iuxta1" pos="ADV" msd="Deg=Pos">juxta</w>
+    <w ref="1324C" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="1324C" lemma="concubina" pos="NOMcom" msd="Case=Acc|Numb=Sing">concubinam</w>
+    <w ref="1324C" lemma="ancilla" pos="NOMcom" msd="Case=Acc|Numb=Sing">ancillam</w>
+    <w ref="1324C" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="1324C" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">habere</w>
+    <w ref="1324C" lemma="praesumo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">praesumpserit</w>
+    <w ref="1324C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1324C" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="1324C" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="1324C" lemma="Ecclesia" pos="NOMpro" msd="Case=Abl|Numb=Sing">Ecclesia</w>
+    <w ref="1324C" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="1324C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1324C" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Com">omni</w>
+    <w ref="1324C" lemma="Christianus" pos="NOMpro" msd="Case=Gen|Numb=Plur">Christianorum</w>
+    <w ref="1324C" lemma="mensa" pos="NOMcom" msd="Case=Abl|Numb=Sing">mensa</w>
+    <w ref="1324C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="1324C" lemma="extraneus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">extraneus</w>
+    <w ref="1324C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1324C" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="1324C" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1324C" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="1324C" lemma="reuoco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">revocetur</w>
+    <w ref="1324C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

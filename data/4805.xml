@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gilbertus Foliot</persName>
+      <persName xml:lang="eng">Gilbertus Foliot</persName>
+      <idno type="VIAF">https://viaf.org/viaf/79147743</idno>
+    </author>
+    <title xml:lang="lat">Expositio in Cantica canticorum</title>
+    <biblScope unit="ref">PL 202, 1292A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gilbertus-foliot.expositio-in-cantica-canticorum:1292A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gilbertus-foliot.expositio-in-cantica-canticorum:1292A">
+    <w ref="1292A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1292A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="1292A" lemma="domus" pos="NOMcom" msd="Case=Dat|Numb=Sing">domui</w>
+    <w ref="1292A" lemma="iniungo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">injunxit</w>
+    <w ref="1292A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1292A" lemma="coitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">coitum</w>
+    <w ref="1292A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="1292A" lemma="ueto" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">vetitum</w>
+    <w ref="1292A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1292A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1292A" lemma="caetera" pos="NOMcom" msd="Case=Acc|Numb=Plur">caetera</w>
+    <w ref="1292A" lemma="qui" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quaeque</w>
+    <w ref="1292A" lemma="que" pos="CON" msd="MORPH=empty">{quaeque}</w>
+    <w ref="1292A" lemma="inhonestus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">inhonesta</w>
+    <w ref="1292A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1292A" lemma="superfluus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">superflua</w>
+    <w ref="1292A" lemma="quisque2" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">cujusque</w>
+    <w ref="1292A" lemma="membrum" pos="NOMcom" msd="Case=Gen|Numb=Sing">membri</w>
+    <w ref="1292A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1292A" lemma="membrum" pos="NOMcom" msd="Case=Gen|Numb=Sing">membri</w>
+    <w ref="1292A" lemma="hic1" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">hujus</w>
+    <w ref="1292A" lemma="austerus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">austera</w>
+    <w ref="1292A" lemma="praecisio" pos="NOMcom" msd="Case=Abl|Numb=Sing">praecisione</w>
+    <w ref="1292A" lemma="interdico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">interdixit</w>
+    <w ref="1292A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

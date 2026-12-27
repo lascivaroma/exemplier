@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rupertus Tuitiensis</persName>
+      <persName xml:lang="eng">Rupertus Tuitiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/200687519</idno>
+    </author>
+    <title xml:lang="lat">De Trinitate et operibus ejus</title>
+    <biblScope unit="ref">PL 167, 1021C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rupertus-tuitiensis.de-trinitate-et-operibus-ejus:1021C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rupertus-tuitiensis.de-trinitate-et-operibus-ejus:1021C">
+    <w ref="1021C" lemma="cum2" pos="PRE" msd="MORPH=empty">Cum</w>
+    <w ref="1021C" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1021C" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">dixisset</w>
+    <w ref="1021C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1021C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="1021C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1021C" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">jumento</w>
+    <w ref="1021C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1021C" lemma="pecus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">pecore</w>
+    <w ref="1021C" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">coierit</w>
+    <w ref="1021C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1021C" lemma="mors" pos="NOMcom" msd="Case=Abl|Numb=Sing">morte</w>
+    <w ref="1021C" lemma="morior" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">moriatur</w>
+    <w ref="1021C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1021C" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="1021C" lemma="qui1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1021C" lemma="succurro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">succubuerit</w>
+    <w ref="1021C" lemma="quilibet" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">cuilibet</w>
+    <w ref="1021C" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">jumento</w>
+    <w ref="1021C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1021C" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="1021C" lemma="interficio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">interficietur</w>
+    <w ref="1021C" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1021C" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Masc">eo</w>
+    <w ref="1021C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

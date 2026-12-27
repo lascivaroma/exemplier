@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Hildebertus Cenomanensis</persName>
+      <persName xml:lang="eng">Hildebertus Cenomanensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/282035032</idno>
+    </author>
+    <title xml:lang="lat">Vita B. Mariae Aegyptiacae</title>
+    <biblScope unit="ref">PL 171, 1330D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hildebertus-cenomanensis.vita-b-mariae-aegyptiacae:1330D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hildebertus-cenomanensis.vita-b-mariae-aegyptiacae:1330D">
+    <w ref="1330D" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="1330D" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing">venerem</w>
+    <w ref="1330D" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=1">volvi</w>
+    <w ref="1330D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1330D" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="1330D" lemma="persaepe" pos="ADV" msd="Deg=Pos">persaepe</w>
+    <w ref="1330D" lemma="resoluo" pos="VER" msd="Numb=Sing|Mood=Inf|Tense=Pres|Voice=Pass|Person=1">resolvi</w>
+    <w ref="1330D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

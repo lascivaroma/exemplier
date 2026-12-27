@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Odo Cluniacensis</persName>
+      <persName xml:lang="eng">Odo Cluniacensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/59199545</idno>
+    </author>
+    <title xml:lang="lat">Vita S. Geraldi</title>
+    <biblScope unit="ref">PL 133, 647D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:odo-cluniacensis.vita-s-geraldi:647D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:odo-cluniacensis.vita-s-geraldi:647D">
+    <w ref="647D" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing">Libidinem</w>
+    <w ref="647D" lemma="igitur" pos="CONcoo" msd="MORPH=empty">igitur</w>
+    <w ref="647D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="647D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="647D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="647D" lemma="decipio" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Adj|Voice=Pass">decipiendum</w>
+    <w ref="647D" lemma="genus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">genus</w>
+    <w ref="647D" lemma="homo" pos="NOMcom" msd="Case=Gen|Numb=Plur">hominum</w>
+    <w ref="647D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="647D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="647D" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup">maxima</w>
+    <w ref="647D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="647D" lemma="uel2" pos="CONcoo" msd="Deg=Pos">vel</w>
+    <w ref="647D" lemma="primus" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup">prima</w>
+    <w ref="647D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="647D" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="647D" lemma="uirtus" pos="NOMcom" msd="Case=Nom|Numb=Sing">virtus</w>
+    <w ref="647D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="647D" lemma="instanter" pos="ADV" msd="Deg=Pos">instanter</w>
+    <w ref="647D" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">illi</w>
+    <w ref="647D" lemma="suggero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">suggerebat</w>
+    <w ref="647D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

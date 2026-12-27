@@ -1,0 +1,62 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Arnobe</persName>
+      <persName xml:lang="eng">Arnobius, of Sicca</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100902203</idno>
+    </author>
+    <title xml:lang="lat">Disputationes adversus gentes</title>
+    <biblScope unit="ref">PL 5, 878A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:878A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:878A">
+    <w ref="878A" lemma="idcirco" pos="ADV" msd="Deg=Pos">Idcirco</w>
+    <w ref="878A" lemma="anima" pos="NOMcom" msd="Case=Acc|Numb=Plur">animas</w>
+    <w ref="878A" lemma="mitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">misit</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="878A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="878A" lemma="mas" pos="NOMcom" msd="Case=Abl|Numb=Plur">maribus</w>
+    <w ref="878A" lemma="exoleti" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">exoleti</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="878A" lemma="femina" pos="NOMcom" msd="Case=Abl|Numb=Plur">feminis</w>
+    <w ref="878A" lemma="fio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">fierent</w>
+    <w ref="878A" lemma="meretrix" pos="NOMcom" msd="Case=Nom|Numb=Plur">meretrices</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="sambucistria" pos="NOMcom" msd="Case=Nom|Numb=Sing">sambucistriae</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="psaltria" pos="NOMcom" msd="Case=Nom|Numb=Plur">psaltriae</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="uenalis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">venalia</w>
+    <w ref="878A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="878A" lemma="prosterno" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">prosternerent</w>
+    <w ref="878A" lemma="corpus" pos="NOMcom" msd="Case=Nom|Numb=Plur">corpora</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="uilitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">vilitatem</w>
+    <w ref="878A" lemma="sui1" pos="PROref" msd="Case=Gen|Numb=Sing">sui</w>
+    <w ref="878A" lemma="populus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">populo</w>
+    <w ref="878A" lemma="publico" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">publicarent</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="878A" lemma="lupanar" pos="NOMcom" msd="Case=Abl|Numb=Plur">lupanaribus</w>
+    <w ref="878A" lemma="promptus2" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">promptae</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="878A" lemma="fornix" pos="NOMcom" msd="Case=Abl|Numb=Plur">fornicibus</w>
+    <w ref="878A" lemma="obuincio" pos="VER" msd="Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep">obvinctae</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="878A" lemma="patior" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">pati</w>
+    <w ref="878A" lemma="renuo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">renuentes</w>
+    <w ref="878A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="878A" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="878A" lemma="ora" pos="NOMcom" msd="Case=Gen|Numb=Plur">oris</w>
+    <w ref="878A" lemma="stuprum" pos="NOMcom" msd="Case=Acc|Numb=Sing">stuprum</w>
+    <w ref="878A" lemma="paro2" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">paratae</w>
+    <w ref="878A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

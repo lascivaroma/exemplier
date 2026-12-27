@@ -1,0 +1,22 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isidore de Séville</persName>
+      <persName xml:lang="eng">Isidore, of Seville, Saint, d. 636</persName>
+      <idno type="VIAF">https://viaf.org/viaf/803890</idno>
+    </author>
+    <title xml:lang="lat">Etymologiae</title>
+    <biblScope unit="ref">PL 82, 113C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isidorus-hispalensis.etymologiae:113C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isidorus-hispalensis.etymologiae:113C">
+    <w ref="113C" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="113C" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Venerem</w>
+    <w ref="113C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="113C" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing">libidinem</w>
+    <w ref="113C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

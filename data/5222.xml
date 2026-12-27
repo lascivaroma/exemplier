@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">Judicium poenitentis</title>
+    <biblScope unit="ref">PL 138, 968B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.judicium-poenitentis:968B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.judicium-poenitentis:968B">
+    <w ref="968B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="968B" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="968B" lemma="fornico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fornicaverit</w>
+    <w ref="968B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="968B" lemma="uidua" pos="NOMcom" msd="Case=Abl|Numb=Sing">vidua</w>
+    <w ref="968B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="968B" lemma="2" pos="ADJcar" msd="MORPH=empty">II</w>
+    <w ref="968B" lemma="an" pos="ADVint" msd="MORPH=empty">an</w>
+    <w ref="968B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="968B" lemma="penio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">penit</w>
+    <w ref="968B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

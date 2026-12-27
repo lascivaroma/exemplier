@@ -1,0 +1,58 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Contra epistolam Manichaei</title>
+    <biblScope unit="ref">PL 42, 197</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.contra-epistolam-manichaei:197</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.contra-epistolam-manichaei:197">
+    <w ref="197" lemma="quod2" pos="CONsub" msd="MORPH=empty">Quod</w>
+    <w ref="197" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="197" lemma="attineo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">attinet</w>
+    <w ref="197" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="197" lemma="feruor" pos="NOMcom" msd="Case=Acc|Numb=Sing">fervorem</w>
+    <w ref="197" lemma="concubitus" pos="NOMcom" msd="Case=Gen|Numb=Sing">concubitus</w>
+    <w ref="197" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="197" lemma="credo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">credo</w>
+    <w ref="197" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="197" lemma="animaduerto" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">animadvertisse</w>
+    <w ref="197" lemma="hinnio" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">hinnientes</w>
+    <w ref="197" lemma="equus" pos="NOMcom" msd="Case=Acc|Numb=Plur">equos</w>
+    <w ref="197" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="197" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="197" lemma="saepe" pos="ADV" msd="Deg=Pos">saepe</w>
+    <w ref="197" lemma="mordeo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">morsis</w>
+    <w ref="197" lemma="frenum" pos="NOMcom" msd="Case=Abl|Numb=Plur">frenis</w>
+    <w ref="197" lemma="rapio" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">raptos</w>
+    <w ref="197" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="197" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Plur">feminas</w>
+    <w ref="197" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="197" lemma="qui1" pos="PROrel" msd="Numb=Sing">quod</w>
+    <w ref="197" lemma="animaduerto" pos="VER" msd="Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">animadversum</w>
+    <w ref="197" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="197" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">vult</w>
+    <w ref="197" lemma="cito2" pos="ADV" msd="Deg=Pos">cito</w>
+    <w ref="197" lemma="scribo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">scribere</w>
+    <w ref="197" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="197" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="197" lemma="attendo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">attendit</w>
+    <w ref="197" lemma="passer" pos="NOMcom" msd="Case=Acc|Numb=Sing">passerem</w>
+    <w ref="197" lemma="parietinus" pos="NOMcom" msd="Case=Acc|Numb=Sing|Deg=Pos">parietinum</w>
+    <w ref="197" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="197" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="197" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cujus</w>
+    <w ref="197" lemma="comparatio1" pos="NOMcom" msd="Case=Abl|Numb=Sing">comparatione</w>
+    <w ref="197" lemma="quiuis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quivis</w>
+    <w ref="197" lemma="admissarius" pos="NOMcom" msd="Case=Nom|Numb=Sing">admissarius</w>
+    <w ref="197" lemma="frigidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Sup">frigidissimus</w>
+    <w ref="197" lemma="inuenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">invenitur</w>
+    <w ref="197" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

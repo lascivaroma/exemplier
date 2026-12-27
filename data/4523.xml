@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 168C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:168C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:168C">
+    <w ref="168C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="168C" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="168C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="168C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="168C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="168C" lemma="filius" pos="NOMcom" msd="Case=Abl|Numb=Sing">filio</w>
+    <w ref="168C" lemma="poenitentia" pos="NOMcom" msd="Case=Gen|Numb=Sing">poenitentiae</w>
+    <w ref="168C" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpitudinem</w>
+    <w ref="168C" lemma="operor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">operatur</w>
+    <w ref="168C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

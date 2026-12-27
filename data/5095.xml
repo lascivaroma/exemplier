@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gregorius III</persName>
+      <persName xml:lang="eng">Gregorius III</persName>
+      <idno type="VIAF">https://viaf.org/viaf/14299404</idno>
+    </author>
+    <title xml:lang="lat">De diversis criminibus</title>
+    <biblScope unit="ref">PL 89, 594B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gregorius-iii.de-diversis-criminibus:594B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gregorius-iii.de-diversis-criminibus:594B">
+    <w ref="594B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="594B" lemma="semen1" pos="NOMcom" msd="Case=Nom|Numb=Sing">semen</w>
+    <w ref="594B" lemma="fundo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuderit</w>
+    <w ref="594B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="594B" lemma="ecclesia" pos="NOMcom" msd="Case=Abl|Numb=Sing">ecclesia</w>
+    <w ref="594B" lemma="dormio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">dormiens</w>
+    <w ref="594B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="594B" lemma="canto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cantet</w>
+    <w ref="594B" lemma="psalterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">Psalterium</w>
+    <w ref="594B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="594B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="594B" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="594B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="594B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="594B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="594B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="594B" lemma="uoluntarius" pos="NOMpro" msd="MORPH=empty">voluntarie</w>
+    <w ref="594B" lemma="semen1" pos="NOMcom" msd="Case=Nom|Numb=Sing">semen</w>
+    <w ref="594B" lemma="fundo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuderit</w>
+    <w ref="594B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="594B" lemma="ecclesia" pos="NOMcom" msd="Case=Abl|Numb=Sing">ecclesia</w>
+    <w ref="594B" lemma="malus3" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">mala</w>
+    <w ref="594B" lemma="cogitatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">cogitatione</w>
+    <w ref="594B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="594B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="594B" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Masc">clericus</w>
+    <w ref="594B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="594B" lemma="quatuordecim" pos="ADJcar" msd="Case=Ind">quatuordecim</w>
+    <w ref="594B" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Sing">dies</w>
+    <w ref="594B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="594B" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="594B" lemma="uiginti" pos="ADJcar" msd="Case=Ind">viginti</w>
+    <w ref="594B" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Masc">duos</w>
+    <w ref="594B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="594B" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="594B" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="594B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="594B" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopus</w>
+    <w ref="594B" lemma="quinquaginta" pos="ADJcar" msd="Case=Ind">quinquaginta</w>
+    <w ref="594B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

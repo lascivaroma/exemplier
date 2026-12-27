@@ -1,0 +1,67 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Joannes de Deo</persName>
+      <persName xml:lang="eng">Joannes de Deo</persName>
+    </author>
+    <title xml:lang="lat">Excerpta ex Poenitentiali Joannis de Deo</title>
+    <biblScope unit="ref">PL 99, 1088A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:joannes-de-deo.excerpta-ex-poenitentiali-joannis-de-deo:1088A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:joannes-de-deo.excerpta-ex-poenitentiali-joannis-de-deo:1088A">
+    <w ref="1088A" lemma="primo" pos="ADJadv.ord" msd="Deg=Sup">Primo</w>
+    <w ref="1088A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1088A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1088A" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="1088A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1088A" lemma="praesertim" pos="ADV" msd="Deg=Pos">praesertim</w>
+    <w ref="1088A" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Sing">virgo</w>
+    <w ref="1088A" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="1088A" lemma="potestas" pos="NOMcom" msd="Case=Abl|Numb=Sing">potestate</w>
+    <w ref="1088A" lemma="parens1" pos="NOMcom" msd="Case=Gen|Numb=Plur">parentum</w>
+    <w ref="1088A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1088A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1088A" lemma="affligo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">affligas</w>
+    <w ref="1088A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="1088A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1088A" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="1088A" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="1088A" lemma="cano" pos="NOMcom" msd="Case=Acc|Numb=Plur">canones</w>
+    <w ref="1088A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1088A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1088A" lemma="ieiunium" pos="NOMcom" msd="Case=Abl|Numb=Plur">jejuniis</w>
+    <w ref="1088A" lemma="praecipue" pos="ADV" msd="Deg=Pos">praecipue</w>
+    <w ref="1088A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1088A" lemma="domo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">domet</w>
+    <w ref="1088A" lemma="caro1" pos="NOMcom" msd="Case=Acc|Numb=Sing">carnem</w>
+    <w ref="1088A" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="1088A" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="1088A" lemma="lasciuio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">lasciviat</w>
+    <w ref="1088A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1088A" lemma="luxuria" pos="NOMcom" msd="Case=Abl|Numb=Sing">luxuria</w>
+    <w ref="1088A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1088A" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="1088A" lemma="luxuria" pos="NOMcom" msd="Case=Nom|Numb=Sing">luxuria</w>
+    <w ref="1088A" lemma="mulier" pos="NOMcom" msd="Case=Gen|Numb=Plur">mulierum</w>
+    <w ref="1088A" lemma="fetidus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">fetida</w>
+    <w ref="1088A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1088A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1088A" lemma="acer2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">acrior</w>
+    <w ref="1088A" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="1088A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1088A" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="1088A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1088A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1088A" lemma="ideo" pos="ADV" msd="Deg=Pos">ideo</w>
+    <w ref="1088A" lemma="acriter" pos="ADV" msd="Deg=Comp">acrius</w>
+    <w ref="1088A" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debet</w>
+    <w ref="1088A" lemma="domo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">domari</w>
+    <w ref="1088A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1088A" lemma="abstinentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">abstinentia</w>
+    <w ref="1088A" lemma="cibus" pos="NOMcom" msd="Case=Gen|Numb=Plur">ciborum</w>
+    <w ref="1088A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

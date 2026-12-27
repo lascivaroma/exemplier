@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Theodorus Cantuariensis</persName>
+      <persName xml:lang="eng">Theodorus Cantuariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/98257976</idno>
+    </author>
+    <title xml:lang="lat">Capitula collecta ex fragmentis</title>
+    <biblScope unit="ref">PL 99, 956C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:theodorus-cantuariensis.capitula-collecta-ex-fragmentis:956C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:theodorus-cantuariensis.capitula-collecta-ex-fragmentis:956C">
+    <w ref="956C" lemma="sacro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">Sacrata</w>
+    <w ref="956C" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Sing">virgo</w>
+    <w ref="956C" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">fornicans</w>
+    <w ref="956C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="956C" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="956C" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="956C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="956C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

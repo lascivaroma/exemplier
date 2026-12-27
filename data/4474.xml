@@ -1,0 +1,65 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Algerus Leodiensis</persName>
+      <persName xml:lang="eng">Algerus Leodiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33483338</idno>
+    </author>
+    <title xml:lang="lat">De misericordia et justitia</title>
+    <biblScope unit="ref">PL 180, 864C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:algerus-leodiensis.de-misericordia-et-justitia:864C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:algerus-leodiensis.de-misericordia-et-justitia:864C">
+    <w ref="864C" lemma="utilitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">Utilitate</w>
+    <w ref="864C" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="864C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="864C" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="864C" lemma="ut1" pos="ADVrel" msd="MORPH=empty">Ut</w>
+    <w ref="864C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="864C" lemma="Meldensis" pos="NOMpro" msd="Case=Abl|Numb=Sing|Deg=Pos">Meldensi</w>
+    <w ref="864C" lemma="concilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">concilio</w>
+    <w ref="864C" lemma="prohibeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">prohibetur</w>
+    <w ref="864C" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="864C" lemma="filius" pos="NOMcom" msd="Case=Abl|Numb=Plur">filiis</w>
+    <w ref="864C" lemma="uirgo" pos="NOMcom" msd="Case=Gen|Numb=Plur">virginum</w>
+    <w ref="864C" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="864C" lemma="uis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vim</w>
+    <w ref="864C" lemma="rapio" pos="VER" msd="Case=Gen|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">raptarum</w>
+    <w ref="864C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="864C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="864C" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="864C" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="864C" lemma="coniugium" pos="NOMcom" msd="Case=Acc|Numb=Sing">conjugium</w>
+    <w ref="864C" lemma="rapio" pos="VER" msd="Case=Gen|Numb=Plur|Mood=Par|Tense=Perf|Voice=Pass">raptorum</w>
+    <w ref="864C" lemma="applico" pos="VER" msd="Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">applicatarum</w>
+    <w ref="864C" lemma="talis" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Com">tali</w>
+    <w ref="864C" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing">conjugio</w>
+    <w ref="864C" lemma="genero" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">generati</w>
+    <w ref="864C" lemma="ecclesiasticus" pos="NOMcom" msd="Case=Nom|Numb=Plur|Deg=Pos">ecclesiastici</w>
+    <w ref="864C" lemma="ordo" pos="NOMcom" msd="Case=Abl|Numb=Plur">ordinibus</w>
+    <w ref="864C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="864C" lemma="applico" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">applicentur</w>
+    <w ref="864C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="864C" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="864C" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="864C" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="864C" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="864C" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup">maxima</w>
+    <w ref="864C" lemma="Ecclesia" pos="NOMpro" msd="Case=Gen|Numb=Sing">Ecclesiae</w>
+    <w ref="864C" lemma="utilitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">utilitas</w>
+    <w ref="864C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="864C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="864C" lemma="necessitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">necessitas</w>
+    <w ref="864C" lemma="postulo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">postulat</w>
+    <w ref="864C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="864C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="864C" lemma="euidens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">evidens</w>
+    <w ref="864C" lemma="meritum" pos="NOMcom" msd="Case=Gen|Numb=Plur">meritorum</w>
+    <w ref="864C" lemma="praerogatiuus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">praerogativa</w>
+    <w ref="864C" lemma="commendo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">commendet</w>
+    <w ref="864C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

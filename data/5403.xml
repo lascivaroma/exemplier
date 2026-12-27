@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 924C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:924C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:924C">
+    <w ref="924C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="924C" lemma="sanctimonialis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">sanctimonialis</w>
+    <w ref="924C" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="924C" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Neut">alia</w>
+    <w ref="924C" lemma="sanctimonialis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">sanctimoniali</w>
+    <w ref="924C" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="924C" lemma="aliquis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Neut">aliquod</w>
+    <w ref="924C" lemma="machinamentum" pos="NOMcom" msd="Case=Acc|Numb=Sing">machinamentum</w>
+    <w ref="924C" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">fornicatae</w>
+    <w ref="924C" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerint</w>
+    <w ref="924C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="924C" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="924C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="924C" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="924C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

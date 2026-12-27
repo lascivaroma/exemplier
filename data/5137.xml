@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 404D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:404D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:404D">
+    <w ref="404D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="404D" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="404D" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="404D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="404D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="404D" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="404D" lemma="tres" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="404D" lemma="hiems" pos="NOMcom" msd="Case=Acc|Numb=Plur">hiemes</w>
+    <w ref="404D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="404D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="404D" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="404D" lemma="totidem1" pos="PROdem" msd="Case=Ind">totidem</w>
+    <w ref="404D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

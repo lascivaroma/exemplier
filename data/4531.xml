@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 173A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:173A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:173A">
+    <w ref="173A" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="173A" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="173A" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">hi</w>
+    <w ref="173A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="173A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="173A" lemma="quilibet" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">quolibet</w>
+    <w ref="173A" lemma="ingenium" pos="NOMcom" msd="Case=Abl|Numb=Sing">ingenio</w>
+    <w ref="173A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="173A" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Plur">masculis</w>
+    <w ref="173A" lemma="polluo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">polluuntur</w>
+    <w ref="173A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="173A" lemma="concubitor" pos="NOMcom" msd="Case=Abl|Numb=Plur">concubitoribus</w>
+    <w ref="173A" lemma="pecus1" pos="NOMcom" msd="Case=Gen|Numb=Plur">pecorum</w>
+    <w ref="173A" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="173A" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Neut">omnia</w>
+    <w ref="173A" lemma="comparo3" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">comparantur</w>
+    <w ref="173A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

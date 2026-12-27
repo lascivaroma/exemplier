@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 959C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:959C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:959C">
+    <w ref="959C" lemma="concumbo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=2">Concubuisti</w>
+    <w ref="959C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="959C" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="959C" lemma="tuus" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=Fem">tua</w>
+    <w ref="959C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="959C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="959C" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">alia</w>
+    <w ref="959C" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">aliqua</w>
+    <w ref="959C" lemma="retro1" pos="ADV" msd="Deg=Pos">retro</w>
+    <w ref="959C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="959C" lemma="caninus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">canino</w>
+    <w ref="959C" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Sing">more</w>
+    <w ref="959C" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

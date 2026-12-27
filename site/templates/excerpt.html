@@ -26,6 +26,15 @@
     {% endfor %}
   </section>
 
+  {% if e.translation %}
+  <section class="excerpt-translation" aria-labelledby="h-translation">
+    <h2 class="zone-title" id="h-translation">{{ t("zone_translation") }}</h2>
+    <blockquote lang="{{ e.translation.lang }}">{{ e.translation.text }}</blockquote>
+    <p class="translation-source"><strong>{{ t("translation_source") }}:</strong> {{ e.translation.source }}{% if e.translation.via %} · {{ e.translation.via }}{% endif %}{% if e.translation.licence %} · {{ e.translation.licence }}{% endif %}</p>
+    {% if e.translation.scope %}<p class="translation-caveat">{{ t("translation_" + e.translation.scope) }}</p>{% endif %}
+  </section>
+  {% endif %}
+
   {% for c in e.commentaries %}
   <section class="excerpt-commentary" aria-labelledby="h-commentary-{{ loop.index }}">
     <h2 class="zone-title" id="h-commentary-{{ loop.index }}">{{ t("commentary") }} · <a href="{{ root }}{{ search_url(bibliography=c.ref) }}">{{ label("bibliography", c.ref) }}</a></h2>
@@ -42,7 +51,7 @@
       <ul class="bibl-list">
         {% for b in e.bibls %}
         <li>
-          <span class="tag src-{{ b.ref if b.ref in ("adams", "montero", "voisenet") else "other" }}">{{ "Adams" if b.ref == "adams" else "Montero Cartelle" if b.ref == "montero" else "Voisenet" if b.ref == "voisenet" else "Adams 1983" if b.ref == "adams1983" else "Richlin" if b.ref == "richlin" else "Ernout" if b.ref == "ErnoutVenus" else "Levin-Richardson" if b.ref == "levinrichardson" else "Clérice" if b.ref == "clerice" else b.ref }}</span>
+          <span class="tag src-{{ b.ref if b.ref in ("adams", "montero", "voisenet") else "other" }}">{{ "Adams" if b.ref == "adams" else "Montero Cartelle" if b.ref == "montero" else "Voisenet" if b.ref == "voisenet" else "Adams 1983" if b.ref == "adams1983" else "Richlin" if b.ref == "richlin" else "Ernout" if b.ref == "ErnoutVenus" else "Levin-Richardson" if b.ref == "levinrichardson" else "Clérice" if b.ref == "clerice" else t("detector_tag") if b.ref == "detector" else b.ref }}</span>
           <div class="bibl-ref">{% if b.author %}{{ b.author }}, {% endif %}<i>{{ b.title }}</i>{% if b.scope %}, {{ b.scope }}{% endif %}</div>
           <div class="bibl-links">
             <a href="{{ root }}{{ search_url(bibliography=b.ref) }}">{{ t("more_book") }}</a>
@@ -69,6 +78,18 @@
         <h3 class="metadata-group">{{ t("manual_tags") }}</h3>
         <p class="mb-2">{{ tag_buttons(root, e.tags, label) }}</p>
         {% endif %}
+        {% if e.detector %}
+        <h3 class="metadata-group">{{ t("detector_title") }}</h3>
+        {% if e.auto %}
+        <dl class="metadata-list">
+          {% for key in auto_facets if key in e.auto %}
+          <dt>{{ facet_label(key) }}</dt>
+          <dd>{% for v in e.auto[key] %}<a class="tag src-auto" href="{{ root }}{{ search_url(**{key: v}) }}">{{ label(key, v) }}</a> {% endfor %}</dd>
+          {% endfor %}
+        </dl>
+        {% endif %}
+        <p class="small text-muted mb-0">{{ t("detector_note") }} ({{ e.detector.model }}).</p>
+        {% endif %}
         {% if e.annotation %}
         <h3 class="metadata-group">{{ t("auto_title") }}</h3>
         <dl class="metadata-list">
@@ -89,8 +110,9 @@
   <section class="card mb-3" id="correct" data-source="{{ assets }}xml/{{ e.id }}.xml" data-id="{{ e.id }}"
     {% if e.annotation %}data-annotation='{{ {"participants": e.annotation.participants, "acts": e.annotation.acts, "setting": e.annotation.setting, "tone": e.annotation.tone, "consent": e.annotation.consent}|tojson }}'{% endif %}
     {% if e.corrected %}data-corrected{% endif %}
+    {% if e.translation %}data-translation='{{ {"lang": e.translation.lang, "text": e.translation.text, "source": e.translation.source}|tojson }}'{% endif %}
     data-field-kind="{{ t("correct_kind") }}" data-field-sex="{{ t("correct_sex") }}" data-field-age="{{ facet_label("age") }}" data-field-role="{{ facet_label("role") }}" data-field-status="{{ facet_label("status") }}"
-    data-label-participants="{{ t("correct_participants") }}" data-label-acts="{{ facet_label("act") }}" data-label-setting="{{ facet_label("setting") }}" data-label-tone="{{ facet_label("tone") }}" data-label-consent="{{ facet_label("consent") }}" hidden>
+    data-label-participants="{{ t("correct_participants") }}" data-label-acts="{{ facet_label("act") }}" data-label-setting="{{ facet_label("setting") }}" data-label-tone="{{ facet_label("tone") }}" data-label-consent="{{ facet_label("consent") }}" data-label-translation="{{ t("zone_translation") }}" hidden>
     <div class="card-header">{{ t("correct_open") }}</div>
     <div class="card-body">
       <p class="small text-muted">{{ t("correct_intro") }}</p>
@@ -100,6 +122,14 @@
           <textarea class="form-control" name="text" rows="4" lang="la" spellcheck="false"></textarea></label>
         <p class="form-label mb-1">{{ t("correct_highlight") }}</p>
         <p id="correct-chips" lang="la"></p>
+        <fieldset class="mb-3" id="correct-translation"><legend class="fs-6 mb-1">{{ t("zone_translation") }}</legend>
+          <label class="small">{{ t("correct_language") }} <select class="form-select form-select-sm w-auto d-inline-block" name="translation_lang">
+            <option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="it">Italiano</option></select></label>
+          <textarea class="form-control mt-1" name="translation" rows="4" aria-label="{{ t("zone_translation") }}"></textarea>
+          <label class="form-label d-block small mt-1 mb-0">{{ t("correct_source") }} <input class="form-control form-control-sm" name="translation_source"></label>
+          <p class="small text-muted mb-0">{{ t("correct_translation_help") }}</p>
+          <p class="small text-danger mb-0" id="correct-need-source" role="alert" hidden>{{ t("correct_need_source") }}</p>
+        </fieldset>
         <fieldset class="mb-3"><legend class="fs-6 mb-1">{{ t("tags") }}</legend>
           <div id="correct-tags" class="mb-1"></div>
           <input class="form-control form-control-sm w-auto d-inline-block" id="correct-tag" list="correct-tag-list" placeholder="{{ t("correct_add_tag") }}" aria-label="{{ t("correct_add_tag") }}" autocomplete="off">

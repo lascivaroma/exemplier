@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 174B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:174B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:174B">
+    <w ref="174B" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="174B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="174B" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="174B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="174B" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Sing">virum</w>
+    <w ref="174B" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="174B" lemma="perpetro" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Adj|Voice=Pass">perpetrandam</w>
+    <w ref="174B" lemma="immunditia" pos="NOMcom" msd="Case=Acc|Numb=Sing">immunditiam</w>
+    <w ref="174B" lemma="irruo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">irruit</w>
+    <w ref="174B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="174B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="174B" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="174B" lemma="naturalis" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">naturalis</w>
+    <w ref="174B" lemma="impetus" pos="NOMcom" msd="Case=Nom|Numb=Sing">impetus</w>
+    <w ref="174B" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing">carnis</w>
+    <w ref="174B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174B" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="174B" lemma="tantum2" pos="ADV" msd="Numb=Sing|Deg=Pos">tantum</w>
+    <w ref="174B" lemma="diabolicus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">diabolicae</w>
+    <w ref="174B" lemma="stimulus" pos="NOMcom" msd="Case=Nom|Numb=Sing">stimulus</w>
+    <w ref="174B" lemma="impulsio" pos="NOMcom" msd="Case=Gen|Numb=Sing">impulsionis</w>
+    <w ref="174B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

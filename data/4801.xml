@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Regino Prumiensis</persName>
+      <persName xml:lang="eng">Regino Prumiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/62341245</idno>
+    </author>
+    <title xml:lang="lat">De ecclesiasticis disciplinis</title>
+    <biblScope unit="ref">PL 132, 283C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:283C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:283C">
+    <w ref="283C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="283C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="283C" lemma="propinquus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">propinquam</w>
+    <w ref="283C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="283C" lemma="consanguineus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">consanguineam</w>
+    <w ref="283C" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="283C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="283C" lemma="matrimonium" pos="NOMcom" msd="Case=Acc|Numb=Sing">matrimonium</w>
+    <w ref="283C" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">accepit</w>
+    <w ref="283C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="283C" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="283C" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="283C" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="283C" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="283C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="283C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

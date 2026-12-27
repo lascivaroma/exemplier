@@ -1,0 +1,109 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Joannes IV</persName>
+      <persName xml:lang="eng">Joannes IV</persName>
+    </author>
+    <title xml:lang="lat">Epistolae</title>
+    <biblScope unit="ref">PL 80, 607C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:joannes-iv.epistolae:607C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:joannes-iv.epistolae:607C">
+    <w ref="607C" lemma="quoniam" pos="CONsub" msd="MORPH=empty">Quoniam</w>
+    <w ref="607C" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="607C" lemma="audio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">audivimus</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="fornicatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">fornicationis</w>
+    <w ref="607C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="607C" lemma="uos" pos="PROper" msd="Case=Abl|Numb=Plur">vobis</w>
+    <w ref="607C" lemma="peccatum" pos="NOMcom" msd="Case=Acc|Numb=Sing">peccatum</w>
+    <w ref="607C" lemma="magis2" pos="ADV" msd="Deg=Sup">maxime</w>
+    <w ref="607C" lemma="regno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">regnat</w>
+    <w ref="607C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="607C" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="607C" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="607C" lemma="sanctimonialis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">sanctimoniales</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="607C" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Deo</w>
+    <w ref="607C" lemma="iam" pos="ADV" msd="Deg=Pos">jam</w>
+    <w ref="607C" lemma="deuotus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">devotas</w>
+    <w ref="607C" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Plur">feminas</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="607C" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="607C" lemma="proprius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">propria</w>
+    <w ref="607C" lemma="consanguinitas" pos="NOMcom" msd="Case=Abl|Numb=Sing">consanguinitate</w>
+    <w ref="607C" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Plur">homines</w>
+    <w ref="607C" lemma="regnum" pos="NOMcom" msd="Case=Gen|Numb=Sing">regni</w>
+    <w ref="607C" lemma="uester" pos="PROpos" msd="Case=Gen|Numb=Sing|Gend=MascNeut">vestri</w>
+    <w ref="607C" lemma="ultra1" pos="ADV" msd="Deg=Pos">ultra</w>
+    <w ref="607C" lemma="sanctus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Masc|Deg=Pos">sancti</w>
+    <w ref="607C" lemma="Gregorius" pos="NOMpro" msd="Case=Gen|Numb=Sing">Gregorii</w>
+    <w ref="607C" lemma="statuo" pos="VER" msd="Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">statutum</w>
+    <w ref="607C" lemma="nouellus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut">novello</w>
+    <w ref="607C" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="607C" lemma="populus1" pos="NOMcom" msd="Case=Dat|Numb=Sing">populo</w>
+    <w ref="607C" lemma="necessario" pos="ADV" msd="Deg=Pos">necessario</w>
+    <w ref="607C" lemma="mando2" pos="VER" msd="Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">mandatum</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Plur">uxores</w>
+    <w ref="607C" lemma="duco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">ducere</w>
+    <w ref="607C" lemma="praesumo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">praesumant</w>
+    <w ref="607C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="607C" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="607C" lemma="nimirum" pos="ADV" msd="Deg=Pos">nimirum</w>
+    <w ref="607C" lemma="scelus" pos="NOMcom" msd="Case=Nom|Numb=Sing">scelus</w>
+    <w ref="607C" lemma="grauis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">graveque</w>
+    <w ref="607C" lemma="que" pos="CON" msd="MORPH=empty">{graveque}</w>
+    <w ref="607C" lemma="delictum" pos="NOMcom" msd="Case=Acc|Numb=Sing">delictum</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="hic1" pos="PROdem" msd="Case=Dat|Numb=Plur|Gend=Com">his</w>
+    <w ref="607C" lemma="apostolatus" pos="NOMcom" msd="Case=Nom|Numb=Sing">apostolatus</w>
+    <w ref="607C" lemma="noster" pos="PROpos" msd="Case=Gen|Numb=Sing|Gend=MascNeut">nostri</w>
+    <w ref="607C" lemma="littera" pos="NOMcom" msd="Case=Abl|Numb=Plur">litteris</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="607C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="607C" lemma="sub" pos="PRE" msd="MORPH=empty">sub</w>
+    <w ref="607C" lemma="ius1" pos="NOMcom" msd="Case=Abl|Numb=Sing">jure</w>
+    <w ref="607C" lemma="uester" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=MascNeut">vestro</w>
+    <w ref="607C" lemma="exsisto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">existunt</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="607C" lemma="laicus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">laicos</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="607C" lemma="clericus" pos="NOMcom" msd="Case=Acc|Numb=Plur">clericos</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="amodo" pos="ADV" msd="Deg=Pos">amodo</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="607C" lemma="deinceps" pos="ADV" msd="Deg=Pos">deinceps</w>
+    <w ref="607C" lemma="caueo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">cavere</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="607C" lemma="proprius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">propriam</w>
+    <w ref="607C" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="607C" lemma="factum" pos="NOMcom" msd="Case=Abl|Numb=Plur">factis</w>
+    <w ref="607C" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="607C" lemma="dignus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">dignam</w>
+    <w ref="607C" lemma="perago" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">peragere</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="607C" lemma="ultra2" pos="PRE" msd="MORPH=empty">ultra</w>
+    <w ref="607C" lemma="talis" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">talia</w>
+    <w ref="607C" lemma="numquam" pos="ADVneg" msd="MORPH=empty">nunquam</w>
+    <w ref="607C" lemma="committo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">committere</w>
+    <w ref="607C" lemma="moneo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">monemus</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="hortor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">hortamur</w>
+    <w ref="607C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="607C" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="607C" lemma="praecipio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">praecipimus</w>
+    <w ref="607C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

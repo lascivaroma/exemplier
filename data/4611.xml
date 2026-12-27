@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Bernoldus presbyter</persName>
+      <persName xml:lang="eng">Bernoldus presbyter</persName>
+      <idno type="VIAF">https://viaf.org/viaf/19852471</idno>
+    </author>
+    <title xml:lang="lat">Utilis altercatio duorum de incontentia sacerdotum</title>
+    <biblScope unit="ref">PL 148, 1082B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:bernoldus-presbyter.utilis-altercatio-duorum-de-incontentia-sacerdotum:1082B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:bernoldus-presbyter.utilis-altercatio-duorum-de-incontentia-sacerdotum:1082B">
+    <w ref="1082B" lemma="uidelicet" pos="ADV" msd="Deg=Pos">Videlicet</w>
+    <w ref="1082B" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopi</w>
+    <w ref="1082B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1082B" lemma="iuxta2" pos="PRE" msd="MORPH=empty">juxta</w>
+    <w ref="1082B" lemma="tuus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=MascNeut">tuum</w>
+    <w ref="1082B" lemma="caput" pos="NOMcom" msd="Case=Acc|Numb=Sing">caput</w>
+    <w ref="1082B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1082B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1082B" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Plur">uxoribus</w>
+    <w ref="1082B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="1082B" lemma="dormio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">dormientes</w>
+    <w ref="1082B" lemma="abrenuntio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">abrenuntiabunt</w>
+    <w ref="1082B" lemma="castitas" pos="NOMcom" msd="Case=Dat|Numb=Sing">castitati</w>
+    <w ref="1082B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1082B" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="1082B" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="1082B" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="1082B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1082B" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="1082B" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="1082B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1082B" lemma="deinceps" pos="ADV" msd="Deg=Pos">deinceps</w>
+    <w ref="1082B" lemma="uolo3" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">vellent</w>
+    <w ref="1082B" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fieri</w>
+    <w ref="1082B" lemma="diacon" pos="NOMcom" msd="Case=Acc|Numb=Plur">diacones</w>
+    <w ref="1082B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1082B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="1082B" lemma="professio" pos="NOMcom" msd="Case=Acc|Numb=Sing">professionem</w>
+    <w ref="1082B" lemma="praecipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">praecepit</w>
+    <w ref="1082B" lemma="exigo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">exigi</w>
+    <w ref="1082B" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+  </quote>
+</div>

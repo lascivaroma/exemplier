@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Prudentius</persName>
+      <persName xml:lang="eng">Prudentius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/2485460</idno>
+    </author>
+    <title xml:lang="lat">Psychomachia</title>
+    <biblScope unit="ref">PL 60, 17A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:prudentius.psychomachia:17A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:prudentius.psychomachia:17A">
+    <w ref="17A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">Quae</w>
+    <w ref="17A" lemma="capio2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">capta</w>
+    <w ref="17A" lemma="foedus2" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Fem|Deg=Pos">foedae</w>
+    <w ref="17A" lemma="seruio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">serviat</w>
+    <w ref="17A" lemma="libido" pos="NOMcom" msd="Case=Dat|Numb=Sing">libidini</w>
+    <w ref="17A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

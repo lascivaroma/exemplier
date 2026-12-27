@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Herveus Burgidolensis</persName>
+      <persName xml:lang="eng">Herveus Burgidolensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/54383507</idno>
+    </author>
+    <title xml:lang="lat">Commentaria in epistolas Pauli</title>
+    <biblScope unit="ref">PL 181, 684D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:herveus-burgidolensis.commentaria-in-epistolas-pauli:684D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:herveus-burgidolensis.commentaria-in-epistolas-pauli:684D">
+    <w ref="684D" lemma="paruus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">Minor</w>
+    <w ref="684D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="684D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="684D" lemma="quando3" pos="CONsub" msd="MORPH=empty">quando</w>
+    <w ref="684D" lemma="meus" pos="PROpos" msd="Case=Acc|Numb=Sing|Gend=Fem">meam</w>
+    <w ref="684D" lemma="moueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">movebat</w>
+    <w ref="684D" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Sing">libidinem</w>
+    <w ref="684D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

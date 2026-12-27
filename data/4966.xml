@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Liutprandus Cremonensis?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Liutprandus Cremonensis?)</persName>
+    </author>
+    <title xml:lang="lat">De pontificum Romanorum vitis</title>
+    <biblScope unit="ref">PL 129, 1252B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-liutprandus-cremonensis.de-pontificum-romanorum-vitis:1252B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-liutprandus-cremonensis.de-pontificum-romanorum-vitis:1252B">
+    <w ref="1252B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1252B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1252B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1252B" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Fem">duabus</w>
+    <w ref="1252B" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Plur">sororibus</w>
+    <w ref="1252B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1252B" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1252B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1252B" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="1252B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1252B" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quas</w>
+    <w ref="1252B" lemma="sacrum" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Fem">sacra</w>
+    <w ref="1252B" lemma="scriptura" pos="NOMcom" msd="Case=Nom|Numb=Sing">Scriptura</w>
+    <w ref="1252B" lemma="prohibeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">prohibet</w>
+    <w ref="1252B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1252B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="1252B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">fornicatus</w>
+    <w ref="1252B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1252B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1252B" lemma="dignus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">dignam</w>
+    <w ref="1252B" lemma="ago" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">egerit</w>
+    <w ref="1252B" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="1252B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1252B" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">liceat</w>
+    <w ref="1252B" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="1252B" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="1252B" lemma="accipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">accipere</w>
+    <w ref="1252B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

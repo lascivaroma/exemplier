@@ -1,0 +1,51 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Lotharius I Germaniae</persName>
+      <persName xml:lang="eng">Lotharius I Germaniae</persName>
+      <idno type="VIAF">https://viaf.org/viaf/266820948</idno>
+    </author>
+    <title xml:lang="lat">Capitularia</title>
+    <biblScope unit="ref">PL 97, 412A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:lotharius-i-germaniae.capitularia:412A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:lotharius-i-germaniae.capitularia:412A">
+    <w ref="412A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="412A" lemma="sponsa" pos="NOMcom" msd="Case=Acc|Numb=Sing">sponsam</w>
+    <w ref="412A" lemma="alienus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">alienam</w>
+    <w ref="412A" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="412A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="412A" lemma="consentio" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">consentiente</w>
+    <w ref="412A" lemma="rapio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">rapuerit</w>
+    <w ref="412A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="412A" lemma="licet1" pos="VER" msd="Numb=Sing">licet</w>
+    <w ref="412A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="412A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="412A" lemma="cumcumuero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">cumcubuerit</w>
+    <w ref="412A" lemma="reddo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">reddat</w>
+    <w ref="412A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="412A" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="412A" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cuius</w>
+    <w ref="412A" lemma="sponsa" pos="NOMcom" msd="Case=Nom|Numb=Sing">sponsa</w>
+    <w ref="412A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="412A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="412A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="412A" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="412A" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">ducat</w>
+    <w ref="412A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="412A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="412A" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">velit</w>
+    <w ref="412A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="412A" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="412A" lemma="uis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vim</w>
+    <w ref="412A" lemma="patior" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep">passa</w>
+    <w ref="412A" lemma="pocius" pos="NOMcom" msd="Case=Nom|Numb=Sing">pocius</w>
+    <w ref="412A" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="412A" lemma="uiolo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">violata</w>
+    <w ref="412A" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">videtur</w>
+    <w ref="412A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

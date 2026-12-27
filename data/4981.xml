@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Fragmenta ex collectoribus canonum</title>
+    <biblScope unit="ref">PL 99, 971D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:971D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:971D">
+    <w ref="971D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="971D" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="971D" lemma="turpiloquium" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpiloquium</w>
+    <w ref="971D" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">polluitur</w>
+    <w ref="971D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="971D" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="971D" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="971D" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="971D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

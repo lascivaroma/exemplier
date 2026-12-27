@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Marianus Scottus</persName>
+      <persName xml:lang="eng">Marianus Scottus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/44184295</idno>
+    </author>
+    <title xml:lang="lat">Chronicon</title>
+    <biblScope unit="ref">PL 147, 659C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:marianus-scottus.chronicon:659C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:marianus-scottus.chronicon:659C">
+    <w ref="659C" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup">Maxima</w>
+    <w ref="659C" lemma="uirgo" pos="NOMcom" msd="Case=Gen|Numb=Plur">virginum</w>
+    <w ref="659C" lemma="uestualis" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos">Vestualium</w>
+    <w ref="659C" lemma="Cornelius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">Cornelia</w>
+    <w ref="659C" lemma="conuinco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">convicta</w>
+    <w ref="659C" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="659C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="659C" lemma="iuxta2" pos="PRE" msd="MORPH=empty">juxta</w>
+    <w ref="659C" lemma="lex" pos="NOMcom" msd="Case=Acc|Numb=Sing">legem</w>
+    <w ref="659C" lemma="uiuus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">viva</w>
+    <w ref="659C" lemma="defodio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">defossa</w>
+    <w ref="659C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="659C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

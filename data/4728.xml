@@ -1,0 +1,99 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Regino Prumiensis</persName>
+      <persName xml:lang="eng">Regino Prumiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/62341245</idno>
+    </author>
+    <title xml:lang="lat">De ecclesiasticis disciplinis</title>
+    <biblScope unit="ref">PL 132, 322B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:322B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:322B">
+    <w ref="322B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="322B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="322B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="322B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="322B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="322B" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Fem">duabus</w>
+    <w ref="322B" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Plur">sororibus</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="322B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="322B" lemma="nouerca" pos="NOMcom" msd="Case=Abl|Numb=Sing">noverca</w>
+    <w ref="322B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="322B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="322B" lemma="amita" pos="NOMcom" msd="Case=Abl|Numb=Sing">amita</w>
+    <w ref="322B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="322B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="322B" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="322B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="322B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="322B" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="322B" lemma="patruus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">patrui</w>
+    <w ref="322B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="322B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="322B" lemma="auunculus" pos="NOMcom" msd="Case=Gen|Numb=Sing">avunculi</w>
+    <w ref="322B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="322B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="322B" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="322B" lemma="amita" pos="NOMcom" msd="Case=Gen|Numb=Sing">amitae</w>
+    <w ref="322B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="322B" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="322B" lemma="matertera" pos="NOMcom" msd="Case=Gen|Numb=Sing">materterae</w>
+    <w ref="322B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="322B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="322B" lemma="neptis" pos="NOMcom" msd="Case=Abl|Numb=Sing">nepte</w>
+    <w ref="322B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="322B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="322B" lemma="commatri" pos="NOMcom" msd="Case=Abl|Numb=Sing">commatre</w>
+    <w ref="322B" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="322B" lemma="filiola" pos="NOMcom" msd="Case=Abl|Numb=Sing">filiola</w>
+    <w ref="322B" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="322B" lemma="quis2" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="322B" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="322B" lemma="fons" pos="NOMcom" msd="Case=Abl|Numb=Sing">fonte</w>
+    <w ref="322B" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">suscepit</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="322B" lemma="ante2" pos="PRE" msd="MORPH=empty">ante</w>
+    <w ref="322B" lemma="episcopus" pos="NOMcom" msd="Case=Acc|Numb=Sing">episcopum</w>
+    <w ref="322B" lemma="teneo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">tenuerit</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="322B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="322B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="322B" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="322B" lemma="similis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">simili</w>
+    <w ref="322B" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="322B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">fornicata</w>
+    <w ref="322B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="322B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="322B" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineat</w>
+    <w ref="322B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="322B" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="322B" lemma="ingressus" pos="NOMcom" msd="Case=Abl|Numb=Sing">ingressu</w>
+    <w ref="322B" lemma="domus" pos="NOMcom" msd="Case=Gen|Numb=Sing">domus</w>
+    <w ref="322B" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="322B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="322B" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="322B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,93 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isaacus Lingonensis</persName>
+      <persName xml:lang="eng">Isaacus Lingonensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/260489307</idno>
+    </author>
+    <title xml:lang="lat">Canones</title>
+    <biblScope unit="ref">PL 124, 1090A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isaacus-lingonensis.canones:1090A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isaacus-lingonensis.canones:1090A">
+    <w ref="1090A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1090A" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="1090A" lemma="incestum" pos="NOMcom" msd="Case=Acc|Numb=Sing">incestum</w>
+    <w ref="1090A" lemma="committo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">commiserit</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="deus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Deo</w>
+    <w ref="1090A" lemma="sacro" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">sacrata</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="1090A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="matrina" pos="NOMcom" msd="Case=Abl|Numb=Sing">matrina</w>
+    <w ref="1090A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="1090A" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1090A" lemma="fons" pos="NOMcom" msd="Case=Abl|Numb=Sing">fonte</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="confirmatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">confirmatione</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="1090A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1090A" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Fem">duabus</w>
+    <w ref="1090A" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Plur">sororibus</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="mater" pos="NOMcom" msd="Case=Gen|Numb=Sing">matris</w>
+    <w ref="1090A" lemma="filia" pos="NOMcom" msd="Case=Nom|Numb=Sing">filia</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="soror" pos="NOMcom" msd="Case=Gen|Numb=Sing">sororis</w>
+    <w ref="1090A" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="nepta" pos="NOMcom" msd="Case=Abl|Numb=Sing">nepta</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="consobrina" pos="NOMcom" msd="Case=Abl|Numb=Sing">consobrina</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="sobrina" pos="NOMcom" msd="Case=Abl|Numb=Sing">sobrina</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="amita" pos="NOMcom" msd="Case=Abl|Numb=Sing">amita</w>
+    <w ref="1090A" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="1090A" lemma="matertera" pos="NOMcom" msd="Case=Abl|Numb=Sing">matertera</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1090A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1090A" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="1090A" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="1090A" lemma="cano" pos="NOMcom" msd="Case=Nom|Numb=Plur">canones</w>
+    <w ref="1090A" lemma="prohibeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">prohibent</w>
+    <w ref="1090A" lemma="copulo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">copulari</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1090A" lemma="iste" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">istis</w>
+    <w ref="1090A" lemma="crimen" pos="NOMcom" msd="Case=Abl|Numb=Plur">criminibus</w>
+    <w ref="1090A" lemma="pecunia" pos="NOMcom" msd="Case=Acc|Numb=Sing">pecuniam</w>
+    <w ref="1090A" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="1090A" lemma="perdo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">perdat</w>
+    <w ref="1090A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1090A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1090A" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">habuerit</w>
+    <w ref="1090A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

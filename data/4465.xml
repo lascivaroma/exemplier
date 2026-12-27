@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Alcuinus</persName>
+      <persName xml:lang="eng">Alcuinus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/96533523</idno>
+    </author>
+    <title xml:lang="lat">De virtutibus et vitiis</title>
+    <biblScope unit="ref">PL 101, 633D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:alcuinus.de-virtutibus-et-vitiis:633D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:alcuinus.de-virtutibus-et-vitiis:633D">
+    <w ref="633D" lemma="quis1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">Quae</w>
+    <w ref="633D" lemma="fornicatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">fornicatio</w>
+    <w ref="633D" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fit</w>
+    <w ref="633D" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="633D" lemma="commistio" pos="NOMcom" msd="Case=Acc|Numb=Sing">commistionem</w>
+    <w ref="633D" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing">carnis</w>
+    <w ref="633D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="633D" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="633D" lemma="quilibet" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">qualibet</w>
+    <w ref="633D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="633D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="633D" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="633D" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">alia</w>
+    <w ref="633D" lemma="quicumque2" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">quacunque</w>
+    <w ref="633D" lemma="immunditia" pos="NOMcom" msd="Case=Abl|Numb=Sing">immunditia</w>
+    <w ref="633D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="633D" lemma="expleo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Adj|Voice=Pass">explendum</w>
+    <w ref="633D" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing">libidinis</w>
+    <w ref="633D" lemma="ardor" pos="NOMcom" msd="Case=Acc|Numb=Sing">ardorem</w>
+    <w ref="633D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

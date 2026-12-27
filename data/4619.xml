@@ -1,0 +1,22 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Notkerus Balbulus</persName>
+      <persName xml:lang="eng">Notkerus Balbulus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/27863792</idno>
+    </author>
+    <title xml:lang="lat">Sequentiae</title>
+    <biblScope unit="ref">PL 131, 1021C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:notkerus-balbulus.sequentiae:1021C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:notkerus-balbulus.sequentiae:1021C">
+    <w ref="1021C" lemma="hic2" pos="ADV" msd="Deg=Pos">Hic</w>
+    <w ref="1021C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1021C" lemma="Ioannes" pos="NOMpro" msd="Case=Abl|Numb=Sing">Joanne</w>
+    <w ref="1021C" lemma="rego" pos="NOMcom" msd="Numb=Sing">regis</w>
+    <w ref="1021C" lemma="incestum" pos="NOMcom" msd="Case=Acc|Numb=Sing">incestum</w>
+  </quote>
+</div>

@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 183A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:183A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:183A">
+    <w ref="183A" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="183A" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Masc">Quos</w>
+    <w ref="183A" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="183A" lemma="alibi" pos="ADV" msd="Deg=Pos">alibi</w>
+    <w ref="183A" lemma="increpo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">increpans</w>
+    <w ref="183A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="183A" lemma="aio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">ait</w>
+    <w ref="183A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="183A" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="183A" lemma="existimo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">Existimantes</w>
+    <w ref="183A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="183A" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="183A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="183A" lemma="dies" pos="NOMcom" msd="Case=Gen|Numb=Sing">diei</w>
+    <w ref="183A" lemma="delicia1" pos="NOMcom" msd="Case=Acc|Numb=Plur">delicias</w>
+    <w ref="183A" lemma="coinquinatio" pos="NOMcom" msd="Case=Acc|Numb=Plur">coinquinationes</w>
+    <w ref="183A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="183A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="183A" lemma="macula" pos="NOMcom" msd="Case=Gen|Numb=Plur">maculae</w>
+    <w ref="183A" lemma="delicia1" pos="NOMcom" msd="Case=Abl|Numb=Plur">deliciis</w>
+    <w ref="183A" lemma="affluo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">affluentes</w>
+    <w ref="183A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="183A" lemma="conuiuium" pos="NOMcom" msd="Case=Dat|Numb=Plur">conviviis</w>
+    <w ref="183A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Plur|Gend=Com">suis</w>
+    <w ref="183A" lemma="luxurio" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep">luxuriantes</w>
+    <w ref="183A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="183A" lemma="uos" pos="PROper" msd="Case=Abl|Numb=Plur">vobiscum</w>
+    <w ref="183A" lemma="cum3" pos="CON" msd="MORPH=empty">{vobiscum}</w>
+    <w ref="183A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="183A" lemma="oculus" pos="NOMcom" msd="Case=Acc|Numb=Plur">oculos</w>
+    <w ref="183A" lemma="habeo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">habentes</w>
+    <w ref="183A" lemma="plenus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">plenos</w>
+    <w ref="183A" lemma="adulterium" pos="NOMcom" msd="Case=Abl|Numb=Sing">adulterio</w>
+    <w ref="183A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="183A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="183A" lemma="incessabilis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">incessabili</w>
+    <w ref="183A" lemma="delictum" pos="NOMcom" msd="Case=Abl|Numb=Sing">delicto</w>
+    <w ref="183A" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+  </quote>
+</div>

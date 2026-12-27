@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gratianus</persName>
+      <persName xml:lang="eng">Gratianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33242385</idno>
+    </author>
+    <title xml:lang="lat">Concordia discordantium canonum</title>
+    <biblScope unit="ref">PL 187, 1446A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1446A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1446A">
+    <w ref="1446A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1446A" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Sing">pater</w>
+    <w ref="1446A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1446A" lemma="filius" pos="NOMcom" msd="Case=Nom|Numb=Sing">filius</w>
+    <w ref="1446A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1446A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1446A" lemma="duo" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=MascNeut">duo</w>
+    <w ref="1446A" lemma="frater" pos="NOMcom" msd="Case=Nom|Numb=Plur">fratres</w>
+    <w ref="1446A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1446A" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=Fem">una</w>
+    <w ref="1446A" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Sing">muliere</w>
+    <w ref="1446A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1446A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1446A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1446A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1446A" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="1446A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1446A" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="1446A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1446A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1446A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1446A" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Fem">duabus</w>
+    <w ref="1446A" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Plur">sororibus</w>
+    <w ref="1446A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1446A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1446A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1446A" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Fem">duabus</w>
+    <w ref="1446A" lemma="commatri" pos="NOMcom" msd="Case=Abl|Numb=Plur">commatribus</w>
+    <w ref="1446A" lemma="aliquis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">aliquis</w>
+    <w ref="1446A" lemma="concumbo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">concubuerit</w>
+    <w ref="1446A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1446A" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="1446A" lemma="antiquus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">antiquam</w>
+    <w ref="1446A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1446A" lemma="humanus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Comp">humaniorem</w>
+    <w ref="1446A" lemma="definitio" pos="NOMcom" msd="Case=Acc|Numb=Sing">definitionem</w>
+    <w ref="1446A" lemma="octo" pos="ADJcar" msd="Case=Ind">octo</w>
+    <w ref="1446A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="1446A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="1446A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

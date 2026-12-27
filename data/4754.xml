@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 405C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405C">
+    <w ref="405C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="405C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="405C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="405C" lemma="bestia" pos="NOMcom" msd="Case=Abl|Numb=Sing">bestia</w>
+    <w ref="405C" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="405C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="405C" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">masculo</w>
+    <w ref="405C" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">coiverit</w>
+    <w ref="405C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405C" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">jejunet</w>
+    <w ref="405C" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="405C" lemma="hiems" pos="NOMcom" msd="Case=Acc|Numb=Plur">hiemes</w>
+    <w ref="405C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

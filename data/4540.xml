@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Arnobe</persName>
+      <persName xml:lang="eng">Arnobius, of Sicca</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100902203</idno>
+    </author>
+    <title xml:lang="lat">Disputationes adversus gentes</title>
+    <biblScope unit="ref">PL 5, 812D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:812D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:812D">
+    <w ref="812D" lemma="numquid" pos="ADVint" msd="MORPH=empty">Numquid</w>
+    <w ref="812D" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Plur">libidinum</w>
+    <w ref="812D" lemma="cupiditas" pos="NOMcom" msd="Case=Dat|Numb=Plur">cupiditatibus</w>
+    <w ref="812D" lemma="gestio2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">gestiens</w>
+    <w ref="812D" lemma="pudicitia" pos="NOMcom" msd="Case=Gen|Numb=Sing">pudicitiae</w>
+    <w ref="812D" lemma="repagula" pos="NOMcom" msd="Case=Acc|Numb=Plur">repagula</w>
+    <w ref="812D" lemma="uis" pos="NOMcom" msd="Case=Abl|Numb=Sing">vi</w>
+    <w ref="812D" lemma="frango" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fregit</w>
+    <w ref="812D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="812D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="812D" lemma="alienus2" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">alienis</w>
+    <w ref="812D" lemma="furtim" pos="ADV" msd="Deg=Pos">furtim</w>
+    <w ref="812D" lemma="insidior" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">insidiatus</w>
+    <w ref="812D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="812D" lemma="matrimonium" pos="NOMcom" msd="Case=Abl|Numb=Plur">matrimoniis</w>
+    <w ref="812D" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

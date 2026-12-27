@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Aldhelmus Schireburnensis</persName>
+      <persName xml:lang="eng">Aldhelmus Schireburnensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/9867251</idno>
+    </author>
+    <title xml:lang="lat">De septenario et de metris</title>
+    <biblScope unit="ref">PL 89, 213A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:aldhelmus-schireburnensis.de-septenario-et-de-metris:213A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:aldhelmus-schireburnensis.de-septenario-et-de-metris:213A">
+    <w ref="213A" lemma="dulce2" pos="ADV" msd="Deg=Pos">Dulce</w>
+    <w ref="213A" lemma="quiesco" pos="VER" msd="Case=Dat|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">quiescenti</w>
+    <w ref="213A" lemma="basium" pos="NOMcom" msd="Case=Acc|Numb=Plur">basia</w>
+    <w ref="213A" lemma="blandus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">blanda</w>
+    <w ref="213A" lemma="do" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=2">dabas</w>
+    <w ref="213A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

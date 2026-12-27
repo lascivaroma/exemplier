@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Theodorus Cantuariensis</persName>
+      <persName xml:lang="eng">Theodorus Cantuariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/98257976</idno>
+    </author>
+    <title xml:lang="lat">Capitula collecta ex fragmentis</title>
+    <biblScope unit="ref">PL 99, 958A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:theodorus-cantuariensis.capitula-collecta-ex-fragmentis:958A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:theodorus-cantuariensis.capitula-collecta-ex-fragmentis:958A">
+    <w ref="958A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="958A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="958A" lemma="amputo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">amputaverit</w>
+    <w ref="958A" lemma="sibimetipsis" pos="NOMcom" msd="Case=Acc|Numb=Sing">sibimetipsis</w>
+    <w ref="958A" lemma="uirilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">virilia</w>
+    <w ref="958A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="958A" lemma="omnino" pos="ADV" msd="Deg=Pos">omnino</w>
+    <w ref="958A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="958A" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="958A" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="958A" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clericus</w>
+    <w ref="958A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

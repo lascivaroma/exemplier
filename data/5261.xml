@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ivo Carnotensis</persName>
+      <persName xml:lang="eng">Ivo Carnotensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84971682</idno>
+    </author>
+    <title xml:lang="lat">Decretum</title>
+    <biblScope unit="ref">PL 161, 682B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ivo-carnotensis.decretum:682B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ivo-carnotensis.decretum:682B">
+    <w ref="682B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="682B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="682B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="682B" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="682B" lemma="Sodomitae" pos="NOMpro" msd="Case=Dat|Numb=Sing">Sodomitae</w>
+    <w ref="682B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="682B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="682B" lemma="seruus1" pos="NOMcom" msd="Case=Nom|Numb=Sing">servus</w>
+    <w ref="682B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="682B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="682B" lemma="scopa" pos="NOMcom" msd="Case=Abl|Numb=Plur">scopis</w>
+    <w ref="682B" lemma="castigo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">castigabitur</w>
+    <w ref="682B" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="682B" lemma="2" pos="ADJcar" msd="MORPH=empty">2</w>
+    <w ref="682B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="682B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="682B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="682B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="682B" lemma="liber2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">liber</w>
+    <w ref="682B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="682B" lemma="coniugatus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Gend=Masc">conjugatus</w>
+    <w ref="682B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="682B" lemma="3" pos="ADJcar" msd="MORPH=empty">10</w>
+    <w ref="682B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="682B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

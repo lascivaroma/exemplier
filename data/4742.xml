@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rabanus Maurus</persName>
+      <persName xml:lang="eng">Rabanus Maurus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147534</idno>
+    </author>
+    <title xml:lang="lat">Liber poenitentium</title>
+    <biblScope unit="ref">PL 112, 1407C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rabanus-maurus.liber-poenitentium:1407C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rabanus-maurus.liber-poenitentium:1407C">
+    <w ref="1407C" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="1407C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1407C" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eodem</w>
+    <w ref="1407C" lemma="concilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">concilio</w>
+    <w ref="1407C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1407C" lemma="capio2" pos="NOMcom" msd="Numb=Sing">cap</w>
+    <w ref="1407C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1407C" lemma="3" pos="ADJcar" msd="MORPH=empty">14</w>
+    <w ref="1407C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1407C" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1407C" lemma="uirgo" pos="NOMcom" msd="Case=Abl|Numb=Plur">virginibus</w>
+    <w ref="1407C" lemma="saecularis" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">saecularibus</w>
+    <w ref="1407C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1407C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1407C" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">moechatae</w>
+    <w ref="1407C" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerint</w>
+    <w ref="1407C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1407C" lemma="scribo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">scriptum</w>
+    <w ref="1407C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1407C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1407C" lemma="uirgo" pos="NOMcom" msd="Case=Nom|Numb=Plur">Virgines</w>
+    <w ref="1407C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="1407C" lemma="uirginitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginitatem</w>
+    <w ref="1407C" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="1407C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1407C" lemma="custodio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">custodierint</w>
+    <w ref="1407C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1407C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1407C" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="1407C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1407C" lemma="idem" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">easdem</w>
+    <w ref="1407C" lemma="uiolo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">violaverint</w>
+    <w ref="1407C" lemma="duco" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">duxerint</w>
+    <w ref="1407C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1407C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1407C" lemma="teneo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">tenuerint</w>
+    <w ref="1407C" lemma="maritus2" pos="ADJqua" msd="Case=Acc|Numb=Plur">maritos</w>
+    <w ref="1407C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1407C" lemma="eo3" pos="ADV" msd="Deg=Pos">eo</w>
+    <w ref="1407C" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="1407C" lemma="solus" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Fem">solas</w>
+    <w ref="1407C" lemma="nuptiae" pos="NOMcom" msd="Case=Acc|Numb=Plur">nuptias</w>
+    <w ref="1407C" lemma="uiolo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">violaverint</w>
+    <w ref="1407C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1407C" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="1407C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="1407C" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="1407C" lemma="poenitentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">poenitentia</w>
+    <w ref="1407C" lemma="reconcilio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">reconciliari</w>
+    <w ref="1407C" lemma="debeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">debebunt</w>
+    <w ref="1407C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Bruno Carthusianorum</persName>
+      <persName xml:lang="eng">Bruno Carthusianorum</persName>
+      <idno type="VIAF">https://viaf.org/viaf/282832607</idno>
+    </author>
+    <title xml:lang="lat">Expositio in Psalmos</title>
+    <biblScope unit="ref">PL 152, 900B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:bruno-carthusianorum.expositio-in-psalmos:900B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:bruno-carthusianorum.expositio-in-psalmos:900B">
+    <w ref="900B" lemma="uulua" pos="NOMcom" msd="Case=Nom|Numb=Sing">Vulva</w>
+    <w ref="900B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="900B" lemma="similitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">similitudinem</w>
+    <w ref="900B" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="900B" lemma="gigno" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Fut|Voice=Act">genitura</w>
+    <w ref="900B" lemma="pono" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">ponitur</w>
+    <w ref="900B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="900B" lemma="eo3" pos="ADV" msd="Deg=Pos">eo</w>
+    <w ref="900B" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="900B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="900B" lemma="uulua" pos="NOMcom" msd="Case=Abl|Numb=Sing">vulva</w>
+    <w ref="900B" lemma="fio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">fit</w>
+    <w ref="900B" lemma="generatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">generatio</w>
+    <w ref="900B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

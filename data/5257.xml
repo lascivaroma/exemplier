@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gregorius III</persName>
+      <persName xml:lang="eng">Gregorius III</persName>
+      <idno type="VIAF">https://viaf.org/viaf/14299404</idno>
+    </author>
+    <title xml:lang="lat">De diversis criminibus</title>
+    <biblScope unit="ref">PL 89, 591D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gregorius-iii.de-diversis-criminibus:591D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gregorius-iii.de-diversis-criminibus:591D">
+    <w ref="591D" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="591D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="591D" lemma="neptis" pos="NOMcom" msd="Case=Abl|Numb=Sing">nepte</w>
+    <w ref="591D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="591D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="591D" lemma="mater" pos="NOMcom" msd="Case=Abl|Numb=Sing">matre</w>
+    <w ref="591D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="591D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="591D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="591D" lemma="superius" pos="ADV" msd="Deg=Comp">superius</w>
+    <w ref="591D" lemma="nomino" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">nominatae</w>
+    <w ref="591D" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="591D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="591D" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="591D" lemma="paternus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">paternam</w>
+    <w ref="591D" lemma="diffinitio" pos="NOMcom" msd="Case=Acc|Numb=Sing">diffinitionem</w>
+    <w ref="591D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="591D" lemma="duodecim" pos="ADJcar" msd="Case=Ind">duodecim</w>
+    <w ref="591D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="591D" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="591D" lemma="poenitentia" pos="NOMcom" msd="Case=Dat|Numb=Sing">poenitentiae</w>
+    <w ref="591D" lemma="subdo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">subdat</w>
+    <w ref="591D" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="591D" lemma="forte" pos="ADV" msd="Deg=Pos">Fort</w>
+    <w ref="591D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

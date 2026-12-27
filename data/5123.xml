@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Willelmus Conquestor</persName>
+      <persName xml:lang="eng">Willelmus Conquestor</persName>
+      <idno type="VIAF">https://viaf.org/viaf/88049597</idno>
+    </author>
+    <title xml:lang="lat">Leges</title>
+    <biblScope unit="ref">PL 149, 1302</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:willelmus-conquestor.leges:1302</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:willelmus-conquestor.leges:1302">
+    <w ref="1302" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="1302" lemma="sponsa" pos="NOMcom" msd="Case=Acc|Numb=Sing">sponsam</w>
+    <w ref="1302" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Masc">alterius</w>
+    <w ref="1302" lemma="uitio1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">vitiaverit</w>
+    <w ref="1302" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1302" lemma="forisfacio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">forisfacit</w>
+    <w ref="1302" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=1">weram</w>
+    <w ref="1302" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="1302" lemma="erga" pos="PRE" msd="MORPH=empty">erga</w>
+    <w ref="1302" lemma="dominus" pos="NOMcom" msd="Case=Acc|Numb=Sing">Dominum</w>
+    <w ref="1302" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="1302" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

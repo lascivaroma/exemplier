@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ekkehardus Uraugiensis</persName>
+      <persName xml:lang="eng">Ekkehardus Uraugiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/288066149</idno>
+    </author>
+    <title xml:lang="lat">Chronicon universale</title>
+    <biblScope unit="ref">PL 154, 664A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ekkehardus-uraugiensis.chronicon-universale:664A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ekkehardus-uraugiensis.chronicon-universale:664A">
+    <w ref="664A" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="664A" lemma="palatium" pos="NOMcom" msd="Case=Abl|Numb=Sing">palatio</w>
+    <w ref="664A" lemma="matrona" pos="NOMcom" msd="Case=Acc|Numb=Plur">matronas</w>
+    <w ref="664A" lemma="nobilis2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=MascFem|Deg=Pos">nobiles</w>
+    <w ref="664A" lemma="publice" pos="ADV" msd="Deg=Pos">publice</w>
+    <w ref="664A" lemma="libido" pos="NOMcom" msd="Case=Dat|Numb=Sing">libidini</w>
+    <w ref="664A" lemma="subicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">subjecit</w>
+    <w ref="664A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="664A" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="664A" lemma="soror" pos="NOMcom" msd="Case=Dat|Numb=Plur">sororibus</w>
+    <w ref="664A" lemma="suus" pos="PROpos.ref" msd="Case=Dat|Numb=Plur|Gend=Com">suis</w>
+    <w ref="664A" lemma="stuprum" pos="NOMcom" msd="Case=Acc|Numb=Plur">stupra</w>
+    <w ref="664A" lemma="infero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">intulit</w>
+    <w ref="664A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="664A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="664A" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=Fem">una</w>
+    <w ref="664A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Plur|Gend=Fem">earum</w>
+    <w ref="664A" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="664A" lemma="nascor" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Dep">natam</w>
+    <w ref="664A" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="664A" lemma="uitio1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">vitiavit</w>
+    <w ref="664A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="664A" lemma="Memmius" pos="NOMpro" msd="Case=Acc|Numb=Sing">Memmium</w>
+    <w ref="664A" lemma="Regulus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Regulum</w>
+    <w ref="664A" lemma="cogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">coegit</w>
+    <w ref="664A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="664A" lemma="coniux" pos="NOMcom" msd="Case=Acc|Numb=Sing">conjugem</w>
+    <w ref="664A" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="664A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="664A" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="664A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="664A" lemma="locus" pos="NOMcom" msd="Case=Abl|Numb=Sing">loco</w>
+    <w ref="664A" lemma="filia" pos="NOMcom" msd="Case=Gen|Numb=Sing">filiae</w>
+    <w ref="664A" lemma="do" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">daret</w>
+    <w ref="664A" lemma="sui" pos="PROref" msd="Case=Acc|Numb=Sing">seque</w>
+    <w ref="664A" lemma="que" pos="CON" msd="MORPH=empty">{seque}</w>
+    <w ref="664A" lemma="pater" pos="NOMcom" msd="Case=Acc|Numb=Sing">patrem</w>
+    <w ref="664A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="664A" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">diceret</w>
+    <w ref="664A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="664A" lemma="instrumentum" pos="NOMcom" msd="Case=Acc|Numb=Plur">instrumenta</w>
+    <w ref="664A" lemma="matrimonium" pos="NOMcom" msd="Case=Gen|Numb=Sing">matrimonii</w>
+    <w ref="664A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="664A" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Sing">pater</w>
+    <w ref="664A" lemma="conscribo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">conscriberet</w>
+    <w ref="664A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

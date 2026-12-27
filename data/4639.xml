@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ambrosius Autpertus</persName>
+      <persName xml:lang="eng">Ambrosius Autpertus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/85061732</idno>
+    </author>
+    <title xml:lang="lat">Sermo de cupiditate</title>
+    <biblScope unit="ref">PL 89, 1279C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ambrosius-autpertus.sermo-de-cupiditate:1279C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ambrosius-autpertus.sermo-de-cupiditate:1279C">
+    <w ref="1279C" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="1279C" lemma="castitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">castitatem</w>
+    <w ref="1279C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1279C" lemma="iste" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">iste</w>
+    <w ref="1279C" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicationem</w>
+    <w ref="1279C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

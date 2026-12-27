@@ -1,5 +1,16 @@
 {
   "ui": {
+    "correct_language": "Language",
+    "correct_source": "Source of the translation",
+    "correct_translation_help": "Add, correct or remove a translation. Say where it comes from (translator, book, year), or that it is yours, in which case it is shared under CC BY 4.0.",
+    "correct_need_source": "Please give the source of the translation.",
+    "detector_tag": "Detector",
+    "detector_title": "Found by a classifier",
+    "detector_note": "A classifier found this passage and two language models judged it sexual; no person has checked it",
+    "zone_translation": "Translation",
+    "translation_source": "Source",
+    "translation_passage": "Matched automatically by reference: it may cover more or less than the Latin above.",
+    "translation_canon": "Matched automatically: the closest canon in this book, which may translate a parallel penitential with other wording or penalties.",
     "html_lang": "en",
     "edition": "Edition",
     "edition_unknown": "not recorded",
@@ -528,6 +539,7 @@
       "undeterminable": "Cannot be determined"
     },
     "bibliography": {
+      "detector": "Found by a classifier",
       "adams": "Adams, The Latin Sexual Vocabulary",
       "TLL": "Thesaurus linguae Latinae",
       "ErnoutVenus": "Ernout, “Venus, venia, Cupido”",
@@ -619,7 +631,8 @@
       "richlin": "Richlin",
       "ernout": "Ernout",
       "levinrichardson": "Levin-Richardson",
-      "clerice": "Clérice"
+      "clerice": "Clérice",
+      "detector": "Found by a classifier"
     }
   },
   "grammar": {

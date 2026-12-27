@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 408D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:408D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:408D">
+    <w ref="408D" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="408D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="408D" lemma="semen1" pos="NOMcom" msd="Case=Nom|Numb=Sing">semen</w>
+    <w ref="408D" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="408D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="408D" lemma="cibus" pos="NOMcom" msd="Case=Abl|Numb=Sing">cibo</w>
+    <w ref="408D" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="408D" lemma="misceo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">miscet</w>
+    <w ref="408D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="408D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="408D" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="408D" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">facit</w>
+    <w ref="408D" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="408D" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Plur">masculis</w>
+    <w ref="408D" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eo</w>
+    <w ref="408D" lemma="charus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">charior</w>
+    <w ref="408D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="408D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="408D" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="408D" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="408D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="408D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

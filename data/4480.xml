@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Bernoldus presbyter</persName>
+      <persName xml:lang="eng">Bernoldus presbyter</persName>
+      <idno type="VIAF">https://viaf.org/viaf/19852471</idno>
+    </author>
+    <title xml:lang="lat">Utilis altercatio duorum de incontentia sacerdotum</title>
+    <biblScope unit="ref">PL 148, 1080B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:bernoldus-presbyter.utilis-altercatio-duorum-de-incontentia-sacerdotum:1080B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:bernoldus-presbyter.utilis-altercatio-duorum-de-incontentia-sacerdotum:1080B">
+    <w ref="1080B" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">Illud</w>
+    <w ref="1080B" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="1080B" lemma="tuus" pos="PROpos" msd="Case=Nom|Numb=Sing|Gend=Neut">tuum</w>
+    <w ref="1080B" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="1080B" lemma="prohibeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">prohibet</w>
+    <w ref="1080B" lemma="concubitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">concubitum</w>
+    <w ref="1080B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

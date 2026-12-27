@@ -1,0 +1,90 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Constantinus S. Symphoriani</persName>
+      <persName xml:lang="eng">Constantinus S. Symphoriani</persName>
+    </author>
+    <title xml:lang="lat">Vita S. Adalberonis II Metensis</title>
+    <biblScope unit="ref">PL 139, 1560A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:constantinus-s-symphoriani.vita-s-adalberonis-ii-metensis:1560A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:constantinus-s-symphoriani.vita-s-adalberonis-ii-metensis:1560A">
+    <w ref="1560A" lemma="inter" pos="PRE" msd="MORPH=empty">Inter</w>
+    <w ref="1560A" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">multa</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="1560A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1560A" lemma="regnum" pos="NOMcom" msd="Case=Abl|Numb=Sing">regno</w>
+    <w ref="1560A" lemma="noster" pos="PROpos" msd="Case=Abl|Numb=Sing|Gend=MascNeut">nostro</w>
+    <w ref="1560A" lemma="uester" pos="PROpos" msd="Case=Abl|Numb=Plur|Gend=Com">vestrisque</w>
+    <w ref="1560A" lemma="que" pos="CON" msd="MORPH=empty">{vestrisque}</w>
+    <w ref="1560A" lemma="parrochium" pos="NOMcom" msd="Case=Abl|Numb=Plur">parrochiis</w>
+    <w ref="1560A" lemma="corrigo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Adj|Voice=Pass">corrigenda</w>
+    <w ref="1560A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="parens1" pos="NOMcom" msd="Case=Nom|Numb=Plur">parentes</w>
+    <w ref="1560A" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="1560A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="1560A" lemma="prope1" pos="ADV" msd="Deg=Sup">proxime</w>
+    <w ref="1560A" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing">conjugio</w>
+    <w ref="1560A" lemma="copulo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">copulantur</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="1560A" lemma="deus" pos="NOMcom" msd="Case=Acc|Numb=Sing">Deum</w>
+    <w ref="1560A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1560A" lemma="timeo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">timentes</w>
+    <w ref="1560A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1560A" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Plur">homines</w>
+    <w ref="1560A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1560A" lemma="reuereor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">reverentes</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="1560A" lemma="tertius" pos="ADJord" msd="Case=Gen|Numb=Sing|Gend=MascNeut|Deg=Pos">tertii</w>
+    <w ref="1560A" lemma="locus" pos="NOMcom" msd="Case=Gen|Numb=Sing">loci</w>
+    <w ref="1560A" lemma="consanguinitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">consanguinitatem</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="1560A" lemma="dico2" pos="VER" msd="Mood=SupUm|Voice=Act">dictu</w>
+    <w ref="1560A" lemma="nefas" pos="NOMcom" msd="Case=Ind">nefas</w>
+    <w ref="1560A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1560A" lemma="copula" pos="NOMcom" msd="Case=Acc|Numb=Sing">copulam</w>
+    <w ref="1560A" lemma="asscindo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">asscissere</w>
+    <w ref="1560A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1560A" lemma="refugio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">refugiant</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1560A" lemma="linea" pos="NOMcom" msd="Case=Acc|Numb=Sing">lineam</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1560A" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1560A" lemma="septimus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">septimam</w>
+    <w ref="1560A" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="1560A" lemma="generatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">generationem</w>
+    <w ref="1560A" lemma="sacrum" pos="NOMcom" msd="Case=Dat|Numb=Plur">sacris</w>
+    <w ref="1560A" lemma="cano" pos="NOMcom" msd="Case=Gen|Numb=Plur">canonum</w>
+    <w ref="1560A" lemma="institutio" pos="NOMcom" msd="Case=Abl|Numb=Plur">institutionibus</w>
+    <w ref="1560A" lemma="illibatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">illibata</w>
+    <w ref="1560A" lemma="conseruo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">conservari</w>
+    <w ref="1560A" lemma="iubeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">jubetur</w>
+    <w ref="1560A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1560A" lemma="Iudaei" pos="NOMpro" msd="Case=Dat|Numb=Plur">Judaeis</w>
+    <w ref="1560A" lemma="paganus" pos="NOMcom" msd="Case=Dat|Numb=Plur">paganisque</w>
+    <w ref="1560A" lemma="que" pos="CON" msd="MORPH=empty">{paganisque}</w>
+    <w ref="1560A" lemma="infelix" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Comp">infeliciores</w>
+    <w ref="1560A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1560A" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">ipsis</w>
+    <w ref="1560A" lemma="sui1" pos="PROref" msd="Case=Gen|Numb=Sing">sui</w>
+    <w ref="1560A" lemma="exordium" pos="NOMcom" msd="Case=Abl|Numb=Plur">exordiis</w>
+    <w ref="1560A" lemma="abrumpo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">abrumpere</w>
+    <w ref="1560A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1560A" lemma="formido2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">formidant</w>
+    <w ref="1560A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

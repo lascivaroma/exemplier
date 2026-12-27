@@ -1,0 +1,85 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 1013B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:1013B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:1013B">
+    <w ref="1013B" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="1013B" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="1013B" lemma="quadragesimus" pos="ADJord" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">quadragesimis</w>
+    <w ref="1013B" lemma="annus" pos="NOMcom" msd="Case=Nom|Numb=Plur">anni</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1013B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1013B" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="1013B" lemma="dominicus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">dominico</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1013B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1013B" lemma="quartus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">quarta</w>
+    <w ref="1013B" lemma="feriae" pos="NOMcom" msd="Case=Abl|Numb=Sing">feria</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1013B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1013B" lemma="sextus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">sexta</w>
+    <w ref="1013B" lemma="feriae" pos="NOMcom" msd="Case=Abl|Numb=Sing">feria</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="coniugalis" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">conjugales</w>
+    <w ref="1013B" lemma="contineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">continere</w>
+    <w ref="1013B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="1013B" lemma="debeo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debent</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="1013B" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">illis</w>
+    <w ref="1013B" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="1013B" lemma="copulo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">copulari</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="quandius" pos="CONsub" msd="MORPH=empty">quandiu</w>
+    <w ref="1013B" lemma="grauo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">gravata</w>
+    <w ref="1013B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="1013B" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="1013B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1013B" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="1013B" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="1013B" lemma="filius" pos="NOMcom" msd="Case=Nom|Numb=Sing">filius</w>
+    <w ref="1013B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1013B" lemma="uterus" pos="NOMcom" msd="Case=Abl|Numb=Sing">utero</w>
+    <w ref="1013B" lemma="motus" pos="NOMcom" msd="Case=Acc|Numb=Sing">motum</w>
+    <w ref="1013B" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fecerit</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="1013B" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1013B" lemma="partus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">partum</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1013B" lemma="partus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">partu</w>
+    <w ref="1013B" lemma="post1" pos="ADV" msd="Deg=Pos">post</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="33" pos="ADJcar" msd="MORPH=empty">XXXIII</w>
+    <w ref="1013B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="1013B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1013B" lemma="filius" pos="NOMcom" msd="Case=Nom|Numb=Sing">filius</w>
+    <w ref="1013B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1013B" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="1013B" lemma="filia" pos="NOMcom" msd="Case=Nom|Numb=Sing">filia</w>
+    <w ref="1013B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1013B" lemma="post1" pos="ADV" msd="Deg=Pos">post</w>
+    <w ref="1013B" lemma="56" pos="ADJcar" msd="MORPH=empty">LVI</w>
+    <w ref="1013B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

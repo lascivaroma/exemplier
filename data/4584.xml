@@ -1,0 +1,51 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Thietmarus Merseburgensis</persName>
+      <persName xml:lang="eng">Thietmarus Merseburgensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/32792310</idno>
+    </author>
+    <title xml:lang="lat">Chronicon</title>
+    <biblScope unit="ref">PL 139, 1270C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:thietmarus-merseburgensis.chronicon:1270C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:thietmarus-merseburgensis.chronicon:1270C">
+    <w ref="1270C" lemma="namque" pos="CONcoo" msd="MORPH=empty">Namque</w>
+    <w ref="1270C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1270C" lemma="quadragesimus" pos="ADJord" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">Quadragesima</w>
+    <w ref="1270C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1270C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="1270C" lemma="coniuncio" pos="NOMcom" msd="Case=Acc|Numb=Sing">conjuncionem</w>
+    <w ref="1270C" lemma="predico" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">predictam</w>
+    <w ref="1270C" lemma="propior" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">proxima</w>
+    <w ref="1270C" lemma="sequor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Dep|Person=3">sequebatur</w>
+    <w ref="1270C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1270C" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1270C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1270C" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Sing">se</w>
+    <w ref="1270C" lemma="abstinentia" pos="NOMcom" msd="Case=Abl|Numb=Sing">abstinentia</w>
+    <w ref="1270C" lemma="caro1" pos="NOMcom" msd="Case=Gen|Numb=Sing">carnis</w>
+    <w ref="1270C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1270C" lemma="affliccio" pos="NOMcom" msd="Case=Abl|Numb=Sing">affliccione</w>
+    <w ref="1270C" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Sing">corporis</w>
+    <w ref="1270C" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="1270C" lemma="decimacio" pos="NOMcom" msd="Case=Acc|Numb=Sing">decimacionem</w>
+    <w ref="1270C" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Deo</w>
+    <w ref="1270C" lemma="accipio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">acceptam</w>
+    <w ref="1270C" lemma="offero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">offerre</w>
+    <w ref="1270C" lemma="conor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">conaretur</w>
+    <w ref="1270C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1270C" lemma="dulcis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">dulci</w>
+    <w ref="1270C" lemma="promissio" pos="NOMcom" msd="Case=Abl|Numb=Sing">promissione</w>
+    <w ref="1270C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1270C" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="1270C" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing|Gend=MascNeut">suimet</w>
+    <w ref="1270C" lemma="propono" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">propositum</w>
+    <w ref="1270C" lemma="frango" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">frangere</w>
+    <w ref="1270C" lemma="rogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">rogatur</w>
+    <w ref="1270C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Carolus Magnus</persName>
+      <persName xml:lang="eng">Carolus Magnus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/89643029</idno>
+    </author>
+    <title xml:lang="lat">Capitularia</title>
+    <biblScope unit="ref">PL 97, 249C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:carolus-magnus.capitularia:249C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:carolus-magnus.capitularia:249C">
+    <w ref="249C" lemma="quod2" pos="CONsub" msd="MORPH=empty">Quod</w>
+    <w ref="249C" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopus</w>
+    <w ref="249C" lemma="presbo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Dep">presbiter</w>
+    <w ref="249C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="249C" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="249C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="249C" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">fornicatione</w>
+    <w ref="249C" lemma="furtus" pos="NOMcom" msd="Case=Abl|Numb=Sing">furtu</w>
+    <w ref="249C" lemma="periurium" pos="NOMcom" msd="Case=Acc|Numb=Sing">periurium</w>
+    <w ref="249C" lemma="comprehendo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">conprehensus</w>
+    <w ref="249C" lemma="depono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">deponatur</w>
+    <w ref="249C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

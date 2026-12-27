@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Boetius</persName>
+      <persName xml:lang="eng">Boetius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100218964</idno>
+    </author>
+    <title xml:lang="lat">De consolatione philosophiae</title>
+    <biblScope unit="ref">PL 63, 701A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:boetius.de-consolatione-philosophiae:701A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:boetius.de-consolatione-philosophiae:701A">
+    <w ref="701A" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fecerit</w>
+    <w ref="701A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="701A" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">quem</w>
+    <w ref="701A" lemma="uitiosus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">vitiosae</w>
+    <w ref="701A" lemma="libido" pos="NOMcom" msd="Case=Nom|Numb=Plur">libidines</w>
+    <w ref="701A" lemma="insolubilis" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">insolubilibus</w>
+    <w ref="701A" lemma="astringo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">astrictum</w>
+    <w ref="701A" lemma="retineo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">retinent</w>
+    <w ref="701A" lemma="catena" pos="NOMcom" msd="Case=Abl|Numb=Plur">catenis</w>
+    <w ref="701A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gratianus</persName>
+      <persName xml:lang="eng">Gratianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33242385</idno>
+    </author>
+    <title xml:lang="lat">Concordia discordantium canonum</title>
+    <biblScope unit="ref">PL 187, 1502B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1502B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1502B">
+    <w ref="1502B" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">Quaedam</w>
+    <w ref="1502B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1502B" lemma="frater" pos="NOMcom" msd="Case=Abl|Numb=Sing">fratre</w>
+    <w ref="1502B" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="1502B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="1502B" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dormivit</w>
+    <w ref="1502B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1502B" lemma="decretum" pos="NOMcom" msd="Case=Nom|Numb=Sing">decretum</w>
+    <w ref="1502B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1502B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1502B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1502B" lemma="adulter1" pos="NOMcom" msd="Case=Nom|Numb=Plur">adulteri</w>
+    <w ref="1502B" lemma="numquam" pos="ADVneg" msd="MORPH=empty">nunquam</w>
+    <w ref="1502B" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing">conjugio</w>
+    <w ref="1502B" lemma="copulo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">copulentur</w>
+    <w ref="1502B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

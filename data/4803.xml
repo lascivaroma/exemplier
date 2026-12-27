@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Prudentius</persName>
+      <persName xml:lang="eng">Prudentius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/2485460</idno>
+    </author>
+    <title xml:lang="lat">Contra Symmachum</title>
+    <biblScope unit="ref">PL 60, 126A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:prudentius.contra-symmachum:126A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:prudentius.contra-symmachum:126A">
+    <w ref="126A" lemma="scortator" pos="NOMcom" msd="Case=Nom|Numb=Sing">Scortator</w>
+    <w ref="126A" lemma="nimius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">nimius</w>
+    <w ref="126A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="126A" lemma="multus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">multaque</w>
+    <w ref="126A" lemma="que" pos="CON" msd="MORPH=empty">{multaque}</w>
+    <w ref="126A" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="126A" lemma="suesco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">suetus</w>
+  </quote>
+</div>

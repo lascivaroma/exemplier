@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Commodianus Gazaeus</persName>
+      <persName xml:lang="eng">Commodianus Gazaeus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100219640</idno>
+    </author>
+    <title xml:lang="lat">Instructiones adversus deos gentium</title>
+    <biblScope unit="ref">PL 5, 213A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:commodianus-gazaeus.instructiones-adversus-deos-gentium:213A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:commodianus-gazaeus.instructiones-adversus-deos-gentium:213A">
+    <w ref="213A" lemma="urgina" pos="NOMcom" msd="Case=Acc|Numb=Plur">Vrgines</w>
+    <w ref="213A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="213A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="213A" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Venerem</w>
+    <w ref="213A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="213A" lemma="qui1" pos="PROrel" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="213A" lemma="coniux" pos="NOMcom" msd="Case=Nom|Numb=Plur">conjuges</w>
+    <w ref="213A" lemma="uester" pos="PROpos" msd="Case=Nom|Numb=Plur|Gend=Fem">vestrae</w>
+    <w ref="213A" lemma="delumbo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">delumbant</w>
+    <w ref="213A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

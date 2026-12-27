@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Helinandus Frigidi Montis</persName>
+      <persName xml:lang="eng">Helinandus Frigidi Montis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/88969751</idno>
+    </author>
+    <title xml:lang="lat">Sermones</title>
+    <biblScope unit="ref">PL 212, 556C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:helinandus-frigidi-montis.sermones:556C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:helinandus-frigidi-montis.sermones:556C">
+    <w ref="556C" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="556C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="556C" lemma="uisus" pos="NOMcom" msd="Case=Abl|Numb=Sing">visu</w>
+    <w ref="556C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="556C" lemma="alloquium" pos="NOMcom" msd="Case=Abl|Numb=Sing">alloquio</w>
+    <w ref="556C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="556C" lemma="contactus" pos="NOMcom" msd="Case=Abl|Numb=Sing">contactu</w>
+    <w ref="556C" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=MascFem">omnes</w>
+    <w ref="556C" lemma="amor" pos="NOMcom" msd="Case=Gen|Numb=Sing">amoris</w>
+    <w ref="556C" lemma="blanditia" pos="NOMcom" msd="Case=Nom|Numb=Plur">blanditiae</w>
+    <w ref="556C" lemma="consisto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">consistunt</w>
+    <w ref="556C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

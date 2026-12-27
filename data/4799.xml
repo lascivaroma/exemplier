@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Arnobe</persName>
+      <persName xml:lang="eng">Arnobius, of Sicca</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100902203</idno>
+    </author>
+    <title xml:lang="lat">Disputationes adversus gentes</title>
+    <biblScope unit="ref">PL 5, 1115A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:1115A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:1115A">
+    <w ref="1115A" lemma="Corniculanus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Fem|Deg=Pos">Corniculanae</w>
+    <w ref="1115A" lemma="inde" pos="ADV" msd="Deg=Pos">inde</w>
+    <w ref="1115A" lemma="impero" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">imperavisse</w>
+    <w ref="1115A" lemma="captiua" pos="NOMcom" msd="Case=Dat|Numb=Sing">captivae</w>
+    <w ref="1115A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1115A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1115A" lemma="intelligo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">intelligeret</w>
+    <w ref="1115A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1115A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1115A" lemma="agnosco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">agnosceret</w>
+    <w ref="1115A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1115A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="1115A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="1115A" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Plur">res</w>
+    <w ref="1115A" lemma="uolo3" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">vellent</w>
+    <w ref="1115A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1115A" lemma="Ocrisia" pos="NOMpro" msd="Case=Acc|Numb=Sing">Ocrisiam</w>
+    <w ref="1115A" lemma="prudens" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Sup">prudentissimam</w>
+    <w ref="1115A" lemma="foemina" pos="NOMcom" msd="Case=Acc|Numb=Sing">foeminam</w>
+    <w ref="1115A" lemma="diuinus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">divinos</w>
+    <w ref="1115A" lemma="insero2" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">inseruisse</w>
+    <w ref="1115A" lemma="genitalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">genitali</w>
+    <w ref="1115A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1115A" lemma="explico" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">explicuisse</w>
+    <w ref="1115A" lemma="motus" pos="NOMcom" msd="Case=Acc|Numb=Plur">motus</w>
+    <w ref="1115A" lemma="certus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">certos</w>
+    <w ref="1115A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

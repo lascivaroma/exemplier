@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gratianus</persName>
+      <persName xml:lang="eng">Gratianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33242385</idno>
+    </author>
+    <title xml:lang="lat">Concordia discordantium canonum</title>
+    <biblScope unit="ref">PL 187, 1668A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1668A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1668A">
+    <w ref="1668A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1668A" lemma="homo" pos="NOMcom" msd="Case=Nom|Numb=Sing">homo</w>
+    <w ref="1668A" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="1668A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="1668A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1668A" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Sing">muliere</w>
+    <w ref="1668A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1668A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1668A" lemma="frater" pos="NOMcom" msd="Case=Nom|Numb=Sing">frater</w>
+    <w ref="1668A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">ejus</w>
+    <w ref="1668A" lemma="nescio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">nesciens</w>
+    <w ref="1668A" lemma="idem" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eamdem</w>
+    <w ref="1668A" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">duxerit</w>
+    <w ref="1668A" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="1668A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1668A" lemma="frater" pos="NOMcom" msd="Case=Nom|Numb=Sing">frater</w>
+    <w ref="1668A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1668A" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">eo</w>
+    <w ref="1668A" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="1668A" lemma="frater" pos="NOMcom" msd="Case=Dat|Numb=Sing">fratri</w>
+    <w ref="1668A" lemma="crimen" pos="NOMcom" msd="Case=Nom|Numb=Sing">crimen</w>
+    <w ref="1668A" lemma="celo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">celaverit</w>
+    <w ref="1668A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1668A" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="1668A" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="1668A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="1668A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1668A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1668A" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="1668A" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="1668A" lemma="nubo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">nubat</w>
+    <w ref="1668A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,50 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">Liber poenitentialis</title>
+    <biblScope unit="ref">PL 105, 720C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.liber-poenitentialis:720C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.liber-poenitentialis:720C">
+    <w ref="720C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="720C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="720C" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clericus</w>
+    <w ref="720C" lemma="concupisco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">concupiscens</w>
+    <w ref="720C" lemma="mulier" pos="NOMcom" msd="Case=Acc|Numb=Sing">mulierem</w>
+    <w ref="720C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="720C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="720C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="720C" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">potuit</w>
+    <w ref="720C" lemma="pecco" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">peccare</w>
+    <w ref="720C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="720C" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="720C" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">mulier</w>
+    <w ref="720C" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="720C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="720C" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">suscipit</w>
+    <w ref="720C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="720C" lemma="dimidium" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut">dimidium</w>
+    <w ref="720C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="720C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="720C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="720C" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="720C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="720C" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="720C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="720C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="720C" lemma="totus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">toto</w>
+    <w ref="720C" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="720C" lemma="abstineo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">abstineat</w>
+    <w ref="720C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="720C" lemma="uinum" pos="NOMcom" msd="Case=Abl|Numb=Sing">vino</w>
+    <w ref="720C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="720C" lemma="caro1" pos="NOMcom" msd="Case=Abl|Numb=Sing">carne</w>
+    <w ref="720C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

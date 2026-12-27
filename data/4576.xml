@@ -1,0 +1,83 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Fulgentius Ruspensis</persName>
+      <persName xml:lang="eng">Fulgentius Ruspensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/102324857</idno>
+    </author>
+    <title xml:lang="lat">De fide</title>
+    <biblScope unit="ref">PL 65, 693A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:fulgentius-ruspensis.de-fide:693A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:fulgentius-ruspensis.de-fide:693A">
+    <w ref="693A" lemma="unde1" pos="ADVrel" msd="MORPH=empty">Unde</w>
+    <w ref="693A" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="693A" lemma="aegritudo" pos="NOMcom" msd="Case=Dat|Numb=Sing">aegritudini</w>
+    <w ref="693A" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="693A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="693A" lemma="consulo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">consulendum</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="propterea" pos="ADV" msd="Deg=Pos">propterea</w>
+    <w ref="693A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="693A" lemma="quis2" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">cui</w>
+    <w ref="693A" lemma="primo" pos="ADJadv.ord" msd="Deg=Sup">primo</w>
+    <w ref="693A" lemma="contingo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">contigerit</w>
+    <w ref="693A" lemma="priuo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">privari</w>
+    <w ref="693A" lemma="coniugium" pos="NOMcom" msd="Case=Dat|Numb=Sing">conjugio</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="693A" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">voluerit</w>
+    <w ref="693A" lemma="secundus2" pos="ADJord" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">secundas</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="693A" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="693A" lemma="tertius" pos="ADJord" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">tertias</w>
+    <w ref="693A" lemma="ineo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">inire</w>
+    <w ref="693A" lemma="nuptiae" pos="NOMcom" msd="Case=Acc|Numb=Plur">nuptias</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="nullus" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascNeut">nullum</w>
+    <w ref="693A" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="693A" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">illis</w>
+    <w ref="693A" lemma="pecco" pos="VER" msd="Case=Acc|Numb=Sing|Mood=Par|Tense=Perf|Voice=Pass">peccatum</w>
+    <w ref="693A" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">habebit</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="693A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Fem">eas</w>
+    <w ref="693A" lemma="caste" pos="ADV" msd="Deg=Pos">caste</w>
+    <w ref="693A" lemma="seruo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">servaverit</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="693A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="693A" lemma="unus" pos="ADJcar" msd="Case=Nom|Numb=Sing|Gend=Masc">unus</w>
+    <w ref="693A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="693A" lemma="una" pos="ADV" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">una</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="legitime" pos="ADV" msd="Deg=Pos">legitime</w>
+    <w ref="693A" lemma="duntaxat" pos="ADV" msd="Deg=Pos">duntaxat</w>
+    <w ref="693A" lemma="coniungo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">conjuncti</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="fides2" pos="NOMcom" msd="Case=Acc|Numb=Sing">fidem</w>
+    <w ref="693A" lemma="seruo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">servant</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="693A" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="693A" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="693A" lemma="mulier" pos="NOMcom" msd="Case=Dat|Numb=Sing">mulieri</w>
+    <w ref="693A" lemma="praeter2" pos="PRE" msd="MORPH=empty">praeter</w>
+    <w ref="693A" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="693A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="693A" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="693A" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="693A" lemma="uir" pos="NOMcom" msd="Case=Dat|Numb=Sing">viro</w>
+    <w ref="693A" lemma="praeter2" pos="PRE" msd="MORPH=empty">praeter</w>
+    <w ref="693A" lemma="maritus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">maritum</w>
+    <w ref="693A" lemma="ullatenus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">ullatenus</w>
+    <w ref="693A" lemma="misceo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">misceatur</w>
+    <w ref="693A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

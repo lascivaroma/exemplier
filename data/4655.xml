@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Eadmerus Cantuariensis</persName>
+      <persName xml:lang="eng">Eadmerus Cantuariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/12442856</idno>
+    </author>
+    <title xml:lang="lat">De S. Anselmi similitudinibus</title>
+    <biblScope unit="ref">PL 159, 688B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:eadmerus-cantuariensis.de-s-anselmi-similitudinibus:688B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:eadmerus-cantuariensis.de-s-anselmi-similitudinibus:688B">
+    <w ref="688B" lemma="soleo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">Solet</w>
+    <w ref="688B" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="688B" lemma="contingo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">contingere</w>
+    <w ref="688B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="688B" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">is</w>
+    <w ref="688B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="688B" lemma="luxuria" pos="NOMcom" msd="Case=Gen|Numb=Sing">luxuriae</w>
+    <w ref="688B" lemma="inquinamentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">inquinamento</w>
+    <w ref="688B" lemma="foedo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">foedatur</w>
+    <w ref="688B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="688B" lemma="interdum" pos="ADV" msd="Deg=Pos">interdum</w>
+    <w ref="688B" lemma="sui" pos="PROref" msd="Case=Acc|Numb=Sing">semetipsum</w>
+    <w ref="688B" lemma="ipse" pos="PROdem" msd="MORPH=empty">{semetipsum}</w>
+    <w ref="688B" lemma="cognosco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cognoscat</w>
+    <w ref="688B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="688B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="688B" lemma="factum" pos="NOMcom" msd="Case=Gen|Numb=Sing">facti</w>
+    <w ref="688B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="688B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="688B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

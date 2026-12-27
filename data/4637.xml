@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 166D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:166D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:166D">
+    <w ref="166D" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="166D" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="166D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="166D" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">hoc</w>
+    <w ref="166D" lemma="uterque" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">utriusque</w>
+    <w ref="166D" lemma="crimen" pos="NOMcom" msd="Case=Gen|Numb=Sing">criminis</w>
+    <w ref="166D" lemma="qualitas" pos="NOMcom" msd="Case=Nom|Numb=Sing">qualitas</w>
+    <w ref="166D" lemma="discerno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">discernatur</w>
+    <w ref="166D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="166D" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="166D" lemma="uterque" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">uterque</w>
+    <w ref="166D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="166D" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="166D" lemma="incestuose" pos="ADV" msd="Deg=Pos">incestuose</w>
+    <w ref="166D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="166D" lemma="naturaliter" pos="ADV" msd="Deg=Pos">naturaliter</w>
+    <w ref="166D" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="166D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="166D" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="166D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="166D" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Sing">muliere</w>
+    <w ref="166D" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">peccavit</w>
+    <w ref="166D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

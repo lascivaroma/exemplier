@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Lucifer Calaritanus</persName>
+      <persName xml:lang="eng">Lucifer Calaritanus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/64799542</idno>
+    </author>
+    <title xml:lang="lat">Pro S. Athanasio</title>
+    <biblScope unit="ref">PL 13, 817C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:lucifer-calaritanus.pro-s-athanasio:817C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:lucifer-calaritanus.pro-s-athanasio:817C">
+    <w ref="817C" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="817C" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">illa</w>
+    <w ref="817C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="817C" lemma="qua1" pos="ADVrel" msd="Case=Abl|Gend=Fem">qua</w>
+    <w ref="817C" lemma="soleo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">solent</w>
+    <w ref="817C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="817C" lemma="adultera" pos="NOMcom" msd="Case=Nom|Numb=Plur">adulterae</w>
+    <w ref="817C" lemma="pudicus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">pudicis</w>
+    <w ref="817C" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Beda?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Beda?)</persName>
+    </author>
+    <title xml:lang="lat">Elementa philosophiae</title>
+    <biblScope unit="ref">PL 90, 1170B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-beda.elementa-philosophiae:1170B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-beda.elementa-philosophiae:1170B">
+    <w ref="1170B" lemma="unde1" pos="ADVrel" msd="MORPH=empty">Unde</w>
+    <w ref="1170B" lemma="Uirgilius" pos="NOMpro" msd="Case=Acc|Numb=Sing|Deg=Comp">Virgilius</w>
+    <w ref="1170B" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicit</w>
+    <w ref="1170B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1170B" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="1170B" lemma="coitus" pos="NOMcom" msd="Case=Gen|Numb=Sing">coitus</w>
+    <w ref="1170B" lemma="equa" pos="NOMcom" msd="Case=Acc|Numb=Plur">equas</w>
+    <w ref="1170B" lemma="macies" pos="NOMcom" msd="Case=Abl|Numb=Sing">macie</w>
+    <w ref="1170B" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="1170B" lemma="extenuo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Adj|Voice=Pass">extenuandas</w>
+    <w ref="1170B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1170B" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="1170B" lemma="subiungo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">subjungit</w>
+    <w ref="1170B" lemma="Physicus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">Physicam</w>
+    <w ref="1170B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1170B" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="1170B" lemma="pinguis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">pinguior</w>
+    <w ref="1170B" lemma="usus" pos="NOMcom" msd="Case=Nom|Numb=Sing">usus</w>
+    <w ref="1170B" lemma="sulcus" pos="NOMcom" msd="Case=Acc|Numb=Plur">sulcos</w>
+    <w ref="1170B" lemma="oblimo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">oblimet</w>
+    <w ref="1170B" lemma="inhaereo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">inhaerentes</w>
+    <w ref="1170B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

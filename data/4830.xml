@@ -1,0 +1,58 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Benedictus diaconus</persName>
+      <persName xml:lang="eng">Benedictus diaconus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/310675940</idno>
+    </author>
+    <title xml:lang="lat">Collectio capitularium</title>
+    <biblScope unit="ref">PL 97, 773B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:benedictus-diaconus.collectio-capitularium:773B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:benedictus-diaconus.collectio-capitularium:773B">
+    <w ref="773B" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="773B" lemma="uetus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">veteri</w>
+    <w ref="773B" lemma="testamentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">testamento</w>
+    <w ref="773B" lemma="taliter" pos="ADV" msd="Deg=Pos">taliter</w>
+    <w ref="773B" lemma="lego2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">legitur</w>
+    <w ref="773B" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="773B" lemma="coitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">coitu</w>
+    <w ref="773B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="773B" lemma="pecus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">pecoribus</w>
+    <w ref="773B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="773B" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Sing">Mulier</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="773B" lemma="subcumbo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">subcubuerit</w>
+    <w ref="773B" lemma="quilibet" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">cuilibet</w>
+    <w ref="773B" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">iumento</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="simul1" pos="ADV" msd="Deg=Pos">simul</w>
+    <w ref="773B" lemma="interficio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">interficiatur</w>
+    <w ref="773B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="773B" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Masc">eo</w>
+    <w ref="773B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="773B" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="773B" lemma="nouus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Deg=Pos">novo</w>
+    <w ref="773B" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="773B" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="773B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="773B" lemma="pecus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">pecoribus</w>
+    <w ref="773B" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">coierit</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="quindecim" pos="ADJcar" msd="Case=Ind">quindecim</w>
+    <w ref="773B" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="773B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773B" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">alii</w>
+    <w ref="773B" lemma="undecim" pos="ADJcar" msd="Case=Ind">undecim</w>
+    <w ref="773B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="773B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

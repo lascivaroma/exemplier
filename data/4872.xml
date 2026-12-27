@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Tertullien</persName>
+      <persName xml:lang="eng">Tertullian, ca. 160-ca. 230</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100226395</idno>
+    </author>
+    <title xml:lang="lat">Apologeticus adversus gentes</title>
+    <biblScope unit="ref">PL 1, 314B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:tertullianus.apologeticus-adversus-gentes:314B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:tertullianus.apologeticus-adversus-gentes:314B">
+    <w ref="314B" lemma="tunc" pos="ADV" msd="Deg=Pos">Tunc</w>
+    <w ref="314B" lemma="deinde" pos="ADV" msd="Deg=Pos">deinde</w>
+    <w ref="314B" lemma="quicumque1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quocumque</w>
+    <w ref="314B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="314B" lemma="locus" pos="NOMcom" msd="Case=Abl|Numb=Sing">loco</w>
+    <w ref="314B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="314B" lemma="domus" pos="NOMcom" msd="Case=Loc|Numb=Sing">domi</w>
+    <w ref="314B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="314B" lemma="peregre" pos="ADV" msd="Deg=Pos">peregre</w>
+    <w ref="314B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="314B" lemma="trans2" pos="PRE" msd="MORPH=empty">trans</w>
+    <w ref="314B" lemma="fretum" pos="NOMcom" msd="Case=Acc|Numb=Plur">freta</w>
+    <w ref="314B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="314B" lemma="comes" pos="NOMcom" msd="Case=Nom|Numb=Sing">comes</w>
+    <w ref="314B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="314B" lemma="libido" pos="NOMcom" msd="Case=Nom|Numb=Sing">libido</w>
+    <w ref="314B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="314B" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Sing|Gend=Com">cujus</w>
+    <w ref="314B" lemma="ubique" pos="ADV" msd="Deg=Pos">ubique</w>
+    <w ref="314B" lemma="saltus2" pos="NOMcom" msd="Case=Acc|Numb=Plur">saltus</w>
+    <w ref="314B" lemma="facile" pos="ADV" msd="Deg=Pos">facile</w>
+    <w ref="314B" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">possunt</w>
+    <w ref="314B" lemma="alicubi" pos="ADV" msd="Deg=Pos">alicubi</w>
+    <w ref="314B" lemma="ignarus" pos="ADJqua" msd="Case=Dat|Numb=Plur|Gend=Com|Deg=Pos">ignaris</w>
+    <w ref="314B" lemma="filius" pos="NOMcom" msd="Case=Acc|Numb=Plur">filios</w>
+    <w ref="314B" lemma="pango" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">pangere</w>
+    <w ref="314B" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="314B" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="314B" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">aliqua</w>
+    <w ref="314B" lemma="semen1" pos="NOMcom" msd="Case=Gen|Numb=Sing">seminis</w>
+    <w ref="314B" lemma="portio" pos="NOMcom" msd="Case=Abl|Numb=Sing">portione</w>
+    <w ref="314B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

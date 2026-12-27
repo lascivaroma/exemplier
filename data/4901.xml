@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ernulfus Roffensis</persName>
+      <persName xml:lang="eng">Ernulfus Roffensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/42196703</idno>
+    </author>
+    <title xml:lang="lat">Epistola de incestis conjugiis</title>
+    <biblScope unit="ref">PL 163, 1462A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ernulfus-roffensis.epistola-de-incestis-conjugiis:1462A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ernulfus-roffensis.epistola-de-incestis-conjugiis:1462A">
+    <w ref="1462A" lemma="ex" pos="PRE" msd="MORPH=empty">Ex</w>
+    <w ref="1462A" lemma="concilium" pos="NOMcom" msd="Case=Abl|Numb=Sing">concilio</w>
+    <w ref="1462A" lemma="Mogutinus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Mogutino</w>
+    <w ref="1462A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1462A" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="1462A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1462A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1462A" lemma="uiduus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">viduam</w>
+    <w ref="1462A" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="1462A" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">duxerit</w>
+    <w ref="1462A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1462A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1462A" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="1462A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1462A" lemma="filiastra" pos="NOMcom" msd="Case=Abl|Numb=Sing">filiastra</w>
+    <w ref="1462A" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="1462A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="1462A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1462A" lemma="seu2" pos="CONsub" msd="MORPH=empty">seu</w>
+    <w ref="1462A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1462A" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Fem">duabus</w>
+    <w ref="1462A" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Plur">sororibus</w>
+    <w ref="1462A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Theodorus Cantuariensis</persName>
+      <persName xml:lang="eng">Theodorus Cantuariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/98257976</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 99, 932D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:theodorus-cantuariensis.poenitentiale:932D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:theodorus-cantuariensis.poenitentiale:932D">
+    <w ref="932D" lemma="bonus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">melius</w>
+    <w ref="932D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="932D" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="932D" lemma="facio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">facere</w>
+    <w ref="932D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="932D" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="932D" lemma="fornicor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">fornicari</w>
+    <w ref="932D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

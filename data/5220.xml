@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Hieronymus Radiolensis</persName>
+      <persName xml:lang="eng">Hieronymus Radiolensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/24538511</idno>
+    </author>
+    <title xml:lang="lat">Miracula S. Joannis Gualberti</title>
+    <biblScope unit="ref">PL 146, 865B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-radiolensis.miracula-s-joannis-gualberti:865B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-radiolensis.miracula-s-joannis-gualberti:865B">
+    <w ref="865B" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="865B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="865B" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=Fem">una</w>
+    <w ref="865B" lemma="pars" pos="NOMcom" msd="Case=Abl|Numb=Sing">parte</w>
+    <w ref="865B" lemma="malus3" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">mala</w>
+    <w ref="865B" lemma="uoluptas" pos="NOMcom" msd="Case=Nom|Numb=Sing">voluptas</w>
+    <w ref="865B" lemma="puella" pos="NOMcom" msd="Case=Nom|Numb=Sing">puella</w>
+    <w ref="865B" lemma="potior" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">potiri</w>
+    <w ref="865B" lemma="quiuis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quovis</w>
+    <w ref="865B" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="865B" lemma="cupio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">cupiebat</w>
+    <w ref="865B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

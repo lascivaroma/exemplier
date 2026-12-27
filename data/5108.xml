@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 405B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:405B">
+    <w ref="405B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="405B" lemma="paruus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">parvus</w>
+    <w ref="405B" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Sing">puer</w>
+    <w ref="405B" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="405B" lemma="magnus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Comp">majori</w>
+    <w ref="405B" lemma="opprimo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">opprimatur</w>
+    <w ref="405B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="405B" lemma="coitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">coitu</w>
+    <w ref="405B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="405B" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="405B" lemma="quinque" pos="ADJcar" msd="Case=Ind">quinque</w>
+    <w ref="405B" lemma="nox" pos="NOMcom" msd="Case=Acc|Numb=Plur">noctes</w>
+    <w ref="405B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

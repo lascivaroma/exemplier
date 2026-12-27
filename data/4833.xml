@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 821D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:821D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:821D">
+    <w ref="821D" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">Vir</w>
+    <w ref="821D" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="821D" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">duxerit</w>
+    <w ref="821D" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="821D" lemma="concumbo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">concumbere</w>
+    <w ref="821D" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="821D" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="821D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="821D" lemma="Ualens" pos="NOMpro" msd="Case=Nom|Numb=Sing">valens</w>
+    <w ref="821D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="821D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="821D" lemma="frater" pos="NOMcom" msd="Case=Nom|Numb=Sing">frater</w>
+    <w ref="821D" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="821D" lemma="clanculus" pos="NOMcom" msd="Case=Abl|Numb=Sing">clanculo</w>
+    <w ref="821D" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="821D" lemma="uitio1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">vitiaverit</w>
+    <w ref="821D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="821D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="821D" lemma="grauidus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">gravidam</w>
+    <w ref="821D" lemma="reddo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">reddiderit</w>
+    <w ref="821D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="821D" lemma="separo2" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">separentur</w>
+    <w ref="821D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ambroise</persName>
+      <persName xml:lang="eng">Ambrose, Saint, Bishop of Milan, d. 397</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100227669</idno>
+    </author>
+    <title xml:lang="lat">Apologia Prophetae David</title>
+    <biblScope unit="ref">PL 14, 866C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ambrosius-mediolanensis.apologia-prophetae-david:866C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ambrosius-mediolanensis.apologia-prophetae-david:866C">
+    <w ref="866C" lemma="denique" pos="ADV" msd="Deg=Pos">Denique</w>
+    <w ref="866C" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="866C" lemma="3" pos="ADJcar" msd="MORPH=empty">689</w>
+    <w ref="866C" lemma="puella" pos="NOMcom" msd="Case=Gen|Numb=Sing">puellae</w>
+    <w ref="866C" lemma="pater" pos="NOMcom" msd="Case=Nom|Numb=Sing">pater</w>
+    <w ref="866C" lemma="ille" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">illius</w>
+    <w ref="866C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="866C" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="866C" lemma="uis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vim</w>
+    <w ref="866C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="866C" lemma="concubitus" pos="NOMcom" msd="Case=Acc|Numb=Plur">concubitus</w>
+    <w ref="866C" lemma="nullus" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">nulli</w>
+    <w ref="866C" lemma="desponso" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">desponsata</w>
+    <w ref="866C" lemma="perfero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">pertulerit</w>
+    <w ref="866C" lemma="quinquaginta" pos="ADJcar" msd="Case=Ind">quinquaginta</w>
+    <w ref="866C" lemma="didrachma" pos="NOMcom" msd="Case=Acc|Numb=Plur">didrachmata</w>
+    <w ref="866C" lemma="argenteus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">argentea</w>
+    <w ref="866C" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">accipiet</w>
+    <w ref="866C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus (Maximus Taurinensis?)</persName>
+      <persName xml:lang="eng">Auctor incertus (Maximus Taurinensis?)</persName>
+    </author>
+    <title xml:lang="lat">Epistolae</title>
+    <biblScope unit="ref">PL 57, 939B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus-maximus-taurinensis.epistolae:939B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus-maximus-taurinensis.epistolae:939B">
+    <w ref="939B" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="939B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="939B" lemma="iam" pos="ADV" msd="Deg=Pos">jam</w>
+    <w ref="939B" lemma="ante1" pos="ADV" msd="Deg=Pos">ante</w>
+    <w ref="939B" lemma="concipio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">conceptum</w>
+    <w ref="939B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="939B" lemma="quippe1" pos="ADV" msd="MORPH=empty">quippe</w>
+    <w ref="939B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="939B" lemma="concipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">conciperet</w>
+    <w ref="939B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="939B" lemma="reseratus" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">reserata</w>
+    <w ref="939B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="939B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="939B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="939B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="939B" lemma="certe" pos="ADV" msd="Deg=Pos">certe</w>
+    <w ref="939B" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ille</w>
+    <w ref="939B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="939B" lemma="nascor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">natus</w>
+    <w ref="939B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="939B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="939B" lemma="diu" pos="ADV" msd="Deg=Pos">diu</w>
+    <w ref="939B" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">poterat</w>
+    <w ref="939B" lemma="resero1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">reserare</w>
+    <w ref="939B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="939B" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="939B" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">dicitur</w>
+    <w ref="939B" lemma="nascor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Fut|Voice=Dep">nasciturus</w>
+    <w ref="939B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="939B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="939B" lemma="etiam" pos="ADV" msd="Deg=Pos">etiam</w>
+    <w ref="939B" lemma="concipio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">concipi</w>
+    <w ref="939B" lemma="dum2" pos="CONsub" msd="MORPH=empty">dum</w>
+    <w ref="939B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="939B" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="939B" lemma="claudo1" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">clausa</w>
+    <w ref="939B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="939B" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">potuit</w>
+    <w ref="939B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="939B" lemma="omnis" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Neut">Omne</w>
+    <w ref="939B" lemma="masculinus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">masculinum</w>
+    <w ref="939B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="939B" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="939B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="939B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="939B" lemma="aperio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">aperit</w>
+    <w ref="939B" lemma="uulua" pos="NOMcom" msd="Case=Acc|Numb=Sing">vulvam</w>
+    <w ref="939B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="939B" lemma="sanctus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">sanctum</w>
+    <w ref="939B" lemma="dominus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Domino</w>
+    <w ref="939B" lemma="uoco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">vocabitur</w>
+    <w ref="939B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

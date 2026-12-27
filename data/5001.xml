@@ -1,0 +1,64 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rabanus Maurus</persName>
+      <persName xml:lang="eng">Rabanus Maurus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147534</idno>
+    </author>
+    <title xml:lang="lat">Opuscula</title>
+    <biblScope unit="ref">PL 110, 1190C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rabanus-maurus.opuscula:1190C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rabanus-maurus.opuscula:1190C">
+    <w ref="1190C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="1190C" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">acceperit</w>
+    <w ref="1190C" lemma="soror" pos="NOMcom" msd="Case=Acc|Numb=Sing">sororem</w>
+    <w ref="1190C" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="1190C" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="1190C" lemma="pater" pos="NOMcom" msd="Case=Gen|Numb=Sing">patris</w>
+    <w ref="1190C" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Masc">sui</w>
+    <w ref="1190C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1190C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="1190C" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="1190C" lemma="mater" pos="NOMcom" msd="Case=Gen|Numb=Sing">matris</w>
+    <w ref="1190C" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="1190C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1190C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1190C" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">viderit</w>
+    <w ref="1190C" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpitudinem</w>
+    <w ref="1190C" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">ejus</w>
+    <w ref="1190C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1190C" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illaque</w>
+    <w ref="1190C" lemma="que" pos="CON" msd="MORPH=empty">{illaque}</w>
+    <w ref="1190C" lemma="conspicio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">conspexerit</w>
+    <w ref="1190C" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing">fratris</w>
+    <w ref="1190C" lemma="ignominia" pos="NOMcom" msd="Case=Acc|Numb=Sing">ignominiam</w>
+    <w ref="1190C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1190C" lemma="nefarius" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">nefariam</w>
+    <w ref="1190C" lemma="res" pos="NOMcom" msd="Case=Acc|Numb=Sing">rem</w>
+    <w ref="1190C" lemma="operor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">operati</w>
+    <w ref="1190C" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="1190C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1190C" lemma="occido2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">occidentur</w>
+    <w ref="1190C" lemma="ambo2" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=Masc">ambo</w>
+    <w ref="1190C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1190C" lemma="conspectus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">conspectu</w>
+    <w ref="1190C" lemma="populus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">populi</w>
+    <w ref="1190C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1190C" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Masc">eo</w>
+    <w ref="1190C" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="1190C" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpitudinem</w>
+    <w ref="1190C" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="1190C" lemma="mutuus" pos="ADJqua" msd="Numb=Sing|Gend=Neut|Deg=Pos">mutuo</w>
+    <w ref="1190C" lemma="reuelo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">revelaverint</w>
+    <w ref="1190C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1190C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1190C" lemma="porto" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Act|Person=3">portabunt</w>
+    <w ref="1190C" lemma="iniquitas" pos="NOMcom" msd="Case=Acc|Numb=Sing">iniquitatem</w>
+    <w ref="1190C" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=Fem">suam</w>
+    <w ref="1190C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

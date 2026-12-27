@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Sextus Pompeius Festus</persName>
+      <persName xml:lang="eng">Festus, Sextus Pompeius, 2nd cent.</persName>
+      <idno type="VIAF">https://viaf.org/viaf/89123645</idno>
+    </author>
+    <title xml:lang="lat">Fragmentum de significatione verborum</title>
+    <biblScope unit="ref">PL 95, 1625B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:sextus-pompeius-festus.fragmentum-de-significatione-verborum:1625B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:sextus-pompeius-festus.fragmentum-de-significatione-verborum:1625B">
+    <w ref="1625B" lemma="Caecilius" pos="NOMpro" msd="Case=Nom|Numb=Sing">Caecilius</w>
+    <w ref="1625B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1625B" lemma="Dauus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Davo</w>
+    <w ref="1625B" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1625B" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Fem">Ea</w>
+    <w ref="1625B" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="1625B" lemma="comprimo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">compressa</w>
+    <w ref="1625B" lemma="pario2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">parit</w>
+    <w ref="1625B" lemma="hic1" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">huic</w>
+    <w ref="1625B" lemma="puer" pos="NOMcom" msd="Case=Acc|Numb=Sing">puerum</w>
+    <w ref="1625B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1625B" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="1625B" lemma="probrum" pos="NOMcom" msd="Case=Dat|Numb=Sing">probru</w>
+    <w ref="1625B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

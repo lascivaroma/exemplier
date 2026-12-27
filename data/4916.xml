@@ -1,0 +1,49 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Placidus Nonantulani</persName>
+      <persName xml:lang="eng">Placidus Nonantulani</persName>
+    </author>
+    <title xml:lang="lat">Liber de honore ecclesiae</title>
+    <biblScope unit="ref">PL 163, 669D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:placidus-nonantulani.liber-de-honore-ecclesiae:669D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:placidus-nonantulani.liber-de-honore-ecclesiae:669D">
+    <w ref="669D" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">Presbyter</w>
+    <w ref="669D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="669D" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="669D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="669D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="669D" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="669D" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">duxerit</w>
+    <w ref="669D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="669D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="669D" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="669D" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fecerit</w>
+    <w ref="669D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="669D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="669D" lemma="capitalis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos">capitale</w>
+    <w ref="669D" lemma="crimen" pos="NOMcom" msd="Case=Acc|Numb=Sing">crimen</w>
+    <w ref="669D" lemma="committo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">commiserit</w>
+    <w ref="669D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="669D" lemma="publice" pos="ADV" msd="Deg=Pos">publice</w>
+    <w ref="669D" lemma="depono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">deponatur</w>
+    <w ref="669D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="669D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="669D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="669D" lemma="monasterium" pos="NOMcom" msd="Case=Abl|Numb=Sing">monasterio</w>
+    <w ref="669D" lemma="retrudo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">retrudatur</w>
+    <w ref="669D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="669D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="669D" lemma="illic2" pos="ADV" msd="Deg=Pos">illic</w>
+    <w ref="669D" lemma="omnis" pos="PROind" msd="Case=Abl|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="669D" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Plur">diebus</w>
+    <w ref="669D" lemma="uita" pos="NOMcom" msd="Case=Gen|Numb=Sing">vitae</w>
+    <w ref="669D" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="669D" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="669D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Speculum de Scriptura sacra</title>
+    <biblScope unit="ref">PL 34, 891</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:891</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.speculum-de-scriptura-sacra:891">
+    <w ref="891" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="891" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="891" lemma="seduco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">seduxerit</w>
+    <w ref="891" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="891" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="891" lemma="necdum1" pos="ADVneg" msd="MORPH=empty">necdum</w>
+    <w ref="891" lemma="desponso" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">desponsatam</w>
+    <w ref="891" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="891" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="891" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="891" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="891" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="891" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

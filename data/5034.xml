@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Hincmarus Rhemensis</persName>
+      <persName xml:lang="eng">Hincmarus Rhemensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/41865587</idno>
+    </author>
+    <title xml:lang="lat">De divortio Lotharii et Tetbergae</title>
+    <biblScope unit="ref">PL 125, 689B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hincmarus-rhemensis.de-divortio-lotharii-et-tetbergae:689B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hincmarus-rhemensis.de-divortio-lotharii-et-tetbergae:689B">
+    <w ref="689B" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="689B" lemma="etsi2" pos="CONsub" msd="MORPH=empty">etsi</w>
+    <w ref="689B" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Fem">illa</w>
+    <w ref="689B" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="689B" lemma="flagitiosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">flagitiosa</w>
+    <w ref="689B" lemma="impuritus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">impuritas</w>
+    <w ref="689B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="689B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="689B" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="689B" lemma="parum2" pos="ADV" msd="Deg=Comp">minus</w>
+    <w ref="689B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="689B" lemma="secundum2" pos="PRE" msd="MORPH=empty">secundum</w>
+    <w ref="689B" lemma="natura" pos="NOMcom" msd="Case=Acc|Numb=Sing">naturam</w>
+    <w ref="689B" lemma="coeo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">coire</w>
+    <w ref="689B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="689B" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="689B" lemma="aduersus3" pos="PRE" msd="MORPH=empty">adversum</w>
+    <w ref="689B" lemma="natura" pos="NOMcom" msd="Case=Acc|Numb=Sing">naturam</w>
+    <w ref="689B" lemma="derelinquo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">derelinquere</w>
+    <w ref="689B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

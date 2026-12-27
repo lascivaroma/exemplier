@@ -1,0 +1,35 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Joannes Damascenus</persName>
+      <persName xml:lang="eng">Joannes Damascenus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/44435485</idno>
+    </author>
+    <title xml:lang="lat">Vita SS. Barlaam et Josaphat</title>
+    <biblScope unit="ref">PL 73, 551B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:joannes-damascenus.vita-ss-barlaam-et-josaphat:551B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:joannes-damascenus.vita-ss-barlaam-et-josaphat:551B">
+    <w ref="551B" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Masc">Quem</w>
+    <w ref="551B" lemma="item" pos="ADV" msd="Deg=Pos">item</w>
+    <w ref="551B" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="551B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="551B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="551B" lemma="Uenus" pos="NOMpro" msd="Case=Acc|Numb=Sing">Venerem</w>
+    <w ref="551B" lemma="constupro" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">constupraret</w>
+    <w ref="551B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="551B" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="551B" lemma="puer" pos="NOMcom" msd="Case=Abl|Numb=Sing">puero</w>
+    <w ref="551B" lemma="Cupido" pos="NOMpro" msd="Case=Abl|Numb=Sing">Cupidine</w>
+    <w ref="551B" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="551B" lemma="Uulcanus" pos="NOMpro" msd="Case=Abl|Numb=Sing">Vulcano</w>
+    <w ref="551B" lemma="uinculum" pos="NOMcom" msd="Case=Abl|Numb=Plur">vinculis</w>
+    <w ref="551B" lemma="astringo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">astrictum</w>
+    <w ref="551B" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fuisse</w>
+    <w ref="551B" lemma="dico2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicunt</w>
+    <w ref="551B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

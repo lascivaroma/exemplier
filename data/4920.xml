@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Palladius</persName>
+      <persName xml:lang="eng">Palladius Bishop of Aspuna ca. 430</persName>
+      <idno type="VIAF">https://viaf.org/viaf/61550437</idno>
+    </author>
+    <title xml:lang="lat">Historia Lausiaca</title>
+    <biblScope unit="ref">PL 73, 1130A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:palladius-helenopolitanus.historia-lausiaca:1130A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:palladius-helenopolitanus.historia-lausiaca:1130A">
+    <w ref="1130A" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">Quam</w>
+    <w ref="1130A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1130A" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=1">accepissem</w>
+    <w ref="1130A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1130A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="1130A" lemma="admoueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">admoveo</w>
+    <w ref="1130A" lemma="meus" pos="PROpos" msd="Case=Abl|Numb=Plur|Gend=Com">meis</w>
+    <w ref="1130A" lemma="genitalia" pos="NOMcom" msd="Case=Abl|Numb=Plur">genitalibus</w>
+    <w ref="1130A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1130A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1130A" lemma="uel1" pos="ADV" msd="Deg=Pos">vel</w>
+    <w ref="1130A" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="1130A" lemma="morsus" pos="NOMcom" msd="Case=Nom|Numb=Sing">morsus</w>
+    <w ref="1130A" lemma="morior" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=1">morerer</w>
+    <w ref="1130A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

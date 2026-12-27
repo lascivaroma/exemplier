@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Alulfus Tornacensis</persName>
+      <persName xml:lang="eng">Alulfus Tornacensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/17561765</idno>
+    </author>
+    <title xml:lang="lat">Expositio Novi Testamenti</title>
+    <biblScope unit="ref">PL 79, 1146D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:alulfus-tornacensis.expositio-novi-testamenti:1146D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:alulfus-tornacensis.expositio-novi-testamenti:1146D">
+    <w ref="1146D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">Quod</w>
+    <w ref="1146D" lemma="tamen" pos="ADV" msd="Deg=Pos">tamen</w>
+    <w ref="1146D" lemma="plerumque" pos="ADV" msd="Deg=Pos">plerumque</w>
+    <w ref="1146D" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="1146D" lemma="locus" pos="NOMcom" msd="Case=Abl|Numb=Sing">loco</w>
+    <w ref="1146D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="1146D" lemma="ordo" pos="NOMcom" msd="Case=Abl|Numb=Sing">ordine</w>
+    <w ref="1146D" lemma="concupisco" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">concupiscentis</w>
+    <w ref="1146D" lemma="discerno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">discernitur</w>
+    <w ref="1146D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1146D" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="1146D" lemma="scilicet" pos="ADV" msd="Deg=Pos">scilicet</w>
+    <w ref="1146D" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="1146D" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">hunc</w>
+    <w ref="1146D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1146D" lemma="sacrum" pos="NOMcom" msd="Case=Abl|Numb=Sing|Gend=MascNeut">sacro</w>
+    <w ref="1146D" lemma="ordo" pos="NOMcom" msd="Case=Abl|Numb=Sing">ordine</w>
+    <w ref="1146D" lemma="studiosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">studiosa</w>
+    <w ref="1146D" lemma="concupisco" pos="VER" msd="Case=Nom|Numb=Sing|Mood=Par|Tense=Pres|Voice=Act">concupiscentia</w>
+    <w ref="1146D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1146D" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="1146D" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">illum</w>
+    <w ref="1146D" lemma="adulterium" pos="NOMcom" msd="Case=Gen|Numb=Sing">adulterii</w>
+    <w ref="1146D" lemma="inquino" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquinat</w>
+    <w ref="1146D" lemma="culpa" pos="NOMcom" msd="Case=Nom|Numb=Sing">culpa</w>
+    <w ref="1146D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

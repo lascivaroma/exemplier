@@ -1,0 +1,124 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Cogitosus</persName>
+      <persName xml:lang="eng">Cogitosus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/303758261</idno>
+    </author>
+    <title xml:lang="lat">Vita Brigidae</title>
+    <biblScope unit="ref">PL 72, 785A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:cogitosus.vita-brigidae:785A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:cogitosus.vita-brigidae:785A">
+    <w ref="785A" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">Quidam</w>
+    <w ref="785A" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="785A" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="785A" lemma="saecularis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">saecularis</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="785A" lemma="gens" pos="NOMcom" msd="Case=Abl|Numb=Sing">gente</w>
+    <w ref="785A" lemma="nobilis2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">nobilis</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="785A" lemma="dolosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">dolosus</w>
+    <w ref="785A" lemma="mos" pos="NOMcom" msd="Case=Abl|Numb=Plur">moribus</w>
+    <w ref="785A" lemma="exardesco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">exardescens</w>
+    <w ref="785A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="785A" lemma="quidam" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">cujusdam</w>
+    <w ref="785A" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Sing">feminae</w>
+    <w ref="785A" lemma="concupiscentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">concupiscentiam</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="785A" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quo</w>
+    <w ref="785A" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="785A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="785A" lemma="concubitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">concubitu</w>
+    <w ref="785A" lemma="fruor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">frui</w>
+    <w ref="785A" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">posset</w>
+    <w ref="785A" lemma="callide" pos="ADV" msd="Deg=Pos">callide</w>
+    <w ref="785A" lemma="cogito" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">cogitans</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="785A" lemma="sentis" pos="NOMcom" msd="Case=Acc|Numb=Sing">sentem</w>
+    <w ref="785A" lemma="argenteus2" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">argenteam</w>
+    <w ref="785A" lemma="pretiosus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">pretiosam</w>
+    <w ref="785A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="785A" lemma="depositum" pos="NOMcom" msd="Case=Acc|Numb=Sing">depositum</w>
+    <w ref="785A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="785A" lemma="commendo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">commendans</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="785A" lemma="dolose" pos="ADV" msd="Deg=Pos">dolose</w>
+    <w ref="785A" lemma="retraho" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">retraxit</w>
+    <w ref="785A" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="785A" lemma="ignoro" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">ignorante</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="785A" lemma="iacio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">jecit</w>
+    <w ref="785A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="785A" lemma="mare" pos="NOMcom" msd="Case=Acc|Numb=Sing">mare</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="785A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="785A" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="785A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="785A" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">posset</w>
+    <w ref="785A" lemma="reddo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">reddere</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="785A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">esset</w>
+    <w ref="785A" lemma="ancilla" pos="NOMcom" msd="Case=Nom|Numb=Sing">ancilla</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="785A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="785A" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="785A" lemma="utor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">uteretur</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="785A" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">vellet</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="amplexus" pos="NOMcom" msd="Case=Abl|Numb=Plur">amplexibus</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="machinor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">machinatus</w>
+    <w ref="785A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="785A" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="785A" lemma="perficio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">perficere</w>
+    <w ref="785A" lemma="malum1" pos="NOMcom" msd="Case=Acc|Numb=Sing">malum</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="nullus" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">nulla</w>
+    <w ref="785A" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">alia</w>
+    <w ref="785A" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Sing">re</w>
+    <w ref="785A" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="785A" lemma="redemptio" pos="NOMcom" msd="Case=Abl|Numb=Sing">redemptione</w>
+    <w ref="785A" lemma="placatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">placatus</w>
+    <w ref="785A" lemma="fio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">fieri</w>
+    <w ref="785A" lemma="possum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">posse</w>
+    <w ref="785A" lemma="dico2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">dicens</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="785A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="785A" lemma="proprius" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">propria</w>
+    <w ref="785A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="785A" lemma="sente" pos="NOMcom" msd="Case=Abl|Numb=Sing">sente</w>
+    <w ref="785A" lemma="argenteus2" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">argentea</w>
+    <w ref="785A" lemma="reddo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">reddita</w>
+    <w ref="785A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="785A" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="785A" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="785A" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="785A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="785A" lemma="seruitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">servitutem</w>
+    <w ref="785A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="785A" lemma="redigo" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">redacta</w>
+    <w ref="785A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="785A" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="785A" lemma="culpabilis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">culpabili</w>
+    <w ref="785A" lemma="fragilis" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">fragilis</w>
+    <w ref="785A" lemma="concupiscentia" pos="NOMcom" msd="Case=Gen|Numb=Sing">concupiscentiae</w>
+    <w ref="785A" lemma="utor" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Dep|Person=3">uteretur</w>
+    <w ref="785A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Cummianus Hibernus</persName>
+      <persName xml:lang="eng">Cummianus Hibernus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/79058708</idno>
+    </author>
+    <title xml:lang="lat">De mensura poenitentiarum</title>
+    <biblScope unit="ref">PL 87, 986B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:986B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:986B">
+    <w ref="986B" lemma="Clericus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Clericus</w>
+    <w ref="986B" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="986B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">fornicans</w>
+    <w ref="986B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="986B" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="986B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="986B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="986B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="986B" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="986B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="986B" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="986B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

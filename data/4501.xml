@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Abedoc</persName>
+      <persName xml:lang="eng">Abedoc</persName>
+      <idno type="VIAF">https://viaf.org/viaf/39767331</idno>
+    </author>
+    <title xml:lang="lat">Canones Hibernenses</title>
+    <biblScope unit="ref">PL 96, 1318B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:abedoc.canones-hibernenses:1318B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:abedoc.canones-hibernenses:1318B">
+    <w ref="1318B" lemma="cum2" pos="PRE" msd="MORPH=empty">Cum</w>
+    <w ref="1318B" lemma="mulier" pos="NOMcom" msd="Case=Abl|Numb=Sing">muliere</w>
+    <w ref="1318B" lemma="desponso" pos="VER" msd="Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">desponsata</w>
+    <w ref="1318B" lemma="Christus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Christo</w>
+    <w ref="1318B" lemma="maritus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">maritove</w>
+    <w ref="1318B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1318B" lemma="siue1" pos="CONcoo" msd="MORPH=empty">sive</w>
+    <w ref="1318B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1318B" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">jumento</w>
+    <w ref="1318B" lemma="uel2" pos="CONcoo" msd="Deg=Pos">vel</w>
+    <w ref="1318B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1318B" lemma="masculus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">masculo</w>
+    <w ref="1318B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">fornicantes</w>
+    <w ref="1318B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1318B" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1318B" lemma="reliquus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut">reliquo</w>
+    <w ref="1318B" lemma="morior" pos="VER" msd="Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">mortui</w>
+    <w ref="1318B" lemma="mundus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">mundo</w>
+    <w ref="1318B" lemma="deus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Deo</w>
+    <w ref="1318B" lemma="uiuo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">vivant</w>
+    <w ref="1318B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

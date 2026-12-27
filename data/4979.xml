@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Marius Victorinus</persName>
+      <persName xml:lang="eng">Marius Victorinus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/89512766</idno>
+    </author>
+    <title xml:lang="lat">Adversus Arium</title>
+    <biblScope unit="ref">PL 8, 1121D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:marius-victorinus.adversus-arium:1121D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:marius-victorinus.adversus-arium:1121D">
+    <w ref="1121D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="1121D" lemma="mas" pos="NOMcom" msd="Case=Nom|Numb=Sing">mas</w>
+    <w ref="1121D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1121D" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="1121D" lemma="uenereus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">venereae</w>
+    <w ref="1121D" lemma="cupiditas" pos="NOMcom" msd="Case=Gen|Numb=Sing">cupiditatis</w>
+    <w ref="1121D" lemma="effusio" pos="NOMcom" msd="Case=Nom|Numb=Sing">effusio</w>
+    <w ref="1121D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

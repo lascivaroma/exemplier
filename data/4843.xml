@@ -1,0 +1,69 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Theodulfus Aurelianensis</persName>
+      <persName xml:lang="eng">Theodulfus Aurelianensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/72751795</idno>
+    </author>
+    <title xml:lang="lat">Capitulare ad eosdem</title>
+    <biblScope unit="ref">PL 105, 216A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:theodulfus-aurelianensis.capitulare-ad-eosdem:216A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:theodulfus-aurelianensis.capitulare-ad-eosdem:216A">
+    <w ref="216A" lemma="similis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">Similis</w>
+    <w ref="216A" lemma="forma" pos="NOMcom" msd="Case=Nom|Numb=Sing">forma</w>
+    <w ref="216A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="216A" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="216A" lemma="diaconus" pos="NOMcom" msd="Case=Abl|Numb=Plur">diaconis</w>
+    <w ref="216A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="216A" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="216A" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="216A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="216A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="216A" lemma="sacer" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">sacris</w>
+    <w ref="216A" lemma="ordo" pos="NOMcom" msd="Case=Abl|Numb=Plur">ordinibus</w>
+    <w ref="216A" lemma="constituo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">constituti</w>
+    <w ref="216A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="216A" lemma="obseruo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Adj|Voice=Pass">observanda</w>
+    <w ref="216A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="216A" lemma="ita" pos="ADV" msd="Deg=Pos">ita</w>
+    <w ref="216A" lemma="uidelicet" pos="ADV" msd="Deg=Pos">videlicet</w>
+    <w ref="216A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="216A" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="216A" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="216A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="216A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="216A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="216A" lemma="adulterium" pos="NOMcom" msd="Case=Abl|Numb=Sing">adulterio</w>
+    <w ref="216A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="216A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="216A" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">fornicatione</w>
+    <w ref="216A" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="216A" lemma="quinque" pos="ADJcar" msd="Case=Ind">quinque</w>
+    <w ref="216A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="216A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="216A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="216A" lemma="sodomiticus" pos="ADJqua" msd="Case=Abl|Numb=Sing">sodomitico</w>
+    <w ref="216A" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="216A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="216A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="216A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="216A" lemma="adulterium" pos="NOMcom" msd="Case=Abl|Numb=Sing">adulterio</w>
+    <w ref="216A" lemma="quinque" pos="ADJcar" msd="Case=Ind">quinque</w>
+    <w ref="216A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="216A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="216A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="216A" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">fornicatione</w>
+    <w ref="216A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="216A" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="216A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="216A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="216A" lemma="sodomiticus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">sodomitico</w>
+    <w ref="216A" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="216A" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="216A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

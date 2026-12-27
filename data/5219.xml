@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Diplomata</title>
+    <biblScope unit="ref">PL 96, 1508A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.diplomata-8602:1508A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.diplomata-8602:1508A">
+    <w ref="1508A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1508A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1508A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1508A" lemma="filiastra" pos="NOMcom" msd="Case=Abl|Numb=Sing">filiastra</w>
+    <w ref="1508A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="1508A" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="1508A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1508A" lemma="similis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">simili</w>
+    <w ref="1508A" lemma="sententia" pos="NOMcom" msd="Case=Abl|Numb=Sing">sententia</w>
+    <w ref="1508A" lemma="sto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">stare</w>
+    <w ref="1508A" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="1508A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

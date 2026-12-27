@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Prudentius</persName>
+      <persName xml:lang="eng">Prudentius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/2485460</idno>
+    </author>
+    <title xml:lang="lat">Carmina</title>
+    <biblScope unit="ref">PL 59, 1033B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:prudentius.carmina:1033B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:prudentius.carmina:1033B">
+    <w ref="1033B" lemma="captiuus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">Captivasque</w>
+    <w ref="1033B" lemma="que" pos="CON" msd="MORPH=empty">{Captivasque}</w>
+    <w ref="1033B" lemma="traho" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">trahi</w>
+    <w ref="1033B" lemma="regno" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">regnante</w>
+    <w ref="1033B" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="1033B" lemma="dos" pos="NOMcom" msd="Case=Acc|Numb=Plur">dotes</w>
+    <w ref="1033B" lemma="!" pos="PUNC" msd="MORPH=empty">!</w>
+  </quote>
+</div>

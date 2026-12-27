@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 175A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:175A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:175A">
+    <w ref="175A" lemma="quod1" pos="CONcoo" msd="MORPH=empty">Quod</w>
+    <w ref="175A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="175A" lemma="osculum" pos="NOMcom" msd="Case=Nom|Numb=Sing">osculum</w>
+    <w ref="175A" lemma="tam" pos="ADV" msd="Deg=Pos">tam</w>
+    <w ref="175A" lemma="austerus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">austerae</w>
+    <w ref="175A" lemma="ultio" pos="NOMcom" msd="Case=Gen|Numb=Sing">ultionis</w>
+    <w ref="175A" lemma="supplicium" pos="NOMcom" msd="Case=Abl|Numb=Sing">supplicio</w>
+    <w ref="175A" lemma="plecto1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">plectitur</w>
+    <w ref="175A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="175A" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ipsa</w>
+    <w ref="175A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="175A" lemma="alius" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">alio</w>
+    <w ref="175A" lemma="contaminatio" pos="NOMcom" msd="Case=Nom|Numb=Sing">contaminatio</w>
+    <w ref="175A" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="175A" lemma="mereor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">meretur</w>
+    <w ref="175A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

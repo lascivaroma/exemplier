@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Isidore de Séville</persName>
+      <persName xml:lang="eng">Isidore, of Seville, Saint, d. 636</persName>
+      <idno type="VIAF">https://viaf.org/viaf/803890</idno>
+    </author>
+    <title xml:lang="lat">Etymologiae</title>
+    <biblScope unit="ref">PL 82, 659B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:isidorus-hispalensis.etymologiae:659B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:isidorus-hispalensis.etymologiae:659B">
+    <w ref="659B" lemma="nam" pos="CONcoo" msd="MORPH=empty">Nam</w>
+    <w ref="659B" lemma="mollities" pos="NOMcom" msd="Case=Acc|Numb=Sing">mollitiem</w>
+    <w ref="659B" lemma="Liber" pos="NOMpro" msd="Case=Dat|Numb=Sing">Libero</w>
+    <w ref="659B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="659B" lemma="Uenus" pos="NOMpro" msd="Case=Dat|Numb=Sing">Veneri</w>
+    <w ref="659B" lemma="immolo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Impa|Voice=Act|Person=3">immolabant</w>
+    <w ref="659B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="659B" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">illi</w>
+    <w ref="659B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="659B" lemma="sexus" pos="NOMcom" msd="Case=Acc|Numb=Sing">sexum</w>
+    <w ref="659B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="659B" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">illi</w>
+    <w ref="659B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="659B" lemma="flexus" pos="NOMcom" msd="Case=Acc|Numb=Sing">flexum</w>
+    <w ref="659B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="659B" lemma="dissoluo" pos="VER" msd="Case=Abl|Numb=Plur|Gend=Com|Mood=Par|Tense=Perf|Voice=Pass">dissolutis</w>
+    <w ref="659B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

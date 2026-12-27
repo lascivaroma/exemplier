@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Arnobe</persName>
+      <persName xml:lang="eng">Arnobius, of Sicca</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100902203</idno>
+    </author>
+    <title xml:lang="lat">Disputationes adversus gentes</title>
+    <biblScope unit="ref">PL 5, 947A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:947A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:947A">
+    <w ref="947A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="947A" lemma="idcirco" pos="ADV" msd="Deg=Pos">idcirco</w>
+    <w ref="947A" lemma="addo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">additas</w>
+    <w ref="947A" lemma="genitalis" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos">genitalium</w>
+    <w ref="947A" lemma="membrum" pos="NOMcom" msd="Case=Gen|Numb=Plur">membrorum</w>
+    <w ref="947A" lemma="pars" pos="NOMcom" msd="Case=Acc|Numb=Plur">partes</w>
+    <w ref="947A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="947A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="947A" lemma="sufficio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">sufficere</w>
+    <w ref="947A" lemma="proles" pos="NOMcom" msd="Case=Acc|Numb=Sing">prolem</w>
+    <w ref="947A" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">possent</w>
+    <w ref="947A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="947A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="947A" lemma="nouus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">nova</w>
+    <w ref="947A" lemma="quisque2" pos="PROind" msd="MORPH=empty">quaque</w>
+    <w ref="947A" lemma="suborio" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">suboriente</w>
+    <w ref="947A" lemma="foetura" pos="NOMcom" msd="Case=Abl|Numb=Sing">foetura</w>
+    <w ref="947A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="947A" lemma="quisquis1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Neut">quidquid</w>
+    <w ref="947A" lemma="prior" pos="ADJord" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">prior</w>
+    <w ref="947A" lemma="aetas" pos="NOMcom" msd="Case=Nom|Numb=Sing">aetas</w>
+    <w ref="947A" lemma="aufero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">abstulisset</w>
+    <w ref="947A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="947A" lemma="recidiuus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">recidiva</w>
+    <w ref="947A" lemma="substitutio" pos="NOMcom" msd="Case=Nom|Numb=Sing">substitutio</w>
+    <w ref="947A" lemma="subrogo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">subrogaret</w>
+    <w ref="947A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

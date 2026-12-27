@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 931D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:931D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:931D">
+    <w ref="931D" lemma="Episcopus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Episcopus</w>
+    <w ref="931D" lemma="fornicatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">fornicationem</w>
+    <w ref="931D" lemma="facio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">faciens</w>
+    <w ref="931D" lemma="naturalis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">naturalem</w>
+    <w ref="931D" lemma="12" pos="ADJcar" msd="MORPH=empty">XII</w>
+    <w ref="931D" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="931D" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="931D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="931D" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="931D" lemma="10" pos="ADJcar" msd="MORPH=empty">X</w>
+    <w ref="931D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="931D" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="931D" lemma="9" pos="ADJcar" msd="MORPH=empty">IX</w>
+    <w ref="931D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="931D" lemma="subdiaconus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">subdiaconus</w>
+    <w ref="931D" lemma="octo" pos="ADJcar" msd="Case=Ind">octo</w>
+    <w ref="931D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="931D" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing">clericus</w>
+    <w ref="931D" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="931D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="931D" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="931D" lemma="sex" pos="ADJcar" msd="Case=Ind">sex</w>
+    <w ref="931D" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="931D" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="931D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

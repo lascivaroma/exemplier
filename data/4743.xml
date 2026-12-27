@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Cosmas Pragensis</persName>
+      <persName xml:lang="eng">Cosmas Pragensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/54247588</idno>
+    </author>
+    <title xml:lang="lat">Chronica Bohemorum</title>
+    <biblScope unit="ref">PL 166, 209B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:cosmas-pragensis.chronica-bohemorum:209B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:cosmas-pragensis.chronica-bohemorum:209B">
+    <w ref="209B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="209B" lemma="illico" pos="ADV" msd="Deg=Pos">ilico</w>
+    <w ref="209B" lemma="capio2" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">captus</w>
+    <w ref="209B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="209B" lemma="oculus" pos="NOMcom" msd="Case=Abl|Numb=Plur">oculis</w>
+    <w ref="209B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="209B" lemma="mentula" pos="NOMcom" msd="Case=Abl|Numb=Sing">mentula</w>
+    <w ref="209B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="209B" lemma="priuatus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">privatus</w>
+    <w ref="209B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

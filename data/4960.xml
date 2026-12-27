@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Abaelardus</persName>
+      <persName xml:lang="eng">Petrus Abaelardus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/88995118</idno>
+    </author>
+    <title xml:lang="lat">Epistolae</title>
+    <biblScope unit="ref">PL 178, 286A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-abaelardus.epistolae:286A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-abaelardus.epistolae:286A">
+    <w ref="286A" lemma="item" pos="ADV" msd="Deg=Pos">item</w>
+    <w ref="286A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="286A" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="286A" lemma="muliebris" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Pos">Muliebre</w>
+    <w ref="286A" lemma="corpus" pos="NOMcom" msd="Case=Nom|Numb=Sing">corpus</w>
+    <w ref="286A" lemma="creber" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">crebris</w>
+    <w ref="286A" lemma="purgatio" pos="NOMcom" msd="Case=Abl|Numb=Plur">purgationibus</w>
+    <w ref="286A" lemma="depuro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">depuratum</w>
+    <w ref="286A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="286A" lemma="multus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Comp">pluribus</w>
+    <w ref="286A" lemma="consero2" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">consertum</w>
+    <w ref="286A" lemma="foramen" pos="NOMcom" msd="Case=Abl|Numb=Plur">foraminibus</w>
+    <w ref="286A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="286A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="286A" lemma="pateo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">pateat</w>
+    <w ref="286A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="286A" lemma="meatus" pos="NOMcom" msd="Case=Acc|Numb=Plur">meatus</w>
+    <w ref="286A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="286A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="286A" lemma="uia" pos="NOMcom" msd="Case=Acc|Numb=Plur">vias</w>
+    <w ref="286A" lemma="praebeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">praebeat</w>
+    <w ref="286A" lemma="humor" pos="NOMcom" msd="Case=Dat|Numb=Sing">humori</w>
+    <w ref="286A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="286A" lemma="egestio" pos="NOMcom" msd="Case=Gen|Numb=Sing">egestionis</w>
+    <w ref="286A" lemma="exitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">exitum</w>
+    <w ref="286A" lemma="confluens" pos="ADJqua" msd="Case=Dat|Numb=Sing|Gend=Com|Deg=Pos">confluenti</w>
+    <w ref="286A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

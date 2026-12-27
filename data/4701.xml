@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Jérôme</persName>
+      <persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147024</idno>
+    </author>
+    <title xml:lang="lat">Liber Deuteronomii</title>
+    <biblScope unit="ref">PL 28, 410A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-stridonensis-879.liber-deuteronomii:410A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-stridonensis-879.liber-deuteronomii:410A">
+    <w ref="410A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="410A" lemma="inuenio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">invenerit</w>
+    <w ref="410A" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="410A" lemma="puella" pos="NOMcom" msd="Case=Acc|Numb=Sing">puellam</w>
+    <w ref="410A" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Sing">virginem</w>
+    <w ref="410A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="410A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="410A" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="410A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="410A" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="410A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

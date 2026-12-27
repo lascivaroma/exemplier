@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Jérôme</persName>
+      <persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147024</idno>
+    </author>
+    <title xml:lang="lat">Epistolae</title>
+    <biblScope unit="ref">PL 22, 728</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-stridonensis-879.epistolae:728</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-stridonensis-879.epistolae:728">
+    <w ref="728" lemma="comedo2" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Comedant</w>
+    <w ref="728" lemma="caro1" pos="NOMcom" msd="Case=Nom|Numb=Plur">carnes</w>
+    <w ref="728" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="728" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="728" lemma="caro1" pos="NOMcom" msd="Case=Dat|Numb=Sing">carni</w>
+    <w ref="728" lemma="seruio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">serviunt</w>
+    <w ref="728" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="728" lemma="qui1" pos="PROrel" msd="Case=Gen|Numb=Plur|Gend=Fem">quarum</w>
+    <w ref="728" lemma="feruor" pos="NOMcom" msd="Case=Nom|Numb=Sing">fervor</w>
+    <w ref="728" lemma="despumo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">despumat</w>
+    <w ref="728" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="728" lemma="coitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">coitum</w>
+    <w ref="728" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="728" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="728" lemma="maritus1" pos="NOMcom" msd="Case=Dat|Numb=Plur">maritis</w>
+    <w ref="728" lemma="alligo2" pos="VER" msd="Case=Dat|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">alligatae</w>
+    <w ref="728" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="728" lemma="generatio" pos="NOMcom" msd="Case=Dat|Numb=Sing">generationi</w>
+    <w ref="728" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="728" lemma="liberi" pos="NOMcom" msd="Case=Dat|Numb=Plur">liberis</w>
+    <w ref="728" lemma="do" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dant</w>
+    <w ref="728" lemma="opera" pos="NOMcom" msd="Case=Acc|Numb=Sing">operam</w>
+    <w ref="728" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

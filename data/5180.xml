@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rabanus Maurus</persName>
+      <persName xml:lang="eng">Rabanus Maurus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147534</idno>
+    </author>
+    <title xml:lang="lat">Expositiones in Leviticum</title>
+    <biblScope unit="ref">PL 108, 466A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rabanus-maurus.expositiones-in-leviticum:466A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rabanus-maurus.expositiones-in-leviticum:466A">
+    <w ref="466A" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="466A" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="466A" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="466A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="466A" lemma="nurus" pos="NOMcom" msd="Case=Abl|Numb=Sing">nuru</w>
+    <w ref="466A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=Fem">sua</w>
+    <w ref="466A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="466A" lemma="uterque" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">uterque</w>
+    <w ref="466A" lemma="morior" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">moriantur</w>
+    <w ref="466A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="466A" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="466A" lemma="scelus" pos="NOMcom" msd="Case=Acc|Numb=Sing">scelus</w>
+    <w ref="466A" lemma="operor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">operati</w>
+    <w ref="466A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="466A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

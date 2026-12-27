@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Fragmenta ex collectoribus canonum</title>
+    <biblScope unit="ref">PL 99, 976A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:976A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:976A">
+    <w ref="976A" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Deg=Pos">Clericus</w>
+    <w ref="976A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="976A" lemma="talis" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Com">tali</w>
+    <w ref="976A" lemma="puella" pos="NOMcom" msd="Case=Abl|Numb=Sing">puella</w>
+    <w ref="976A" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="976A" lemma="uotum" pos="NOMcom" msd="Case=Abl|Numb=Sing">voto</w>
+    <w ref="976A" lemma="monachus" pos="NOMcom" msd="Case=Gen|Numb=Sing">monachi</w>
+    <w ref="976A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="976A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="976A" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="976A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="976A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="976A" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="976A" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Sing">annum</w>
+    <w ref="976A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="976A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

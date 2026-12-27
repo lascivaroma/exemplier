@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 922D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:922D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:922D">
+    <w ref="922D" lemma="cAPentum" pos="NOMcom" msd="Case=Ind">CAP.</w>
+    <w ref="922D" lemma="mille" pos="UNK" msd="MORPH=empty">{CAP.}</w>
+    <w ref="922D" lemma="3" pos="ADJcar" msd="MORPH=empty">20</w>
+    <w ref="922D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="922D" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="922D" lemma="-" pos="PUNC" msd="MORPH=empty">-</w>
+    <w ref="922D" lemma="de" pos="PRE" msd="MORPH=empty">De</w>
+    <w ref="922D" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">illo</w>
+    <w ref="922D" lemma="coniugo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">conjugato</w>
+    <w ref="922D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="922D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="922D" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="922D" lemma="matertera" pos="NOMcom" msd="Case=Gen|Numb=Sing">materterae</w>
+    <w ref="922D" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=Fem">suae</w>
+    <w ref="922D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="922D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="922D" lemma="auunculus" pos="NOMcom" msd="Case=Gen|Numb=Sing">avunculi</w>
+    <w ref="922D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="922D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="922D" lemma="amita" pos="NOMcom" msd="Case=Gen|Numb=Sing">amitae</w>
+    <w ref="922D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="922D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="922D" lemma="patruus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">patrui</w>
+    <w ref="922D" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="922D" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="922D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="922D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

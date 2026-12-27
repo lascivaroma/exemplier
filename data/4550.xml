@@ -1,0 +1,32 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 169B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:169B">
+    <w ref="169B" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopus</w>
+    <w ref="169B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="169B" lemma="quadrupes1" pos="NOMcom" msd="Case=Abl|Numb=Sing">quadrupede</w>
+    <w ref="169B" lemma="pecco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">peccans</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="169B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="169B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="169B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="169B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="169B" lemma="gradus" pos="NOMcom" msd="Case=Acc|Numb=Sing">gradum</w>
+    <w ref="169B" lemma="amitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">amittat</w>
+    <w ref="169B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

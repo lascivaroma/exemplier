@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ennodius Ticinensis</persName>
+      <persName xml:lang="eng">Ennodius Ticinensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/54156687</idno>
+    </author>
+    <title xml:lang="lat">Dictiones</title>
+    <biblScope unit="ref">PL 63, 295B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ennodius-ticinensis.dictiones:295B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ennodius-ticinensis.dictiones:295B">
+    <w ref="295B" lemma="uideo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">Vident</w>
+    <w ref="295B" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">illi</w>
+    <w ref="295B" lemma="oculus" pos="NOMcom" msd="Case=Nom|Numb=Plur">oculi</w>
+    <w ref="295B" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="295B" lemma="turpis" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Neut|Deg=Pos">turpia</w>
+    <w ref="295B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="295B" lemma="detestor" pos="VER" msd="Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">detestati</w>
+    <w ref="295B" lemma="iungo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">junctos</w>
+    <w ref="295B" lemma="quidam" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">quadam</w>
+    <w ref="295B" lemma="obscenitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">obscenitatis</w>
+    <w ref="295B" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="295B" lemma="complector" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">complexus</w>
+    <w ref="295B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

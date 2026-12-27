@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 403D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:403D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:403D">
+    <w ref="403D" lemma="Sacerdos" pos="NOMpro" msd="Case=Nom|Numb=Sing">Sacerdos</w>
+    <w ref="403D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="403D" lemma="impure" pos="ADV" msd="Deg=Pos">impure</w>
+    <w ref="403D" lemma="loquor" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">loquitur</w>
+    <w ref="403D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="403D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="403D" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="403D" lemma="uisus" pos="NOMcom" msd="Case=Abl|Numb=Sing">visu</w>
+    <w ref="403D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="403D" lemma="aspectus" pos="NOMcom" msd="Case=Abl|Numb=Sing">aspectu</w>
+    <w ref="403D" lemma="mulier" pos="NOMcom" msd="Case=Gen|Numb=Sing">mulieris</w>
+    <w ref="403D" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="403D" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">polluit</w>
+    <w ref="403D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="403D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="403D" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="403D" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="403D" lemma="purgo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">purgat</w>
+    <w ref="403D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="403D" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="403D" lemma="uiginti" pos="ADJcar" msd="Case=Ind">viginti</w>
+    <w ref="403D" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="403D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

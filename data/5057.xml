@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gualterus de Castellione</persName>
+      <persName xml:lang="eng">Gualterus de Castellione</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100212859</idno>
+    </author>
+    <title xml:lang="lat">Alexandreis</title>
+    <biblScope unit="ref">PL 209, 490D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gualterus-de-castellione.alexandreis:490D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gualterus-de-castellione.alexandreis:490D">
+    <w ref="490D" lemma="uis" pos="NOMcom" msd="Case=Acc|Numb=Sing">Vim</w>
+    <w ref="490D" lemma="patior" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">patitur</w>
+    <w ref="490D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="490D" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">coit</w>
+    <w ref="490D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="490D" lemma="patulum" pos="NOMcom" msd="Case=Abl|Numb=Sing">patulo</w>
+    <w ref="490D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="490D" lemma="tracto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">tractatque</w>
+    <w ref="490D" lemma="que" pos="CON" msd="MORPH=empty">{tractatque}</w>
+    <w ref="490D" lemma="pudendus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">pudenda</w>
+  </quote>
+</div>

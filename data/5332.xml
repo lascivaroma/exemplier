@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gratianus</persName>
+      <persName xml:lang="eng">Gratianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33242385</idno>
+    </author>
+    <title xml:lang="lat">Concordia discordantium canonum</title>
+    <biblScope unit="ref">PL 187, 1441B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1441B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1441B">
+    <w ref="1441B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1441B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1441B" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Sing">sacerdos</w>
+    <w ref="1441B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1441B" lemma="filia" pos="NOMcom" msd="Case=Abl|Numb=Sing">filia</w>
+    <w ref="1441B" lemma="spiritualis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">spirituali</w>
+    <w ref="1441B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="1441B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="1441B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1441B" lemma="scio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sciat</w>
+    <w ref="1441B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1441B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="1441B" lemma="grauis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Pos">grave</w>
+    <w ref="1441B" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="1441B" lemma="committo" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">commisisse</w>
+    <w ref="1441B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

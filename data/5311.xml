@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Jérôme</persName>
+      <persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147024</idno>
+    </author>
+    <title xml:lang="lat">Liber Levitici</title>
+    <biblScope unit="ref">PL 28, 299C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-stridonensis-879.liber-levitici:299C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-stridonensis-879.liber-levitici:299C">
+    <w ref="299C" lemma="cum2" pos="PRE" msd="MORPH=empty">Cum</w>
+    <w ref="299C" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="299C" lemma="pater" pos="NOMcom" msd="Case=Gen|Numb=Sing">patris</w>
+    <w ref="299C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="299C" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="299C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="299C" lemma="ambo2" pos="ADJcar" msd="Case=Nom|Numb=Plur|Gend=MascNeut">ambo</w>
+    <w ref="299C" lemma="morior" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">moriantur</w>
+    <w ref="299C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

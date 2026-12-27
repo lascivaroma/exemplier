@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Adamus Bremensis</persName>
+      <persName xml:lang="eng">Adamus Bremensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84951025</idno>
+    </author>
+    <title xml:lang="lat">Gesta Hammaburgensis ecclesiae pontificum</title>
+    <biblScope unit="ref">PL 146, 586C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:adamus-bremensis.gesta-hammaburgensis-ecclesiae-pontificum:586C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:adamus-bremensis.gesta-hammaburgensis-ecclesiae-pontificum:586C">
+    <w ref="586C" lemma="ceterum2" pos="ADV" msd="Deg=Pos">Ceterum</w>
+    <w ref="586C" lemma="pantomimus" pos="NOMcom" msd="Case=Acc|Numb=Plur">pantomimos</w>
+    <w ref="586C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="586C" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="586C" lemma="obscenus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">obscenis</w>
+    <w ref="586C" lemma="corpus" pos="NOMcom" msd="Case=Gen|Numb=Plur">corporum</w>
+    <w ref="586C" lemma="motus" pos="NOMcom" msd="Case=Abl|Numb=Plur">motibus</w>
+    <w ref="586C" lemma="oblecto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">oblectare</w>
+    <w ref="586C" lemma="uulgus" pos="NOMcom" msd="Case=Acc|Numb=Sing">vulgus</w>
+    <w ref="586C" lemma="soleo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=SemDep|Person=3">solent</w>
+    <w ref="586C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="586C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="586C" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="586C" lemma="conspectus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">conspectu</w>
+    <w ref="586C" lemma="prorsus2" pos="ADV" msd="Deg=Pos">prorsus</w>
+    <w ref="586C" lemma="eicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">ejecit</w>
+    <w ref="586C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

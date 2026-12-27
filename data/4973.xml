@@ -1,0 +1,57 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Excerptiones</title>
+    <biblScope unit="ref">PL 89, 395B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.excerptiones:395B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.excerptiones:395B">
+    <w ref="395B" lemma="laicus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Laicus</w>
+    <w ref="395B" lemma="maculo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">maculans</w>
+    <w ref="395B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="395B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="395B" lemma="ancilla" pos="NOMcom" msd="Case=Abl|Numb=Sing">ancilla</w>
+    <w ref="395B" lemma="deus" pos="NOMcom" msd="Case=Gen|Numb=Sing">Dei</w>
+    <w ref="395B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="395B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="395B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="395B" lemma="spiritalis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">spiritali</w>
+    <w ref="395B" lemma="commatriptus" pos="NOMcom" msd="Case=Abl|Numb=Sing">commatre</w>
+    <w ref="395B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="395B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="395B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="395B" lemma="propinquus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">propinqua</w>
+    <w ref="395B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="395B" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="395B" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="395B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="395B" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="395B" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Sing|Gend=Fem">quam</w>
+    <w ref="395B" lemma="antea" pos="ADV" msd="Deg=Pos">antea</w>
+    <w ref="395B" lemma="cognatus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc">cognatus</w>
+    <w ref="395B" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">habuit</w>
+    <w ref="395B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="395B" lemma="primitus" pos="ADV" msd="Deg=Pos">primitus</w>
+    <w ref="395B" lemma="anathematizo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">anathematizetur</w>
+    <w ref="395B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="395B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="395B" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="395B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="395B" lemma="7" pos="ADJcar" msd="MORPH=empty">VII</w>
+    <w ref="395B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="395B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="395B" lemma="3" pos="ADJcar" msd="MORPH=empty">III</w>
+    <w ref="395B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="395B" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="395B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="395B" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="395B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

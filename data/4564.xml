@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 161C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:161C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:161C">
+    <w ref="161C" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">Alii</w>
+    <w ref="161C" lemma="siquidem" pos="CONsub" msd="MORPH=empty">siquidem</w>
+    <w ref="161C" lemma="sui" pos="PROref" msd="Case=Abl|Numb=Sing">secum</w>
+    <w ref="161C" lemma="cum3" pos="CON" msd="MORPH=empty">{secum}</w>
+    <w ref="161C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="161C" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">alii</w>
+    <w ref="161C" lemma="alius" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=MascNeut">aliorum</w>
+    <w ref="161C" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Plur">manibus</w>
+    <w ref="161C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="161C" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">alii</w>
+    <w ref="161C" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="161C" lemma="femur" pos="NOMcom" msd="Case=Acc|Numb=Plur">femora</w>
+    <w ref="161C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="161C" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">alii</w>
+    <w ref="161C" lemma="denique" pos="ADV" msd="Deg=Pos">denique</w>
+    <w ref="161C" lemma="consummo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">consummato</w>
+    <w ref="161C" lemma="actus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">actu</w>
+    <w ref="161C" lemma="contra2" pos="PRE" msd="MORPH=empty">contra</w>
+    <w ref="161C" lemma="natura" pos="NOMcom" msd="Case=Acc|Numb=Sing">naturam</w>
+    <w ref="161C" lemma="delinquo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">delinquunt</w>
+    <w ref="161C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

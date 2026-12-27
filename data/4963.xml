@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Adamus Scotus</persName>
+      <persName xml:lang="eng">Adamus Scotus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/44658120</idno>
+    </author>
+    <title xml:lang="lat">Libri soliloquiorum de instructione animae</title>
+    <biblScope unit="ref">PL 198, 845C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:adamus-scotus.libri-soliloquiorum-de-instructione-animae:845C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:adamus-scotus.libri-soliloquiorum-de-instructione-animae:845C">
+    <w ref="845C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="845C" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="845C" lemma="huiusmodi" pos="ADV" msd="Deg=Pos">hujuscemodi</w>
+    <w ref="845C" lemma="osculor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">osculari</w>
+    <w ref="845C" lemma="cupio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=2">cupis</w>
+    <w ref="845C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="845C" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="845C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

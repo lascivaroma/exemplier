@@ -1,0 +1,54 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">De nuptiis et concupiscentia</title>
+    <biblScope unit="ref">PL 44, 454</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.de-nuptiis-et-concupiscentia:454</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.de-nuptiis-et-concupiscentia:454">
+    <w ref="454" lemma="cur" pos="ADVint" msd="MORPH=empty">Cur</w>
+    <w ref="454" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="454" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="454" lemma="intelligo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=1">intelligamus</w>
+    <w ref="454" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454" lemma="quandoquidem" pos="CONsub" msd="MORPH=empty">quandoquidem</w>
+    <w ref="454" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">dicit</w>
+    <w ref="454" lemma="scriptura" pos="NOMcom" msd="Case=Nom|Numb=Sing">Scriptura</w>
+    <w ref="454" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454" lemma="abero" pos="VER" msd="Mood=Par|Tense=Perf|Voice=Pass">aforis</w>
+    <w ref="454" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascFem">omnem</w>
+    <w ref="454" lemma="uulua" pos="NOMcom" msd="Case=Acc|Numb=Sing">vulvam</w>
+    <w ref="454" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Perf|Voice=Act">fuisse</w>
+    <w ref="454" lemma="concludo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">conclusam</w>
+    <w ref="454" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">aliquo</w>
+    <w ref="454" lemma="dolor" pos="NOMcom" msd="Case=Abl|Numb=Sing">dolore</w>
+    <w ref="454" lemma="facio" pos="VER" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Mood=Par|Tense=Perf|Voice=Pass">factum</w>
+    <w ref="454" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="454" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="454" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="454" lemma="possum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">possent</w>
+    <w ref="454" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Plur">feminae</w>
+    <w ref="454" lemma="concubitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">concubitum</w>
+    <w ref="454" lemma="perpetior" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">perpeti</w>
+    <w ref="454" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="454" lemma="dolor" pos="NOMcom" msd="Case=Nom|Numb=Sing">dolor</w>
+    <w ref="454" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Deo</w>
+    <w ref="454" lemma="succenseo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">succensente</w>
+    <w ref="454" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">fuisset</w>
+    <w ref="454" lemma="infligo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">inflictus</w>
+    <w ref="454" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454" lemma="miseror" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Dep">miserante</w>
+    <w ref="454" lemma="detraho" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">detractus</w>
+    <w ref="454" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

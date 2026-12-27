@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Codex canonum ecclesiasticorum</title>
+    <biblScope unit="ref">PL 67, 155C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.codex-canonum-ecclesiasticorum:155C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.codex-canonum-ecclesiasticorum:155C">
+    <w ref="155C" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">Presbyter</w>
+    <w ref="155C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="155C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="155C" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="155C" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">acceperit</w>
+    <w ref="155C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="155C" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="155C" lemma="ordo" pos="NOMcom" msd="Case=Abl|Numb=Sing">ordine</w>
+    <w ref="155C" lemma="depono" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">deponatur</w>
+    <w ref="155C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="155C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="155C" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="155C" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="155C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuerit</w>
+    <w ref="155C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="155C" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="155C" lemma="adulterium" pos="NOMcom" msd="Case=Acc|Numb=Sing">adulterium</w>
+    <w ref="155C" lemma="perpetro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">perpetraverit</w>
+    <w ref="155C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="155C" lemma="ample" pos="ADV" msd="Deg=Comp">amplius</w>
+    <w ref="155C" lemma="pello" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">pelli</w>
+    <w ref="155C" lemma="debeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">debet</w>
+    <w ref="155C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="155C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="155C" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="155C" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="155C" lemma="redigo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">redigi</w>
+    <w ref="155C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

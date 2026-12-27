@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">Contra Julianum</title>
+    <biblScope unit="ref">PL 44, 645</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.contra-julianum:645</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.contra-julianum:645">
+    <w ref="645" lemma="rursus" pos="ADV" msd="Deg=Pos">Rursus</w>
+    <w ref="645" lemma="idem" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">idem</w>
+    <w ref="645" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">ipse</w>
+    <w ref="645" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="645" lemma="idem" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=MascNeut">eodem</w>
+    <w ref="645" lemma="opus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">opere</w>
+    <w ref="645" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="645" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="645" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="645" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="645" lemma="uirilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">virilis</w>
+    <w ref="645" lemma="coitus" pos="NOMcom" msd="Case=Gen|Numb=Sing">coitus</w>
+    <w ref="645" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="645" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="645" lemma="inquio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">inquit</w>
+    <w ref="645" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="645" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="645" lemma="uulua" pos="NOMcom" msd="Case=Dat|Numb=Sing">vulvae</w>
+    <w ref="645" lemma="uirginalis" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Pos">virginalis</w>
+    <w ref="645" lemma="secretum" pos="NOMcom" msd="Case=Acc|Numb=Sing">secreta</w>
+    <w ref="645" lemma="resero1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">reseravit</w>
+    <w ref="645" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

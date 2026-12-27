@@ -1,0 +1,24 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ennodius Ticinensis</persName>
+      <persName xml:lang="eng">Ennodius Ticinensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/54156687</idno>
+    </author>
+    <title xml:lang="lat">Carmina</title>
+    <biblScope unit="ref">PL 63, 353A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ennodius-ticinensis.carmina:353A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ennodius-ticinensis.carmina:353A">
+    <w ref="353A" lemma="annus" pos="NOMcom" msd="Case=Gen|Numb=Plur">Annorum</w>
+    <w ref="353A" lemma="glacies" pos="NOMcom" msd="Case=Nom|Numb=Sing">glacies</w>
+    <w ref="353A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="353A" lemma="sicco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">siccat</w>
+    <w ref="353A" lemma="pabulum" pos="NOMcom" msd="Case=Acc|Numb=Plur">pabula</w>
+    <w ref="353A" lemma="uulua" pos="NOMcom" msd="Case=Gen|Numb=Sing">vulvae</w>
+    <w ref="353A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+  </quote>
+</div>

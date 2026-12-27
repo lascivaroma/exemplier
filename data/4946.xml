@@ -1,0 +1,40 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">Poenitentiale</title>
+    <biblScope unit="ref">PL 89, 425B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.poenitentiale:425B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.poenitentiale:425B">
+    <w ref="425B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="425B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quis</w>
+    <w ref="425B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="425B" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="425B" lemma="fornicor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">fornicari</w>
+    <w ref="425B" lemma="uolo3" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">velit</w>
+    <w ref="425B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="425B" lemma="consentio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">consentire</w>
+    <w ref="425B" lemma="nolo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">nolit</w>
+    <w ref="425B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="425B" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="425B" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="425B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Sing">dies</w>
+    <w ref="425B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425B" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="425B" lemma="nox" pos="NOMcom" msd="Case=Nom|Numb=Plur">noctes</w>
+    <w ref="425B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="425B" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="425B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="425B" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="425B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

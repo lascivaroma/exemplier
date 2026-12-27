@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Alfredus Magnus</persName>
+      <persName xml:lang="eng">Alfredus Magnus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/10639246</idno>
+    </author>
+    <title xml:lang="lat">Leges ecclesiasticae</title>
+    <biblScope unit="ref">PL 138, 454C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:alfredus-magnus.leges-ecclesiasticae-9581:454C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:alfredus-magnus.leges-ecclesiasticae-9581:454C">
+    <w ref="454C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="454C" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="454C" lemma="monialis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">monialem</w>
+    <w ref="454C" lemma="fornicatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">fornicationis</w>
+    <w ref="454C" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="454C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="454C" lemma="uestis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vestem</w>
+    <w ref="454C" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="454C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="454C" lemma="uber1" pos="NOMcom" msd="Case=Acc|Numb=Plur">ubera</w>
+    <w ref="454C" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="454C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454C" lemma="absque2" pos="PRE" msd="MORPH=empty">absque</w>
+    <w ref="454C" lemma="ipse" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ipsius</w>
+    <w ref="454C" lemma="licentia" pos="NOMcom" msd="Case=Nom|Numb=Sing">licentia</w>
+    <w ref="454C" lemma="contrecto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">contrectaverit</w>
+    <w ref="454C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454C" lemma="duplus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Deg=Pos">duplum</w>
+    <w ref="454C" lemma="compenso" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">compenset</w>
+    <w ref="454C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="454C" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="454C" lemma="antea" pos="ADV" msd="Deg=Pos">antea</w>
+    <w ref="454C" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="454C" lemma="laix" pos="NOMcom" msd="Case=Abl|Numb=Plur">laicis</w>
+    <w ref="454C" lemma="iniungo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=1">injunximus</w>
+    <w ref="454C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

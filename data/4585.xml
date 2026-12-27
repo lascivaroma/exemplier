@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Folcuinus Laubiensis</persName>
+      <persName xml:lang="eng">Folcuinus Laubiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/263931208</idno>
+    </author>
+    <title xml:lang="lat">De gestis abbatum Laubiensium</title>
+    <biblScope unit="ref">PL 137, 551B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:folcuinus-laubiensis.de-gestis-abbatum-laubiensium:551B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:folcuinus-laubiensis.de-gestis-abbatum-laubiensium:551B">
+    <w ref="551B" lemma="nam" pos="CONcoo" msd="MORPH=empty">nam</w>
+    <w ref="551B" lemma="illicitus" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">illicitus</w>
+    <w ref="551B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="551B" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="551B" lemma="nunc" pos="ADV" msd="Deg=Pos">nunc</w>
+    <w ref="551B" lemma="quoque" pos="ADV" msd="Deg=Pos">quoque</w>
+    <w ref="551B" lemma="nisi" pos="CONsub" msd="MORPH=empty">nisi</w>
+    <w ref="551B" lemma="certus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">certo</w>
+    <w ref="551B" lemma="tempus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">tempore</w>
+    <w ref="551B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="551B" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="551B" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">aliam</w>
+    <w ref="551B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">erat</w>
+    <w ref="551B" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Plur">feminarum</w>
+    <w ref="551B" lemma="accessus" pos="NOMcom" msd="Case=Acc|Numb=Sing">accessus</w>
+    <w ref="551B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

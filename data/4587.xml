@@ -1,0 +1,34 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Theodorus Cantuariensis</persName>
+      <persName xml:lang="eng">Theodorus Cantuariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/98257976</idno>
+    </author>
+    <title xml:lang="lat">Capitula collecta ex fragmentis</title>
+    <biblScope unit="ref">PL 99, 956B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:theodorus-cantuariensis.capitula-collecta-ex-fragmentis:956B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:theodorus-cantuariensis.capitula-collecta-ex-fragmentis:956B">
+    <w ref="956B" lemma="sic" pos="ADV" msd="Deg=Pos">Sic</w>
+    <w ref="956B" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="956B" lemma="alius" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Neut">alia</w>
+    <w ref="956B" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="956B" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing">semen</w>
+    <w ref="956B" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="956B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="956B" lemma="misceo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">miscens</w>
+    <w ref="956B" lemma="cibus" pos="NOMcom" msd="Case=Abl|Numb=Sing">cibo</w>
+    <w ref="956B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="956B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="956B" lemma="inde" pos="ADV" msd="Deg=Pos">inde</w>
+    <w ref="956B" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Comp">plus</w>
+    <w ref="956B" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="956B" lemma="amor" pos="NOMcom" msd="Case=Acc|Numb=Sing">amorem</w>
+    <w ref="956B" lemma="suscipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">suscipiat</w>
+    <w ref="956B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

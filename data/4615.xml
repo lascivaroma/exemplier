@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Aimoinus Floriacensis</persName>
+      <persName xml:lang="eng">Aimoinus Floriacensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/264880813</idno>
+    </author>
+    <title xml:lang="lat">Historia Francorum</title>
+    <biblScope unit="ref">PL 139, 665A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:aimoinus-floriacensis.historia-francorum:665A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:aimoinus-floriacensis.historia-francorum:665A">
+    <w ref="665A" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="665A" lemma="quidam" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">Quadam</w>
+    <w ref="665A" lemma="itaque" pos="CONcoo" msd="MORPH=empty">itaque</w>
+    <w ref="665A" lemma="dies" pos="NOMcom" msd="Case=Abl|Numb=Sing">die</w>
+    <w ref="665A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="665A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="665A" lemma="coaequa" pos="NOMcom" msd="Case=Abl|Numb=Plur">coaequis</w>
+    <w ref="665A" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="665A" lemma="lupanar" pos="NOMcom" msd="Case=Acc|Numb=Sing">lupanar</w>
+    <w ref="665A" lemma="ingredior" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">ingressi</w>
+    <w ref="665A" lemma="conspicio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">conspiciunt</w>
+    <w ref="665A" lemma="duo" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=Fem">duas</w>
+    <w ref="665A" lemma="muliercula" pos="NOMcom" msd="Case=Acc|Numb=Plur">mulierculas</w>
+    <w ref="665A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="665A" lemma="gens" pos="NOMcom" msd="Case=Abl|Numb=Sing">gente</w>
+    <w ref="665A" lemma="Amazon" pos="NOMpro" msd="Case=Gen|Numb=Plur">Amazonum</w>
+    <w ref="665A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="665A" lemma="sors" pos="NOMcom" msd="Case=Abl|Numb=Sing">sorte</w>
+    <w ref="665A" lemma="captiuitas" pos="NOMcom" msd="Case=Gen|Numb=Sing">captivitatis</w>
+    <w ref="665A" lemma="abduco" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">abductas</w>
+    <w ref="665A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="665A" lemma="inibi" pos="ADV" msd="Deg=Pos">inibi</w>
+    <w ref="665A" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="665A" lemma="prostituo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">prostitutas</w>
+    <w ref="665A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,47 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">De nuptiis et concupiscentia</title>
+    <biblScope unit="ref">PL 44, 451</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.de-nuptiis-et-concupiscentia:451</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.de-nuptiis-et-concupiscentia:451">
+    <w ref="451" lemma="utrum" pos="ADVint" msd="MORPH=empty">Utrum</w>
+    <w ref="451" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="451" lemma="uterque" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">utriusque</w>
+    <w ref="451" lemma="sexus" pos="NOMcom" msd="Case=Gen|Numb=Sing">sexus</w>
+    <w ref="451" lemma="semen1" pos="NOMcom" msd="Case=Nom|Numb=Plur">semina</w>
+    <w ref="451" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="451" lemma="muliebris" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">muliebri</w>
+    <w ref="451" lemma="uterus" pos="NOMcom" msd="Case=Abl|Numb=Sing">utero</w>
+    <w ref="451" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="451" lemma="uoluptas" pos="NOMcom" msd="Case=Abl|Numb=Sing">voluptate</w>
+    <w ref="451" lemma="misceo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">misceantur</w>
+    <w ref="451" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="451" lemma="uideo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Perf|Voice=Act|Person=3">viderint</w>
+    <w ref="451" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Plur">feminae</w>
+    <w ref="451" lemma="quis1" pos="PROint" msd="Case=Acc|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="451" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="451" lemma="secretus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">secretis</w>
+    <w ref="451" lemma="uiscus2" pos="NOMcom" msd="Case=Abl|Numb=Plur">visceribus</w>
+    <w ref="451" lemma="sentio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sentiant</w>
+    <w ref="451" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="451" lemma="nos" pos="PROper" msd="Case=Acc|Numb=Plur">nos</w>
+    <w ref="451" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="451" lemma="decet" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">decet</w>
+    <w ref="451" lemma="inaniter" pos="ADV" msd="Deg=Pos">inaniter</w>
+    <w ref="451" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="451" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="451" lemma="iste" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Neut">ista</w>
+    <w ref="451" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="451" lemma="curiosus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">curiosos</w>
+    <w ref="451" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

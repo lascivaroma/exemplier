@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ivo Carnotensis</persName>
+      <persName xml:lang="eng">Ivo Carnotensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84971682</idno>
+    </author>
+    <title xml:lang="lat">Decretum</title>
+    <biblScope unit="ref">PL 161, 626C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ivo-carnotensis.decretum:626C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ivo-carnotensis.decretum:626C">
+    <w ref="626C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="626C" lemma="laicus" pos="NOMcom" msd="Case=Nom|Numb=Sing">laicus</w>
+    <w ref="626C" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="626C" lemma="laica" pos="NOMcom" msd="Case=Abl|Numb=Sing">laica</w>
+    <w ref="626C" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="626C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="626C" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="626C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="626C" lemma="uterque" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">uterque</w>
+    <w ref="626C" lemma="absoluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">absolutus</w>
+    <w ref="626C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="626C" lemma="lex" pos="NOMcom" msd="Case=Abl|Numb=Sing">lege</w>
+    <w ref="626C" lemma="coniugium" pos="NOMcom" msd="Case=Gen|Numb=Sing">conjugii</w>
+    <w ref="626C" lemma="concumbo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">concubuerit</w>
+    <w ref="626C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="626C" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="626C" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="626C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="626C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

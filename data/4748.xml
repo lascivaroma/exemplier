@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ferrandus diaconus</persName>
+      <persName xml:lang="eng">Ferrandus diaconus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/69286222</idno>
+    </author>
+    <title xml:lang="lat">Breviatio canonum 2</title>
+    <biblScope unit="ref">PL 88, 826B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ferrandus-diaconus.breviatio-canonum-2:826B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ferrandus-diaconus.breviatio-canonum-2:826B">
+    <w ref="826B" lemma="ut4" pos="CONsub" msd="MORPH=empty">Ut</w>
+    <w ref="826B" lemma="mulier" pos="NOMcom" msd="Case=Nom|Numb=Plur">mulieres</w>
+    <w ref="826B" lemma="fornicor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">fornicantes</w>
+    <w ref="826B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="826B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="826B" lemma="paruulus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">parvulos</w>
+    <w ref="826B" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Plur|Gend=Masc">suos</w>
+    <w ref="826B" lemma="neco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">necant</w>
+    <w ref="826B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="826B" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="826B" lemma="aborsum" pos="NOMcom" msd="Case=Abl|Numb=Sing">aborsu</w>
+    <w ref="826B" lemma="[" pos="PUNC" msd="MORPH=empty">[</w>
+    <w ref="826B" lemma="forte" pos="ADV" msd="Deg=Pos">Forte</w>
+    <w ref="826B" lemma="desum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">deest</w>
+    <w ref="826B" lemma="excutio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">excutiunt</w>
+    <w ref="826B" lemma="]" pos="PUNC" msd="MORPH=empty">]</w>
+    <w ref="826B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="826B" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="826B" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="826B" lemma="poenitentia" pos="NOMcom" msd="Case=Acc|Numb=Sing">poenitentiam</w>
+    <w ref="826B" lemma="ago" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">agant</w>
+    <w ref="826B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

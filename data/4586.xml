@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Prudentius</persName>
+      <persName xml:lang="eng">Prudentius</persName>
+      <idno type="VIAF">https://viaf.org/viaf/2485460</idno>
+    </author>
+    <title xml:lang="lat">Psychomachia</title>
+    <biblScope unit="ref">PL 60, 25A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:prudentius.psychomachia:25A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:prudentius.psychomachia:25A">
+    <w ref="25A" lemma="quam2" pos="ADVint" msd="MORPH=empty">Quam</w>
+    <w ref="25A" lemma="patrius" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">patrias</w>
+    <w ref="25A" lemma="succingo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">succincta</w>
+    <w ref="25A" lemma="fax" pos="NOMcom" msd="Case=Nom|Numb=Plur">faces</w>
+    <w ref="25A" lemma="Sodomitus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">Sodomita</w>
+    <w ref="25A" lemma="Libido" pos="NOMpro" msd="Case=Nom|Numb=Sing">Libido</w>
+  </quote>
+</div>

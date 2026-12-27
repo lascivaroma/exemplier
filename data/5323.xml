@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Lactance</persName>
+      <persName xml:lang="eng">Lactantius, ca. 240-ca. 320.</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100198064</idno>
+    </author>
+    <title xml:lang="lat">Liber de opificio Dei</title>
+    <biblScope unit="ref">PL 7, 60A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:lactantius.liber-de-opificio-dei:60A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:lactantius.liber-de-opificio-dei:60A">
+    <w ref="60A" lemma="ipse" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">Ipsius</w>
+    <w ref="60A" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="60A" lemma="iecur" pos="NOMcom" msd="Case=Gen|Numb=Sing">jecoris</w>
+    <w ref="60A" lemma="officium" pos="NOMcom" msd="Case=Acc|Numb=Sing">officium</w>
+    <w ref="60A" lemma="uolo3" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">volunt</w>
+    <w ref="60A" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="60A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="60A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="60A" lemma="cibus" pos="NOMcom" msd="Case=Acc|Numb=Plur">cibos</w>
+    <w ref="60A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="60A" lemma="aluus" pos="NOMcom" msd="Case=Abl|Numb=Sing">alvo</w>
+    <w ref="60A" lemma="concoquo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">concoquat</w>
+    <w ref="60A" lemma="amplexus" pos="NOMcom" msd="Case=Abl|Numb=Sing">amplexu</w>
+    <w ref="60A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="60A" lemma="calefactum" pos="NOMcom" msd="Case=Abl|Numb=Sing">calefactu</w>
+    <w ref="60A" lemma="suus" pos="PROpos.ref" msd="Case=Abl|Numb=Sing|Gend=MascNeut">suo</w>
+    <w ref="60A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="60A" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">quidam</w>
+    <w ref="60A" lemma="libido" pos="NOMcom" msd="Case=Acc|Numb=Plur">libidines</w>
+    <w ref="60A" lemma="res" pos="NOMcom" msd="Case=Gen|Numb=Plur">rerum</w>
+    <w ref="60A" lemma="uenereus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Fem|Deg=Pos">venerearum</w>
+    <w ref="60A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="60A" lemma="iecur" pos="NOMcom" msd="Case=Abl|Numb=Sing">jecore</w>
+    <w ref="60A" lemma="contineo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">contineri</w>
+    <w ref="60A" lemma="arbitror" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">arbitrantur</w>
+    <w ref="60A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

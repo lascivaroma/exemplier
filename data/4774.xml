@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gratianus</persName>
+      <persName xml:lang="eng">Gratianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33242385</idno>
+    </author>
+    <title xml:lang="lat">Concordia discordantium canonum</title>
+    <biblScope unit="ref">PL 187, 392B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gratianus.concordia-discordantium-canonum:392B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gratianus.concordia-discordantium-canonum:392B">
+    <w ref="392B" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="392B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="392B" lemma="quispiam" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quispiam</w>
+    <w ref="392B" lemma="sacerdos" pos="NOMcom" msd="Case=Gen|Numb=Plur">sacerdotum</w>
+    <w ref="392B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="392B" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="392B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="392B" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="392B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="392B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="392B" lemma="diaconus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Deg=Pos">diaconus</w>
+    <w ref="392B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="392B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="392B" lemma="subdiaconus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">subdiaconus</w>
+    <w ref="392B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="392B" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="392B" lemma="quicumque1" pos="PROrel" msd="Case=Abl|Numb=Sing|Gend=Fem">quacunque</w>
+    <w ref="392B" lemma="femina" pos="NOMcom" msd="Case=Abl|Numb=Sing">femina</w>
+    <w ref="392B" lemma="crimen" pos="NOMcom" msd="Case=Abl|Numb=Sing">crimine</w>
+    <w ref="392B" lemma="fornicatio" pos="NOMcom" msd="Case=Gen|Numb=Sing">fornicationis</w>
+    <w ref="392B" lemma="suspectus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">suspectus</w>
+    <w ref="392B" lemma="post2" pos="PRE" msd="MORPH=empty">post</w>
+    <w ref="392B" lemma="primus" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Sup">primam</w>
+    <w ref="392B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="392B" lemma="secundus2" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">secundam</w>
+    <w ref="392B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="392B" lemma="tertius" pos="ADJord" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">tertiam</w>
+    <w ref="392B" lemma="admonitio" pos="NOMcom" msd="Case=Acc|Numb=Sing">admonitionem</w>
+    <w ref="392B" lemma="inuenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">inveniatur</w>
+    <w ref="392B" lemma="fabulor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">fabulari</w>
+    <w ref="392B" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="392B" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Neut">ea</w>
+    <w ref="392B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="392B" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">aliquo</w>
+    <w ref="392B" lemma="modus" pos="NOMcom" msd="Case=Abl|Numb=Sing">modo</w>
+    <w ref="392B" lemma="conuersor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">conversari</w>
+    <w ref="392B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="392B" lemma="excommunico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=3">excommunicetur</w>
+    <w ref="392B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="392B" lemma="femina" pos="NOMcom" msd="Case=Nom|Numb=Sing">femina</w>
+    <w ref="392B" lemma="*" pos="PUNC" msd="MORPH=empty">*</w>
+    <w ref="392B" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="392B" lemma="*" pos="PUNC" msd="MORPH=empty">*</w>
+    <w ref="392B" lemma="canonice" pos="NOMcom" msd="Case=Abl|Numb=Sing">canonice</w>
+    <w ref="392B" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">judicetur</w>
+    <w ref="392B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

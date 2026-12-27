@@ -1,0 +1,93 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Arnobe</persName>
+      <persName xml:lang="eng">Arnobius, of Sicca</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100902203</idno>
+    </author>
+    <title xml:lang="lat">Disputationes adversus gentes</title>
+    <biblScope unit="ref">PL 5, 870A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:870A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:870A">
+    <w ref="870A" lemma="nisi" pos="CONsub" msd="MORPH=empty">Nisi</w>
+    <w ref="870A" lemma="forte" pos="ADV" msd="Deg=Pos">forte</w>
+    <w ref="870A" lemma="rex" pos="NOMcom" msd="Case=Nom|Numb=Sing">rex</w>
+    <w ref="870A" lemma="mundus1" pos="NOMcom" msd="Case=Gen|Numb=Sing">mundi</w>
+    <w ref="870A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="870A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="870A" lemma="temeritas" pos="NOMcom" msd="Case=Gen|Numb=Sing">temeritatis</w>
+    <w ref="870A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="870A" lemma="magnus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Sup">maximae</w>
+    <w ref="870A" lemma="humanus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">humano</w>
+    <w ref="870A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="870A" lemma="os1" pos="NOMcom" msd="Case=Abl|Numb=Sing">ore</w>
+    <w ref="870A" lemma="depromo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">depromere</w>
+    <w ref="870A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="870A" lemma="idcirco" pos="ADV" msd="Deg=Pos">idcirco</w>
+    <w ref="870A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="870A" lemma="sui1" pos="PROref" msd="Case=Abl|Numb=Sing">se</w>
+    <w ref="870A" lemma="gigno" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">genitas</w>
+    <w ref="870A" lemma="huc" pos="ADV" msd="Deg=Pos">huc</w>
+    <w ref="870A" lemma="anima" pos="NOMcom" msd="Case=Acc|Numb=Plur">animas</w>
+    <w ref="870A" lemma="mitto" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">misit</w>
+    <w ref="870A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="870A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="870A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Neut">quae</w>
+    <w ref="870A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">fuerant</w>
+    <w ref="870A" lemma="apud" pos="PRE" msd="MORPH=empty">apud</w>
+    <w ref="870A" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="870A" lemma="dea" pos="NOMcom" msd="Case=Nom|Numb=Plur">deae</w>
+    <w ref="870A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="870A" lemma="corporeus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascNeut|Deg=Pos">corporei</w>
+    <w ref="870A" lemma="tactus" pos="NOMcom" msd="Case=Nom|Numb=Sing">tactus</w>
+    <w ref="870A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="870A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="870A" lemma="terrenus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">terrenae</w>
+    <w ref="870A" lemma="circumscriptio" pos="NOMcom" msd="Case=Gen|Numb=Sing">circumscriptionis</w>
+    <w ref="870A" lemma="expers" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=MascFem|Deg=Pos">expertes</w>
+    <w ref="870A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="870A" lemma="humana" pos="NOMcom" msd="Case=Nom|Numb=Plur">humana</w>
+    <w ref="870A" lemma="immergo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">immergerentur</w>
+    <w ref="870A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="870A" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Plur">semina</w>
+    <w ref="870A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="870A" lemma="femina" pos="NOMcom" msd="Case=Gen|Numb=Plur">feminarum</w>
+    <w ref="870A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="870A" lemma="genitalis" pos="ADJqua" msd="Case=Abl|Numb=Plur">genitalibus</w>
+    <w ref="870A" lemma="prosilio" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">prosilirent</w>
+    <w ref="870A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="870A" lemma="ineptus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">ineptissimos</w>
+    <w ref="870A" lemma="edo1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">ederent</w>
+    <w ref="870A" lemma="continuo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">continuarentque</w>
+    <w ref="870A" lemma="que" pos="CON" msd="MORPH=empty">{continuarentque}</w>
+    <w ref="870A" lemma="uagitus" pos="NOMcom" msd="Case=Acc|Numb=Plur">vagitus</w>
+    <w ref="870A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="870A" lemma="exsugero" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">exugerent</w>
+    <w ref="870A" lemma="fello" pos="VER" msd="Case=Acc|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Act">fellitantes</w>
+    <w ref="870A" lemma="mamma" pos="NOMcom" msd="Case=Acc|Numb=Plur">mammas</w>
+    <w ref="870A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="870A" lemma="proluuies" pos="NOMcom" msd="Case=Abl|Numb=Sing">proluvie</w>
+    <w ref="870A" lemma="lino" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">linerent</w>
+    <w ref="870A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="870A" lemma="madido" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Act|Person=3">madidarent</w>
+    <w ref="870A" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="870A" lemma="suum" pos="PROpos.ref" msd="Case=Abl|Numb=Sing">sua</w>
+    <w ref="870A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="870A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="870A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="870A" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="870A" lemma="silentium" pos="NOMcom" msd="Case=Acc|Numb=Sing">silentium</w>
+    <w ref="870A" lemma="pauidus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Fem|Deg=Pos">pavidae</w>
+    <w ref="870A" lemma="nutrix" pos="NOMcom" msd="Case=Gen|Numb=Sing">nutricis</w>
+    <w ref="870A" lemma="motus" pos="NOMcom" msd="Case=Abl|Numb=Plur">motibus</w>
+    <w ref="870A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="870A" lemma="crepitaculum" pos="NOMcom" msd="Case=Abl|Numb=Plur">crepitaculis</w>
+    <w ref="870A" lemma="adduco" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">adducerentur</w>
+    <w ref="870A" lemma="audio" pos="VER" msd="Numb=Plur|Mood=Par|Tense=Perf|Voice=Pass">auditis</w>
+    <w ref="870A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

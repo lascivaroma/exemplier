@@ -1,0 +1,27 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">De remediis peccatorum</title>
+    <biblScope unit="ref">PL 89, 445B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.de-remediis-peccatorum:445B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.de-remediis-peccatorum:445B">
+    <w ref="445B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="445B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="445B" lemma="turpiloquium" pos="NOMcom" msd="Case=Abl|Numb=Sing">turpiloquio</w>
+    <w ref="445B" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">polluitur</w>
+    <w ref="445B" lemma="negligens" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Com|Deg=Pos">negligens</w>
+    <w ref="445B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="445B" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="445B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="445B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="445B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

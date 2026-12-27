@@ -1,0 +1,54 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">Canones editi sub Edgardo rege</title>
+    <biblScope unit="ref">PL 138, 507B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.canones-editi-sub-edgardo-rege:507B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.canones-editi-sub-edgardo-rege:507B">
+    <w ref="507B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="507B" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="507B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="507B" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="507B" lemma="legitimus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">legitima</w>
+    <w ref="507B" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="507B" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">coeat</w>
+    <w ref="507B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="507B" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="507B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="507B" lemma="alter" pos="PROind" msd="Case=Gen|Numb=Sing|Gend=Com">alterius</w>
+    <w ref="507B" lemma="uxor" pos="NOMcom" msd="Case=Gen|Numb=Sing">uxoris</w>
+    <w ref="507B" lemma="legitimus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">legitimo</w>
+    <w ref="507B" lemma="coniux" pos="NOMcom" msd="Case=Abl|Numb=Sing">conjuge</w>
+    <w ref="507B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507B" lemma="ieiuno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">jejunet</w>
+    <w ref="507B" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="507B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="507B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507B" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="507B" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="507B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="507B" lemma="aqua" pos="NOMcom" msd="Case=Abl|Numb=Sing">aqua</w>
+    <w ref="507B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="507B" lemma="quatuor" pos="ADJcar" msd="Case=Ind">quatuor</w>
+    <w ref="507B" lemma="sicut1" pos="ADVrel" msd="MORPH=empty">sicut</w>
+    <w ref="507B" lemma="confessarius" pos="NOMcom" msd="Case=Nom|Numb=Sing">confessarius</w>
+    <w ref="507B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="507B" lemma="doceo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">docuerit</w>
+    <w ref="507B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="507B" lemma="lugeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">lugeat</w>
+    <w ref="507B" lemma="delictum" pos="NOMcom" msd="Case=Acc|Numb=Sing">delictum</w>
+    <w ref="507B" lemma="suus" pos="PROpos.ref" msd="Case=Acc|Numb=Sing|Gend=MascNeut">suum</w>
+    <w ref="507B" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="507B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,53 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ambroise</persName>
+      <persName xml:lang="eng">Ambrose, Saint, Bishop of Milan, d. 397</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100227669</idno>
+    </author>
+    <title xml:lang="lat">De excessu fratris sui Satyrus</title>
+    <biblScope unit="ref">PL 16, 1300C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ambrosius-mediolanensis.de-excessu-fratris-sui-satyrus:1300C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ambrosius-mediolanensis.de-excessu-fratris-sui-satyrus:1300C">
+    <w ref="1300C" lemma="specto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">spectare</w>
+    <w ref="1300C" lemma="cogo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Fut|Voice=Pass|Person=1">cogemur</w>
+    <w ref="1300C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1300C" lemma="rapio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">rapi</w>
+    <w ref="1300C" lemma="uirgo" pos="NOMcom" msd="Case=Acc|Numb=Plur">virgines</w>
+    <w ref="1300C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1300C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1300C" lemma="auello" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">avulsos</w>
+    <w ref="1300C" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="1300C" lemma="complexus" pos="NOMcom" msd="Case=Abl|Numb=Sing">complexu</w>
+    <w ref="1300C" lemma="parens1" pos="NOMcom" msd="Case=Gen|Numb=Plur">parentum</w>
+    <w ref="1300C" lemma="paruulus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">parvulos</w>
+    <w ref="1300C" lemma="liberi" pos="NOMcom" msd="Case=Acc|Numb=Plur">liberos</w>
+    <w ref="1300C" lemma="supra2" pos="PRE" msd="MORPH=empty">supra</w>
+    <w ref="1300C" lemma="telum" pos="NOMcom" msd="Case=Acc|Numb=Plur">tela</w>
+    <w ref="1300C" lemma="iacto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">jactari</w>
+    <w ref="1300C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1300C" lemma="incesto" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">incestari</w>
+    <w ref="1300C" lemma="sacro" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">sacrata</w>
+    <w ref="1300C" lemma="deus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Deo</w>
+    <w ref="1300C" lemma="corpus" pos="NOMcom" msd="Case=Acc|Numb=Plur">corpora</w>
+    <w ref="1300C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1300C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1300C" lemma="senilis" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascFem|Deg=Pos">senilem</w>
+    <w ref="1300C" lemma="uidua" pos="NOMcom" msd="Case=Gen|Numb=Sing">viduae</w>
+    <w ref="1300C" lemma="maturus" pos="ADJqua" msd="Case=Gen|Numb=Sing|Gend=Com|Deg=Comp">maturioris</w>
+    <w ref="1300C" lemma="uterus" pos="NOMcom" msd="Case=Acc|Numb=Sing">uterum</w>
+    <w ref="1300C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1300C" lemma="usus" pos="NOMcom" msd="Case=Acc|Numb=Plur">usus</w>
+    <w ref="1300C" lemma="desuetus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">desuetos</w>
+    <w ref="1300C" lemma="oncrum" pos="NOMcom" msd="Case=Acc|Numb=Sing">oncrum</w>
+    <w ref="1300C" lemma="redeo1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">redire</w>
+    <w ref="1300C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1300C" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1300C" lemma="pignus" pos="NOMcom" msd="Case=Gen|Numb=Plur">pignorum</w>
+    <w ref="1300C" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

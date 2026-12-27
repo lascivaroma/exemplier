@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Hildebertus Cenomanensis</persName>
+      <persName xml:lang="eng">Hildebertus Cenomanensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/282035032</idno>
+    </author>
+    <title xml:lang="lat">Supplementum</title>
+    <biblScope unit="ref">PL 171, 1454C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hildebertus-cenomanensis.supplementum:1454C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hildebertus-cenomanensis.supplementum:1454C">
+    <w ref="1454C" lemma="pagina" pos="NOMcom" msd="Case=Nom|Numb=Sing">Pagina</w>
+    <w ref="1454C" lemma="moechor" pos="VER" msd="Case=Gen|Numb=Plur|Gend=MascFem|Mood=Par|Tense=Pres|Voice=Dep">moechantis</w>
+    <w ref="1454C" lemma="pingo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">picta</w>
+    <w ref="1454C" lemma="noto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">notante</w>
+    <w ref="1454C" lemma="manus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">manu</w>
+    <w ref="1454C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

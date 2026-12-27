@@ -1,0 +1,43 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Philippus de Harveng</persName>
+      <persName xml:lang="eng">Philippus de Harveng</persName>
+      <idno type="VIAF">https://viaf.org/viaf/297756855</idno>
+    </author>
+    <title xml:lang="lat">Moralitates in Cantica canticorum</title>
+    <biblScope unit="ref">PL 203, 515D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:philippus-de-harveng.moralitates-in-cantica-canticorum:515D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:philippus-de-harveng.moralitates-in-cantica-canticorum:515D">
+    <w ref="515D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Neut">quod</w>
+    <w ref="515D" lemma="animal" pos="NOMcom" msd="Case=Nom|Numb=Sing">animal</w>
+    <w ref="515D" lemma="tantus" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Fem">tantae</w>
+    <w ref="515D" lemma="fero" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">fertur</w>
+    <w ref="515D" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="515D" lemma="frigiditas" pos="NOMcom" msd="Case=Gen|Numb=Sing">frigiditatis</w>
+    <w ref="515D" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="515D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="515D" lemma="raro" pos="ADV" msd="Deg=Pos">raro</w>
+    <w ref="515D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="515D" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="515D" lemma="semel" pos="ADJadv.mul" msd="MORPH=empty">semel</w>
+    <w ref="515D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="515D" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Sing">anno</w>
+    <w ref="515D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="515D" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="515D" lemma="arbitror" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=1">arbitramur</w>
+    <w ref="515D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="515D" lemma="uix" pos="ADV" msd="Deg=Pos">vix</w>
+    <w ref="515D" lemma="accedo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">accedat</w>
+    <w ref="515D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="515D" lemma="ius1" pos="NOMcom" msd="Case=Acc|Numb=Plur">jura</w>
+    <w ref="515D" lemma="persoluo" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Neut|Mood=Adj|Voice=Pass">persolvenda</w>
+    <w ref="515D" lemma="coitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">coitus</w>
+    <w ref="515D" lemma="naturalis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">naturalis</w>
+    <w ref="515D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

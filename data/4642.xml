@@ -1,0 +1,37 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Julianus Toletanus</persName>
+      <persName xml:lang="eng">Julianus Toletanus</persName>
+    </author>
+    <title xml:lang="lat">Prognosticon</title>
+    <biblScope unit="ref">PL 96, 507B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:julianus-toletanus.prognosticon:507B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:julianus-toletanus.prognosticon:507B">
+    <w ref="507B" lemma="non" pos="ADVneg" msd="MORPH=empty">Non</w>
+    <w ref="507B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="507B" lemma="autem" pos="CONcoo" msd="MORPH=empty">autem</w>
+    <w ref="507B" lemma="uitium" pos="NOMcom" msd="Case=Nom|Numb=Sing">vitium</w>
+    <w ref="507B" lemma="sexus" pos="NOMcom" msd="Case=Nom|Numb=Sing">sexus</w>
+    <w ref="507B" lemma="femineus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">femineus</w>
+    <w ref="507B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507B" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="507B" lemma="natura" pos="NOMcom" msd="Case=Nom|Numb=Sing">natura</w>
+    <w ref="507B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="507B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Fem">quae</w>
+    <w ref="507B" lemma="tunc" pos="ADV" msd="Deg=Pos">tunc</w>
+    <w ref="507B" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="507B" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="507B" lemma="concubitus" pos="NOMcom" msd="Case=Abl|Numb=Sing">concubitu</w>
+    <w ref="507B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="507B" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="507B" lemma="partus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">partu</w>
+    <w ref="507B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=3">erit</w>
+    <w ref="507B" lemma="immunis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">immunis</w>
+    <w ref="507B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Bachiarius Hispaniae</persName>
+      <persName xml:lang="eng">Bachiarius Hispaniae</persName>
+    </author>
+    <title xml:lang="lat">De reparatione lapsi</title>
+    <biblScope unit="ref">PL 20, 1059A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:bachiarius-hispaniae.de-reparatione-lapsi:1059A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:bachiarius-hispaniae.de-reparatione-lapsi:1059A">
+    <w ref="1059A" lemma="sed" pos="CONcoo" msd="MORPH=empty">Sed</w>
+    <w ref="1059A" lemma="fortasse" pos="ADV" msd="Deg=Pos">fortasse</w>
+    <w ref="1059A" lemma="dico2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=2">dicas</w>
+    <w ref="1059A" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1059A" lemma="agnosco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">Agnita</w>
+    <w ref="1059A" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="1059A" lemma="causa" pos="NOMcom" msd="Case=Abl|Numb=Sing">causa</w>
+    <w ref="1059A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1059A" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="1059A" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="1059A" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="1059A" lemma="deicio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">dejecit</w>
+    <w ref="1059A" lemma="ac1" pos="CONcoo" msd="MORPH=empty">ac</w>
+    <w ref="1059A" lemma="repello" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">repulit</w>
+    <w ref="1059A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

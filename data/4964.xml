@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Tertullien</persName>
+      <persName xml:lang="eng">Tertullian, ca. 160-ca. 230</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100226395</idno>
+    </author>
+    <title xml:lang="lat">Ad nationes</title>
+    <biblScope unit="ref">PL 1, 594A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:tertullianus.ad-nationes:594A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:tertullianus.ad-nationes:594A">
+    <w ref="594A" lemma="cur" pos="ADVint" msd="MORPH=empty">Cur</w>
+    <w ref="594A" lemma="Idea" pos="NOMpro" msd="Case=Dat|Numb=Sing">Ideae</w>
+    <w ref="594A" lemma="masculus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">masculus</w>
+    <w ref="594A" lemma="amputo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">amputatur</w>
+    <w ref="594A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="594A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="594A" lemma="nullus" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">nullus</w>
+    <w ref="594A" lemma="ille" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">illi</w>
+    <w ref="594A" lemma="fastidiosus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Comp">fastidiosior</w>
+    <w ref="594A" lemma="adolescens1" pos="NOMcom" msd="Case=Nom|Numb=Sing">adolescens</w>
+    <w ref="594A" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing">libidinis</w>
+    <w ref="594A" lemma="frusto" pos="VER" msd="Case=Gen|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">frustatae</w>
+    <w ref="594A" lemma="dolor" pos="NOMcom" msd="Case=Abl|Numb=Sing">dolore</w>
+    <w ref="594A" lemma="castro" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">castratus</w>
+    <w ref="594A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="594A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

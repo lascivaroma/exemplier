@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Rabanus Maurus</persName>
+      <persName xml:lang="eng">Rabanus Maurus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147534</idno>
+    </author>
+    <title xml:lang="lat">De consanguineorum nuptiis</title>
+    <biblScope unit="ref">PL 110, 1087B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:rabanus-maurus.de-consanguineorum-nuptiis:1087B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:rabanus-maurus.de-consanguineorum-nuptiis:1087B">
+    <w ref="1087B" lemma="simul1" pos="ADV" msd="Deg=Pos">Simul</w>
+    <w ref="1087B" lemma="«" pos="PUNC" msd="MORPH=empty">«</w>
+    <w ref="1087B" lemma="enim2" pos="CONcoo" msd="MORPH=empty">enim</w>
+    <w ref="1087B" lemma="mulier" pos="NOMcom" msd="Case=Gen|Numb=Sing">mulieris</w>
+    <w ref="1087B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1087B" lemma="filia" pos="NOMcom" msd="Case=Gen|Numb=Sing">filiae</w>
+    <w ref="1087B" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">ejus</w>
+    <w ref="1087B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1087B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="1087B" lemma="licet1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">licet</w>
+    <w ref="1087B" lemma="reuelo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">revelare</w>
+    <w ref="1087B" lemma="turpitudo" pos="NOMcom" msd="Case=Acc|Numb=Sing">turpitudinem</w>
+    <w ref="1087B" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Masc">ejus</w>
+    <w ref="1087B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1087B" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="1087B" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">id</w>
+    <w ref="1087B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1087B" lemma="ambo2" pos="ADJcar" msd="Case=Dat|Numb=Plur|Gend=MascNeut">ambabus</w>
+    <w ref="1087B" lemma="misceo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">misceri</w>
+    <w ref="1087B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1087B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1087B" lemma="mater" pos="NOMcom" msd="Case=Dat|Numb=Sing">matri</w>
+    <w ref="1087B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1087B" lemma="filia" pos="NOMcom" msd="Case=Dat|Numb=Sing">filiae</w>
+    <w ref="1087B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

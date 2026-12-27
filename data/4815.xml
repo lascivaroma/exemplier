@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Arnobe</persName>
+      <persName xml:lang="eng">Arnobius, of Sicca</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100902203</idno>
+    </author>
+    <title xml:lang="lat">Disputationes adversus gentes</title>
+    <biblScope unit="ref">PL 5, 1146A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:1146A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:1146A">
+    <w ref="1146A" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=MascFem">Quis</w>
+    <w ref="1146A" lemma="scitulum" pos="NOMcom" msd="Case=Acc|Numb=Plur">scitulos</w>
+    <w ref="1146A" lemma="pusio" pos="NOMcom" msd="Case=Acc|Numb=Plur">pusiones</w>
+    <w ref="1146A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1146A" lemma="atque1" pos="CONcoo" msd="MORPH=empty">atque</w>
+    <w ref="1146A" lemma="adultus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">adultos</w>
+    <w ref="1146A" lemma="uenustus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Sup">venustissimus</w>
+    <w ref="1146A" lemma="linea" pos="NOMcom" msd="Case=Dat|Numb=Plur">lineis</w>
+    <w ref="1146A" lemma="appetitus" pos="VER" msd="Case=Acc|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">appetitos</w>
+    <w ref="1146A" lemma="sum1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">esse</w>
+    <w ref="1146A" lemma="inhoneste" pos="ADV" msd="Deg=Pos">inhoneste</w>
+    <w ref="1146A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

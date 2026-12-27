@@ -1,0 +1,38 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Cummianus Hibernus</persName>
+      <persName xml:lang="eng">Cummianus Hibernus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/79058708</idno>
+    </author>
+    <title xml:lang="lat">De mensura poenitentiarum</title>
+    <biblScope unit="ref">PL 87, 981B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:981B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:cummianus-hibernus.de-mensura-poenitentiarum:981B">
+    <w ref="981B" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="981B" lemma="et1" pos="ADV" msd="Deg=Pos">et</w>
+    <w ref="981B" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Neut">illa</w>
+    <w ref="981B" lemma="qui1" pos="PROrel" msd="Case=Acc|Numb=Plur|Gend=Fem">quae</w>
+    <w ref="981B" lemma="semen1" pos="NOMcom" msd="Case=Acc|Numb=Sing">semen</w>
+    <w ref="981B" lemma="uir" pos="NOMcom" msd="Case=Gen|Numb=Sing">viri</w>
+    <w ref="981B" lemma="suus" pos="PROpos.ref" msd="Case=Gen|Numb=Sing|Gend=MascNeut">sui</w>
+    <w ref="981B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="981B" lemma="cibus" pos="NOMcom" msd="Case=Acc|Numb=Sing">cibum</w>
+    <w ref="981B" lemma="misceo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">miscens</w>
+    <w ref="981B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="981B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="981B" lemma="inde" pos="ADV" msd="Deg=Pos">inde</w>
+    <w ref="981B" lemma="multus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Neut|Deg=Comp">plus</w>
+    <w ref="981B" lemma="amor" pos="NOMcom" msd="Case=Gen|Numb=Sing">amoris</w>
+    <w ref="981B" lemma="accipio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">accipiat</w>
+    <w ref="981B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="981B" lemma="tres" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Com">tribus</w>
+    <w ref="981B" lemma="annus" pos="NOMcom" msd="Case=Abl|Numb=Plur">annis</w>
+    <w ref="981B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="981B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

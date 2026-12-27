@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Alfredus Magnus</persName>
+      <persName xml:lang="eng">Alfredus Magnus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/10639246</idno>
+    </author>
+    <title xml:lang="lat">Praefatio ad leges suas</title>
+    <biblScope unit="ref">PL 138, 450B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:alfredus-magnus.praefatio-ad-leges-suas:450B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:alfredus-magnus.praefatio-ad-leges-suas:450B">
+    <w ref="450B" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="450B" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="450B" lemma="femina" pos="NOMcom" msd="Case=Acc|Numb=Sing">feminam</w>
+    <w ref="450B" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="450B" lemma="marito" pos="NOMcom" msd="Case=Acc|Numb=Sing|Gend=Fem">maritatam</w>
+    <w ref="450B" lemma="decipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">deceperit</w>
+    <w ref="450B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="450B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="450B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="450B" lemma="is" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">ea</w>
+    <w ref="450B" lemma="coeo1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">coiverit</w>
+    <w ref="450B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="450B" lemma="compenso" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">compenset</w>
+    <w ref="450B" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Masc">ei</w>
+    <w ref="450B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="450B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="450B" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="450B" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illam</w>
+    <w ref="450B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="450B" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="450B" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">ducat</w>
+    <w ref="450B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

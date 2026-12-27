@@ -1,0 +1,44 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gratianus</persName>
+      <persName xml:lang="eng">Gratianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/33242385</idno>
+    </author>
+    <title xml:lang="lat">Concordia discordantium canonum</title>
+    <biblScope unit="ref">PL 187, 1405A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1405A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gratianus.concordia-discordantium-canonum:1405A">
+    <w ref="1405A" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="1405A" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="1405A" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1405A" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Fem">duabus</w>
+    <w ref="1405A" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Plur">sororibus</w>
+    <w ref="1405A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1405A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1405A" lemma="unus" pos="ADJcar" msd="Case=Abl|Numb=Sing|Gend=Fem">una</w>
+    <w ref="1405A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="1405A" lemma="ille" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">illis</w>
+    <w ref="1405A" lemma="antea" pos="ADV" msd="Deg=Pos">antea</w>
+    <w ref="1405A" lemma="uxor" pos="NOMcom" msd="Case=Nom|Numb=Sing">uxor</w>
+    <w ref="1405A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="1405A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1405A" lemma="neuter" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Fem">neutram</w>
+    <w ref="1405A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="1405A" lemma="ipse" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">ipsis</w>
+    <w ref="1405A" lemma="habeo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">habeat</w>
+    <w ref="1405A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1405A" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="1405A" lemma="ipse" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">ipsi</w>
+    <w ref="1405A" lemma="adulter1" pos="NOMcom" msd="Case=Nom|Numb=Plur">adulteri</w>
+    <w ref="1405A" lemma="umquam" pos="ADV" msd="Deg=Pos">unquam</w>
+    <w ref="1405A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1405A" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing">conjugio</w>
+    <w ref="1405A" lemma="copulor" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">copulentur</w>
+    <w ref="1405A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

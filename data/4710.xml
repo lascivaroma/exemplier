@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Fragmenta ex collectoribus canonum</title>
+    <biblScope unit="ref">PL 99, 971B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:971B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:971B">
+    <w ref="971B" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Sing">Puer</w>
+    <w ref="971B" lemma="Uoluntarius" pos="NOMpro" msd="Numb=Sing">voluntarie</w>
+    <w ref="971B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="971B" lemma="polluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">polluens</w>
+    <w ref="971B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="971B" lemma="triginta" pos="ADJcar" msd="Case=Ind">triginta</w>
+    <w ref="971B" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="971B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="971B" lemma="iuuenis1" pos="NOMcom" msd="Case=Nom|Numb=Sing">juvenis</w>
+    <w ref="971B" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="971B" lemma="quadraginta" pos="ADJcar" msd="Case=Ind">quadraginta</w>
+    <w ref="971B" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Sing">dies</w>
+    <w ref="971B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="971B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

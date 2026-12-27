@@ -1,0 +1,28 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctores varii</persName>
+      <persName xml:lang="eng">Auctores varii</persName>
+    </author>
+    <title xml:lang="lat">Fragmenta ex collectoribus canonum</title>
+    <biblScope unit="ref">PL 99, 972A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:972A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctores-varii.fragmenta-ex-collectoribus-canonum:972A">
+    <w ref="972A" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">Presbyter</w>
+    <w ref="972A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="972A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="972A" lemma="semen1" pos="NOMcom" msd="Case=Nom|Numb=Sing">semen</w>
+    <w ref="972A" lemma="fundo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuderit</w>
+    <w ref="972A" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="972A" lemma="cogitatio" pos="NOMcom" msd="Case=Acc|Numb=Sing">cogitationem</w>
+    <w ref="972A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="972A" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="972A" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Plur">dies</w>
+    <w ref="972A" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="972A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

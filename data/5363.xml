@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Egbertus Eboracensis</persName>
+      <persName xml:lang="eng">Egbertus Eboracensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/287337629</idno>
+    </author>
+    <title xml:lang="lat">De remediis peccatorum</title>
+    <biblScope unit="ref">PL 89, 449B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:egbertus-eboracensis.de-remediis-peccatorum:449B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:egbertus-eboracensis.de-remediis-peccatorum:449B">
+    <w ref="449B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="449B" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="449B" lemma="pecus2" pos="NOMcom" msd="Case=Abl|Numb=Sing">pecude</w>
+    <w ref="449B" lemma="pecco" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">peccaverit</w>
+    <w ref="449B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="449B" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="449B" lemma="iumentum" pos="NOMcom" msd="Case=Abl|Numb=Sing">jumento</w>
+    <w ref="449B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="449B" lemma="decem" pos="ADJcar" msd="Case=Ind">decem</w>
+    <w ref="449B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="449B" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="449B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="449B" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Masc">quidam</w>
+    <w ref="449B" lemma="septem" pos="ADJcar" msd="Case=Ind">septem</w>
+    <w ref="449B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="449B" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">quidam</w>
+    <w ref="449B" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="449B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="449B" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">quidam</w>
+    <w ref="449B" lemma="unus" pos="ADJcar" msd="Case=Acc|Numb=Sing|Gend=MascNeut">unum</w>
+    <w ref="449B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="449B" lemma="quidam" pos="PROind" msd="Case=Nom|Numb=Plur|Gend=Masc">quidam</w>
+    <w ref="449B" lemma="centum" pos="ADJcar" msd="Case=Ind">centum</w>
+    <w ref="449B" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="449B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="449B" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="449B" lemma="puer" pos="NOMcom" msd="Case=Nom|Numb=Plur">pueri</w>
+    <w ref="449B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

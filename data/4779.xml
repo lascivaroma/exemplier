@@ -1,0 +1,87 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ivo Carnotensis</persName>
+      <persName xml:lang="eng">Ivo Carnotensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84971682</idno>
+    </author>
+    <title xml:lang="lat">Panormia</title>
+    <biblScope unit="ref">PL 161, 1275</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ivo-carnotensis.panormia:1275</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ivo-carnotensis.panormia:1275">
+    <w ref="1275" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="1275" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1275" lemma="uiduus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">viduam</w>
+    <w ref="1275" lemma="uxor" pos="NOMcom" msd="Case=Acc|Numb=Sing">uxorem</w>
+    <w ref="1275" lemma="duco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">duxerit</w>
+    <w ref="1275" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1275" lemma="postea" pos="ADV" msd="Deg=Pos">postea</w>
+    <w ref="1275" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1275" lemma="filiastra" pos="NOMcom" msd="Case=Nom|Numb=Sing">filiastra</w>
+    <w ref="1275" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="1275" lemma="fornicor" pos="VER" msd="Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">fornicatus</w>
+    <w ref="1275" lemma="seu1" pos="CONcoo" msd="MORPH=empty">seu</w>
+    <w ref="1275" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1275" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=Fem">duabus</w>
+    <w ref="1275" lemma="soror" pos="NOMcom" msd="Case=Abl|Numb=Plur">sororibus</w>
+    <w ref="1275" lemma="alter" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">altera</w>
+    <w ref="1275" lemma="maneo" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">manente</w>
+    <w ref="1275" lemma="uxor" pos="NOMcom" msd="Case=Abl|Numb=Sing">uxore</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1275" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1275" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=Fem">qua</w>
+    <w ref="1275" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1275" lemma="duo" pos="ADJcar" msd="Case=Abl|Numb=Plur|Gend=MascNeut">duobus</w>
+    <w ref="1275" lemma="frater" pos="NOMcom" msd="Case=Abl|Numb=Plur">fratribus</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="seu1" pos="CONcoo" msd="MORPH=empty">seu</w>
+    <w ref="1275" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="1275" lemma="pater" pos="NOMcom" msd="Case=Abl|Numb=Sing">patre</w>
+    <w ref="1275" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1275" lemma="filius" pos="NOMcom" msd="Case=Abl|Numb=Sing">filio</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1275" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1275" lemma="relinquo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">relictam</w>
+    <w ref="1275" lemma="frater" pos="NOMcom" msd="Case=Gen|Numb=Sing">fratris</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1275" lemma="quis2" pos="PROind" msd="Case=Nom|Numb=Sing|Gend=MascFem">quis</w>
+    <w ref="1275" lemma="neptis" pos="NOMcom" msd="Case=Acc|Numb=Sing">neptem</w>
+    <w ref="1275" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1275" lemma="nouerca" pos="NOMcom" msd="Case=Acc|Numb=Sing">novercam</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1275" lemma="nurus" pos="NOMcom" msd="Case=Acc|Numb=Sing">nurum</w>
+    <w ref="1275" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1275" lemma="consobrina" pos="NOMcom" msd="Case=Acc|Numb=Sing">consobrinam</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1275" lemma="filia" pos="NOMcom" msd="Case=Acc|Numb=Sing">filiam</w>
+    <w ref="1275" lemma="auunculus" pos="NOMcom" msd="Case=Gen|Numb=Sing">avunculi</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1275" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="1275" lemma="relinquo" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">relictam</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="aut" pos="CONcoo" msd="MORPH=empty">aut</w>
+    <w ref="1275" lemma="priuignus" pos="NOMcom" msd="Case=Acc|Numb=Sing">privignem</w>
+    <w ref="1275" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">polluerit</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Plur|Gend=Masc">eos</w>
+    <w ref="1275" lemma="diiungo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">disjungi</w>
+    <w ref="1275" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1275" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1275" lemma="ultra1" pos="ADV" msd="Deg=Comp">ulterius</w>
+    <w ref="1275" lemma="numquam" pos="ADVneg" msd="MORPH=empty">nunquam</w>
+    <w ref="1275" lemma="coniugium" pos="NOMcom" msd="Case=Abl|Numb=Sing">conjugio</w>
+    <w ref="1275" lemma="copulo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">copulari</w>
+    <w ref="1275" lemma="praecipio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=1">praecipimus</w>
+    <w ref="1275" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

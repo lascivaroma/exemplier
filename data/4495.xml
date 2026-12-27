@@ -1,0 +1,52 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Gregorius I</persName>
+      <persName xml:lang="eng">Gregorius I</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100184667</idno>
+    </author>
+    <title xml:lang="lat">Dialogi</title>
+    <biblScope unit="ref">PL 77, 165B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:gregorius-i.dialogi:165B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:gregorius-i.dialogi:165B">
+    <w ref="165B" lemma="cum" pos="CONsub" msd="MORPH=empty">Cumque</w>
+    <w ref="165B" lemma="que" pos="CON" msd="MORPH=empty">{Cumque}</w>
+    <w ref="165B" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">hac</w>
+    <w ref="165B" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="165B" lemma="res" pos="NOMcom" msd="Case=Abl|Numb=Sing">re</w>
+    <w ref="165B" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="165B" lemma="omnipotens" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">omnipotenti</w>
+    <w ref="165B" lemma="deus" pos="NOMcom" msd="Case=Abl|Numb=Sing">Deo</w>
+    <w ref="165B" lemma="remedium" pos="NOMcom" msd="Case=Acc|Numb=Sing">remedium</w>
+    <w ref="165B" lemma="continuus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">continuis</w>
+    <w ref="165B" lemma="prex" pos="NOMcom" msd="Case=Abl|Numb=Plur">precibus</w>
+    <w ref="165B" lemma="quaero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">quaereret</w>
+    <w ref="165B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="165B" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="165B" lemma="quidam" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">quadam</w>
+    <w ref="165B" lemma="assisto" pos="VER" msd="Case=Abl|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">assistente</w>
+    <w ref="165B" lemma="angelus" pos="NOMcom" msd="Case=Abl|Numb=Sing">angelo</w>
+    <w ref="165B" lemma="eunuchizo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">eunuchizari</w>
+    <w ref="165B" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="165B" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">vidit</w>
+    <w ref="165B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="165B" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejusque</w>
+    <w ref="165B" lemma="que" pos="CON" msd="MORPH=empty">{ejusque}</w>
+    <w ref="165B" lemma="uisio" pos="NOMcom" msd="Case=Dat|Numb=Sing">visioni</w>
+    <w ref="165B" lemma="appareo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">apparuit</w>
+    <w ref="165B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="165B" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="165B" lemma="omnis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=MascFem">omnem</w>
+    <w ref="165B" lemma="motus" pos="NOMcom" msd="Case=Acc|Numb=Sing">motum</w>
+    <w ref="165B" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="165B" lemma="genitalis" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">genitalibus</w>
+    <w ref="165B" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="165B" lemma="membrum" pos="NOMcom" msd="Case=Abl|Numb=Plur">membris</w>
+    <w ref="165B" lemma="abscido2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">abscideret</w>
+    <w ref="165B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

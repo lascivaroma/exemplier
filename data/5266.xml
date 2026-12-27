@@ -1,0 +1,39 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Lupus de Olmeto</persName>
+      <persName xml:lang="eng">Lupus de Olmeto</persName>
+      <idno type="VIAF">https://viaf.org/viaf/64362731</idno>
+    </author>
+    <title xml:lang="lat">Regula monachorum ex scriptis Hieronymi collecta</title>
+    <biblScope unit="ref">PL 30, 348D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:lupus-de-olmeto.regula-monachorum-ex-scriptis-hieronymi-collecta:348D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:lupus-de-olmeto.regula-monachorum-ex-scriptis-hieronymi-collecta:348D">
+    <w ref="348D" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">Illi</w>
+    <w ref="348D" lemma="arbitror" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Dep|Person=3">arbitrentur</w>
+    <w ref="348D" lemma="caro1" pos="NOMcom" msd="Case=Acc|Numb=Plur">carnes</w>
+    <w ref="348D" lemma="sanitas" pos="NOMcom" msd="Case=Dat|Numb=Sing">sanitati</w>
+    <w ref="348D" lemma="congruus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Fem|Deg=Pos">congruas</w>
+    <w ref="348D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="348D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Plur|Gend=Masc">qui</w>
+    <w ref="348D" lemma="uolo3" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">volunt</w>
+    <w ref="348D" lemma="abutor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">abuti</w>
+    <w ref="348D" lemma="libido" pos="NOMcom" msd="Case=Abl|Numb=Sing">libidine</w>
+    <w ref="348D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="348D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="348D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="348D" lemma="coenum" pos="NOMcom" msd="Case=Acc|Numb=Sing">coenum</w>
+    <w ref="348D" lemma="demergo" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">demersi</w>
+    <w ref="348D" lemma="uoluptas" pos="NOMcom" msd="Case=Gen|Numb=Plur">voluptatum</w>
+    <w ref="348D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="348D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="348D" lemma="coitus" pos="NOMcom" msd="Case=Acc|Numb=Sing">coitum</w>
+    <w ref="348D" lemma="semper" pos="ADV" msd="Deg=Pos">semper</w>
+    <w ref="348D" lemma="exaestuo" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">exaestuant</w>
+    <w ref="348D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

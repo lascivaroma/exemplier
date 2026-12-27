@@ -1,0 +1,48 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Howel Dha</persName>
+      <persName xml:lang="eng">Howel Dha</persName>
+      <idno type="VIAF">https://viaf.org/viaf/17580035</idno>
+    </author>
+    <title xml:lang="lat">Leges ecclesiasticae</title>
+    <biblScope unit="ref">PL 138, 474C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:howel-dha.leges-ecclesiasticae:474C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:howel-dha.leges-ecclesiasticae:474C">
+    <w ref="474C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="474C" lemma="primo" pos="ADJadv.ord" msd="Deg=Sup">primo</w>
+    <w ref="474C" lemma="taceo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">tacuerit</w>
+    <w ref="474C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="474C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="474C" lemma="secundo1" pos="ADJord" msd="Case=Abl|Numb=Sing|Deg=Pos">secundo</w>
+    <w ref="474C" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="474C" lemma="agnosco" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">agnoverit</w>
+    <w ref="474C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="474C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="474C" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="474C" lemma="usque" pos="ADV" msd="Deg=Pos">usque</w>
+    <w ref="474C" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="474C" lemma="mane2" pos="ADV" msd="Case=Ind|Deg=Pos">mane</w>
+    <w ref="474C" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="474C" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="474C" lemma="dormio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">dormierit</w>
+    <w ref="474C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="474C" lemma="licet3" pos="CONsub" msd="MORPH=empty">licet</w>
+    <w ref="474C" lemma="ille" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">illam</w>
+    <w ref="474C" lemma="corruptus" pos="VER" msd="Case=Acc|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">corruptam</w>
+    <w ref="474C" lemma="inuenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">invenerit</w>
+    <w ref="474C" lemma="primo" pos="ADJadv.ord" msd="Deg=Sup">primo</w>
+    <w ref="474C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="474C" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="474C" lemma="ius1" pos="NOMcom" msd="Case=Abl|Numb=Sing">jure</w>
+    <w ref="474C" lemma="puella" pos="NOMcom" msd="Case=Gen|Numb=Sing">puellae</w>
+    <w ref="474C" lemma="nihil" pos="PROind" msd="Case=Ind">nihil</w>
+    <w ref="474C" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">potest</w>
+    <w ref="474C" lemma="aufero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">auferre</w>
+    <w ref="474C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

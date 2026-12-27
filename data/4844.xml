@@ -1,0 +1,23 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Augustin</persName>
+      <persName xml:lang="eng">Augustine, Saint, Bishop of Hippo</persName>
+      <idno type="VIAF">https://viaf.org/viaf/66806872</idno>
+    </author>
+    <title xml:lang="lat">De civitate Dei</title>
+    <biblScope unit="ref">PL 41, 140</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:augustinus-hipponensis.de-civitate-dei:140</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:augustinus-hipponensis.de-civitate-dei:140">
+    <w ref="140" lemma="sine" pos="PRE" msd="MORPH=empty">sine</w>
+    <w ref="140" lemma="cultus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">cultu</w>
+    <w ref="140" lemma="Priapus" pos="NOMpro" msd="Case=Gen|Numb=Sing">Priapi</w>
+    <w ref="140" lemma="coniux" pos="NOMcom" msd="Case=Abl|Numb=Plur">conjugibus</w>
+    <w ref="140" lemma="misceo" pos="VER" msd="Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">mixti</w>
+    <w ref="140" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,78 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 174D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:174D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:174D">
+    <w ref="174D" lemma="clericus" pos="NOMcom" msd="Case=Nom|Numb=Sing|Deg=Pos">Clericus</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="174D" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="174D" lemma="adolescens1" pos="NOMcom" msd="Case=Acc|Numb=Sing">adolescentum</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="174D" lemma="paruulus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">parvulorum</w>
+    <w ref="174D" lemma="insectator" pos="NOMcom" msd="Case=Nom|Numb=Sing">insectator</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="174D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="174D" lemma="osculum" pos="NOMcom" msd="Case=Abl|Numb=Sing">osculo</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="174D" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="174D" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">aliqua</w>
+    <w ref="174D" lemma="occasio" pos="NOMcom" msd="Case=Abl|Numb=Sing">occasione</w>
+    <w ref="174D" lemma="turpis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">turpi</w>
+    <w ref="174D" lemma="deprehendo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">deprehensus</w>
+    <w ref="174D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fuerit</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="publice" pos="ADV" msd="Deg=Pos">publice</w>
+    <w ref="174D" lemma="uerbero2" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">verberetur</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="174D" lemma="corona" pos="NOMcom" msd="Case=Acc|Numb=Sing">coronam</w>
+    <w ref="174D" lemma="amitto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">amittat</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="3" pos="ADJcar" msd="MORPH=empty">163</w>
+    <w ref="174D" lemma="decaluo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">decalvatusque</w>
+    <w ref="174D" lemma="que" pos="CON" msd="MORPH=empty">{decalvatusque}</w>
+    <w ref="174D" lemma="turpiter" pos="ADV" msd="Deg=Pos">turpiter</w>
+    <w ref="174D" lemma="sputamentum" pos="NOMcom" msd="Case=Abl|Numb=Plur">sputamentis</w>
+    <w ref="174D" lemma="oblino" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">obliniatur</w>
+    <w ref="174D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="174D" lemma="facies" pos="NOMcom" msd="Case=Abl|Numb=Sing">facie</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="uinculum" pos="NOMcom" msd="Case=Abl|Numb=Plur">vinculisque</w>
+    <w ref="174D" lemma="que" pos="CON" msd="MORPH=empty">{vinculisque}</w>
+    <w ref="174D" lemma="arcto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">arctatus</w>
+    <w ref="174D" lemma="ferreus" pos="ADJqua" msd="Case=Abl|Numb=Plur|Gend=Com|Deg=Pos">ferreis</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="carceralis" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">carcerali</w>
+    <w ref="174D" lemma="sex" pos="ADJcar" msd="Case=Ind">sex</w>
+    <w ref="174D" lemma="mensis" pos="NOMcom" msd="Case=Abl|Numb=Plur">mensibus</w>
+    <w ref="174D" lemma="angustia" pos="NOMcom" msd="Case=Abl|Numb=Sing">angustia</w>
+    <w ref="174D" lemma="macero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Pass|Person=3">maceretur</w>
+    <w ref="174D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174D" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="174D" lemma="triduum" pos="NOMcom" msd="Case=Abl|Numb=Sing">triduo</w>
+    <w ref="174D" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="174D" lemma="hebdomas" pos="NOMcom" msd="Case=Acc|Numb=Plur">hebdomadas</w>
+    <w ref="174D" lemma="singulus" pos="ADJdis" msd="Case=Acc|Numb=Plur|Gend=Fem">singulas</w>
+    <w ref="174D" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="174D" lemma="panis" pos="NOMcom" msd="Case=Abl|Numb=Sing">pane</w>
+    <w ref="174D" lemma="hordeaceus" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">hordeaceo</w>
+    <w ref="174D" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="174D" lemma="uespera" pos="NOMcom" msd="Case=Acc|Numb=Sing">vesperam</w>
+    <w ref="174D" lemma="ferio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">feriatur</w>
+    <w ref="174D" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

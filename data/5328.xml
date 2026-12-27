@@ -1,0 +1,63 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Burchardus Wormaciensis</persName>
+      <persName xml:lang="eng">Burchardus Wormaciensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/111045814</idno>
+    </author>
+    <title xml:lang="lat">Libri decretorum</title>
+    <biblScope unit="ref">PL 140, 927C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:927C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:burchardus-wormaciensis.libri-decretorum:927C">
+    <w ref="927C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="927C" lemma="semen1" pos="NOMcom" msd="Case=Nom|Numb=Sing">semen</w>
+    <w ref="927C" lemma="fundo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuderit</w>
+    <w ref="927C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="927C" lemma="Ecclesia" pos="NOMpro" msd="Case=Abl|Numb=Sing">Ecclesia</w>
+    <w ref="927C" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="927C" lemma="dormitio" pos="NOMcom" msd="Case=Acc|Numb=Sing">dormitionem</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="canto" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">cantet</w>
+    <w ref="927C" lemma="psalterium" pos="NOMcom" msd="Case=Nom|Numb=Sing">Psalterium</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="uel2" pos="CONcoo" msd="MORPH=empty">vel</w>
+    <w ref="927C" lemma="tres" pos="ADJcar" msd="Case=Acc|Numb=Plur|Gend=MascFem">tres</w>
+    <w ref="927C" lemma="dies" pos="NOMcom" msd="Case=Acc|Numb=Plur">dies</w>
+    <w ref="927C" lemma="poeniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteat</w>
+    <w ref="927C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="927C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="927C" lemma="Uoluntarius" pos="NOMpro" msd="Case=Abl|Numb=Sing">voluntarie</w>
+    <w ref="927C" lemma="semen1" pos="NOMcom" msd="Case=Nom|Numb=Sing">semen</w>
+    <w ref="927C" lemma="fundo2" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">fuderit</w>
+    <w ref="927C" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="927C" lemma="Ecclesia" pos="NOMpro" msd="Case=Abl|Numb=Sing">Ecclesia</w>
+    <w ref="927C" lemma="malus3" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Fem|Deg=Pos">mala</w>
+    <w ref="927C" lemma="cogitatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">cogitatione</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="927C" lemma="clericus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">clericus</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="14" pos="ADJcar" msd="MORPH=empty">XIV</w>
+    <w ref="927C" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Sing">dies</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="diaconus" pos="ADJqua" msd="Case=Nom|Numb=Sing">diaconus</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="25" pos="ADJcar" msd="MORPH=empty">XXV</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="presbyter" pos="NOMcom" msd="Case=Nom|Numb=Sing">presbyter</w>
+    <w ref="927C" lemma="40" pos="ADJcar" msd="MORPH=empty">XL</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="episcopus" pos="NOMcom" msd="Case=Nom|Numb=Sing">episcopus</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="50" pos="ADJcar" msd="MORPH=empty">L</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="monachus" pos="NOMcom" msd="Case=Nom|Numb=Sing">monachus</w>
+    <w ref="927C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="927C" lemma="30" pos="ADJcar" msd="MORPH=empty">XXX</w>
+    <w ref="927C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

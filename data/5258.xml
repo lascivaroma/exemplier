@@ -1,0 +1,55 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Freculphus Lexovensis</persName>
+      <persName xml:lang="eng">Freculphus Lexovensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/88920027</idno>
+    </author>
+    <title xml:lang="lat">Chronica</title>
+    <biblScope unit="ref">PL 106, 1175</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:freculphus-lexovensis.chronica:1175</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:freculphus-lexovensis.chronica:1175">
+    <w ref="1175" lemma="is" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Masc">Is</w>
+    <w ref="1175" lemma="cum3" pos="CONsub" msd="MORPH=empty">cum</w>
+    <w ref="1175" lemma="Roma" pos="NOMpro" msd="Case=Acc|Numb=Sing">Romam</w>
+    <w ref="1175" lemma="ingens" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">ingenti</w>
+    <w ref="1175" lemma="miles" pos="NOMcom" msd="Case=Gen|Numb=Plur">militum</w>
+    <w ref="1175" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1175" lemma="senatus" pos="NOMcom" msd="Case=Gen|Numb=Sing">senatus</w>
+    <w ref="1175" lemma="exspectatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">exspectatione</w>
+    <w ref="1175" lemma="uenio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pqp|Voice=Act|Person=3">venisset</w>
+    <w ref="1175" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1175" lemma="probrum" pos="NOMcom" msd="Case=Abl|Numb=Plur">probris</w>
+    <w ref="1175" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="1175" lemma="omnis" pos="PROind" msd="Case=Dat|Numb=Plur|Gend=Com">omnibus</w>
+    <w ref="1175" lemma="contamino" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">contaminavit</w>
+    <w ref="1175" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1175" lemma="cupiditas" pos="NOMcom" msd="Case=Acc|Numb=Sing">cupiditatem</w>
+    <w ref="1175" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="1175" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1175" lemma="qui1" pos="PROrel" msd="MORPH=empty">quam</w>
+    <w ref="1175" lemma="assequor" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">assequi</w>
+    <w ref="1175" lemma="defectus1" pos="NOMcom" msd="Case=Abl|Numb=Sing">defectu</w>
+    <w ref="1175" lemma="natura" pos="NOMcom" msd="Case=Gen|Numb=Sing">naturae</w>
+    <w ref="1175" lemma="nondum" pos="ADVneg" msd="MORPH=empty">nondum</w>
+    <w ref="1175" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">poterat</w>
+    <w ref="1175" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1175" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="1175" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="1175" lemma="conuerto" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Com|Mood=Par|Tense=Pres|Voice=Act">convertens</w>
+    <w ref="1175" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1175" lemma="muliebris" pos="ADJqua" msd="Case=Abl|Numb=Sing|Gend=Com|Deg=Pos">muliebri</w>
+    <w ref="1175" lemma="nomen" pos="NOMcom" msd="Case=Abl|Numb=Sing">nomine</w>
+    <w ref="1175" lemma="Bassianus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=Fem|Deg=Pos">Bassianam</w>
+    <w ref="1175" lemma="sui1" pos="PROref" msd="Case=Acc|Numb=Sing">se</w>
+    <w ref="1175" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="1175" lemma="Bassianum" pos="NOMpro" msd="Case=Abl|Numb=Sing|Gend=MascNeut|Deg=Pos">Bassiano</w>
+    <w ref="1175" lemma="iubeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pqp|Voice=Act|Person=3">jusserat</w>
+    <w ref="1175" lemma="appello1" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">appellari</w>
+    <w ref="1175" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

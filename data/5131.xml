@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Abaelardus</persName>
+      <persName xml:lang="eng">Petrus Abaelardus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/88995118</idno>
+    </author>
+    <title xml:lang="lat">Sic et non</title>
+    <biblScope unit="ref">PL 178, 1428C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-abaelardus.sic-et-non:1428C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-abaelardus.sic-et-non:1428C">
+    <w ref="1428C" lemma="item" pos="ADV" msd="Deg=Pos">Item</w>
+    <w ref="1428C" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1428C" lemma="in" pos="PRE" msd="MORPH=empty">In</w>
+    <w ref="1428C" lemma="uulua" pos="NOMcom" msd="Case=Abl|Numb=Sing">vulva</w>
+    <w ref="1428C" lemma="uirgo" pos="NOMcom" msd="Case=Gen|Numb=Sing">Virginis</w>
+    <w ref="1428C" lemma="genitalis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=MascFem|Deg=Pos">genitalis</w>
+    <w ref="1428C" lemma="sanguis" pos="NOMcom" msd="Case=Nom|Numb=Sing">sanguis</w>
+    <w ref="1428C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="1428C" lemma="semineus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Masc|Deg=Pos">semineus</w>
+    <w ref="1428C" lemma="humor" pos="NOMcom" msd="Case=Nom|Numb=Sing">humor</w>
+    <w ref="1428C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuit</w>
+    <w ref="1428C" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

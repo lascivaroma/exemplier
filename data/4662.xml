@@ -1,0 +1,59 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 164A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:164A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:164A">
+    <w ref="164A" lemma="»" pos="PUNC" msd="MORPH=empty">»</w>
+    <w ref="164A" lemma="dum2" pos="CONsub" msd="MORPH=empty">Dum</w>
+    <w ref="164A" lemma="igitur" pos="CONcoo" msd="MORPH=empty">igitur</w>
+    <w ref="164A" lemma="masculus" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=MascNeut|Deg=Pos">masculorum</w>
+    <w ref="164A" lemma="concubitor" pos="NOMcom" msd="Case=Abl|Numb=Plur">concubitoribus</w>
+    <w ref="164A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="164A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="164A" lemma="ostendo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">ostensum</w>
+    <w ref="164A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="164A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="164A" lemma="lex" pos="NOMcom" msd="Case=Nom|Numb=Sing">lex</w>
+    <w ref="164A" lemma="ille" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">illa</w>
+    <w ref="164A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sit</w>
+    <w ref="164A" lemma="pono" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">posita</w>
+    <w ref="164A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="164A" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="164A" lemma="sacer" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">sacros</w>
+    <w ref="164A" lemma="ordo" pos="NOMcom" msd="Case=Acc|Numb=Plur">ordines</w>
+    <w ref="164A" lemma="temero" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">temerare</w>
+    <w ref="164A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="164A" lemma="audeo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=SemDep|Person=3">audeant</w>
+    <w ref="164A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="164A" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="164A" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="164A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="164A" lemma="rogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=1">rogo</w>
+    <w ref="164A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="164A" lemma="lex" pos="NOMcom" msd="Case=Nom|Numb=Sing">lex</w>
+    <w ref="164A" lemma="iste" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Fem">ista</w>
+    <w ref="164A" lemma="seruo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Pass|Person=3">servabitur</w>
+    <w ref="164A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="164A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="164A" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="164A" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Plur|Gend=Com">his</w>
+    <w ref="164A" lemma="praecipue" pos="ADV" msd="Deg=Pos">praecipue</w>
+    <w ref="164A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="164A" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="164A" lemma="indico?" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos|Mood=Par|Tense=Perf|Voice=Pass">indicta</w>
+    <w ref="164A" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="164A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="164A" lemma="contemno" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">contemnatur</w>
+    <w ref="164A" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

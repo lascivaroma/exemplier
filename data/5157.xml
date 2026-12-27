@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Auctor incertus</persName>
+      <persName xml:lang="eng">Auctor incertus</persName>
+    </author>
+    <title xml:lang="lat">Judicium poenitentis</title>
+    <biblScope unit="ref">PL 138, 968B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:auctor-incertus.judicium-poenitentis:968B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:auctor-incertus.judicium-poenitentis:968B">
+    <w ref="968B" lemma="sacerdos" pos="NOMcom" msd="Case=Nom|Numb=Sing">Sacerdos</w>
+    <w ref="968B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="968B" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="968B" lemma="osculor" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Fut|Voice=Dep">osculatus</w>
+    <w ref="968B" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="968B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="968B" lemma="foemina" pos="NOMcom" msd="Case=Acc|Numb=Sing">foeminam</w>
+    <w ref="968B" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="968B" lemma="desiderium" pos="NOMcom" msd="Case=Acc|Numb=Sing">desiderium</w>
+    <w ref="968B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="968B" lemma="20" pos="ADJcar" msd="MORPH=empty">XX</w>
+    <w ref="968B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="968B" lemma="dies" pos="NOMcom" msd="Case=Nom|Numb=Sing">dies</w>
+    <w ref="968B" lemma="peniteo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">peniteat</w>
+    <w ref="968B" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

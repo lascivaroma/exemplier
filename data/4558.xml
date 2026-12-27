@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 166D</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:166D</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:166D">
+    <w ref="166D" lemma="et2" pos="CONcoo" msd="MORPH=empty">Et</w>
+    <w ref="166D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="166D" lemma="ut1" pos="ADVrel" msd="MORPH=empty">ut</w>
+    <w ref="166D" lemma="ego" pos="PROper" msd="Case=Dat|Numb=Sing">mihi</w>
+    <w ref="166D" lemma="uideo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">videtur</w>
+    <w ref="166D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="166D" lemma="tolerabilis" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Neut|Deg=Comp">tolerabilius</w>
+    <w ref="166D" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="166D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="166D" lemma="pecus2" pos="NOMcom" msd="Case=Abl|Numb=Sing">pecude</w>
+    <w ref="166D" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="166D" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="166D" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="166D" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="166D" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="166D" lemma="luxuria" pos="NOMcom" msd="Case=Gen|Numb=Sing">luxuriae</w>
+    <w ref="166D" lemma="flagitium" pos="NOMcom" msd="Case=Acc|Numb=Sing">flagitium</w>
+    <w ref="166D" lemma="labor2" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Dep">labi</w>
+    <w ref="166D" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

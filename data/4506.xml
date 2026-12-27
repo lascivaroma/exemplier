@@ -1,0 +1,31 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Julianus Toletanus</persName>
+      <persName xml:lang="eng">Julianus Toletanus</persName>
+    </author>
+    <title xml:lang="lat">Historia rebellionis Pauli</title>
+    <biblScope unit="ref">PL 96, 773A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:julianus-toletanus.historia-rebellionis-pauli:773A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:julianus-toletanus.historia-rebellionis-pauli:773A">
+    <w ref="773A" lemma="testor" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Dep|Person=3">Testantur</w>
+    <w ref="773A" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Neut">hoc</w>
+    <w ref="773A" lemma="praecido2" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Neut|Mood=Par|Tense=Perf|Voice=Pass">praecisa</w>
+    <w ref="773A" lemma="quidam" pos="PROind" msd="Case=Gen|Numb=Plur|Gend=Com">quorumdam</w>
+    <w ref="773A" lemma="adulter1" pos="NOMcom" msd="Case=Gen|Numb=Plur">adulterorum</w>
+    <w ref="773A" lemma="praeputium" pos="NOMcom" msd="Case=Nom|Numb=Plur">praeputia</w>
+    <w ref="773A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="773A" lemma="qui1" pos="PROrel" msd="Case=Abl|Numb=Plur|Gend=Com">quibus</w>
+    <w ref="773A" lemma="pro1" pos="PRE" msd="MORPH=empty">pro</w>
+    <w ref="773A" lemma="fornicatio" pos="NOMcom" msd="Case=Abl|Numb=Sing">fornicatione</w>
+    <w ref="773A" lemma="hic1" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">hanc</w>
+    <w ref="773A" lemma="ultio" pos="NOMcom" msd="Case=Gen|Numb=Sing">ultionis</w>
+    <w ref="773A" lemma="irrogo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Impa|Voice=Act|Person=3">irrogabat</w>
+    <w ref="773A" lemma="iactura" pos="NOMcom" msd="Case=Acc|Numb=Sing">jacturam</w>
+    <w ref="773A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

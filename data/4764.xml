@@ -1,0 +1,36 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Ivo Carnotensis</persName>
+      <persName xml:lang="eng">Ivo Carnotensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/84971682</idno>
+    </author>
+    <title xml:lang="lat">Decretum</title>
+    <biblScope unit="ref">PL 161, 617C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:ivo-carnotensis.decretum:617C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:ivo-carnotensis.decretum:617C">
+    <w ref="617C" lemma="si2" pos="CONsub" msd="MORPH=empty">Si</w>
+    <w ref="617C" lemma="alius" pos="PROind" msd="Case=Acc|Numb=Plur|Gend=Masc">alios</w>
+    <w ref="617C" lemma="cognosco" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">cognoverint</w>
+    <w ref="617C" lemma="uir" pos="NOMcom" msd="Case=Acc|Numb=Plur">viros</w>
+    <w ref="617C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="617C" lemma="eo3" pos="ADV" msd="Deg=Pos">eo</w>
+    <w ref="617C" lemma="quod2" pos="CONsub" msd="MORPH=empty">quod</w>
+    <w ref="617C" lemma="moechor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">moechatae</w>
+    <w ref="617C" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">sint</w>
+    <w ref="617C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="617C" lemma="quinquennium" pos="NOMcom" msd="Case=Abl|Numb=Sing">quinquennio</w>
+    <w ref="617C" lemma="poeniteo" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">poeniteant</w>
+    <w ref="617C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="617C" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="617C" lemma="sic" pos="ADV" msd="Deg=Pos">sic</w>
+    <w ref="617C" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="617C" lemma="communio1" pos="NOMcom" msd="Case=Acc|Numb=Sing">communionem</w>
+    <w ref="617C" lemma="accedo1" pos="VER" msd="Numb=Plur|Mood=Sub|Tense=Pres|Voice=Act|Person=3">accedant</w>
+    <w ref="617C" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

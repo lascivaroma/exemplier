@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Petrus Damianus</persName>
+      <persName xml:lang="eng">Petrus Damianus</persName>
+      <idno type="VIAF">https://viaf.org/viaf/50018008</idno>
+    </author>
+    <title xml:lang="lat">Liber Gomorrhianus ad Leonem IX</title>
+    <biblScope unit="ref">PL 145, 174A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:174A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:petrus-damianus.liber-gomorrhianus-ad-leonem-ix:174A">
+    <w ref="174A" lemma="liqueo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">liquet</w>
+    <w ref="174A" lemma="profecto" pos="ADV" msd="Deg=Pos">profecto</w>
+    <w ref="174A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174A" lemma="quia" pos="CONsub" msd="MORPH=empty">quia</w>
+    <w ref="174A" lemma="quicumque2" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=MascNeut">quocunque</w>
+    <w ref="174A" lemma="modus" pos="NOMcom" msd="Case=Abl|Deg=Pos">modo</w>
+    <w ref="174A" lemma="per" pos="PRE" msd="MORPH=empty">per</w>
+    <w ref="174A" lemma="ardor" pos="NOMcom" msd="Case=Acc|Numb=Sing">ardorem</w>
+    <w ref="174A" lemma="libido" pos="NOMcom" msd="Case=Gen|Numb=Sing">libidinis</w>
+    <w ref="174A" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">vir</w>
+    <w ref="174A" lemma="cum2" pos="PRE" msd="MORPH=empty">cum</w>
+    <w ref="174A" lemma="uir" pos="NOMcom" msd="Case=Abl|Numb=Sing">viro</w>
+    <w ref="174A" lemma="polluo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">polluitur</w>
+    <w ref="174A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174A" lemma="non" pos="ADVneg" msd="MORPH=empty">non</w>
+    <w ref="174A" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="174A" lemma="catholicus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">catholicos</w>
+    <w ref="174A" lemma="Christianus" pos="NOMpro" msd="Case=Acc|Numb=Plur">Christianos</w>
+    <w ref="174A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="174A" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="174A" lemma="inter" pos="PRE" msd="MORPH=empty">inter</w>
+    <w ref="174A" lemma="daemoniacus" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">daemoniacos</w>
+    <w ref="174A" lemma="oro" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">orare</w>
+    <w ref="174A" lemma="praecipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Pass|Person=3">praecipitur</w>
+    <w ref="174A" lemma=";" pos="PUNC" msd="MORPH=empty">;</w>
+  </quote>
+</div>

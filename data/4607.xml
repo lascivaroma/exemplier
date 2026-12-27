@@ -1,0 +1,68 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Arnobe</persName>
+      <persName xml:lang="eng">Arnobius, of Sicca</persName>
+      <idno type="VIAF">https://viaf.org/viaf/100902203</idno>
+    </author>
+    <title xml:lang="lat">Disputationes adversus gentes</title>
+    <biblScope unit="ref">PL 5, 923A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:923A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:arnobius-afer.disputationes-adversus-gentes:923A">
+    <w ref="923A" lemma="Alcmena" pos="NOMpro" msd="Case=Nom|Numb=Sing">Alcmena</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="Maia" pos="NOMpro" msd="Case=Nom|Numb=Sing|Deg=Pos">Maia</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="Iuno" pos="NOMpro" msd="Case=Nom|Numb=Sing">Juno</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="Latona" pos="NOMpro" msd="Case=Nom|Numb=Sing">Latona</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="Leda" pos="NOMpro" msd="Case=Nom|Numb=Sing">Leda</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="Dion" pos="NOMpro" msd="Case=Abl|Numb=Sing">Dione</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="tum" pos="ADV" msd="Deg=Pos">tum</w>
+    <w ref="923A" lemma="et1" pos="ADV" msd="MORPH=empty">et</w>
+    <w ref="923A" lemma="Semele" pos="NOMpro" msd="Case=Nom|Numb=Sing">Semele</w>
+    <w ref="923A" lemma="Diespitrae" pos="NOMpro" msd="Case=Abl|Numb=Plur">Diespitris</w>
+    <w ref="923A" lemma="facio" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">factae</w>
+    <w ref="923A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="923A" lemma="comprehensio" pos="NOMcom" msd="Case=Abl|Numb=Plur">compressionibus</w>
+    <w ref="923A" lemma="foeta" pos="NOMcom" msd="Case=Nom|Numb=Plur|Gend=Fem">foetae</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="nusquam" pos="ADVneg" msd="MORPH=empty">nusquam</w>
+    <w ref="923A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="923A" lemma="hic1" pos="PROdem" msd="Case=Nom|Numb=Plur|Gend=Masc">hi</w>
+    <w ref="923A" lemma="gens" pos="NOMcom" msd="Case=Gen|Numb=Plur">gentium</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="nec2" pos="CONcoo" msd="MORPH=empty">nec</w>
+    <w ref="923A" lemma="in" pos="PRE" msd="MORPH=empty">in</w>
+    <w ref="923A" lemma="aliquis" pos="PROind" msd="Case=Abl|Numb=Sing|Gend=Fem">aliqua</w>
+    <w ref="923A" lemma="pars" pos="NOMcom" msd="Case=Abl|Numb=Sing">parte</w>
+    <w ref="923A" lemma="res" pos="NOMcom" msd="Case=Gen|Numb=Plur">rerum</w>
+    <w ref="923A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">fuere</w>
+    <w ref="923A" lemma="natura" pos="NOMcom" msd="Case=Nom|Numb=Sing">naturae</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="sed" pos="CONcoo" msd="MORPH=empty">sed</w>
+    <w ref="923A" lemma="ex" pos="PRE" msd="MORPH=empty">ex</w>
+    <w ref="923A" lemma="conuentus" pos="NOMcom" msd="Case=Abl|Numb=Sing">conventu</w>
+    <w ref="923A" lemma="Iuppiter" pos="NOMpro" msd="Case=Gen|Numb=Sing">Jovis</w>
+    <w ref="923A" lemma="insemino" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc">inseminati</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="923A" lemma="nascor" pos="VER" msd="Case=Nom|Numb=Plur|Gend=Masc|Mood=Par|Tense=Perf|Voice=Dep">nati</w>
+    <w ref="923A" lemma="sum1" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Pres|Voice=Act|Person=3">sunt</w>
+    <w ref="923A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="923A" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="923A" lemma="aliquis" pos="PROind" msd="Case=Acc|Numb=Sing|Gend=Masc">aliquem</w>
+    <w ref="923A" lemma="sensus" pos="NOMcom" msd="Case=Acc|Numb=Sing">sensum</w>
+    <w ref="923A" lemma="sui1" pos="PROref" msd="Case=Gen|Numb=Sing">sui</w>
+    <w ref="923A" lemma="habeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">habere</w>
+    <w ref="923A" lemma="coepio" pos="VER" msd="Numb=Plur|Mood=Ind|Tense=Perf|Voice=Act|Person=3">coeperunt</w>
+    <w ref="923A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,45 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Willelmus Conquestor</persName>
+      <persName xml:lang="eng">Willelmus Conquestor</persName>
+      <idno type="VIAF">https://viaf.org/viaf/88049597</idno>
+    </author>
+    <title xml:lang="lat">Leges</title>
+    <biblScope unit="ref">PL 149, 1304</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:willelmus-conquestor.leges:1304</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:willelmus-conquestor.leges:1304">
+    <w ref="1304" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">Qui</w>
+    <w ref="1304" lemma="prosterno" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">prostraverit</w>
+    <w ref="1304" lemma="foemina" pos="NOMcom" msd="Case=Acc|Numb=Sing">foeminam</w>
+    <w ref="1304" lemma="ad2" pos="PRE" msd="MORPH=empty">ad</w>
+    <w ref="1304" lemma="terra" pos="NOMcom" msd="Case=Acc|Numb=Sing">terram</w>
+    <w ref="1304" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1304" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="1304" lemma="uis" pos="NOMcom" msd="Case=Acc|Numb=Sing">vim</w>
+    <w ref="1304" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="1304" lemma="infero" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Act|Person=3">inferat</w>
+    <w ref="1304" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="1304" lemma="multus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">multa</w>
+    <w ref="1304" lemma="is" pos="PROdem" msd="Case=Gen|Numb=Sing|Gend=Com">ejus</w>
+    <w ref="1304" lemma="dominus" pos="NOMcom" msd="Case=Dat|Numb=Sing">Domino</w>
+    <w ref="1304" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1304" lemma="10" pos="ADJcar" msd="MORPH=empty">X</w>
+    <w ref="1304" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+    <w ref="1304" lemma="solidus2" pos="ADJqua" msd="Case=Acc|Numb=Plur|Gend=Masc|Deg=Pos">solidos</w>
+    <w ref="1304" lemma=":" pos="PUNC" msd="MORPH=empty">:</w>
+    <w ref="1304" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="1304" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="1304" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Fem">eam</w>
+    <w ref="1304" lemma="comprimo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=FutAnt|Voice=Act|Person=3">compresserit</w>
+    <w ref="1304" lemma="forisfacio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Masc|Mood=Par|Tense=Perf|Voice=Pass">forisfactus</w>
+    <w ref="1304" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="1304" lemma="de" pos="PRE" msd="MORPH=empty">de</w>
+    <w ref="1304" lemma="membrum" pos="NOMcom" msd="Case=Abl|Numb=Plur">membris</w>
+    <w ref="1304" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

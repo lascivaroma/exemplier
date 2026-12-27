@@ -1,0 +1,30 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Eusebius Caesariensis</persName>
+      <persName xml:lang="eng">Eusebius Caesariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/4929593</idno>
+    </author>
+    <title xml:lang="lat">Interpretatio Chronicae Eusebii</title>
+    <biblScope unit="ref">PL 27, 601</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:eusebius-caesariensis.interpretatio-chronicae-eusebii:601</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:eusebius-caesariensis.interpretatio-chronicae-eusebii:601">
+    <w ref="601" lemma="magnus" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Sup">Maxima</w>
+    <w ref="601" lemma="uirgo" pos="NOMcom" msd="Case=Gen|Numb=Plur">virginum</w>
+    <w ref="601" lemma="Uestalis" pos="ADJqua" msd="Case=Gen|Numb=Plur|Gend=Com|Deg=Pos">Vestalium</w>
+    <w ref="601" lemma="Cornelius" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">Cornelia</w>
+    <w ref="601" lemma="conuinco" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">convicta</w>
+    <w ref="601" lemma="stuprum" pos="NOMcom" msd="Case=Gen|Numb=Sing">stupri</w>
+    <w ref="601" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="601" lemma="iuxta2" pos="PRE" msd="MORPH=empty">juxta</w>
+    <w ref="601" lemma="lex" pos="NOMcom" msd="Case=Acc|Numb=Sing">legem</w>
+    <w ref="601" lemma="uiuus2" pos="ADJqua" msd="Case=Nom|Numb=Sing|Gend=Fem|Deg=Pos">viva</w>
+    <w ref="601" lemma="defodio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Fem|Mood=Par|Tense=Perf|Voice=Pass">defossa</w>
+    <w ref="601" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="601" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

@@ -1,0 +1,25 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Jérôme</persName>
+      <persName xml:lang="eng">Jerome, Saint, d. 419 or 20</persName>
+      <idno type="VIAF">https://viaf.org/viaf/95147024</idno>
+    </author>
+    <title xml:lang="lat">Commentaria in Jeremiam</title>
+    <biblScope unit="ref">PL 24, 769B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:hieronymus-stridonensis-879.commentaria-in-jeremiam:769B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:hieronymus-stridonensis-879.commentaria-in-jeremiam:769B">
+    <w ref="769B" lemma="pastor" pos="NOMcom" msd="Case=Acc|Numb=Plur">Pastores</w>
+    <w ref="769B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="769B" lemma="lentus" pos="ADJqua" msd="Case=Acc|Numb=Sing|Gend=MascNeut|Deg=Pos">lentum</w>
+    <w ref="769B" lemma="distillo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">distillat</w>
+    <w ref="769B" lemma="ab" pos="PRE" msd="MORPH=empty">ab</w>
+    <w ref="769B" lemma="inguen" pos="NOMcom" msd="Case=Abl|Numb=Sing">inguine</w>
+    <w ref="769B" lemma="uirus" pos="NOMcom" msd="Case=Acc|Numb=Sing">virus</w>
+    <w ref="769B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

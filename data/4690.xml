@@ -1,0 +1,29 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Regino Prumiensis</persName>
+      <persName xml:lang="eng">Regino Prumiensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/62341245</idno>
+    </author>
+    <title xml:lang="lat">De ecclesiasticis disciplinis</title>
+    <biblScope unit="ref">PL 132, 324B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:324B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:regino-prumiensis.de-ecclesiasticis-disciplinis:324B">
+    <w ref="324B" lemma="igitur" pos="CONcoo" msd="MORPH=empty">Igitur</w>
+    <w ref="324B" lemma="Theodorus" pos="NOMpro" msd="Case=Nom|Numb=Sing">Theodorus</w>
+    <w ref="324B" lemma="iudico" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Perf|Voice=Act|Person=3">judicavit</w>
+    <w ref="324B" lemma="is" pos="PROdem" msd="Case=Acc|Numb=Sing|Gend=Masc">eum</w>
+    <w ref="324B" lemma="qui1" pos="PROrel" msd="Case=Nom|Numb=Sing|Gend=Masc">qui</w>
+    <w ref="324B" lemma="incestum" pos="NOMcom" msd="Case=Acc|Numb=Sing">incestum</w>
+    <w ref="324B" lemma="facio" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Perf|Voice=Act|Person=3">fecerit</w>
+    <w ref="324B" lemma="duodecim" pos="ADJcar" msd="Case=Ind">duodecim</w>
+    <w ref="324B" lemma="annus" pos="NOMcom" msd="Case=Acc|Numb=Plur">annos</w>
+    <w ref="324B" lemma="poenio" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act|Person=2">poenitere</w>
+    <w ref="324B" lemma="debeo" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Act">debere</w>
+    <w ref="324B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

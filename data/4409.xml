@@ -1,0 +1,42 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Aimoinus Floriacensis</persName>
+      <persName xml:lang="eng">Aimoinus Floriacensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/264880813</idno>
+    </author>
+    <title xml:lang="lat">Historia Francorum</title>
+    <biblScope unit="ref">PL 139, 696A</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:aimoinus-floriacensis.historia-francorum:696A</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:aimoinus-floriacensis.historia-francorum:696A">
+    <w ref="696A" lemma="scelus" pos="NOMcom" msd="Case=Nom|Numb=Sing">scelus</w>
+    <w ref="696A" lemma="hic1" pos="PROdem" msd="Case=Abl|Numb=Sing|Gend=Fem">hac</w>
+    <w ref="696A" lemma="nox" pos="NOMcom" msd="Case=Abl|Numb=Sing">nocte</w>
+    <w ref="696A" lemma="ab" pos="PRE" msd="MORPH=empty">a</w>
+    <w ref="696A" lemma="tu" pos="PROper" msd="Case=Abl|Numb=Sing">te</w>
+    <w ref="696A" lemma="patro" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Dep|Person=3">patrabitur</w>
+    <w ref="696A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="696A" lemma="refugio" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">refugiendum</w>
+    <w ref="696A" lemma="quidem" pos="ADV" msd="Deg=Pos">quidem</w>
+    <w ref="696A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="696A" lemma="si2" pos="CONsub" msd="MORPH=empty">si</w>
+    <w ref="696A" lemma="uito" pos="VER" msd="Mood=Inf|Tense=Pres|Voice=Pass">vitari</w>
+    <w ref="696A" lemma="possum1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">posset</w>
+    <w ref="696A" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="696A" lemma="ne4" pos="CONsub" msd="MORPH=empty">ne</w>
+    <w ref="696A" lemma="domina" pos="NOMcom" msd="Case=Nom|Numb=Sing">domina</w>
+    <w ref="696A" lemma="meus" pos="PROpos" msd="Case=Nom|Numb=Plur|Gend=Neut">mea</w>
+    <w ref="696A" lemma="audo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Fut|Voice=Act|Person=2">Audovera</w>
+    <w ref="696A" lemma="tu" pos="PROper" msd="Case=Abl|Numb=Sing">tecum</w>
+    <w ref="696A" lemma="cum3" pos="CON" msd="MORPH=empty">{tecum}</w>
+    <w ref="696A" lemma="secretus" pos="ADJqua" msd="Case=Nom|Numb=Plur|Gend=Neut|Deg=Pos">secreta</w>
+    <w ref="696A" lemma="subeo1" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Impa|Voice=Act|Person=3">subiret</w>
+    <w ref="696A" lemma="cubiculum" pos="NOMcom" msd="Case=Gen|Numb=Sing">cubiculi</w>
+    <w ref="696A" lemma="silentium" pos="NOMcom" msd="Case=Nom|Numb=Plur">silentia</w>
+    <w ref="696A" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>

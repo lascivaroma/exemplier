@@ -1,0 +1,26 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Helinandus Frigidi Montis</persName>
+      <persName xml:lang="eng">Helinandus Frigidi Montis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/88969751</idno>
+    </author>
+    <title xml:lang="lat">Sermones</title>
+    <biblScope unit="ref">PL 212, 492C</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:helinandus-frigidi-montis.sermones:492C</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:helinandus-frigidi-montis.sermones:492C">
+    <w ref="492C" lemma="opus1" pos="NOMcom" msd="Case=Acc|Numb=Sing">Opus</w>
+    <w ref="492C" lemma="iste" pos="PROdem" msd="Case=Nom|Numb=Sing|Gend=Neut">istud</w>
+    <w ref="492C" lemma="quis1" pos="PROint" msd="Case=Nom|Numb=Sing|Gend=Neut">quid</w>
+    <w ref="492C" lemma="intelligo" pos="VER" msd="Case=Nom|Numb=Sing|Gend=Neut|Mood=Adj|Voice=Pass">intelligendum</w>
+    <w ref="492C" lemma="sum1" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">est</w>
+    <w ref="492C" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="492C" lemma="quam1" pos="ADVrel" msd="MORPH=empty">quam</w>
+    <w ref="492C" lemma="coitus" pos="NOMcom" msd="Case=Nom|Numb=Sing">coitus</w>
+    <w ref="492C" lemma="?" pos="PUNC" msd="MORPH=empty">?</w>
+  </quote>
+</div>

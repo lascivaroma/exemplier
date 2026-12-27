@@ -1,0 +1,33 @@
+<div type="fragment" ana="">
+  <bibl ref="#detector">
+    <title xml:lang="eng">Found by a classifier, judged by language models</title>
+  </bibl>
+  <bibl type="source">
+    <author>
+      <persName xml:lang="fr">Eadmerus Cantuariensis</persName>
+      <persName xml:lang="eng">Eadmerus Cantuariensis</persName>
+      <idno type="VIAF">https://viaf.org/viaf/12442856</idno>
+    </author>
+    <title xml:lang="lat">De S. Anselmi similitudinibus</title>
+    <biblScope unit="ref">PL 159, 605B</biblScope>
+    <idno type="CTS_URN">urn:cts:patrologia:eadmerus-cantuariensis.de-s-anselmi-similitudinibus:605B</idno>
+  </bibl>
+  <quote xml:lang="lat" source="urn:cts:patrologia:eadmerus-cantuariensis.de-s-anselmi-similitudinibus:605B">
+    <w ref="605B" lemma="uir" pos="NOMcom" msd="Case=Nom|Numb=Sing">Vir</w>
+    <w ref="605B" lemma="is" pos="PROdem" msd="Case=Dat|Numb=Sing|Gend=Com">ei</w>
+    <w ref="605B" lemma="praecipio" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">praecipit</w>
+    <w ref="605B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="605B" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="605B" lemma="solus" pos="PROind" msd="Case=Dat|Numb=Sing|Gend=Com">soli</w>
+    <w ref="605B" lemma="coniungo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">conjungatur</w>
+    <w ref="605B" lemma="," pos="PUNC" msd="MORPH=empty">,</w>
+    <w ref="605B" lemma="adulter1" pos="NOMcom" msd="Case=Nom|Numb=Sing">adulter</w>
+    <w ref="605B" lemma="uero4" pos="CONcoo" msd="MORPH=empty">vero</w>
+    <w ref="605B" lemma="persuadeo" pos="VER" msd="Numb=Sing|Mood=Ind|Tense=Pres|Voice=Act|Person=3">persuadet</w>
+    <w ref="605B" lemma="ut4" pos="CONsub" msd="MORPH=empty">ut</w>
+    <w ref="605B" lemma="et2" pos="CONcoo" msd="MORPH=empty">et</w>
+    <w ref="605B" lemma="sui1" pos="PROref" msd="Case=Dat|Numb=Sing">sibi</w>
+    <w ref="605B" lemma="copulo" pos="VER" msd="Numb=Sing|Mood=Sub|Tense=Pres|Voice=Pass|Person=3">copuletur</w>
+    <w ref="605B" lemma="." pos="PUNC" msd="MORPH=empty">.</w>
+  </quote>
+</div>
